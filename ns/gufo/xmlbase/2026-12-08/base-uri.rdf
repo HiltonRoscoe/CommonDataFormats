@@ -10,6 +10,7 @@
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlBaseAttribute">
+    <rdfs:subClassOf rdf:nodeID="A0"/>
     <rdfs:label xml:lang="en">xml:base attribute</rdfs:label>
     <cov:clauseNumber>3</cov:clauseNumber>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#ExternalEntity"/>
@@ -18,10 +19,19 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
     <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The attribute is the syntax token. The base URI is the quality. They are disjoint. The cited Namespaces edition is not the third edition of 8 December 2009, so this class is not a subclass of a Namespaces class. A processor that is not namespace-aware can still carry the attribute.</rdfs:comment>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
-    <rdfs:subClassOf rdf:nodeID="A0"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#BaseUri"/>
     <skos:definition xml:lang="en">The xml:base attribute, an intrinsic mode of an element. It indicates a base URI quality and is not that quality.</skos:definition>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:onClass rdf:nodeID="A4"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#indicatesBaseUri">
     <rdfs:comment xml:lang="en">Not a subproperty of inherence. The attribute and the quality each inhere in an endurant. This property relates the two.</rdfs:comment>
@@ -84,7 +94,11 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
+  <rdf:Description rdf:nodeID="A4">
+    <owl:unionOf rdf:nodeID="A5"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#ExternalEntity"/>
   </rdf:Description>
@@ -93,10 +107,6 @@
     <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
     <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#BaseUri">
     <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind. The value is the URI individual https://hiltonroscoe.com/ns/gufo/uri#sampleUri. ontology/base-uri-abox.ttl imports https://hiltonroscoe.com/ns/gufo/uri# and states that value. This module does not import that IRI, does not declare a URI class, and does not subclass https://hiltonroscoe.com/ns/gufo/uri#URI. The ancestor walk that determines which quality is in scope is outside OWL 2 DL and is recorded on clauses 4.1, 4.3, and 4.4.</rdfs:comment>
@@ -108,10 +118,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlDocument"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#ExternalEntity">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A functional complex. Section 4.2 names this bearer beside the document entity and the element. Finer positions, such as one attribute or one character, are not bearers.</rdfs:comment>
     <cov:clauseNumber>4.2</cov:clauseNumber>
@@ -122,12 +128,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:onClass rdf:nodeID="A5"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
@@ -141,6 +141,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlDocument"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlBaseLanguage">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The recommendation that states the rules is an object. This class is the rule-set.</rdfs:comment>
     <cov:clauseNumber>1</cov:clauseNumber>
@@ -148,10 +152,6 @@
     <rdfs:label xml:lang="en">XML Base language</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:unionOf rdf:nodeID="A4"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
 </rdf:RDF>
