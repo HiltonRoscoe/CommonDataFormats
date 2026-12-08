@@ -1,0 +1,117 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:ebcov="https://hiltonroscoe.com/ns/gufo/eventb-coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:vann="http://purl.org/vocab/vann/"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/eventb-coverage#subject">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/eventb-coverage#"/>
+    <rdfs:comment xml:lang="en">OWL class this row formalizes or deliberately leaves in OWL. Absent when the Rodin element is machine state with no gUFO class, such as the phase enumeration.</rdfs:comment>
+    <rdfs:label xml:lang="en">subject</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/eventb-coverage#rodinElement">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/eventb-coverage#"/>
+    <rdfs:comment xml:lang="en">org.eventb.core.label of the carrier set, constant, variable, invariant, or event.</rdfs:comment>
+    <rdfs:label xml:lang="en">Rodin element</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/elements/1.1/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/eventb-coverage#">
+    <owl:versionInfo>0.1.0-SNAPSHOT</owl:versionInfo>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-08</owl:versionInfo>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-02</dct:created>
+    <rdfs:label xml:lang="en">Event-B coverage vocabulary</rdfs:label>
+    <rdfs:comment xml:lang="en">
+        Which behavioral sentences of a specification are formalized as Rodin
+        components. Not imported by a reasoned language module.
+
+        One class and its annotation properties. No registry individuals.
+        A specification repository uses these IRIs on its own rows. The
+        vocabulary imports gUFO so EventBCoverage is an abstract individual.
+        It specializes no document, legal, bibliographic, or requirements class.
+    </rdfs:comment>
+    <vann:preferredNamespacePrefix>ebcov</vann:preferredNamespacePrefix>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/eventb-coverage/2026-12-08"/>
+    <dc:title xml:lang="en">Event-B coverage vocabulary</dc:title>
+    <vann:preferredNamespaceUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://hiltonroscoe.com/ns/gufo/eventb-coverage#</vann:preferredNamespaceUri>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/eventb-coverage/2026-12-05"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/eventb-coverage#guard">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/eventb-coverage#"/>
+    <rdfs:comment xml:lang="en">Event-B guard, in the same spelling as the Rodin predicate. Repeated per guard. A generator copies it. It is not inferred from OWL.</rdfs:comment>
+    <rdfs:label xml:lang="en">guard</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/eventb-coverage#rationale">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/eventb-coverage#"/>
+    <rdfs:comment xml:lang="en">Why the sentence is recorded or left in OWL, or what law a Rodin element carries.</rdfs:comment>
+    <rdfs:label xml:lang="en">rationale</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/eventb-coverage#rodinComponent">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/eventb-coverage#"/>
+    <rdfs:comment xml:lang="en">File name of the context or machine, without a directory.</rdfs:comment>
+    <rdfs:label xml:lang="en">Rodin component</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/eventb-coverage#action">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/eventb-coverage#"/>
+    <rdfs:comment xml:lang="en">Event-B assignment, in the same spelling as the Rodin action. Repeated per action.</rdfs:comment>
+    <rdfs:label xml:lang="en">action</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/eventb-coverage#status">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/eventb-coverage#"/>
+    <rdfs:comment xml:lang="en">
+        A plain string literal, not an individual.
+        The closed set is context, machine, refinement, recorded, and left-in-owl.
+        context is a shallow carrier set or axiom. rodinComponent and rodinElement are required.
+        machine is an abstract-machine variable, invariant, or event. Both are required.
+        refinement is a concrete event or gluing invariant. Both are required.
+        recorded is behavioral, and not in this development. rationale is required.
+        left-in-owl is state-independent. The OWL module keeps it. rationale is required.
+        Any other string is not a status.
+    </rdfs:comment>
+    <rdfs:label xml:lang="en">status</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/eventb-coverage#clauseNumber">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/eventb-coverage#"/>
+    <rdfs:comment xml:lang="en">Clause identifier as printed in the pinned edition. Repeated when one Rodin element discharges more than one clause.</rdfs:comment>
+    <rdfs:label xml:lang="en">clause number</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/eventb-coverage#EventBCoverage">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/eventb-coverage#"/>
+    <rdfs:comment xml:lang="en">One sentence considered for an Event-B development, with the Rodin element that carries it or the reason it has none. An abstract individual: the row's identity, not a situation in which the sentence is formalized.</rdfs:comment>
+    <rdfs:label xml:lang="en">Event-B coverage</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/created">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/eventb-coverage#refines">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/eventb-coverage#"/>
+    <rdfs:comment xml:lang="en">Label of the abstract event a concrete event refines.</rdfs:comment>
+    <rdfs:label xml:lang="en">refines</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>
