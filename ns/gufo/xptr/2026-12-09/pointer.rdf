@@ -1,0 +1,729 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:xptr="https://hiltonroscoe.com/ns/gufo/xptr#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#Application">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlResource"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. No finer gUFO class applies: a software component is not a functional complex, a collection, or a quantity.</rdfs:comment>
+    <cov:clauseNumber>fw-1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A software component that uses an XPointer processor because it needs XML subresources. What it does with those subresources is defined by the application's own data format.</skos:definition>
+    <rdfs:label xml:lang="en">application</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#Scheme">
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The scheme is not the pointer part and not the element.</rdfs:comment>
+    <cov:clauseNumber>fw-3.3</cov:clauseNumber>
+    <cov:clauseNumber>fw-1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A named pointer-data format defined by a specification. An unqualified scheme name is reserved for a W3C Recommendation. A qualified name is the extension point for other media types.</skos:definition>
+    <rdfs:label xml:lang="en">scheme</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#SchemeBasedPointer">
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A part the processor does not support is skipped. Skipping is not an OWL function.</rdfs:comment>
+    <cov:clauseNumber>fw-3.3</cov:clauseNumber>
+    <cov:clauseNumber>fw-3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A pointer made of one or more pointer parts. A processor considers the parts from left to right and reports the first part that identifies a subresource. That order is not an OWL function. If no part identifies a subresource, the outcome is an identification failure, and the absence of an address is not inferred to be that failure.</skos:definition>
+    <rdfs:label xml:lang="en">scheme-based pointer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Pointer"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#PointerPart"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#hasChildSequence">
+    <cov:clauseNumber>el-3</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#ChildSequence"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#ElementSchemeData"/>
+    <skos:definition xml:lang="en">Relates element() scheme data to the child sequence it carries.</skos:definition>
+    <rdfs:label xml:lang="en">has child sequence</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#ElementSchemeData"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasSchemeData"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#ElementPointerPart">
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <skos:definition xml:lang="en">A pointer part whose scheme is element(). It addresses at most one element. Finding nothing is not a framework error. The part simply identifies no subresource.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlnsPointerPart"/>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The element() scheme does not use the namespace binding context.</rdfs:comment>
+    <rdfs:label xml:lang="en">element() pointer part</rdfs:label>
+    <cov:clauseNumber>el-3</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#PointerPart"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:nodeID="A6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#UnqualifiedSchemeName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasSchemeName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#XmlDocumentResource">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#ExternalParsedEntity"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Aligned with the XML document class. Not a markup element.</rdfs:comment>
+    <cov:clauseNumber>fw-2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XML resource that is a document, with one document element.</skos:definition>
+    <rdfs:label xml:lang="en">XML document resource</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlResource"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#addresses"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#IdentificationFailure">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
+    <cov:clauseNumber>fw-3.3</cov:clauseNumber>
+    <cov:clauseNumber>fw-3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A pointer error in which a shorthand pointer, or a scheme-based pointer as a whole, identifies no subresource. An element() part that identifies nothing is not this error. The absence of an address is not inferred to be this situation.</skos:definition>
+    <rdfs:label xml:lang="en">identification failure</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#PointerError"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlResource"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#appliedTo"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#usesProcessor">
+    <cov:clauseNumber>fw-1.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XPointerProcessor"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Application"/>
+    <skos:definition xml:lang="en">Relates an application to an XPointer processor it uses.</skos:definition>
+    <rdfs:label xml:lang="en">uses processor</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#XPointerLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The xpointer() scheme is not part of this language.</rdfs:comment>
+    <cov:clauseNumber>fw-1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set of the XPointer Framework together with the element() scheme and the xmlns() scheme. The four XML media types that use this framework as a fragment-identifier language are named by RFC 3023 and are not a class.</skos:definition>
+    <rdfs:label xml:lang="en">XPointer language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#schemeNamespaceName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#ElementScheme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">The scheme whose local name is element. Its data is a name token, a child sequence, or both.</skos:definition>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>el-1</cov:clauseNumber>
+    <rdfs:label xml:lang="en">element() scheme</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlnsScheme"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Scheme"/>
+    <rdfs:subClassOf rdf:nodeID="A11"/>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#PointerPart">
+    <cov:clauseNumber>fw-3.1</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A12"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>fw-1.2</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Subresource"/>
+    <skos:definition xml:lang="en">One scheme name and the scheme data in parentheses that follows it. Balanced parentheses and a doubled circumflex are the character escapes. Those character mappings are not OWL functions.</skos:definition>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A pointer part is not the pointer and not the subresource.</rdfs:comment>
+    <rdfs:label xml:lang="en">pointer part</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Scheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#ElementSchemeData">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlnsSchemeData"/>
+    <rdfs:subClassOf rdf:nodeID="A13"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>el-3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Scheme data that is a name token, a child sequence, or a name token followed by a child sequence. If either part fails to locate an element, the pointer part identifies nothing.</skos:definition>
+    <rdfs:label xml:lang="en">element() scheme data</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#SchemeData"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#UnqualifiedSchemeName">
+    <rdfs:subClassOf rdf:nodeID="A10"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>fw-3.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A scheme name with a local part and no namespace name. The Framework reserves unqualified names for schemes defined in W3C Recommendations.</skos:definition>
+    <rdfs:label xml:lang="en">unqualified scheme name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#SchemeName"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <owl:hasValue>xmlns</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#localPart"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#ChildSequence">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>el-3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A sequence of positive integers separated by slashes. Each integer n selects the nth child element of the element already reached. The integer after the first slash selects a top-level element: the document element, or one root element of an external parsed entity. That walk is not an OWL function.</skos:definition>
+    <rdfs:label xml:lang="en">child sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#addresses">
+    <cov:clauseNumber>fw-1.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Subresource"/>
+    <rdfs:domain rdf:nodeID="A15"/>
+    <skos:definition xml:lang="en">Relates a pointer or a pointer part to a subresource it identifies.</skos:definition>
+    <rdfs:label xml:lang="en">addresses</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#ExternallyDeterminedIdentifier">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>fw-3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An identifier supplied for an element by means other than a DTD or a schema.</skos:definition>
+    <rdfs:label xml:lang="en">externally-determined identifier</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Identifier"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#documentsScheme">
+    <cov:clauseNumber>fw-2</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Scheme"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XPointerProcessor"/>
+    <skos:definition xml:lang="en">Relates an XPointer processor to an additional scheme whose specification the processor documents. The Framework itself is not an additional scheme.</skos:definition>
+    <rdfs:label xml:lang="en">documents scheme</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlnsScheme"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#Pointer">
+    <cov:clauseNumber>fw-1.2</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:label xml:lang="en">pointer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Subresource"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A pointer is not the information item it addresses, and it is not a relator.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Scheme"/>
+    <skos:definition xml:lang="en">A string that conforms to the XPointer Framework. It is shorthand or it is scheme-based.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#PointerPart"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#ExternalParsedEntity">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The framework extends the information set with those top-level elements. This class is not an unparsed entity.</rdfs:comment>
+    <cov:clauseNumber>fw-2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XML resource that is an external parsed entity. It has one or more top-level elements and no document element.</skos:definition>
+    <rdfs:label xml:lang="en">external parsed entity</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlResource"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#hasSchemeName">
+    <cov:clauseNumber>fw-3.3</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#SchemeName"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Scheme"/>
+    <skos:definition xml:lang="en">Relates a scheme to its abstract name.</skos:definition>
+    <rdfs:label xml:lang="en">has scheme name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#pointer">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr/2026-12-05/pointer"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr/2026-12-09/pointer"/>
+    <rdfs:comment xml:lang="en">
+        One language for three Recommendations of 25 March 2003: the Framework,
+        the element() scheme, and the xmlns() scheme. Definitions are original wording.
+        Left-to-right scheme evaluation, the nth-child walk, circumflex escaping,
+        and the recursive schema base-type walk are named in class comments.
+        They are not OWL functions.
+    </rdfs:comment>
+    <dc:title xml:lang="en">XPointer language</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Identifier"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#usesIdentifier"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#XmlResource">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A resource is a functional complex of its parts.</rdfs:comment>
+    <cov:clauseNumber>fw-3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XML document or an external parsed entity to which a pointer is applied.</skos:definition>
+    <rdfs:label xml:lang="en">XML resource</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#prefix">
+    <cov:clauseNumber>fw-3.4</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#NamespaceBinding"/>
+    <skos:definition xml:lang="en">The namespace prefix of a namespace binding.</skos:definition>
+    <rdfs:label xml:lang="en">prefix</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#Identifier">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. One element may carry more than one of these. They are different individuals.</rdfs:comment>
+    <cov:clauseNumber>fw-3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A value that identifies an element information item for a shorthand pointer: schema-determined, DTD-determined, or externally determined.</skos:definition>
+    <rdfs:label xml:lang="en">identifier</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlnsSchemeData"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasSchemeData"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#SchemeData">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>fw-3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The data inside the parentheses of a pointer part, after circumflex escapes are read. The escape mapping is not an OWL function.</skos:definition>
+    <rdfs:label xml:lang="en">scheme data</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#addresses"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:unionOf rdf:nodeID="A19"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#usesIdentifier">
+    <cov:clauseNumber>fw-3.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Identifier"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#ShorthandPointer"/>
+    <skos:definition xml:lang="en">Relates a shorthand pointer to an identifier it matches.</skos:definition>
+    <rdfs:label xml:lang="en">uses identifier</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#XmlnsSchemeConformance">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>ns-2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule that a processor which claims the xmlns() scheme implements that scheme's name and data, including the reserved-prefix filters that leave the binding context unchanged.</skos:definition>
+    <rdfs:label xml:lang="en">xmlns() scheme conformance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#SchemeName"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasSchemeName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#NamespaceBindingContext">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>fw-3.4</cov:clauseNumber>
+    <cov:clauseNumber>fw-1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The bindings in force while a pointer part is interpreted. The context before the first part contains the prefix xml bound to the XML namespace. A binding contributes to parts on its right unless the scheme says otherwise. Overriding an existing prefix, and carrying bindings to the right, are not OWL functions.</skos:definition>
+    <rdfs:label xml:lang="en">namespace binding context</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#contributesBinding">
+    <cov:clauseNumber>ns-3</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#NamespaceBinding"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlnsPointerPart"/>
+    <skos:definition xml:lang="en">Relates an xmlns() pointer part to the namespace binding it adds.</skos:definition>
+    <rdfs:label xml:lang="en">contributes binding</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#SyntaxError">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#IdentificationFailure"/>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
+    <cov:clauseNumber>fw-3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A pointer error in which the string is not a pointer. A missing syntactic property is not inferred to be this situation.</skos:definition>
+    <rdfs:label xml:lang="en">syntax error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#PointerError"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#ChildSequence"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasChildSequence"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:nodeID="A22"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#Subresource">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Aligned with the information item. Not a subclass of it, because the cited information set is the 2001 edition.</rdfs:comment>
+    <cov:clauseNumber>fw-1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An information item identified inside an XML resource. A pointer addresses subresources. The subresource is not the pointer and not the markup element.</skos:definition>
+    <rdfs:label xml:lang="en">subresource</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#localPart"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#hasBinding">
+    <cov:clauseNumber>fw-3.4</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#NamespaceBinding"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#NamespaceBindingContext"/>
+    <skos:definition xml:lang="en">Relates a namespace binding context to a binding it contains.</skos:definition>
+    <rdfs:label xml:lang="en">has binding</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#prefix"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#inResource">
+    <cov:clauseNumber>fw-3</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlResource"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Subresource"/>
+    <skos:definition xml:lang="en">Relates a subresource to the XML resource it is inside.</skos:definition>
+    <rdfs:label xml:lang="en">in resource</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#XmlnsSchemeData">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The prefix and the namespace name are carried by the namespace binding the part contributes.</rdfs:comment>
+    <cov:clauseNumber>ns-3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Scheme data that pairs a prefix with an escaped namespace name. Data that does not match that shape contributes no binding.</skos:definition>
+    <rdfs:label xml:lang="en">xmlns() scheme data</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#SchemeData"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#ElementSchemeConformance">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>el-2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule that a processor which claims the element() scheme implements that scheme's name and data.</skos:definition>
+    <rdfs:label xml:lang="en">element() scheme conformance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#appliedTo">
+    <cov:clauseNumber>fw-3</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlResource"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#PointerEvaluation"/>
+    <skos:definition xml:lang="en">Relates a pointer evaluation to the XML resource that was the input.</skos:definition>
+    <rdfs:label xml:lang="en">applied to</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#localPart">
+    <cov:clauseNumber>fw-3.3</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <skos:definition xml:lang="en">The local part of a scheme name.</skos:definition>
+    <rdfs:label xml:lang="en">local part</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#namespaceName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#FrameworkConformance">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The tabulated information-set and schema properties are inputs a processor may use. They are not redeclared. Schema properties belong to XML Schema Part 1 (2001), which has no ontology.</rdfs:comment>
+    <cov:clauseNumber>fw-2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule that an XPointer processor conforms to the Framework, reports framework errors to the application, and documents every additional scheme it supports. The Framework defines no minimum conformance level beyond itself.</skos:definition>
+    <rdfs:label xml:lang="en">framework conformance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasPointerPart"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#NamespaceBinding">
+    <skos:definition xml:lang="en">A pair of a namespace prefix and a namespace name, used while interpreting qualified scheme names and qualified names in pointer data.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>fw-1.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not a relator. Aligned with the namespace information item and with xmlns:PrefixBinding. Not a subclass of either. xmlns:PrefixBinding is not declared in this ontology.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="A25"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:label xml:lang="en">namespace binding</rdfs:label>
+    <cov:clauseNumber>fw-3.4</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:subClassOf rdf:nodeID="A24"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#NamespaceBinding"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#contributesBinding"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#evaluatesPointer">
+    <cov:clauseNumber>fw-3</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Pointer"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#PointerEvaluation"/>
+    <skos:definition xml:lang="en">Relates a pointer evaluation to the pointer that was applied.</skos:definition>
+    <rdfs:label xml:lang="en">evaluates pointer</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#XmlnsPointerPart">
+    <rdfs:label xml:lang="en">xmlns() pointer part</rdfs:label>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The xmlns() scheme text writes the XML namespace with a single slash after the scheme. The value used here is the Framework value, http://www.w3.org/XML/1998/namespace. The example that follows an xmlns() part with the xpointer() scheme is not axiomatized.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="A18"/>
+    <rdfs:subClassOf rdf:nodeID="A16"/>
+    <cov:clauseNumber>ns-3</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="A27"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:subClassOf rdf:nodeID="A26"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#PointerPart"/>
+    <skos:definition xml:lang="en">A pointer part whose scheme is xmlns(). It contributes one namespace binding for pointer parts to its right and identifies no subresource, so evaluation continues. Attempts to rebind the xml prefix, the xmlns prefix, the XML namespace, or the xmlns namespace have no effect. That filter is not a cardinality.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#nameToken"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A20"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#addresses"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#PointerError">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
+    <cov:clauseNumber>fw-1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which a pointer violates the Framework syntax or fails to identify a subresource. The processor reports it to the application. The application chooses whether to stop.</skos:definition>
+    <rdfs:label xml:lang="en">pointer error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#SchemeName">
+    <rdfs:subClassOf rdf:nodeID="A23"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>fw-3.3</cov:clauseNumber>
+    <cov:clauseNumber>fw-3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The abstract name of a scheme: a local part, and a namespace name when the name is qualified. The prefix is resolved in the namespace binding context. That lookup is not an OWL function.</skos:definition>
+    <rdfs:label xml:lang="en">scheme name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:hasValue>element</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#localPart"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#ShorthandPointer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="A29"/>
+    <cov:clauseNumber>fw-3.2</cov:clauseNumber>
+    <rdfs:label xml:lang="en">shorthand pointer</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A8"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Pointer"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:subClassOf rdf:nodeID="A28"/>
+    <skos:definition xml:lang="en">A pointer that is a single name token. It addresses at most one element, the first in document order whose identifier matches that token. Document order is not an OWL function. Failure to address an element is an identification failure, and the absence of an address is not inferred to be that failure.</skos:definition>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#SchemeBasedPointer"/>
+    <cov:clauseNumber>fw-3.1</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A17"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#namespaceName">
+    <cov:clauseNumber>fw-3.4</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#NamespaceBinding"/>
+    <skos:definition xml:lang="en">The namespace name of a namespace binding.</skos:definition>
+    <rdfs:label xml:lang="en">namespace name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#nameToken">
+    <cov:clauseNumber>fw-3.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <skos:definition xml:lang="en">The NCName token of a shorthand pointer or of element() scheme data.</skos:definition>
+    <rdfs:label xml:lang="en">name token</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#ElementAddress"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#addresses"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#ElementAddress">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Aligned with the element information item. Not xml1:Element, which is not declared here.</rdfs:comment>
+    <cov:clauseNumber>el-3</cov:clauseNumber>
+    <cov:clauseNumber>fw-3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A subresource that is an element information item. A shorthand pointer and an element() part address at most one of these.</skos:definition>
+    <rdfs:label xml:lang="en">element address</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Subresource"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#schemeNamespaceName">
+    <cov:clauseNumber>fw-3.3</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#SchemeName"/>
+    <skos:definition xml:lang="en">The namespace name of a qualified scheme name. An unqualified scheme name has none.</skos:definition>
+    <rdfs:label xml:lang="en">scheme namespace name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Pointer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <owl:unionOf rdf:nodeID="A30"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#XPointerProcessor">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlResource"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Application"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. No finer gUFO class applies: a software component is not a functional complex, a collection, or a quantity.</rdfs:comment>
+    <cov:clauseNumber>fw-1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A software component that identifies subresources of an XML resource by applying a pointer to it.</skos:definition>
+    <rdfs:label xml:lang="en">XPointer processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#nameToken"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#UnqualifiedSchemeName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasSchemeName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#ElementAddress"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#addresses"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#DtdDeterminedIdentifier">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#ExternallyDeterminedIdentifier"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>fw-3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An identifier taken from an attribute whose DTD type is ID, using the normalized value of that attribute.</skos:definition>
+    <rdfs:label xml:lang="en">DTD-determined identifier</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Identifier"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#hasSchemeData">
+    <cov:clauseNumber>fw-3.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#SchemeData"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#PointerPart"/>
+    <skos:definition xml:lang="en">Relates a pointer part to the data inside its parentheses.</skos:definition>
+    <rdfs:label xml:lang="en">has scheme data</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#PointerEvaluation">
+    <rdfs:subClassOf rdf:nodeID="A9"/>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The processor participates in the event. The processor is not the event.</rdfs:comment>
+    <cov:clauseNumber>fw-3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which an XPointer processor applies a pointer to an XML resource and reports the subresources identified, or reports an error.</skos:definition>
+    <rdfs:label xml:lang="en">pointer evaluation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#ElementScheme"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Scheme"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#hasPointerPart">
+    <cov:clauseNumber>fw-3.3</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#PointerPart"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#SchemeBasedPointer"/>
+    <skos:definition xml:lang="en">Relates a scheme-based pointer to one of its pointer parts.</skos:definition>
+    <rdfs:label xml:lang="en">has pointer part</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#XmlnsScheme">
+    <rdfs:subClassOf rdf:nodeID="A31"/>
+    <rdfs:subClassOf rdf:nodeID="A14"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>ns-1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The scheme whose local name is xmlns. Its data pairs a prefix with a namespace name.</skos:definition>
+    <rdfs:label xml:lang="en">xmlns() scheme</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Scheme"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#SchemaDeterminedIdentifier">
+    <cov:clauseNumber>fw-3.2</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Identifier"/>
+    <skos:definition xml:lang="en">An identifier taken from a schema type named ID in the XML Schema namespace, including a type reached by following base types. That recursive walk belongs to XML Schema Part 1 (2001), which has no ontology, so the walk is not axiomatized and the schema properties are not redeclared.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#ExternallyDeterminedIdentifier"/>
+    <rdfs:label xml:lang="en">schema-determined identifier</rdfs:label>
+    <cov:clauseNumber>fw-2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#DtdDeterminedIdentifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#hasScheme">
+    <cov:clauseNumber>fw-3.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Scheme"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#PointerPart"/>
+    <skos:definition xml:lang="en">Relates a pointer part to the scheme that governs its data.</skos:definition>
+    <rdfs:label xml:lang="en">has scheme</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>
