@@ -1,0 +1,76 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:scxml="https://hiltonroscoe.com/ns/gufo/scxml#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#exampleLog">
+    <rdfs:label xml:lang="en">example log instruction</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Log"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#exampleProcessor">
+    <rdfs:label xml:lang="en">example processor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#ScxmlProcessor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#exampleOff">
+    <rdfs:label xml:lang="en">off</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#exampleOn"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Configuration"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#State"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#AtomicState"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#exampleOn">
+    <rdfs:label xml:lang="en">on</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Configuration"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#State"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#AtomicState"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#exampleNull">
+    <rdfs:label xml:lang="en">null</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#NullDataModel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#exampleMachine">
+    <rdfs:label xml:lang="en">example machine</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Interpretation"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#StateMachine"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#exampleMessage">
+    <rdfs:label xml:lang="en">example queued message</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#QueuedEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#exampleRun">
+    <rdfs:comment xml:lang="en">The example interpretation. The machine definition is not this event.</rdfs:comment>
+    <rdfs:label xml:lang="en">example run</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Interpretation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#exampleTransition">
+    <rdfs:label xml:lang="en">example transition</rdfs:label>
+    <scxml:matches rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#exampleMessage"/>
+    <scxml:hasExecutableContent rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#exampleLog"/>
+    <gufo:broughtAbout rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#exampleConfiguration"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Transition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#exampleConfiguration">
+    <rdfs:comment xml:lang="en">A situation in which off is active. The state off is a subclass of Configuration and is not itself a configuration.</rdfs:comment>
+    <rdfs:label xml:lang="en">example configuration</rdfs:label>
+    <scxml:hasActiveState rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#exampleOff"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#LegalConfiguration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#machine-abox">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml/2026-12-09/machine-abox"/>
+    <rdfs:comment xml:lang="en">One machine, two states, one configuration, one transition, one instruction, one queued message, one run, and one processor. A specific state is a situation type and a subclass of Configuration. A specific machine is an event type and a subclass of Interpretation. Neither class is itself a configuration or a run.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-SCXML machine examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>
