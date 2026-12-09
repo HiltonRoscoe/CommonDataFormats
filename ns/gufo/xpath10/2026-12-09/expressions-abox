@@ -1,0 +1,88 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xpath="https://hiltonroscoe.com/ns/gufo/xpath10#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exProductSigns">
+    <rdfs:label xml:lang="en">product of opposite signs</rdfs:label>
+    <xpath:resultPositive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</xpath:resultPositive>
+    <xpath:sameSign rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</xpath:sameSign>
+    <xpath:hasResult rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#negativeOne"/>
+    <xpath:operandValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#negativeOne"/>
+    <xpath:operandValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#positiveOne"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#MultiplicativeExpr"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exStarWildcard">
+    <rdfs:label xml:lang="en">name-test wildcard</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exStarOp"/>
+    <xpath:tokenText>*</xpath:tokenText>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NameTest"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exNegateZero">
+    <rdfs:label xml:lang="en">negation of positive zero</rdfs:label>
+    <xpath:hasResult rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#negativeZero"/>
+    <xpath:operandValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#positiveZero"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#UnaryExpr"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exNumberOne">
+    <rdfs:label xml:lang="en">number token 1</rdfs:label>
+    <xpath:tokenText>1</xpath:tokenText>
+    <xpath:denotes rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#positiveOne"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Number"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#expressions-abox">
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#foundational-abox"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <rdfs:comment xml:lang="en">
+        A literal is not a string value. The multiply star is not a
+        name-test star. Negating positive zero yields negative zero.
+        Dividing one by positive zero yields positive infinity.
+        A prefixed function name is a QName and not an NCName.
+    </rdfs:comment>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#expressions"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-05/expressions-abox"/>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dc:title xml:lang="en">gUFO-XPath 1.0 expression example</dc:title>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-09/expressions-abox"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exPrefixedFn">
+    <rdfs:label xml:lang="en">prefixed function name</rdfs:label>
+    <xpath:tokenText>fn:string</xpath:tokenText>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#PrefixedQName"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FunctionName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exWs">
+    <rdfs:label xml:lang="en">expression whitespace</rdfs:label>
+    <xpath:tokenText> </xpath:tokenText>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExprWhitespace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exDivByZero">
+    <rdfs:label xml:lang="en">one divided by positive zero</rdfs:label>
+    <xpath:resultPositive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:resultPositive>
+    <xpath:sameSign rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:sameSign>
+    <xpath:hasResult rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#positiveInfinity"/>
+    <xpath:operandValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#positiveZero"/>
+    <xpath:operandValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#positiveOne"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#MultiplicativeExpr"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exStarOp">
+    <rdfs:label xml:lang="en">multiply operator</rdfs:label>
+    <xpath:tokenText>*</xpath:tokenText>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#MultiplyOperator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exLiteralHi">
+    <rdfs:label xml:lang="en">literal Hi</rdfs:label>
+    <xpath:tokenText>"Hi"</xpath:tokenText>
+    <xpath:denotes rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exStringHi"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Literal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exStringHi">
+    <rdfs:label xml:lang="en">string value Hi</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#StringValue"/>
+  </rdf:Description>
+</rdf:RDF>

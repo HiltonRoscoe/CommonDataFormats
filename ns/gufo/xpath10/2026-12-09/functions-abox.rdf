@@ -1,0 +1,129 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xpath="https://hiltonroscoe.com/ns/gufo/xpath10#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exSumHi">
+    <rdfs:label xml:lang="en">sum over the Hi text, converted with number()</rdfs:label>
+    <xpath:argNodeSet rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exSetHi"/>
+    <xpath:calls rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#fn_sum"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FunctionCall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exRoundHalf">
+    <rdfs:label xml:lang="en">round of one half</rdfs:label>
+    <xpath:hasResult rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#positiveOne"/>
+    <xpath:operandValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#oneHalf"/>
+    <xpath:calls rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#fn_round"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FunctionCall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exStartsEmpty">
+    <rdfs:label xml:lang="en">starts-with with an empty second argument</rdfs:label>
+    <xpath:hasResult rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#boolTrue"/>
+    <xpath:secondArgument></xpath:secondArgument>
+    <xpath:calls rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#fn_starts_with"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FunctionCall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#functions-abox">
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-09/functions-abox"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#foundational-abox"/>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <rdfs:comment xml:lang="en">
+        boolean() on NaN, zero, an empty node-set, and a non-empty string.
+        Two node-sets with the same string-value are equal and their nodes
+        are not the same node. An empty second argument makes starts-with
+        true. round of one half is one. floor of a number in (0, 1) is
+        positive zero.
+    </rdfs:comment>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#data-model-abox"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <dc:title xml:lang="en">gUFO-XPath 1.0 function example</dc:title>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-05/functions-abox"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#functions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exSetHi">
+    <rdfs:label xml:lang="en">node-set of the Hi text</rdfs:label>
+    <xpath:hasMember rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exTextHi"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NodeSet"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exAfterEmpty">
+    <rdfs:label xml:lang="en">substring-after with an empty second argument</rdfs:label>
+    <xpath:stringResult>Hi</xpath:stringResult>
+    <xpath:secondArgument></xpath:secondArgument>
+    <xpath:calls rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#fn_substring_after"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FunctionCall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exBoolZero">
+    <xpath:hasResult rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#boolFalse"/>
+    <xpath:operandValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#positiveZero"/>
+    <xpath:calls rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#fn_boolean"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FunctionCall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#boolFalse">
+    <rdfs:label xml:lang="en">false</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#boolTrue"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#BooleanValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exBoolNan">
+    <xpath:hasResult rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#boolFalse"/>
+    <xpath:operandValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#nan"/>
+    <xpath:calls rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#fn_boolean"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FunctionCall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#boolTrue">
+    <rdfs:label xml:lang="en">true</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#BooleanValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exImpl">
+    <xpath:supportsLibrary rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#coreLibrary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exBoolHi">
+    <xpath:hasResult rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#boolTrue"/>
+    <xpath:argNodeSet rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exSetHi"/>
+    <xpath:calls rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#fn_boolean"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FunctionCall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exSetOtherHi">
+    <rdfs:label xml:lang="en">node-set of a different Hi text</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exSetHi"/>
+    <xpath:nodeSetEqual rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exSetHi"/>
+    <xpath:hasMember rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exOtherHi"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NodeSet"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exFloorSmall">
+    <rdfs:label xml:lang="en">floor of a number between zero and one</rdfs:label>
+    <xpath:hasResult rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#positiveZero"/>
+    <xpath:operandValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#justUnderOne"/>
+    <xpath:calls rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#fn_floor"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FunctionCall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exBoolEmptySet">
+    <xpath:hasResult rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#boolFalse"/>
+    <xpath:argNodeSet rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exNodeSet"/>
+    <xpath:calls rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#fn_boolean"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FunctionCall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exBoolOne">
+    <xpath:hasResult rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#boolTrue"/>
+    <xpath:operandValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#positiveOne"/>
+    <xpath:calls rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#fn_boolean"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FunctionCall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exOtherHi">
+    <rdfs:label xml:lang="en">another text node whose string-value is Hi</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exTextHi"/>
+    <xpath:stringValue>Hi</xpath:stringValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TextNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exBeforeEmpty">
+    <rdfs:label xml:lang="en">substring-before with an empty second argument</rdfs:label>
+    <xpath:stringResult></xpath:stringResult>
+    <xpath:secondArgument></xpath:secondArgument>
+    <xpath:calls rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#fn_substring_before"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FunctionCall"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,425 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xpath="https://hiltonroscoe.com/ns/gufo/xpath10#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Literal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Number">
+    <xpath:tokenName>Number</xpath:tokenName>
+    <cov:clauseNumber>NT-30</cov:clauseNumber>
+    <skos:definition xml:lang="en">A numeric token. It denotes an IEEE 754 number and is not itself that number.</skos:definition>
+    <rdfs:label xml:lang="en">Number token</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Literal"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NumberValue"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#PrimaryExpr"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#FunctionCall">
+    <xpath:tokenName>FunctionCall</xpath:tokenName>
+    <cov:clauseNumber>NT-16</cov:clauseNumber>
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A function name and its arguments. The name is a QName that is not a node-type keyword.</skos:definition>
+    <rdfs:label xml:lang="en">Function call</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#PrimaryExpr"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#FunctionName">
+    <xpath:tokenName>FunctionName</xpath:tokenName>
+    <cov:clauseNumber>ERR-20000929-3.7</cov:clauseNumber>
+    <cov:clauseNumber>NT-35</cov:clauseNumber>
+    <skos:definition xml:lang="en">A QName that is not one of the node-type keywords. The 29 September 2000 erratum states the lexical bullet in terms of QName, not NCName.</skos:definition>
+    <rdfs:label xml:lang="en">Function name</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NodeTypeName"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#QName"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NumberValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#OrExpr">
+    <xpath:tokenName>OrExpr</xpath:tokenName>
+    <cov:clauseNumber>NT-21</cov:clauseNumber>
+    <skos:definition xml:lang="en">An and-expression, or an or-expression combined with another by 'or'.</skos:definition>
+    <rdfs:label xml:lang="en">Or expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expr"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Literal">
+    <xpath:tokenName>Literal</xpath:tokenName>
+    <cov:clauseNumber>NT-29</cov:clauseNumber>
+    <skos:definition xml:lang="en">A quoted string token. It denotes a string value and is not itself that value.</skos:definition>
+    <rdfs:label xml:lang="en">Literal</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#StringValue"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#PrimaryExpr"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Number"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#VariableReference">
+    <xpath:tokenName>VariableReference</xpath:tokenName>
+    <cov:clauseNumber>NT-36</cov:clauseNumber>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A reference to a variable bound in the evaluation context.</skos:definition>
+    <rdfs:label xml:lang="en">Variable reference</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#PrimaryExpr"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#resultPositive">
+    <cov:clauseNumber>ERR-20000929-3.5</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <skos:definition xml:lang="en">True when a product or quotient is positive. Not used when the result is NaN.</skos:definition>
+    <rdfs:label xml:lang="en">result positive</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#expressions">
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-09/expressions"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#location"/>
+    <dc:title xml:lang="en">gUFO-XPath 1.0 expressions</dc:title>
+    <rdfs:comment xml:lang="en">
+        Phase 3. Section 3 and productions 14-39. Imports location paths.
+        Does not import gUFO-XML or gUFO-XMLNS. QName, NCName, and the
+        XML whitespace production S are local classes. Their citations
+        are publication individuals in ontology/citations.ttl, not
+        annotations on the classes. The subclass chain follows
+        language inclusion: a primary expression is a filter expression,
+        a path expression, a union expression, and so on up to Expr.
+        A location path is a path expression and is not a filter expression.
+        A numeric token denotes a number and is not itself a number value.
+        The multiply operator is not the name-test wildcard. Errata of
+        29 September 2000 fix unary minus, the sign of * and div, where
+        whitespace may occur, and the function-name bullet (QName, not NCName).
+        IEEE 754 tables stay recorded. The longest-match lexer stays recorded.
+    </rdfs:comment>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-05/expressions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#MultiplicativeExpr">
+    <xpath:tokenName>MultiplicativeExpr</xpath:tokenName>
+    <cov:clauseNumber>NT-26</cov:clauseNumber>
+    <skos:definition xml:lang="en">A unary expression, or a multiplicative expression combined by '*', 'div', or 'mod'.</skos:definition>
+    <rdfs:label xml:lang="en">Multiplicative expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#AdditiveExpr"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#PrefixedQName">
+    <cov:clauseNumber>ERR-20000929-3.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">A QName with a prefix and a local part. It is not an NCName.</skos:definition>
+    <rdfs:label xml:lang="en">Prefixed QName</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NCName"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#QName"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#NodeType">
+    <xpath:tokenName>NodeType</xpath:tokenName>
+    <cov:clauseNumber>NT-38</cov:clauseNumber>
+    <skos:definition xml:lang="en">One of the keywords comment, text, processing-instruction, and node.</skos:definition>
+    <rdfs:label xml:lang="en">Node type</rdfs:label>
+    <owl:equivalentClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NodeTypeName"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#RelationalExpr">
+    <xpath:tokenName>RelationalExpr</xpath:tokenName>
+    <cov:clauseNumber>NT-24</cov:clauseNumber>
+    <skos:definition xml:lang="en">An additive expression, or a relational expression compared with a relational operator.</skos:definition>
+    <rdfs:label xml:lang="en">Relational expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#EqualityExpr"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20000929_3_7">
+    <cov:clauseNumber>ERR-20000929-3.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">Expression whitespace may be added before or after a token, not inside one. The function-name lexical bullet refers to QName, not NCName.</skos:definition>
+    <rdfs:label xml:lang="en">Erratum 29 September 2000, section 3.7</rdfs:label>
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Digits">
+    <xpath:tokenName>Digits</xpath:tokenName>
+    <cov:clauseNumber>NT-31</cov:clauseNumber>
+    <skos:definition xml:lang="en">Decimal digit characters inside a number token.</skos:definition>
+    <rdfs:label xml:lang="en">Digits</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#tokenText">
+    <cov:clauseNumber>3.7</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">token text</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#ExprWhitespace">
+    <cov:clauseNumber>3.7</cov:clauseNumber>
+    <cov:clauseNumber>ERR-20000929-3.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">Whitespace that may be placed before or after an expression token and not inside one. It follows the S production of the cited XML recommendation under the host's lexical regime. The errata page's replacement sentence is garbled; this is that rule.</skos:definition>
+    <cov:clauseNumber>NT-39</cov:clauseNumber>
+    <xpath:tokenName>ExprWhitespace</xpath:tokenName>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Expression whitespace</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#PrimaryExpr">
+    <xpath:tokenName>PrimaryExpr</xpath:tokenName>
+    <cov:clauseNumber>NT-15</cov:clauseNumber>
+    <skos:definition xml:lang="en">A variable reference, a parenthesized expression, a literal, a number, or a function call.</skos:definition>
+    <rdfs:label xml:lang="en">Primary expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FilterExpr"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#ExprToken">
+    <xpath:tokenName>ExprToken</xpath:tokenName>
+    <cov:clauseNumber>NT-28</cov:clauseNumber>
+    <cov:clauseNumber>3.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">A lexical token of an expression.</skos:definition>
+    <rdfs:label xml:lang="en">Expression token</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#OperatorName">
+    <xpath:tokenName>OperatorName</xpath:tokenName>
+    <cov:clauseNumber>NT-33</cov:clauseNumber>
+    <skos:definition xml:lang="en">The operator names and, or, mod, and div.</skos:definition>
+    <rdfs:label xml:lang="en">Operator name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Operator"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#UnionExpr">
+    <xpath:tokenName>UnionExpr</xpath:tokenName>
+    <cov:clauseNumber>NT-18</cov:clauseNumber>
+    <skos:definition xml:lang="en">A path expression, or a union of path expressions. The operator is '|'.</skos:definition>
+    <rdfs:label xml:lang="en">Union expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#UnaryExpr"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#operandValue">
+    <cov:clauseNumber>3.5</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NumberValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expr"/>
+    <skos:definition xml:lang="en">A number value used as an operand in a stated arithmetic case. The value is not an expression token.</skos:definition>
+    <rdfs:label xml:lang="en">operand value</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#leftOperand">
+    <cov:clauseNumber>3.5</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expr"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expr"/>
+    <rdfs:label xml:lang="en">left operand</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#QName">
+    <xpath:tokenName>QName</xpath:tokenName>
+    <cov:clauseNumber>3.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">A qualified name, prefixed or not, as cited from the 14 January 1999 Namespaces recommendation. It is not a subclass of the Third Edition QName, because that class specializes an XML 1.0 name and a host may choose Namespaces in XML 1.1.</skos:definition>
+    <rdfs:label xml:lang="en">QName</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#LocationPath">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#PathExpr"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#PredicateExpr">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expr"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#hasResult">
+    <cov:clauseNumber>3.5</cov:clauseNumber>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expr"/>
+    <skos:definition xml:lang="en">The value an expression evaluates to in a stated case.</skos:definition>
+    <rdfs:label xml:lang="en">has result</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#EqualityExpr">
+    <xpath:tokenName>EqualityExpr</xpath:tokenName>
+    <cov:clauseNumber>NT-23</cov:clauseNumber>
+    <skos:definition xml:lang="en">A relational expression, or an equality expression compared with '=' or '!='.</skos:definition>
+    <rdfs:label xml:lang="en">Equality expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#AndExpr"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#MultiplyOperator">
+    <cov:clauseNumber>ERR-20000929-3.5</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#OperatorName"/>
+    <rdfs:label xml:lang="en">Multiply operator</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Operator"/>
+    <xpath:tokenName>MultiplyOperator</xpath:tokenName>
+    <cov:clauseNumber>NT-34</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">The '*' operator. It is not the name-test wildcard. When the product is not NaN, it is positive if and only if both operands have the same sign.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NameTest"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#FilterExpr">
+    <xpath:tokenName>FilterExpr</xpath:tokenName>
+    <cov:clauseNumber>NT-20</cov:clauseNumber>
+    <skos:definition xml:lang="en">A primary expression, or a filter expression with a predicate. It is not a location path.</skos:definition>
+    <rdfs:label xml:lang="en">Filter expression</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#LocationPath"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#PathExpr"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Expr">
+    <xpath:tokenName>Expr</xpath:tokenName>
+    <cov:clauseNumber>NT-14</cov:clauseNumber>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <cov:clauseNumber>3.0</cov:clauseNumber>
+    <skos:definition xml:lang="en">The top expression production. Every operator expression, path, and primary is an Expr.</skos:definition>
+    <rdfs:label xml:lang="en">Expr</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#AdditiveExpr">
+    <xpath:tokenName>AdditiveExpr</xpath:tokenName>
+    <cov:clauseNumber>NT-25</cov:clauseNumber>
+    <skos:definition xml:lang="en">A multiplicative expression, or an additive expression combined by '+' or '-'.</skos:definition>
+    <rdfs:label xml:lang="en">Additive expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#RelationalExpr"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Operator">
+    <xpath:tokenName>Operator</xpath:tokenName>
+    <cov:clauseNumber>NT-32</cov:clauseNumber>
+    <skos:definition xml:lang="en">An operator token, including symbolic operators and operator names.</skos:definition>
+    <rdfs:label xml:lang="en">Operator</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#occursInsideToken">
+    <cov:clauseNumber>ERR-20000929-3.7</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExprToken"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExprWhitespace"/>
+    <skos:definition xml:lang="en">Would place whitespace in the middle of a token. Expression whitespace has none.</skos:definition>
+    <rdfs:label xml:lang="en">occurs inside token</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#NCName">
+    <xpath:tokenName>NCName</xpath:tokenName>
+    <cov:clauseNumber>3.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">A name with no colon, cited from the 1999 Namespaces recommendation. A function name may be a prefixed QName, so it is not limited to NCName.</skos:definition>
+    <rdfs:label xml:lang="en">NCName</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#sameSign">
+    <cov:clauseNumber>ERR-20000929-3.5</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <skos:definition xml:lang="en">True when two numeric operands have the same sign.</skos:definition>
+    <rdfs:label xml:lang="en">same sign</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#StringValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:unionOf rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#AndExpr">
+    <xpath:tokenName>AndExpr</xpath:tokenName>
+    <cov:clauseNumber>NT-22</cov:clauseNumber>
+    <skos:definition xml:lang="en">An equality expression, or an and-expression combined with another by 'and'.</skos:definition>
+    <rdfs:label xml:lang="en">And expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#OrExpr"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#PathExpr">
+    <xpath:tokenName>PathExpr</xpath:tokenName>
+    <cov:clauseNumber>NT-19</cov:clauseNumber>
+    <skos:definition xml:lang="en">A location path, a filter expression, or a filter expression followed by a location path.</skos:definition>
+    <rdfs:label xml:lang="en">Path expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#UnionExpr"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#rightOperand">
+    <cov:clauseNumber>3.5</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expr"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expr"/>
+    <rdfs:label xml:lang="en">right operand</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Argument">
+    <xpath:tokenName>Argument</xpath:tokenName>
+    <cov:clauseNumber>NT-17</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression passed to a function call.</skos:definition>
+    <rdfs:label xml:lang="en">Argument</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expr"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:unionOf rdf:nodeID="A4"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#UnaryExpr">
+    <xpath:tokenName>UnaryExpr</xpath:tokenName>
+    <cov:clauseNumber>ERR-20000929-3.5</cov:clauseNumber>
+    <cov:clauseNumber>NT-27</cov:clauseNumber>
+    <skos:definition xml:lang="en">A union expression, or the negation of a unary expression. Negation of zero is negative zero.</skos:definition>
+    <rdfs:label xml:lang="en">Unary expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#MultiplicativeExpr"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20000929_3_5">
+    <cov:clauseNumber>ERR-20000929-3.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">Unary minus is negation, and -0 is negative zero. Multiplication and division follow IEEE 754. A non-NaN result is positive if and only if both operands have the same sign.</skos:definition>
+    <rdfs:label xml:lang="en">Erratum 29 September 2000, section 3.5</rdfs:label>
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#occursInsideToken"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#denotes">
+    <cov:clauseNumber>3.6</cov:clauseNumber>
+    <cov:clauseNumber>3.5</cov:clauseNumber>
+    <rdfs:range rdf:nodeID="A6"/>
+    <rdfs:domain rdf:nodeID="A5"/>
+    <skos:definition xml:lang="en">Relates a literal or number token to the value it stands for.</skos:definition>
+    <rdfs:label xml:lang="en">denotes</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>

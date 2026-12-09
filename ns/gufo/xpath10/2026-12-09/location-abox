@@ -1,0 +1,51 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xpath="https://hiltonroscoe.com/ns/gufo/xpath10#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#location-abox">
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-05/location-abox"/>
+    <dc:title xml:lang="en">gUFO-XPath 1.0 location example</dc:title>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:comment xml:lang="en">
+        A context on the para node, an unprefixed name test that ignores
+        the default namespace, and a // step that is not a descendant:: step.
+    </rdfs:comment>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-09/location-abox"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#location"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#data-model-abox"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exSlashSlash">
+    <rdfs:label xml:lang="en">// abbreviation</rdfs:label>
+    <xpath:expandsTo rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exExpandedSlash"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#AbbreviatedAxisSpecifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exNameTest">
+    <rdfs:label xml:lang="en">unprefixed name test para</rdfs:label>
+    <xpath:hasExpandedName rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exUnprefixed"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NameTest"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exDescendantOnly">
+    <rdfs:label xml:lang="en">a descendant:: step, which // does not expand to</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exSlashSlash"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FullStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exExpandedSlash">
+    <rdfs:label xml:lang="en">descendant-or-self::node() followed by a child step</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FullStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exCtx">
+    <rdfs:label xml:lang="en">context on para</rdfs:label>
+    <xpath:hasBinding rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exDefaultBinding"/>
+    <xpath:contextSize rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</xpath:contextSize>
+    <xpath:contextPosition rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</xpath:contextPosition>
+    <xpath:contextNode rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exPara"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#EvaluationContext"/>
+  </rdf:Description>
+</rdf:RDF>

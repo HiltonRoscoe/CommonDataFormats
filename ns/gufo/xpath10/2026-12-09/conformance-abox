@@ -1,0 +1,30 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xpath="https://hiltonroscoe.com/ns/gufo/xpath10#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#conformance-abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-05/conformance-abox"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-09/conformance-abox"/>
+    <rdfs:comment xml:lang="en">
+        A different recommendation individual can define independent
+        conformance. The XPath 1.0 recommendation does not. The 2016
+        status update is not an erratum.
+    </rdfs:comment>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <dc:title xml:lang="en">gUFO-XPath 1.0 conformance probe</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#conformance"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exIndependent">
+    <rdfs:label xml:lang="en">a recommendation that does state independent conformance</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+    <xpath:definesIndependentConformance rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:definesIndependentConformance>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Recommendation"/>
+  </rdf:Description>
+</rdf:RDF>
