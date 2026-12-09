@@ -1,0 +1,40 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:wsdl="https://hiltonroscoe.com/ns/gufo/wsdl#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#alignment">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl/2026-12-05/alignment"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl/2026-12-09/alignment"/>
+    <rdfs:comment xml:lang="en">
+        The description component aligns with the XML element that spells it.
+        Cited edition: Extensible Markup Language (XML) 1.0 (Fourth Edition), 16 August 2006.
+        Modeled edition: XML 1.0 (Fifth Edition, 26 November 2008).
+        T2. Not an import and not a subclass.
+        This owner axiom is false of wsdl:Description: xml1:Element is classified by exactly one element type.
+    </rdfs:comment>
+    <rdfs:label xml:lang="en">WSDL 2.0 alignment</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#Description">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Element">
+    <rdfs:comment xml:lang="en">The element class of XML 1.0 (Fifth Edition, 26 November 2008). This individual is the alignment target. This module does not import that ontology and does not subclass the element.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdfs:comment xml:lang="en">This owner axiom is false: xml1:Element is classified by exactly one element type. A description component is not an element. Cited XML 1.0 Fourth Edition, 16 August 2006. Modeled XML 1.0 (Fifth Edition, 26 November 2008). Not a subclass.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Description"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+</rdf:RDF>
