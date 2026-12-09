@@ -10,11 +10,13 @@
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
   <rdf:Description rdf:nodeID="A0">
-    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#LeadingByteOrderMark"/>
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#XmlDocumentEntity"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A1">
-    <owl:complementOf rdf:nodeID="A2"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:allValuesFrom rdf:nodeID="A2"/>
+    <owl:onProperty rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXml">
     <cov:clauseNumber>9.1</cov:clauseNumber>
@@ -33,9 +35,9 @@
     <j.1:typeName>text</j.1:typeName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#MediaType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXml"/>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#ExternalParsedEntity"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#ExternalParsedEntity">
     <cov:clauseNumber>4.1</cov:clauseNumber>
@@ -45,25 +47,46 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:allValuesFrom rdf:nodeID="A1"/>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXmlDtd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:oneOf rdf:nodeID="A8"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:targetIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#plusXml"/>
+    <owl:assertionProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasStructuredSyntaxSuffix"/>
+    <owl:sourceIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#textXmlExternalParsedEntity"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NegativePropertyAssertion"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXml"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:complementOf rdf:nodeID="A12"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:allValuesFrom rdf:nodeID="A14"/>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasMediaType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
+  <rdf:Description rdf:nodeID="A15">
     <owl:targetIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#plusXml"/>
     <owl:assertionProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasStructuredSyntaxSuffix"/>
     <owl:sourceIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXmlDtd"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NegativePropertyAssertion"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#MediaType"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasMediaType"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#textXml"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:distinctMembers rdf:nodeID="A18"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#LeadingByteOrderMark">
     <cov:clauseNumber>3.3</cov:clauseNumber>
@@ -75,7 +98,6 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#ExternalParameterEntity">
     <rdfs:label xml:lang="en">external parameter entity</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A9"/>
     <cov:clauseNumber>4.1</cov:clauseNumber>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#XmlDocumentEntity"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#ExternalParsedEntity"/>
@@ -84,12 +106,15 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#XmlMimeEntity"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#ExternalDtdSubset"/>
+    <rdfs:subClassOf rdf:nodeID="A19"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <owl:targetIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#plusXml"/>
-    <owl:assertionProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasStructuredSyntaxSuffix"/>
-    <owl:sourceIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#textXml"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NegativePropertyAssertion"/>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXmlExternalParsedEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXml"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#plusXml">
     <cov:clauseNumber>4.2</cov:clauseNumber>
@@ -105,9 +130,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#rfc7303">
     <rdfs:comment xml:lang="en">The Standards Track publication of July 2014 that hosts this language. It is not a media type.</rdfs:comment>
     <rdfs:label xml:lang="en">RFC 7303</rdfs:label>
@@ -119,6 +141,10 @@
     <rdfs:label xml:lang="en">RFC 2119</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <owl:complementOf rdf:nodeID="A7"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#textXml">
     <cov:clauseNumber>9.2</cov:clauseNumber>
     <rdfs:comment xml:lang="en">The text alias of application/xml. Same registration aside from the top-level type name. Not the same individual.</rdfs:comment>
@@ -128,39 +154,43 @@
     <j.1:typeName>text</j.1:typeName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#MediaType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <owl:targetIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#plusXml"/>
-    <owl:assertionProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasStructuredSyntaxSuffix"/>
-    <owl:sourceIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#textXmlExternalParsedEntity"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NegativePropertyAssertion"/>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A0"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <owl:complementOf rdf:nodeID="A14"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A24">
+    <owl:allValuesFrom rdf:nodeID="A11"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasMediaType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <owl:distinctMembers rdf:nodeID="A16"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <rdf:rest rdf:nodeID="A18"/>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A26"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXml"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <owl:allValuesFrom rdf:nodeID="A23"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasMediaType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#XmlMimeEntity">
     <cov:clauseNumber>2.3</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. An XML entity encapsulated in a MIME entity. It is a functional complex of header fields and content. It is not a media type, and it is not the XML entity that the encapsulation carries.</rdfs:comment>
     <rdfs:label xml:lang="en">XML MIME entity</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A7"/>
+    <rdfs:subClassOf rdf:nodeID="A27"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdfs:subClassOf rdf:nodeID="A24"/>
+    <owl:intersectionOf rdf:nodeID="A4"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#Utf16EndianLabelled">
     <cov:clauseNumber>3.3</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: object, via the XML MIME entity. Stereotype: gufo:Role. An XML MIME entity encoded as utf-16le or utf-16be. No leading byte-order mark inheres in it.</rdfs:comment>
     <rdfs:label xml:lang="en">endian-labelled UTF-16 entity</rdfs:label>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#Utf16NotEndianLabelled"/>
-    <rdfs:subClassOf rdf:nodeID="A19"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#XmlMimeEntity"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -226,15 +256,6 @@
     <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <owl:allValuesFrom rdf:nodeID="A13"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasMediaType"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <owl:oneOf rdf:nodeID="A17"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#EncodingAuthorityConstraint">
     <cov:clauseNumber>3.2</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A rule about which source of character-encoding information is authoritative. The text checks a leading byte-order mark before the charset parameter. The rule is not a producer and not a converter.</rdfs:comment>
@@ -243,35 +264,25 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
+  <rdf:Description rdf:nodeID="A29">
     <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#LeadingByteOrderMark"/>
-    <owl:onProperty rdf:nodeID="A11"/>
+    <owl:onProperty rdf:nodeID="A30"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#Utf16NotEndianLabelled">
     <cov:clauseNumber>3.3</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: object, via the XML MIME entity. Stereotype: gufo:Role. An XML MIME entity whose character encoding is UTF-16 and whose charset label is neither utf-16le nor utf-16be. A leading byte-order mark inheres in it.</rdfs:comment>
     <rdfs:label xml:lang="en">UTF-16 entity without an endian-specific label</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A22"/>
+    <rdfs:subClassOf rdf:nodeID="A29"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#XmlMimeEntity"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <owl:allValuesFrom rdf:nodeID="A0"/>
-    <owl:onProperty rdf:nodeID="A8"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:oneOf rdf:nodeID="A3"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <rdf:rest rdf:nodeID="A24"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#ExternalParsedEntity"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXmlDtd">
     <cov:clauseNumber>9.5</cov:clauseNumber>
@@ -281,32 +292,14 @@
     <j.1:typeName>application</j.1:typeName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#MediaType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXmlDtd"/>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:oneOf rdf:nodeID="A31"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#charsetIsAuthoritativeAbsentBom">
     <rdfs:comment xml:lang="en">When no leading byte-order mark is present, a charset parameter that is present is the authoritative encoding source.</rdfs:comment>
     <rdfs:label xml:lang="en">charset parameter is authoritative when no byte-order mark is present</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#EncodingAuthorityConstraint"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <rdf:rest rdf:nodeID="A25"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#textXmlExternalParsedEntity"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <owl:targetIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#plusXml"/>
-    <owl:assertionProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasStructuredSyntaxSuffix"/>
-    <owl:sourceIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXmlExternalParsedEntity"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NegativePropertyAssertion"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <owl:oneOf rdf:nodeID="A28"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A29"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasMediaType">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#MediaType"/>
@@ -320,14 +313,21 @@
     <rdfs:label xml:lang="en">specification quotation</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <owl:allValuesFrom rdf:nodeID="A30"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasMediaType"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A32">
+    <owl:targetIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#plusXml"/>
+    <owl:assertionProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasStructuredSyntaxSuffix"/>
+    <owl:sourceIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXmlExternalParsedEntity"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NegativePropertyAssertion"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A31">
-    <rdfs:subClassOf rdf:nodeID="A5"/>
-    <owl:intersectionOf rdf:nodeID="A23"/>
+  <rdf:Description rdf:nodeID="A14">
+    <owl:complementOf rdf:nodeID="A33"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <owl:targetIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#plusXml"/>
+    <owl:assertionProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasStructuredSyntaxSuffix"/>
+    <owl:sourceIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXml"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NegativePropertyAssertion"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#subtypeName">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
@@ -335,6 +335,10 @@
     <rdfs:comment xml:lang="en">The registration subtype, such as xml or xml-dtd.</rdfs:comment>
     <rdfs:label xml:lang="en">subtype name</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#textXml"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXmlExternalParsedEntity">
     <cov:clauseNumber>9.3</cov:clauseNumber>
@@ -344,36 +348,31 @@
     <j.1:typeName>application</j.1:typeName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#MediaType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A32">
-    <owl:targetIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#plusXml"/>
-    <owl:assertionProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasStructuredSyntaxSuffix"/>
-    <owl:sourceIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXml"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NegativePropertyAssertion"/>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#LeadingByteOrderMark"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A33">
-    <rdf:rest rdf:nodeID="A34"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#textXml"/>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#textXmlExternalParsedEntity"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#bomIsAuthoritative">
     <rdfs:comment xml:lang="en">When a leading byte-order mark is present, it is the authoritative encoding source.</rdfs:comment>
     <rdfs:label xml:lang="en">byte-order mark is authoritative</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#EncodingAuthorityConstraint"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A33"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXml"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A30">
-    <owl:complementOf rdf:nodeID="A21"/>
+  <rdf:Description rdf:nodeID="A33">
+    <owl:oneOf rdf:nodeID="A25"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#XmlDocumentEntity"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <rdf:rest rdf:nodeID="A35"/>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A16"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXml"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
+    <owl:targetIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#plusXml"/>
+    <owl:assertionProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasStructuredSyntaxSuffix"/>
+    <owl:sourceIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#textXml"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NegativePropertyAssertion"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#XmlDocumentEntity">
     <cov:clauseNumber>4.1</cov:clauseNumber>
@@ -391,13 +390,18 @@
     <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A35">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  <rdf:Description rdf:nodeID="A27">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#MediaType"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasMediaType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A20"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#textXml"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#textXml"/>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#MediaType">
     <cov:clauseNumber>1</cov:clauseNumber>
@@ -407,20 +411,20 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#textXml"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#ExternalDtdSubset">
     <cov:clauseNumber>4.1</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: object, via the XML MIME entity. Stereotype: gufo:SubKind. An XML MIME entity whose XML content is an external DTD subset. It does not parse as a document. application/xml and text/xml are forbidden. The element that would spell a declaration is not this entity.</rdfs:comment>
     <rdfs:label xml:lang="en">external DTD subset</rdfs:label>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#ExternalParsedEntity"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#XmlDocumentEntity"/>
-    <rdfs:subClassOf rdf:nodeID="A20"/>
+    <rdfs:subClassOf rdf:nodeID="A13"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#XmlMimeEntity"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A34">
-    <rdf:rest rdf:nodeID="A26"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXmlExternalParsedEntity"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#hasStructuredSyntaxSuffix">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#StructuredSyntaxSuffix"/>
@@ -436,10 +440,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#textXml"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#aliases">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#MediaType"/>
