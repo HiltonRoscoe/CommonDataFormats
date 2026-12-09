@@ -12,11 +12,6 @@
     xmlns:xquery31="https://hiltonroscoe.com/ns/gufo/xquery#"
     xmlns:xquery10="https://hiltonroscoe.com/ns/gufo/xquery10#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
-  <rdf:Description rdf:nodeID="A0">
-    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Recommendation">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#XQuery31Recommendation"/>
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#XQuery31Recommendation"/>
@@ -28,26 +23,33 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:distinctMembers rdf:nodeID="A1"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#OptionalAxis">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The closed set names those six axes. This class is not a conformance constraint.</rdfs:comment>
     <cov:clauseNumber>5.2.4</cov:clauseNumber>
     <skos:definition xml:lang="en">One of the six axes the Second Edition leaves optional: ancestor, ancestor-or-self, following, following-sibling, preceding, and preceding-sibling.</skos:definition>
     <rdfs:label xml:lang="en">optional axis</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A1"/>
+    <owl:equivalentClass rdf:nodeID="A2"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A2">
-    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:oneOf rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdfs:comment>This owner axiom is false: xquery31:XQuery31Recommendation, skos:definition, is dated 21 March 2017. This edition is 14 December 2010.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#XQuery31Recommendation"/>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#followingSiblingAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdfs:comment>This owner axiom is false: xquery31:NodeConstructor subclasses xpath31:PrimaryExpression, and xpath31:PrimaryExpression subclasses xpath31:Expression. xpath31:Expression, rdfs:comment, says the value may contain function items, maps, and arrays. A 2010 value does not.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#NodeConstructor"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Recommendation"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#NodeConstructor"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10StaticContext">
@@ -60,6 +62,11 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#precedingAxis">
     <rdfs:label xml:lang="en">preceding</rdfs:label>
@@ -87,6 +94,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ancestorAxis"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#QueryBody">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#QueryBody"/>
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#QueryBody"/>
@@ -98,6 +109,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdfs:comment>This owner axiom is false: xpath31:StaticTypingFeature has a qualified cardinality of one on gufo:inheresIn with onClass xpath31:XPathProcessor. xpath31:XPathProcessor, skos:definition, analyzes and evaluates XPath 3.1 expressions. A Second Edition static typing feature does not inhere in that processor.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticTypingFeature"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#StaticTypingFeature"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#SchemaValidationFeature">
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdfs:label xml:lang="en">schema validation feature</rdfs:label>
@@ -106,9 +124,9 @@
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#SchemaAwareFeature"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <cov:clauseNumber>5.2.2</cov:clauseNumber>
-    <rdfs:subClassOf rdf:nodeID="A4"/>
     <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The feature inheres in one XQuery 1.0 processor. This owner axiom is false of xquery31:SchemaAwareFeature: skos:definition accepts schema imports and validate expressions as one mode. Section 5.2.2 permits a validate expression and does not permit a schema import. Alignment, not a subclass.</rdfs:comment>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdfs:subClassOf rdf:nodeID="A10"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#refersToStaticContext">
     <cov:clauseNumber>2.1.2</cov:clauseNumber>
@@ -119,62 +137,45 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#OptionalAxis"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">6</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#supportsOptionalAxis"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A11">
+    <rdfs:comment>This owner axiom is false: xquery31:SchemaAwareFeature, skos:definition, accepts schema imports and validate expressions as one mode. Section 5.2.2 permits a validate expression and does not permit a schema import.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#SchemaAwareFeature"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#SchemaValidationFeature"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdfs:comment>This owner axiom is false: xquery31:XQueryStaticContext, skos:definition, has every component of an XPath 3.1 static context. Section 2.1.1 does not.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#XQueryStaticContext"/>
+  <rdf:Description rdf:nodeID="A12">
+    <rdfs:comment>This owner axiom is false: xquery31:ModuleFeature has a qualified cardinality of one on gufo:inheresIn with onClass xquery31:XQueryProcessor. xquery31:XQueryProcessor, skos:definition, evaluates the XPath 3.1 expressions the query embeds. That processor axiom is false of a 1.0 module feature.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#ModuleFeature"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10StaticContext"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ModuleFeature"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdfs:comment>This owner axiom is false: xquery31:SchemaAwareFeature, skos:definition, accepts schema imports and validate expressions as one mode. Section 5.2.1 permits a schema import and does not permit a validate expression.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#SchemaAwareFeature"/>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ancestorOrSelfAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdfs:comment>This owner axiom is false: xquery31:ExtensionExpression subclasses xpath31:Expression. xpath31:Expression, rdfs:comment, says the value may contain function items, maps, and arrays. A 2010 value does not.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#ExtensionExpression"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#SchemaImportFeature"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ExtensionExpression"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdfs:comment>This owner axiom is false: xquery31:QueryBody subclasses xpath31:Expression. xpath31:Expression, rdfs:comment, says the value may contain function items, maps, and arrays. A 2010 value does not.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#QueryBody"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#QueryBody"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#followingAxis"/>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#followingSiblingAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#ancestorAxis">
     <rdfs:label xml:lang="en">ancestor</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#OptionalAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#followingSiblingAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:nodeID="A12"/>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A18"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#precedingAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#UnorderedExpression">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#UnorderedExpression"/>
@@ -187,6 +188,12 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Language">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#XQuery31Language"/>
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#XQuery31Language"/>
@@ -198,38 +205,31 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A16"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#followingAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <rdfs:comment>This owner axiom is false: xquery31:DirectElementConstructor subclasses xquery31:NodeConstructor, which subclasses xpath31:PrimaryExpression, which subclasses xpath31:Expression. xpath31:Expression, rdfs:comment, says the value may contain function items, maps, and arrays. A 2010 value does not.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#DirectElementConstructor"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#DirectElementConstructor"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#followingSiblingAxis">
-    <rdfs:label xml:lang="en">following-sibling</rdfs:label>
-    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#OptionalAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A19">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#precedingSiblingAxis"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#precedingAxis"/>
+    <rdfs:comment>This owner axiom is false: xquery31:declaresFunction has range xdm:FunctionItem, and the definition says the function item is the XDM class. Section 4.15 does not define a function item.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#FunctionDeclaration"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#FunctionDeclaration"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#precedingSiblingAxis"/>
+  <rdf:Description rdf:nodeID="A21">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#followingSiblingAxis">
+    <rdfs:label xml:lang="en">following-sibling</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#OptionalAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#ModuleFeature">
     <skos:definition xml:lang="en">An optional intrinsic mode of one XQuery 1.0 processor that accepts a module declaration and a module import.</skos:definition>
@@ -239,28 +239,30 @@
     <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The feature inheres in one XQuery 1.0 processor. It does not inhere in xquery31:XQueryProcessor. Alignment, not a subclass.</rdfs:comment>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <cov:clauseNumber>5.2.5</cov:clauseNumber>
-    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#ModuleFeature"/>
-    <rdfs:subClassOf rdf:nodeID="A13"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:nodeID="A22"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <rdfs:comment>This owner axiom is false: xquery31:ModuleFeature has a qualified cardinality of one on gufo:inheresIn with onClass xquery31:XQueryProcessor. xquery31:XQueryProcessor, skos:definition, evaluates the XPath 3.1 expressions the query embeds. That processor axiom is false of a 1.0 module feature.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#ModuleFeature"/>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ancestorAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdfs:comment>This owner axiom is false: xquery31:XQueryProcessor, skos:definition, evaluates the XPath 3.1 expressions the query embeds. Section 1 embeds XPath 2.0.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#XQueryProcessor"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ModuleFeature"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A20"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#followingSiblingAxis"/>
+  <rdf:Description rdf:nodeID="A24">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <rdfs:comment>This owner axiom is false: xpath31:StaticTypingFeature has a qualified cardinality of one on gufo:inheresIn with onClass xpath31:XPathProcessor. xpath31:XPathProcessor, skos:definition, analyzes and evaluates XPath 3.1 expressions. A Second Edition static typing feature does not inhere in that processor.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticTypingFeature"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#StaticTypingFeature"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#precedingAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#SchemaImportFeature">
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
@@ -268,18 +270,31 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#SchemaValidationFeature"/>
     <skos:definition xml:lang="en">An optional intrinsic mode of a processor that permits a prolog to contain a schema import.</skos:definition>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
-    <rdfs:subClassOf rdf:nodeID="A23"/>
+    <rdfs:subClassOf rdf:nodeID="A25"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#SchemaAwareFeature"/>
     <cov:clauseNumber>5.2.1</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The feature inheres in one XQuery 1.0 processor. This owner axiom is false of xquery31:SchemaAwareFeature: skos:definition accepts schema imports and validate expressions as one mode. Section 5.2.1 permits a schema import and does not permit a validate expression. Alignment, not a subclass.</rdfs:comment>
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#SchemaAwareFeature"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdfs:comment>This owner axiom is false: xquery31:TypeswitchExpression subclasses xpath31:SequenceTypeExpression, and xpath31:SequenceTypeExpression subclasses xpath31:Expression. xpath31:Expression, rdfs:comment, says the value may contain function items, maps, and arrays. A 2010 value does not. This alignment does not state the section 2.5.4 derives-from judgment.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#TypeswitchExpression"/>
+  <rdf:Description rdf:nodeID="A26">
+    <rdfs:comment>This owner axiom is false: xquery31:DirectElementConstructor subclasses xquery31:NodeConstructor, which subclasses xpath31:PrimaryExpression, which subclasses xpath31:Expression. xpath31:Expression, rdfs:comment, says the value may contain function items, maps, and arrays. A 2010 value does not.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#DirectElementConstructor"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#TypeswitchExpression"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#DirectElementConstructor"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#OptionalAxis"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">6</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#supportsOptionalAxis"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdfs:comment>This owner axiom is false: xquery31:FlworExpression, skos:definition, builds the tuple stream from for, let, and window clauses, then filters, counts, groups, and orders it. Section 3.8 has no window clause, no count clause, and no group by clause.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#FlworExpression"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#FlworExpression"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#followingAxis">
@@ -300,6 +315,27 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <rdfs:comment>This owner axiom is false: xquery31:XQueryDynamicContext, skos:definition, refers to one XQuery static context, and it subclasses xpath31:DynamicContext. xpath31:DynamicContext, skos:definition, includes every static-context component. xquery31:XQueryStaticContext, skos:definition, has every component of an XPath 3.1 static context. A 1.0 dynamic context does not.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#XQueryDynamicContext"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10DynamicContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdfs:comment>This owner axiom is false: xquery31:OrderedExpression subclasses xpath31:PrimaryExpression, and xpath31:PrimaryExpression subclasses xpath31:Expression. xpath31:Expression, rdfs:comment, says the value may contain function items, maps, and arrays. A 2010 value does not.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#OrderedExpression"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#OrderedExpression"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdfs:comment>This owner axiom is false: xquery31:XQuery31Language, skos:definition, is the formal language defined by the XQuery 3.1 recommendation and it embeds XPath 3.1. Section 1 of the Second Edition extends XPath 2.0.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#XQuery31Language"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Language"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#ValidateExpression">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#ValidateExpression"/>
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#ValidateExpression"/>
@@ -311,18 +347,17 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdfs:comment>This owner axiom is false: xquery31:ValidateExpression subclasses xpath31:Expression. xpath31:Expression, rdfs:comment, says the value may contain function items, maps, and arrays. A 2010 value does not.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#ValidateExpression"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ValidateExpression"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  <rdf:Description rdf:nodeID="A32">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <rdfs:comment>This owner axiom is false: xquery31:FlworExpression, skos:definition, builds the tuple stream from for, let, and window clauses, then filters, counts, groups, and orders it. Section 3.8 has no window clause, no count clause, and no group by clause.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#FlworExpression"/>
+  <rdf:Description rdf:nodeID="A33">
+    <rdfs:comment>This owner axiom is false: xquery31:SerializationFeature has a qualified cardinality of one on gufo:inheresIn with onClass xquery31:XQueryProcessor. xquery31:XQueryProcessor, skos:definition, evaluates the XPath 3.1 expressions the query embeds. That processor axiom is false of a 1.0 serialization feature.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#SerializationFeature"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#FlworExpression"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#SerializationFeature"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#supportsOptionalAxis">
@@ -333,27 +368,9 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#FullAxisFeature"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <rdf:rest rdf:nodeID="A28"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ancestorAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A30">
-    <rdfs:comment>This owner axiom is false: xquery31:SchemaAwareFeature, skos:definition, accepts schema imports and validate expressions as one mode. Section 5.2.2 permits a validate expression and does not permit a schema import.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#SchemaAwareFeature"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#SchemaValidationFeature"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#followingAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#ExtensionExpression">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#ExtensionExpression"/>
@@ -377,62 +394,49 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A31">
+  <rdf:Description rdf:nodeID="A34">
+    <rdfs:comment>This owner axiom is false: xquery31:TypeswitchExpression subclasses xpath31:SequenceTypeExpression, and xpath31:SequenceTypeExpression subclasses xpath31:Expression. xpath31:Expression, rdfs:comment, says the value may contain function items, maps, and arrays. A 2010 value does not. This alignment does not state the section 2.5.4 derives-from judgment.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#TypeswitchExpression"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#TypeswitchExpression"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#precedingSiblingAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
     <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
     <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
     <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A32">
-    <rdfs:comment>This owner axiom is false: xquery31:XQueryProcessor, skos:definition, evaluates the XPath 3.1 expressions the query embeds. Section 1 embeds XPath 2.0.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#XQueryProcessor"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A33">
-    <rdfs:comment>This owner axiom is false: xquery31:UnorderedExpression subclasses xpath31:PrimaryExpression, and xpath31:PrimaryExpression subclasses xpath31:Expression. xpath31:Expression, rdfs:comment, says the value may contain function items, maps, and arrays. A 2010 value does not.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#UnorderedExpression"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#UnorderedExpression"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#StaticTypingFeature">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <cov:clauseNumber>5.2.3</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A32"/>
     <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The feature inheres in one XQuery 1.0 processor. It does not inhere in xquery31:XQueryProcessor. The formal-semantics rules are not axioms of this class.</rdfs:comment>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <skos:definition xml:lang="en">An optional intrinsic mode of one XQuery 1.0 processor. While it is in effect, that processor applies the static semantics of the XQuery 1.0 and XPath 2.0 Formal Semantics and reports type errors during static analysis.</skos:definition>
-    <rdfs:subClassOf rdf:nodeID="A31"/>
+    <rdfs:subClassOf rdf:nodeID="A36"/>
     <rdfs:label xml:lang="en">static typing feature</rdfs:label>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticTypingFeature"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
-    <rdfs:subClassOf rdf:nodeID="A14"/>
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticTypingFeature"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A34">
-    <rdfs:comment>This owner axiom is false: xquery31:OrderedExpression subclasses xpath31:PrimaryExpression, and xpath31:PrimaryExpression subclasses xpath31:Expression. xpath31:Expression, rdfs:comment, says the value may contain function items, maps, and arrays. A 2010 value does not.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#OrderedExpression"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#OrderedExpression"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A35">
-    <rdfs:comment>This owner axiom is false: xquery31:ExtensionExpression subclasses xpath31:Expression. xpath31:Expression, rdfs:comment, says the value may contain function items, maps, and arrays. A 2010 value does not.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#ExtensionExpression"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ExtensionExpression"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  <rdf:Description rdf:nodeID="A37">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#followingAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#FullAxisFeature">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The feature inheres in one XQuery 1.0 processor and supports the six optional axes. xquery31:MinimalConformance does not name those axes. No 3.1 class is this feature, so there is no alignsWith triple and no subclass.</rdfs:comment>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
-    <rdfs:subClassOf rdf:nodeID="A29"/>
-    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:nodeID="A27"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:nodeID="A35"/>
+    <rdfs:subClassOf rdf:nodeID="A21"/>
     <rdfs:label xml:lang="en">full axis feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A18"/>
     <skos:definition xml:lang="en">An optional intrinsic mode of one XQuery 1.0 processor that supports every optional axis: ancestor, ancestor-or-self, following, following-sibling, preceding, and preceding-sibling.</skos:definition>
     <cov:clauseNumber>5.2.4</cov:clauseNumber>
   </rdf:Description>
@@ -447,42 +451,58 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A36">
-    <rdfs:comment>This owner axiom is false: xquery31:XQueryDynamicContext, skos:definition, refers to one XQuery static context, and it subclasses xpath31:DynamicContext. xpath31:DynamicContext, skos:definition, includes every static-context component. xquery31:XQueryStaticContext, skos:definition, has every component of an XPath 3.1 static context. A 1.0 dynamic context does not.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#XQueryDynamicContext"/>
+  <rdf:Description rdf:nodeID="A38">
+    <rdfs:comment>This owner axiom is false: xquery31:ValidateExpression subclasses xpath31:Expression. xpath31:Expression, rdfs:comment, says the value may contain function items, maps, and arrays. A 2010 value does not.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#ValidateExpression"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10DynamicContext"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ValidateExpression"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A37">
-    <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ancestorOrSelfAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A38">
-    <rdfs:comment>This owner axiom is false: xquery31:XQuery31Language, skos:definition, is the formal language defined by the XQuery 3.1 recommendation and it embeds XPath 3.1. Section 1 of the Second Edition extends XPath 2.0.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#XQuery31Language"/>
+  <rdf:Description rdf:nodeID="A39">
+    <rdfs:comment>This owner axiom is false: xquery31:XQueryStaticContext, skos:definition, has every component of an XPath 3.1 static context. Section 2.1.1 does not.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#XQueryStaticContext"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Language"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10StaticContext"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#SerializationFeature">
     <skos:definition xml:lang="en">An optional intrinsic mode of one XQuery 1.0 processor that can serialize the result of a query. Serialization parameters stay with the serialization owner and are not declared here.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A40"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#SerializationFeature"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <cov:clauseNumber>5.2.6</cov:clauseNumber>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="A24"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The feature inheres in one XQuery 1.0 processor. It does not inhere in xquery31:XQueryProcessor. Alignment, not a subclass.</rdfs:comment>
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#SerializationFeature"/>
     <rdfs:label xml:lang="en">serialization feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A39"/>
-    <rdfs:subClassOf rdf:nodeID="A2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <rdfs:comment>This owner axiom is false: xquery31:UnorderedExpression subclasses xpath31:PrimaryExpression, and xpath31:PrimaryExpression subclasses xpath31:Expression. xpath31:Expression, rdfs:comment, says the value may contain function items, maps, and arrays. A 2010 value does not.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#UnorderedExpression"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#UnorderedExpression"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A40">
-    <rdfs:comment>This owner axiom is false: xquery31:NodeConstructor subclasses xpath31:PrimaryExpression, and xpath31:PrimaryExpression subclasses xpath31:Expression. xpath31:Expression, rdfs:comment, says the value may contain function items, maps, and arrays. A 2010 value does not.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#NodeConstructor"/>
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A42">
+    <rdfs:comment>This owner axiom is false: xquery31:SchemaAwareFeature, skos:definition, accepts schema imports and validate expressions as one mode. Section 5.2.1 permits a schema import and does not permit a validate expression.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#SchemaAwareFeature"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#NodeConstructor"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#SchemaImportFeature"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <rdfs:comment>This owner axiom is false: xquery31:QueryBody subclasses xpath31:Expression. xpath31:Expression, rdfs:comment, says the value may contain function items, maps, and arrays. A 2010 value does not.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#QueryBody"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#QueryBody"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#OrderedExpression">
@@ -496,22 +516,14 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:oneOf rdf:nodeID="A41"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A39">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  <rdf:Description rdf:nodeID="A36">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
     <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A42">
-    <rdfs:comment>This owner axiom is false: xquery31:SerializationFeature has a qualified cardinality of one on gufo:inheresIn with onClass xquery31:XQueryProcessor. xquery31:XQueryProcessor, skos:definition, evaluates the XPath 3.1 expressions the query embeds. That processor axiom is false of a 1.0 serialization feature.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#SerializationFeature"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#SerializationFeature"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A37"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ancestorOrSelfAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#XQueryProcessor"/>
@@ -524,23 +536,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ancestorOrSelfAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A43">
-    <rdfs:comment>This owner axiom is false: xquery31:declaresFunction has range xdm:FunctionItem, and the definition says the function item is the XDM class. Section 4.15 does not define a function item.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#FunctionDeclaration"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#FunctionDeclaration"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#TypeswitchExpression">
     <skos:definition xml:lang="en">An expression that selects one branch by testing an operand against a series of sequence types.</skos:definition>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
@@ -552,6 +547,19 @@
     <cov:clauseNumber>3.12.2</cov:clauseNumber>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdfs:label xml:lang="en">typeswitch expression</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A44">
+    <rdfs:comment>This owner axiom is false: xquery31:XQuery31Recommendation, skos:definition, is dated 21 March 2017. This edition is 14 December 2010.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#XQuery31Recommendation"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Recommendation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#alignment">
     <rdfs:seeAlso rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#DefaultNamespaceDeclaration"/>
@@ -602,14 +610,6 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#precedingSiblingAxis">
     <rdfs:label xml:lang="en">preceding-sibling</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#OptionalAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A41">
-    <rdf:rest rdf:nodeID="A37"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ancestorAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A44">
-    <owl:distinctMembers rdf:nodeID="A27"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#SequenceTypeMatching">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#TypeswitchExpression"/>
