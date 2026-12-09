@@ -7,8 +7,12 @@
     xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
   <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightZero"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ignoreSp"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightFour"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#legacyComparison">
     <rdfs:comment xml:lang="en">The additional legacy-set rule. It is not one of the five numbered requirements.</rdfs:comment>
@@ -25,14 +29,6 @@
     <uax10:criterionId>UTS10-C4</uax10:criterionId>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ConformanceRequirement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightTwenty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:members rdf:nodeID="A4"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#blanked">
     <rdfs:label xml:lang="en">blanked</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#VariableWeighting"/>
@@ -41,10 +37,6 @@
     <rdfs:label xml:lang="en">WF3</rdfs:label>
     <uax10:conditionId>WF3</uax10:conditionId>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#WellFormednessCondition"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#nonIgnorable"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#sampleInput">
     <rdfs:label xml:lang="en">sample input</rdfs:label>
@@ -71,9 +63,9 @@
     <rdfs:label xml:lang="en">Unicode collation algorithm</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#UnicodeCollationAlgorithm"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#shiftTrimmed"/>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:members rdf:nodeID="A4"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#sourceTwo">
     <rdfs:label xml:lang="en">source two</rdfs:label>
@@ -116,9 +108,21 @@
     <uax10:hasMappingSource rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#sourceOne"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#SimpleMapping"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#shifted"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightEight"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#secondaryLevel">
     <rdfs:label xml:lang="en">secondary level</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:members rdf:nodeID="A9"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#samplePrimary">
     <rdfs:label xml:lang="en">sample primary element</rdfs:label>
@@ -132,9 +136,9 @@
     <uax10:criterionId>UTS10-C5</uax10:criterionId>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ConformanceRequirement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <owl:members rdf:nodeID="A0"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#shiftTrimmed"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#weightFour">
     <rdfs:label xml:lang="en">weight four</rdfs:label>
@@ -150,14 +154,14 @@
     <rdfs:label xml:lang="en">source one</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#MappingSource"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ignoreSp"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#wf2">
     <rdfs:label xml:lang="en">WF2</rdfs:label>
     <uax10:conditionId>WF2</uax10:conditionId>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#WellFormednessCondition"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#blanked"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#sampleArray">
     <rdfs:label xml:lang="en">sample collation element array</rdfs:label>
@@ -196,7 +200,7 @@
   </rdf:Description>
   <rdf:Description rdf:nodeID="A9">
     <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightFour"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#nonIgnorable"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#uts10">
     <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#uca"/>
@@ -204,6 +208,10 @@
     <rdfs:label xml:lang="en">UTS #10 Version 18.0.0</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightTwenty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#ducet">
     <rdfs:comment xml:lang="en">The default table for Version 18.0.0. Typed well-formed as an example of that version. The class WellFormedCollationElementTable does not force every version.</rdfs:comment>
@@ -225,14 +233,14 @@
     <uax10:hasPrimaryWeight rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightZero"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CompletelyIgnorableCollationElement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightEight"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#wf1">
     <rdfs:label xml:lang="en">WF1</rdfs:label>
     <uax10:conditionId>WF1</uax10:conditionId>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#WellFormednessCondition"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightZero"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#sampleSecondary">
     <rdfs:label xml:lang="en">sample secondary element</rdfs:label>
@@ -281,10 +289,6 @@
     <uax10:hasMappingSource rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#sourceTwo"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#Expansion"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightTwo"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#wf4">
     <rdfs:label xml:lang="en">WF4</rdfs:label>
     <uax10:conditionId>WF4</uax10:conditionId>
@@ -300,6 +304,10 @@
     <uax10:supportsCollationLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#secondaryLevel"/>
     <uax10:supportsCollationLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#primaryLevel"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ConformantImplementation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightTwo"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#sampleVariable">
     <rdfs:label xml:lang="en">sample variable element</rdfs:label>
@@ -319,14 +327,6 @@
     <rdfs:label xml:lang="en">weight twenty</rdfs:label>
     <uax10:weightValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</uax10:weightValue>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#NonIgnorableWeight"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#blanked"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#shifted"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#ignoreSp">
     <rdfs:label xml:lang="en">ignore SP</rdfs:label>
