@@ -1,0 +1,155 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel">
+    <cov:clauseNumber>14</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#RequirementLevel"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <skos:definition xml:lang="en">Relates a normative constraint to the single BCP 14 requirement level that governs compliance with it.</skos:definition>
+    <rdfs:label xml:lang="en">has requirement level</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#IetfRfc">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Erratum"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <rdfs:label xml:lang="en">IETF RFC</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#TechnicalCorrigendum"/>
+    <skos:definition xml:lang="en">A normative publication issued in the Request for Comments series, including Internet Standards and Best Current Practice documents.</skos:definition>
+    <cov:clauseNumber>12</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#InternationalStandard"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#RequirementLevel">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:label xml:lang="en">requirement level</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <cov:clauseNumber>13</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <skos:definition xml:lang="en">One of the five normative obligation levels defined by BCP 14 (RFC 2119) for classifying specification requirements.</skos:definition>
+    <owl:oneOf rdf:nodeID="A0"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mayLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustNotLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldNotLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#mustLevel">
+    <cov:clauseNumber>13</cov:clauseNumber>
+    <skos:definition xml:lang="en">Absolute requirement level denoted by the uppercase key words MUST, REQUIRED, or SHALL.</skos:definition>
+    <rdfs:label xml:lang="en">MUST requirement level</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#RequirementLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#mustNotLevel">
+    <cov:clauseNumber>13</cov:clauseNumber>
+    <skos:definition xml:lang="en">Absolute prohibition level denoted by the uppercase key words MUST NOT or SHALL NOT.</skos:definition>
+    <rdfs:label xml:lang="en">MUST NOT requirement level</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#RequirementLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustNotLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#Bcp14CaseRule">
+    <cov:clauseNumber>15</cov:clauseNumber>
+    <skos:definition xml:lang="en">A normative interpretation rule stating that BCP 14 key words carry their defined requirement-level meaning only when written in all uppercase letters.</skos:definition>
+    <rdfs:label xml:lang="en">BCP 14 uppercase key word rule</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mayLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#requirement-levels">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/markup/2026-12-05/requirement-levels"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/markup/2026-12-09/requirement-levels"/>
+    <rdfs:comment xml:lang="en">
+        Shared requirement-level vocabulary for BCP 14 (RFC 2119 as clarified by
+        RFC 8174). Reference decision, before any axiom: this module extends
+        https://hiltonroscoe.com/ns/gufo/markup# without modifying foundational.ttl so
+        existing importers remain unchanged. Specification ontologies that classify
+        normative constraints by BCP 14 strength import this module.
+
+        RFC 2119 defines five normative requirement levels (absolute requirement,
+        absolute prohibition, recommended, not recommended, optional). RFC 8174
+        clarifies that only all-uppercase appearances of those key words carry
+        normative force. RequirementLevel is an AbstractIndividualType disjoint
+        from FormalLanguage, Constraint, and gufo:Object.
+
+        Definitions are original wording. markup:specQuote is unused.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Markup BCP 14 requirement levels</dc:title>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#shouldNotLevel">
+    <cov:clauseNumber>13</cov:clauseNumber>
+    <skos:definition xml:lang="en">Discouraged requirement level denoted by the uppercase key words SHOULD NOT or NOT RECOMMENDED, where particular circumstances may permit the behavior.</skos:definition>
+    <rdfs:label xml:lang="en">SHOULD NOT requirement level</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#RequirementLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#shouldLevel">
+    <cov:clauseNumber>13</cov:clauseNumber>
+    <skos:definition xml:lang="en">Recommended requirement level denoted by the uppercase key words SHOULD or RECOMMENDED, where valid reasons may justify deviation.</skos:definition>
+    <rdfs:label xml:lang="en">SHOULD requirement level</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#RequirementLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldNotLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:distinctMembers rdf:nodeID="A10"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#mayLevel">
+    <cov:clauseNumber>13</cov:clauseNumber>
+    <skos:definition xml:lang="en">Optional requirement level denoted by the uppercase key words MAY or OPTIONAL.</skos:definition>
+    <rdfs:label xml:lang="en">MAY requirement level</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#RequirementLevel"/>
+  </rdf:Description>
+</rdf:RDF>
