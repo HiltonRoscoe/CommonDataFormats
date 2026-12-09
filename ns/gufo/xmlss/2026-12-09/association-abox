@@ -1,0 +1,144 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:uri="https://hiltonroscoe.com/ns/gufo/uri#"
+    xmlns:iri="https://hiltonroscoe.com/ns/gufo/iri#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlss#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#association-abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss/2026-12-05/association-abox"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss/2026-12-09/association-abox"/>
+    <rdfs:comment xml:lang="en">
+        One recommendation, one conforming document, two style sheets, two
+        associations, two processing instructions, one href that is a URI and
+        one href that is an IRI outside US-ASCII, one title quality, and one
+        parse-error situation. No IRI class is declared here.
+    </rdfs:comment>
+    <dc:title xml:lang="en">xml-stylesheet examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#PseudoAttributeName">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#hasTitleText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#sampleReport">
+    <rdfs:label xml:lang="en">report of one parsing result</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#PseudoAttributeReport"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#hasHref">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#secondEdition">
+    <rdfs:label xml:lang="en">Associating Style Sheets with XML documents, Second Edition</rdfs:label>
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#xmlStylesheetLanguage"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#hasAlternate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#altTitle">
+    <rdfs:label xml:lang="en">title of the alternative instruction</rdfs:label>
+    <j.1:hasTitleText>Alternative style</j.1:hasTitleText>
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#altInstruction"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#InstructionTitle"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#indicatesTitle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#altAssociation">
+    <rdfs:label xml:lang="en">association of the sample document with the alternative style sheet</rdfs:label>
+    <gufo:mediates rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#altSheet"/>
+    <gufo:mediates rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#sampleDocument"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StylesheetAssociation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#sampleInstruction">
+    <rdfs:label xml:lang="en">sample xml-stylesheet processing instruction</rdfs:label>
+    <j.1:hasAlternate rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#alternateNo"/>
+    <j.1:states rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#sampleAssociation"/>
+    <j.1:hasHref rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#hrefAscii"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StylesheetProcessingInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#sampleSheet">
+    <rdfs:label xml:lang="en">sample style sheet</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StyleSheet"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#sampleHref">
+    <rdfs:label xml:lang="en">href pseudo-attribute of the sample instruction</rdfs:label>
+    <j.1:hasName rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#hrefName"/>
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#sampleInstruction"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#PseudoAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#StyleSheet">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#states">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#hasName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#altSheet">
+    <rdfs:label xml:lang="en">alternative style sheet</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StyleSheet"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#sampleError">
+    <rdfs:label xml:lang="en">a repeated pseudo-attribute name</rdfs:label>
+    <markup:violationSubject rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#sampleInstruction"/>
+    <markup:violates rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#duplicateName"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#PseudoAttributeParseError"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#xmlStylesheetLanguage">
+    <rdfs:label xml:lang="en">the xml-stylesheet rule-set</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#XmlStylesheetLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#hrefAscii">
+    <rdfs:label xml:lang="en">href that is a URI, hence an IRI</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#URI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#sampleAssociation">
+    <rdfs:label xml:lang="en">association of the sample document with the sample style sheet</rdfs:label>
+    <gufo:mediates rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#sampleSheet"/>
+    <gufo:mediates rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#sampleDocument"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StylesheetAssociation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#sampleProcessor">
+    <rdfs:label xml:lang="en">sample processor playing the application role</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#ConsumingApplication"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#XmlStylesheetProcessor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#duplicateName">
+    <rdfs:label xml:lang="en">a pseudo-attribute name occurs at most once</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#ConformanceRule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#altInstruction">
+    <rdfs:label xml:lang="en">alternative xml-stylesheet processing instruction</rdfs:label>
+    <j.1:indicatesTitle rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#altTitle"/>
+    <j.1:hasAlternate rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#alternateYes"/>
+    <j.1:states rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#altAssociation"/>
+    <j.1:hasHref rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#hrefBeyond"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#AlternativeStylesheetInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#sampleDocument">
+    <rdfs:label xml:lang="en">sample conforming document</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#ConformingDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#StylesheetProcessingInstruction">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#hrefBeyond">
+    <rdfs:label xml:lang="en">href that is an IRI outside US-ASCII</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IriBeyondUsAscii"/>
+  </rdf:Description>
+</rdf:RDF>
