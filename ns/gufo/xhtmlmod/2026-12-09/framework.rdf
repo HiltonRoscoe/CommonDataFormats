@@ -27,6 +27,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#XmlDtdMethod"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#FormattingSeparation">
     <rdfs:comment xml:lang="en">CSS2 of 12 May 1998 is a citation. No CSS class is declared.</rdfs:comment>
     <cov:clauseNumber>s_intro_formatting</cov:clauseNumber>
@@ -36,15 +40,15 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#XmlDtdMethod"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#XhtmlNamespace">
     <cov:clauseNumber>s_structuremodule</cov:clauseNumber>
     <rdfs:label xml:lang="en">XHTML namespace</rdfs:label>
     <xhtmlmod:namespaceUri>http://www.w3.org/1999/xhtml</xhtmlmod:namespaceUri>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#NamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#XmlSchemaMethod"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#AttributeCollection">
     <rdfs:comment xml:lang="en">Events is empty unless the intrinsic-events module is included. Style is empty unless the style-attribute module is included.</rdfs:comment>
@@ -73,9 +77,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Body"/>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#XmlSchemaMethod"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#ReferenceList">
     <cov:clauseNumber>a_refs</cov:clauseNumber>
@@ -96,9 +100,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Html"/>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Pcdata"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#AttributeDatatype">
     <rdfs:comment xml:lang="en">No second URI, IRI, language-tag, or anyURI class is declared. Those value spaces stay with the cited owners.</rdfs:comment>
@@ -108,11 +112,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Body"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#hasChild"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Body">
     <cov:clauseNumber>s_structuremodule</cov:clauseNumber>
@@ -127,21 +126,21 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#ElementType"/>
     <cov:clauseNumber>s_structuremodule</cov:clauseNumber>
     <rdfs:label xml:lang="en">html</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A7"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Element"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <skos:definition xml:lang="en">The element type of the document element. Its minimal content model includes head and body. Token order is not restated.</skos:definition>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
     <rdfs:subClassOf rdf:nodeID="A6"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#RootElement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#XmlSchemaMethod"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <owl:members rdf:nodeID="A10"/>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:members rdf:nodeID="A0"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#EmptyContent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#framework">
     <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod/2026-12-05/framework"/>
@@ -152,16 +151,30 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Anchor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
     <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Head"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#XmlDtdMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Head"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Body"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#SchemaModule">
     <rdfs:comment xml:lang="en">Not an XSD component. The cited schema language is the 28 October 2004 edition, which is not the modeled XSD 1.1.</rdfs:comment>
     <skos:definition xml:lang="en">A module implementation written as an XML Schema.</skos:definition>
     <rdfs:label xml:lang="en">schema module</rdfs:label>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtdModule"/>
-    <rdfs:subClassOf rdf:nodeID="A11"/>
+    <rdfs:subClassOf rdf:nodeID="A10"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModuleImplementation"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -174,16 +187,16 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Body"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#XmlDtdMethod">
     <rdfs:label xml:lang="en">XML DTD method</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#ImplementationMethod"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A12"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Title"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A13">
-    <owl:oneOf rdf:nodeID="A0"/>
+    <owl:oneOf rdf:nodeID="A9"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#DesignGoal">
@@ -242,26 +255,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#XmlSchemaMethod"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Anchor"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A14">
-    <owl:members rdf:nodeID="A15"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
     <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#XmlDtdMethod"/>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#usesMethod"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Title"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#hasChild"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Document">
@@ -277,7 +273,7 @@
     <cov:clauseNumber>s_conform_document</cov:clauseNumber>
     <skos:definition xml:lang="en">A document that is a valid instance of a host-language document type. Behavior for an invalid document is not defined by this recommendation.</skos:definition>
     <rdfs:label xml:lang="en">family document</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A18"/>
+    <rdfs:subClassOf rdf:nodeID="A15"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Document"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -341,9 +337,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Pcdata"/>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Head"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#hasDocumentType">
     <skos:definition xml:lang="en">Relates a document to a document type it instantiates.</skos:definition>
@@ -356,6 +352,11 @@
     <rdfs:label xml:lang="en">XML Schema method</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#ImplementationMethod"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Title"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModularizationRecommendation">
     <rdfs:comment xml:lang="en">One recommendation. The 29 July 2010 edition supersedes the 8 October 2008 edition. That relation is a citation, not markup:amends.</rdfs:comment>
     <cov:clauseNumber>abstract</cov:clauseNumber>
@@ -367,6 +368,15 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdfs:label xml:lang="en">modularization recommendation</rdfs:label>
     <cov:clauseNumber>title</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#XmlSchemaMethod"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#usesMethod"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <owl:members rdf:nodeID="A19"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#ElementType">
     <rdfs:comment xml:lang="en">Powertype. Both facets are asserted on Html, Head, Body, Title, and Anchor.</rdfs:comment>
@@ -416,10 +426,6 @@
     <rdfs:label xml:lang="en">PCDATA</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#ContentType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#EmptyContent"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#usesMethod">
     <skos:definition xml:lang="en">Relates an implementation document to the one mechanism it uses.</skos:definition>
     <rdfs:label xml:lang="en">uses method</rdfs:label>
@@ -454,6 +460,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <owl:members rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#MediaDescriptor">
     <rdfs:comment xml:lang="en">A user agent parses a media value as a comma-separated list and truncates each entry at the first character outside ASCII letters, digits, and hyphen. That truncation is a character procedure, not an OWL function.</rdfs:comment>
     <cov:clauseNumber>s_common_attrtypes</cov:clauseNumber>
@@ -462,17 +472,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Html"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#hasDocumentElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#XmlSchemaMethod"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#usesMethod"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Head">
     <cov:clauseNumber>s_structuremodule</cov:clauseNumber>
@@ -484,6 +483,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Html"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#NamespaceName">
     <rdfs:comment xml:lang="en">The cited Namespaces edition does not fix this one name for every vocabulary. This recommendation does. No expanded-name class is declared.</rdfs:comment>
     <cov:clauseNumber>s_structuremodule</cov:clauseNumber>
@@ -493,14 +496,14 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Title"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#EmptyContent">
     <skos:definition xml:lang="en">A minimal content model with no content.</skos:definition>
     <rdfs:label xml:lang="en">EMPTY</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#ContentType"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <owl:members rdf:nodeID="A4"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#definedUsing">
     <skos:definition xml:lang="en">Relates a document type to the implementation method that defines it.</skos:definition>
@@ -509,14 +512,11 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#DocumentType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Head"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#hasChild"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#XmlDtdMethod"/>
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Html"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#hasDocumentElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#namespaceUri">
     <skos:definition xml:lang="en">The character string of a namespace name.</skos:definition>
@@ -537,7 +537,7 @@
     <rdfs:comment xml:lang="en">Character-entity tables in a DTD module are this same class. There is not one class per character.</rdfs:comment>
     <skos:definition xml:lang="en">A module implementation written as an XML DTD.</skos:definition>
     <rdfs:label xml:lang="en">DTD module</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A16"/>
+    <rdfs:subClassOf rdf:nodeID="A14"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModuleImplementation"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
