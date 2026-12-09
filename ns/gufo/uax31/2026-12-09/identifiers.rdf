@@ -20,13 +20,21 @@
     <rdfs:label xml:lang="en">from category</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r7"/>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#otherAssigned"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#otherAssignedToIdNonstart"/>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:oneOf rdf:nodeID="A6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#emojiProfile"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#r1b">
     <cov:clauseNumber>2-default-identifiers</cov:clauseNumber>
@@ -35,33 +43,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#ConformanceRequirement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#numberSign"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#fullwidthNumberSign"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#defaultIgnorableExclusion"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:rest rdf:nodeID="A10"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idStart"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:nodeID="A13"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#xidContinue"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#unassignedToIdStart"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A17"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r1"/>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:members rdf:nodeID="A12"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#r4">
     <cov:clauseNumber>5-normalization-and-case</cov:clauseNumber>
@@ -70,13 +58,17 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#ConformanceRequirement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <owl:members rdf:nodeID="A14"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idContinue"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdf:rest rdf:nodeID="A20"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3c"/>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#unassigned"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idNonstart"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#emojiProfile">
     <cov:clauseNumber>7-2-emoji-profile</cov:clauseNumber>
@@ -85,29 +77,25 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#StandardProfile"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#mathematicalCompatibility"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idNonstartToIdStart"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r4"/>
+  </rdf:Description>
   <rdf:Description rdf:nodeID="A21">
-    <rdf:rest rdf:nodeID="A22"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#patternSyntax"/>
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#otherAssignedToIdNonstart"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <rdf:rest rdf:nodeID="A24"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r6"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <owl:members rdf:nodeID="A16"/>
+  <rdf:Description rdf:nodeID="A22">
+    <owl:members rdf:nodeID="A23"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <owl:members rdf:nodeID="A6"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <rdf:rest rdf:nodeID="A28"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#numberSign"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <owl:oneOf rdf:nodeID="A21"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#r5">
     <cov:clauseNumber>5-normalization-and-case</cov:clauseNumber>
@@ -116,32 +104,32 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#ConformanceRequirement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:nodeID="A30"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idContinue"/>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#otherAssignedToIdStart"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A31">
-    <rdf:rest rdf:nodeID="A32"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#emojiProfile"/>
+  <rdf:Description rdf:nodeID="A25">
+    <owl:oneOf rdf:nodeID="A26"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#otherAssignedToIdNonstart"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#smallNumberSign"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#ConformanceRequirement">
     <cov:clauseNumber>5-normalization-and-case</cov:clauseNumber>
     <cov:clauseNumber>1-4-conformance</cov:clauseNumber>
-    <owl:equivalentClass rdf:nodeID="A33"/>
+    <owl:equivalentClass rdf:nodeID="A31"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom of markup:Constraint is false of this class. The twelve requirements are closed. Withdrawn requirement R1a is not one of them. Observing both the white-space requirement and the syntax requirement is what the annex calls observing the combined pattern requirement. Those three individuals stay distinct.</rdfs:comment>
     <skos:definition xml:lang="en">A rule an implementation names when it claims conformance, choosing which identifier and pattern behavior it observes.</skos:definition>
     <rdfs:label xml:lang="en">conformance requirement</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A34">
-    <rdf:rest rdf:nodeID="A35"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#unassignedToOtherAssigned"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A36">
-    <rdf:rest rdf:nodeID="A37"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3a"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#idNonstartToIdStart">
     <uax31:toCategory rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idStart"/>
@@ -158,7 +146,7 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#StandardProfile">
     <cov:clauseNumber>7-standard-profiles</cov:clauseNumber>
-    <owl:equivalentClass rdf:nodeID="A38"/>
+    <owl:equivalentClass rdf:nodeID="A32"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A profile adds or removes characters. It is not a conformance requirement. The three profiles are closed. The character lists inside each profile are recorded with the character database.</rdfs:comment>
     <skos:definition xml:lang="en">An abstract individual that names one standard adjustment of the identifier or pattern sets.</skos:definition>
     <rdfs:label xml:lang="en">standard profile</rdfs:label>
@@ -166,9 +154,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#patternWhiteSpace"/>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:nodeID="A34"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#smallNumberSign"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#mathematicalCompatibility">
     <cov:clauseNumber>7-1-mathematical-compatibility-notation-profile</cov:clauseNumber>
@@ -183,9 +171,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#StabilityCategory"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A34"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#unassignedToIdNonstart"/>
+  <rdf:Description rdf:nodeID="A35">
+    <rdf:rest rdf:nodeID="A36"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idContinue"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#xidContinue">
     <rdfs:comment xml:lang="en">The continue class after the NFKC adjustments, and a superset of XID_Start. These are the identifier characters in the recommended partition.</rdfs:comment>
@@ -210,29 +198,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:nodeID="A39"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r7"/>
+  <rdf:Description rdf:nodeID="A37">
+    <rdf:rest rdf:nodeID="A38"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#unassignedToIdNonstart"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A40">
-    <rdf:rest rdf:nodeID="A41"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#unassignedToOtherAssigned"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A42">
-    <rdf:rest rdf:nodeID="A43"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#otherAssignedToIdNonstart"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A44">
-    <rdf:rest rdf:nodeID="A45"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#unassignedToIdStart"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A38">
-    <owl:oneOf rdf:nodeID="A46"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A47">
-    <rdf:rest rdf:nodeID="A23"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r5"/>
+  <rdf:Description rdf:nodeID="A39">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3c"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#r2">
     <cov:clauseNumber>3-immutable-identifiers</cov:clauseNumber>
@@ -247,9 +219,17 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#IdentifierSyntax"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A48">
-    <rdf:rest rdf:nodeID="A49"/>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:nodeID="A41"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A42">
+    <rdf:rest rdf:nodeID="A35"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idStart"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <rdf:rest rdf:nodeID="A44"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#xidContinue"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#patternSyntax">
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#LexicalProperty"/>
@@ -270,13 +250,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#PermittedCategoryChange"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A50">
-    <owl:oneOf rdf:nodeID="A48"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A51">
-    <rdf:rest rdf:nodeID="A52"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r1b"/>
+  <rdf:Description rdf:nodeID="A45">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#patternWhiteSpace"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#r3c">
     <cov:clauseNumber>4-2-1-user-defined-operators</cov:clauseNumber>
@@ -285,13 +261,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#ConformanceRequirement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A53">
-    <rdf:rest rdf:nodeID="A54"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r2"/>
+  <rdf:Description rdf:nodeID="A46">
+    <rdf:rest rdf:nodeID="A47"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r6"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A55">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#emojiProfile"/>
+  <rdf:Description rdf:nodeID="A48">
+    <rdf:rest rdf:nodeID="A49"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#xidContinue"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#toCategory">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#StabilityCategory"/>
@@ -299,14 +275,6 @@
     <skos:definition xml:lang="en">The stability category a permitted change enters.</skos:definition>
     <rdfs:label xml:lang="en">to category</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A56">
-    <owl:members rdf:nodeID="A57"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A58">
-    <owl:oneOf rdf:nodeID="A44"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#r3">
     <cov:clauseNumber>4-whitespace-and-syntax</cov:clauseNumber>
@@ -318,7 +286,7 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#ImmutableLexicalProperty">
     <cov:clauseNumber>4-3-pattern-syntax</cov:clauseNumber>
     <cov:clauseNumber>1-1-stability</cov:clauseNumber>
-    <owl:equivalentClass rdf:nodeID="A29"/>
+    <owl:equivalentClass rdf:nodeID="A5"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Pattern syntax and pattern white space are this pair. The identifier properties may grow, so they are not this class. No owner axiom of lexical property is false of this subclass: each member is one of the six properties.</rdfs:comment>
     <skos:definition xml:lang="en">A lexical property whose character set does not gain or lose characters in a later Unicode version.</skos:definition>
     <rdfs:label xml:lang="en">immutable lexical property</rdfs:label>
@@ -326,25 +294,25 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A59">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#fullwidthNumberSign"/>
+  <rdf:Description rdf:nodeID="A50">
+    <rdf:rest rdf:nodeID="A37"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#unassignedToIdStart"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#smallNumberSign"/>
+  <rdf:Description rdf:nodeID="A51">
+    <rdf:rest rdf:nodeID="A52"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r1"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A37">
-    <rdf:rest rdf:nodeID="A60"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3b"/>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:nodeID="A53"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#unassignedToOtherAssigned"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A61">
-    <owl:oneOf rdf:nodeID="A62"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A48"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#xidStart"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A43">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idNonstartToIdStart"/>
+  <rdf:Description rdf:nodeID="A47">
+    <rdf:rest rdf:nodeID="A54"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r7"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#unassignedToIdStart">
     <uax31:toCategory rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idStart"/>
@@ -353,9 +321,21 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#PermittedCategoryChange"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A63">
-    <rdf:rest rdf:nodeID="A64"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#xidContinue"/>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idStart"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A55"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#otherAssigned"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A36">
+    <rdf:rest rdf:nodeID="A43"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#xidStart"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A56">
+    <rdf:rest rdf:nodeID="A57"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r2"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#r3b">
     <cov:clauseNumber>4-2-syntax</cov:clauseNumber>
@@ -364,30 +344,34 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#ConformanceRequirement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A41">
-    <rdf:rest rdf:nodeID="A4"/>
+  <rdf:Description rdf:nodeID="A53">
+    <rdf:rest rdf:nodeID="A27"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#otherAssignedToIdStart"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A65">
-    <rdf:rest rdf:nodeID="A66"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#otherAssigned"/>
+  <rdf:Description rdf:nodeID="A44">
+    <rdf:rest rdf:nodeID="A45"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#patternSyntax"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r8"/>
+  <rdf:Description rdf:nodeID="A58">
+    <owl:members rdf:nodeID="A42"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A67">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#patternWhiteSpace"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
+  <rdf:Description rdf:nodeID="A4">
     <rdf:rest rdf:nodeID="A59"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#smallNumberSign"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A60">
+    <owl:oneOf rdf:nodeID="A9"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A61">
+    <owl:members rdf:nodeID="A62"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#LexicalProperty">
     <cov:clauseNumber>4-3-pattern-syntax</cov:clauseNumber>
     <cov:clauseNumber>2-default-identifiers</cov:clauseNumber>
-    <owl:equivalentClass rdf:nodeID="A61"/>
+    <owl:equivalentClass rdf:nodeID="A60"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The six properties are closed. Code-point membership is the character database and is not a class here. ID_Nonstart is not one of these properties.</rdfs:comment>
     <skos:definition xml:lang="en">An abstract individual that names one lexical character property used to parse identifiers and pattern syntax.</skos:definition>
     <rdfs:label xml:lang="en">lexical property</rdfs:label>
@@ -402,6 +386,22 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#ConformanceRequirement"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A63"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A64">
+    <rdf:rest rdf:nodeID="A65"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A59">
+    <rdf:rest rdf:nodeID="A66"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A63">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r1b"/>
+  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
@@ -412,43 +412,15 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#StandardProfile"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A45">
-    <rdf:rest rdf:nodeID="A40"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#unassignedToIdNonstart"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A62">
-    <rdf:rest rdf:nodeID="A68"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idStart"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A69">
-    <rdf:rest rdf:nodeID="A36"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#smallNumberSign">
     <rdfs:comment xml:lang="en">U+FE5F. A compatibility equivalent of the number sign, and a hashtag start character.</rdfs:comment>
     <rdfs:label xml:lang="en">small number sign</rdfs:label>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#HashtagMarker"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A70">
-    <rdf:rest rdf:nodeID="A12"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#xidStart"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:nodeID="A67"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#patternSyntax"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A64">
-    <rdf:rest rdf:nodeID="A71"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#patternSyntax"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A68">
-    <rdf:rest rdf:nodeID="A70"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idContinue"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A57">
-    <rdf:rest rdf:nodeID="A55"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#mathematicalCompatibility"/>
+  <rdf:Description rdf:nodeID="A32">
+    <owl:oneOf rdf:nodeID="A67"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#fullwidthNumberSign">
     <rdfs:comment xml:lang="en">U+FF03. A compatibility equivalent of the number sign, and a hashtag start character.</rdfs:comment>
@@ -463,25 +435,21 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#ConformanceRequirement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A72">
-    <rdf:rest rdf:nodeID="A73"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3a"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A74">
-    <owl:oneOf rdf:nodeID="A27"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <rdf:rest rdf:nodeID="A53"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r1b"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A54">
-    <rdf:rest rdf:nodeID="A72"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r8"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A75">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r6"/>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idNonstartToIdStart"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A62">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#numberSign"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A68">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#defaultIgnorableExclusion"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#r1">
     <cov:clauseNumber>2-default-identifiers</cov:clauseNumber>
@@ -490,9 +458,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#ConformanceRequirement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A47"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r4"/>
+  <rdf:Description rdf:nodeID="A69">
+    <owl:members rdf:nodeID="A16"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A55">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#unassigned"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#disjointFrom">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#LexicalProperty"/>
@@ -503,6 +475,22 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A46"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A70">
+    <rdf:rest rdf:nodeID="A71"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A72">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A73">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3c"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
@@ -512,31 +500,31 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#HashtagMarker"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A46">
-    <rdf:rest rdf:nodeID="A31"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#mathematicalCompatibility"/>
+  <rdf:Description rdf:nodeID="A74">
+    <owl:oneOf rdf:nodeID="A50"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A75"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#unassignedToIdStart"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A76">
-    <rdf:rest rdf:nodeID="A51"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r1"/>
+    <owl:oneOf rdf:nodeID="A77"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A73">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3b"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A32">
+  <rdf:Description rdf:nodeID="A8">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#defaultIgnorableExclusion"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A78">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#patternWhiteSpace"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#xidStart">
     <rdfs:comment xml:lang="en">The start class after the NFKC adjustments. Recommended over ID_Start where spoofing matters.</rdfs:comment>
     <rdfs:label xml:lang="en">XID_Start</rdfs:label>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#LexicalProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A66">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#unassigned"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#identifiers">
     <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31/2026-12-05/identifiers"/>
@@ -548,6 +536,18 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <owl:oneOf rdf:nodeID="A51"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A66">
+    <rdf:rest rdf:nodeID="A72"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A79"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#patternSyntax"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#r6">
     <cov:clauseNumber>5-normalization-and-case</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Accept an identifier only when it is already in the stated normalization form, with the same XID adjustments when that form is NFKC.</rdfs:comment>
@@ -555,9 +555,21 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#ConformanceRequirement"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#fullwidthNumberSign"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A49">
+    <rdf:rest rdf:nodeID="A78"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#patternSyntax"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A68"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#emojiProfile"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#PermittedCategoryChange">
     <cov:clauseNumber>1-1-stability</cov:clauseNumber>
-    <owl:equivalentClass rdf:nodeID="A58"/>
+    <owl:equivalentClass rdf:nodeID="A74"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The six changes are closed. A character does not leave pattern syntax or pattern white space, and it does not leave ID_Start.</rdfs:comment>
     <skos:definition xml:lang="en">An abstract individual that names one change of stability category allowed in a later Unicode version.</skos:definition>
     <rdfs:label xml:lang="en">permitted category change</rdfs:label>
@@ -565,23 +577,23 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A60">
-    <rdf:rest rdf:nodeID="A77"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3c"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A35">
-    <rdf:rest rdf:nodeID="A42"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#otherAssignedToIdStart"/>
+  <rdf:Description rdf:nodeID="A79">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#patternWhiteSpace"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#HashtagMarker">
     <cov:clauseNumber>6-hashtag-identifiers</cov:clauseNumber>
-    <owl:equivalentClass rdf:nodeID="A74"/>
+    <owl:equivalentClass rdf:nodeID="A76"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The three markers are the number sign and its two compatibility equivalents. The continue set that adds emoji is recorded with UTS #51.</rdfs:comment>
     <skos:definition xml:lang="en">An abstract individual that names one character that starts a hashtag identifier.</skos:definition>
     <rdfs:label xml:lang="en">hashtag marker</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A80">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#unassignedToOtherAssigned"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#patternWhiteSpace">
     <uax31:disjointFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#xidStart"/>
@@ -606,23 +618,11 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#LexicalProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idNonstartToIdStart"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A52">
-    <rdf:rest rdf:nodeID="A69"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r2"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#hashtagSyntax">
     <rdfs:comment xml:lang="en">The hashtag syntax. Its start is the three number-sign markers. Its continue adds emoji and a few signs, and then removes those markers. The emoji addition is recorded.</rdfs:comment>
     <rdfs:label xml:lang="en">hashtag identifier syntax</rdfs:label>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#IdentifierSyntax"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A78">
-    <rdf:rest rdf:nodeID="A75"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r5"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#unassignedToIdNonstart">
     <uax31:toCategory rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idNonstart"/>
@@ -631,21 +631,17 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#PermittedCategoryChange"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A79">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#unassigned"/>
+  <rdf:Description rdf:nodeID="A67">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#mathematicalCompatibility"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A71">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#patternWhiteSpace"/>
+  <rdf:Description rdf:nodeID="A52">
+    <rdf:rest rdf:nodeID="A56"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r1b"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A80">
-    <owl:members rdf:nodeID="A10"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A39">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r8"/>
+  <rdf:Description rdf:nodeID="A77">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#numberSign"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#otherAssignedToIdStart">
     <uax31:toCategory rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idStart"/>
@@ -656,13 +652,29 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#StabilityCategory">
     <cov:clauseNumber>1-1-stability</cov:clauseNumber>
-    <owl:equivalentClass rdf:nodeID="A50"/>
+    <owl:equivalentClass rdf:nodeID="A25"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ID_Nonstart is this partition and is not a character-database property. Pattern syntax and pattern white space are immutable lexical properties, not cells of this table.</rdfs:comment>
     <skos:definition xml:lang="en">An abstract individual that names one cell of the identifier stability partition: start, nonstart, other assigned, or unassigned.</skos:definition>
     <rdfs:label xml:lang="en">stability category</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#fullwidthNumberSign"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A57">
+    <rdf:rest rdf:nodeID="A64"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A65">
+    <rdf:rest rdf:nodeID="A39"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A75">
+    <rdf:rest rdf:nodeID="A80"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#unassignedToIdNonstart"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#r7">
     <cov:clauseNumber>5-normalization-and-case</cov:clauseNumber>
@@ -671,30 +683,18 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#ConformanceRequirement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A79"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#otherAssigned"/>
+  <rdf:Description rdf:nodeID="A71">
+    <rdf:rest rdf:nodeID="A73"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3b"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A77">
-    <rdf:rest rdf:nodeID="A78"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r4"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A33">
-    <owl:oneOf rdf:nodeID="A76"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A30">
-    <rdf:rest rdf:nodeID="A63"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#xidStart"/>
+  <rdf:Description rdf:nodeID="A41">
+    <rdf:rest rdf:nodeID="A70"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#idContinue">
     <rdfs:comment xml:lang="en">Characters that may continue a default identifier before the NFKC adjustments. Includes the start characters, marks, decimal numbers, and connector punctuation, excluding pattern characters.</rdfs:comment>
     <rdfs:label xml:lang="en">ID_Continue</rdfs:label>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#LexicalProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A49">
-    <rdf:rest rdf:nodeID="A65"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#idNonstart"/>
   </rdf:Description>
 </rdf:RDF>
