@@ -1,0 +1,83 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:xlink="https://hiltonroscoe.com/ns/gufo/xlink#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:iri="https://hiltonroscoe.com/ns/gufo/iri#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#xlinkLanguage">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#sampleDocument">
+    <rdfs:label xml:lang="en">sample document</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#sampleLink">
+    <xlink:hasArc rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#sampleArc"/>
+    <gufo:mediates rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#sampleRemote"/>
+    <gufo:mediates rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#sampleElement"/>
+    <rdfs:label xml:lang="en">sample simple link</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Hyperlink"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#SimpleLink"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#sampleArc">
+    <rdfs:label xml:lang="en">sample outbound arc</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#OutboundArc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#sampleTraversal">
+    <xlink:endsAt rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#sampleRemote"/>
+    <xlink:startsFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#sampleElement"/>
+    <xlink:follows rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#sampleArc"/>
+    <rdfs:label xml:lang="en">sample traversal</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Traversal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#sampleIri">
+    <rdfs:label xml:lang="en">sample href IRI</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#sampleElement">
+    <gufo:participatedIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#sampleTraversal"/>
+    <xlink:spells rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#sampleLink"/>
+    <rdfs:label xml:lang="en">sample simple linking element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#SimpleLinkingElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#recommendation">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#xlinkLanguage"/>
+    <rdfs:label xml:lang="en">XLink 1.1</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#sampleType">
+    <xlink:hasKeyword rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#typeSimple"/>
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#sampleElement"/>
+    <rdfs:label xml:lang="en">type attribute of the sample element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#TypeAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#sampleRemote">
+    <gufo:participatedIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#sampleTraversal"/>
+    <rdfs:label xml:lang="en">sample remote resource</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#RemoteResource"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#sampleHref">
+    <xlink:hasHref rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#sampleIri"/>
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#sampleElement"/>
+    <rdfs:label xml:lang="en">href attribute of the sample element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#HrefAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#linking-abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink/2026-12-05/linking-abox"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink/2026-12-09/linking-abox"/>
+    <rdfs:comment xml:lang="en">One simple link. The element spells the relator and is one resource the relator mediates. Traversal is an event. The href value is an iri:IRI individual. No URI class and no base-URI quality are declared.</rdfs:comment>
+    <dc:title xml:lang="en">XLink examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#linking"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#xlinkNamespace">
+    <rdfs:label xml:lang="en">XLink namespace</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkNamespace"/>
+  </rdf:Description>
+</rdf:RDF>
