@@ -17,26 +17,30 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A0">
-    <owl:distinctMembers rdf:nodeID="A1"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#languageRangeLanguage"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/bcp47#unM49">
     <rdfs:label xml:lang="en">UN M.49, Revision 4, June 1999</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#languageRangeLanguage"/>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#exampleEnLatnUs"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/bcp47#iso639-3">
     <rdfs:label xml:lang="en">ISO 639-3:2007</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#InternationalStandard"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#exampleEnLatnUs"/>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#subtagPrivate"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:distinctMembers rdf:nodeID="A1"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/bcp47#iso639-5">
     <rdfs:label xml:lang="en">ISO 639-5:2008</rdfs:label>
@@ -50,14 +54,14 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#languageTagLanguage"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/bcp47#iso646">
     <rdfs:label xml:lang="en">ISO/IEC 646:1991</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#InternationalStandard"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#languageTagLanguage"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/bcp47#subtagEn">
     <rdfs:label xml:lang="en">en</rdfs:label>
@@ -86,10 +90,6 @@
     <rdfs:label xml:lang="en">ISO 15924:2004</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#InternationalStandard"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#subtagEn"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/bcp47#wildcardRange">
     <rdfs:label xml:lang="en">*</rdfs:label>
@@ -122,6 +122,10 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#subtagLatn"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/bcp47#rfc3339">
     <rdfs:label xml:lang="en">RFC 3339, July 2002</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
@@ -141,18 +145,10 @@
     <rdfs:label xml:lang="en">x-private</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#PrivateUseTag"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#subtagPrivate"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/bcp47#rfc5234">
     <rdfs:label xml:lang="en">RFC 5234, January 2008</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#exampleXPrivate"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/bcp47#rfc4646">
     <rdfs:label xml:lang="en">RFC 4646, September 2006</rdfs:label>
@@ -169,13 +165,9 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#InternationalStandard"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#subtagUS"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#wildcardRange"/>
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#subtagEn"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/bcp47#subtagPrivate">
     <rdfs:label xml:lang="en">private</rdfs:label>
@@ -188,9 +180,9 @@
     <rdfs:label xml:lang="en">en-Latn-US</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#Langtag"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
+  <rdf:Description rdf:nodeID="A2">
     <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#subtagLatn"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#exampleXPrivate"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/bcp47#subtagUS">
     <rdfs:label xml:lang="en">US</rdfs:label>
@@ -220,5 +212,13 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/bcp47#subtagLatn">
     <rdfs:label xml:lang="en">Latn</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#ScriptSubtag"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#wildcardRange"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#subtagUS"/>
   </rdf:Description>
 </rdf:RDF>
