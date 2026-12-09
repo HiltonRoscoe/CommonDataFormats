@@ -1,0 +1,543 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:infoset="https://hiltonroscoe.com/ns/gufo/infoset#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xop="https://hiltonroscoe.com/ns/gufo/xop#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#XopInfoset">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom is false. The copy is still an information set. It is not the package that serializes it.</rdfs:comment>
+    <cov:clauseNumber>1-1-terminology</cov:clauseNumber>
+    <skos:definition xml:lang="en">A copy of an original information set in which optimized character children have been replaced by Include element information items.</skos:definition>
+    <rdfs:label xml:lang="en">XOP infoset</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#OriginalXmlInfoset"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationSet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#StartInfoParameter">
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:SubKind. It inheres in the MIME package, not in the serialization.</rdfs:comment>
+    <cov:clauseNumber>4-1-mime-multipart-related-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">The start-info parameter of a multipart/related XOP package. It repeats the content type of the root serialization.</skos:definition>
+    <rdfs:label xml:lang="en">start-info parameter</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#ContentTypeParameter"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#PackageParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#MimeMultipartRelatedPackage"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:allValuesFrom rdf:nodeID="A2"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#containsItem"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#PackagingMechanism">
+    <rdfs:comment xml:lang="en">Particular: types. Stereotype: gufo:Type. It categorizes xop:XopPackage. Instances are package kinds. There is no local classifies property.</rdfs:comment>
+    <cov:clauseNumber>4-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">A type of package that can represent every part of the XOP processing model and can designate one root part.</skos:definition>
+    <rdfs:label xml:lang="en">packaging mechanism</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopPackage"/>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopPackage"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#recommendation">
+    <rdfs:comment xml:lang="en">The pinned recommendation. The errata amend it and are not a second edition.</rdfs:comment>
+    <cov:clauseNumber>w3c-recommendation-25-january-2005</cov:clauseNumber>
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#xopLanguage"/>
+    <rdfs:label xml:lang="en">XML-binary Optimized Packaging, 25 January 2005</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#hasPart">
+    <cov:clauseNumber>4-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a package to a part, including the root and any optimized part.</skos:definition>
+    <rdfs:label xml:lang="en">has part</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#PackagePart"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopPackage"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#IncludeElementInformationItem"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:hasValue>Include</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#localName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#OptimizedPart">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The content identifier matches the href. The cid grammar is not restated.</rdfs:comment>
+    <cov:clauseNumber>4-1-mime-multipart-related-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">A package part that carries decoded octets for one optimized element. It has a content identifier.</skos:definition>
+    <rdfs:label xml:lang="en">optimized part</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#RootPart"/>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#PackagePart"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#errata">
+    <rdfs:comment xml:lang="en">The errata clarify the recommendation. Optimizable children are character information items. That clarification is the restriction on xop:OptimizableElement. The errata page is not pinned.</rdfs:comment>
+    <rdfs:label xml:lang="en">XOP 1.0 errata</rdfs:label>
+    <markup:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#recommendation"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Erratum"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#MimeMultipartRelatedPackage">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xop:PackagingMechanism. RFC 2387 has no ontology here. This class is the XOP use of that mechanism, not a model of the whole RFC.</rdfs:comment>
+    <cov:clauseNumber>4-1-mime-multipart-related-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">A XOP package that uses the MIME multipart/related mechanism. The root part is application/xop+xml. Part order is not significant except to identify the root.</skos:definition>
+    <rdfs:label xml:lang="en">MIME multipart/related XOP package</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopPackage"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#PackagingMechanism"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#ApplicationXopXml">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xop:XopMediaType. RFC 3023 has no ontology here. Charset, fragment identifiers, and base URI from that RFC are not restated.</rdfs:comment>
+    <cov:clauseNumber>5-1-registration</cov:clauseNumber>
+    <skos:definition xml:lang="en">The serialization identified by the media type application/xop+xml, with a required type parameter for the content type of the XML serialization.</skos:definition>
+    <rdfs:label xml:lang="en">application/xop+xml</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopDocument"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopMediaType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#XopLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The recommendation is the publication. This class is the rule-set.</rdfs:comment>
+    <cov:clauseNumber>abstract</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set of XML-binary Optimized Packaging: the XOP infoset, the Include construct, and the package that serializes them.</skos:definition>
+    <rdfs:label xml:lang="en">XOP language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#parameterValue">
+    <cov:clauseNumber>5-1-registration</cov:clauseNumber>
+    <skos:definition xml:lang="en">The literal value of a package parameter.</skos:definition>
+    <rdfs:label xml:lang="en">parameter value</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#PackageParameter"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#OriginalXmlInfoset">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom is false: the set is an abstract data set of information items. It is not a package.</rdfs:comment>
+    <cov:clauseNumber>tabnsprefixes</cov:clauseNumber>
+    <skos:definition xml:lang="en">An information set nominated for optimization. It contains no Include element information item in the XOP include namespace.</skos:definition>
+    <rdfs:label xml:lang="en">original XML infoset</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationSet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#IgnoredExtensionAttribute">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No infoset axiom is false. The attribute is not the href.</rdfs:comment>
+    <cov:clauseNumber>2-1-xop-include-element-information-item</cov:clauseNumber>
+    <skos:definition xml:lang="en">A namespace-qualified attribute information item on an Include element that does not change Include processing and is ignored when it is not recognized.</skos:definition>
+    <rdfs:label xml:lang="en">ignored extension attribute</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#HrefAttributeInformationItem"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#SemanticExtension">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No infoset axiom is false. The new namespace is the identity of this class. It is disjoint with Include.</rdfs:comment>
+    <cov:clauseNumber>a-3-extension</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element information item in a namespace other than the XOP include namespace. A change to Include semantics is this element, not an Include.</skos:definition>
+    <rdfs:label xml:lang="en">semantic extension element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#OptimizableElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#IncludeElementInformationItem"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#CidLexicalObligation">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. RFC 2392 and XML Schema Datatypes Second Edition have no ontology here. OWL 2 DL cannot state those grammars.</rdfs:comment>
+    <cov:clauseNumber>2-2-href-attribute-information-item</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule that an href normalized value is a cid URI and a lexical form of the cited anyURI datatype.</skos:definition>
+    <rdfs:label xml:lang="en">cid lexical obligation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:hasValue>http://www.w3.org/2004/08/xop/include</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#namespaceName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#packaging">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xop/2026-12-05/packaging"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xop/2026-12-09/packaging"/>
+    <rdfs:comment xml:lang="en">
+        Phase 2. The XOP infoset is an information set. The package is not.
+        The Include element information item is an element information item.
+        The MIME multipart/related mechanism is one packaging mechanism.
+        SOAP MTOM is not a class in this module.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-XOP 1.0 packaging</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#HrefAttributeInformationItem">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No infoset axiom is false. This owner axiom is false of xml1:Attribute as a superclass: xml1:Attribute rdfs:subClassOf gufo:IntrinsicMode. RFC 2392 and the schema datatype have no ontology here, so the grammar is not restated.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#IncludeElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:subClassOf rdf:nodeID="A6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">The attribute information item of an Include element. Its normalized value is a cid URI that is also a lexical form of the cited anyURI datatype.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
+    <cov:clauseNumber>2-2-href-attribute-information-item</cov:clauseNumber>
+    <rdfs:label xml:lang="en">href attribute information item</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#carriesDocument">
+    <cov:clauseNumber>4-1-mime-multipart-related-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates the root part to the serialization it carries.</skos:definition>
+    <rdfs:label xml:lang="en">carries serialization</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopDocument"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#RootPart"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#xopLanguage">
+    <rdfs:label xml:lang="en">XOP 1.0</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopDocument"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:hasValue>href</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#localName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#CharacterInformationItem"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#InfosetSignatureDoesNotCoverPackaging">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. XML Signature has no ontology here. This constraint does not declare a signature class.</rdfs:comment>
+    <cov:clauseNumber>6-1-xop-package-integrity</cov:clauseNumber>
+    <skos:definition xml:lang="en">The limitation that a signature over the reconstituted information set does not by itself protect non-root part order or other packaging metadata.</skos:definition>
+    <rdfs:label xml:lang="en">infoset signature does not cover packaging</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#XopMediaType">
+    <rdfs:comment xml:lang="en">Particular: types. Stereotype: gufo:Type. It categorizes xop:XopDocument. There is no local classifies property.</rdfs:comment>
+    <cov:clauseNumber>5-identifying-xop-documents</cov:clauseNumber>
+    <skos:definition xml:lang="en">A type of serialization identified as a XOP document in a MIME-like system.</skos:definition>
+    <rdfs:label xml:lang="en">XOP media type</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopDocument"/>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopDocument"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#normalizedValue">
+    <cov:clauseNumber>2-2-href-attribute-information-item</cov:clauseNumber>
+    <skos:definition xml:lang="en">The normalized value of an href attribute information item.</skos:definition>
+    <rdfs:label xml:lang="en">normalized value</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#HrefAttributeInformationItem"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#hasRootPart">
+    <cov:clauseNumber>4-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a package to its one distinguished root part.</skos:definition>
+    <rdfs:label xml:lang="en">has root part</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#RootPart"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopPackage"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#OptimizableElement">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No infoset axiom is false. The schema datatype has no ontology here. The erratum clarifies that the children are only character information items.</rdfs:comment>
+    <cov:clauseNumber>3-1-creating-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element information item whose children are character information items in the canonical lexical form of the cited base64Binary datatype, with no whitespace around that content.</skos:definition>
+    <rdfs:label xml:lang="en">optimizable element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#IncludeElementInformationItem"/>
+    <rdfs:subClassOf rdf:nodeID="A9"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#RootPart"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#hasRootPart"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#carriesContent">
+    <cov:clauseNumber>1-1-terminology</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an optimized part to the octets it carries.</skos:definition>
+    <rdfs:label xml:lang="en">carries content</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#OptimizedContent"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#OptimizedPart"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#RootPart">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The serialization uses a recommendation-level XML edition. That edition is an alternative, so this part is not a subclass of the Fifth Edition document.</rdfs:comment>
+    <cov:clauseNumber>4-1-mime-multipart-related-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">The distinguished part of a package. It carries the serialization of the XOP infoset.</skos:definition>
+    <rdfs:label xml:lang="en">root part</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#PackagePart"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#namespaceName">
+    <cov:clauseNumber>2-1-xop-include-element-information-item</cov:clauseNumber>
+    <skos:definition xml:lang="en">The namespace name of an information item used by an Include construct.</skos:definition>
+    <rdfs:label xml:lang="en">namespace name</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#HostFormatObligation">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The obligation is on a using format. It does not import that format's ontology.</rdfs:comment>
+    <cov:clauseNumber>a-1-dependencies</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule that a format which uses XOP names the permissible XML editions, the permissible Namespaces editions, and at least one packaging mechanism, and says how that mechanism is used.</skos:definition>
+    <rdfs:label xml:lang="en">host format obligation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#serializes">
+    <cov:clauseNumber>1-1-terminology</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a XOP serialization to the XOP infoset it encodes.</skos:definition>
+    <rdfs:label xml:lang="en">serializes</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopInfoset"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#ReconstitutedXmlInfoset">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom is false. Reconstruction is a new information set, not the package.</rdfs:comment>
+    <cov:clauseNumber>3-2-interpreting-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">An information set built back from a package by replacing each optimized Include with the canonical base64 characters of the corresponding part.</skos:definition>
+    <rdfs:label xml:lang="en">reconstituted XML infoset</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopInfoset"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#OriginalXmlInfoset"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationSet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#referencesPart">
+    <rdfs:comment xml:lang="en">The cid grammar is RFC 2392, which has no ontology here. OWL 2 DL cannot state the string identity of the href and the content identifier, so the link is this property.</rdfs:comment>
+    <cov:clauseNumber>4-1-mime-multipart-related-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an href attribute information item to the package part whose content identifier matches that href.</skos:definition>
+    <rdfs:label xml:lang="en">references part</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#OptimizedPart"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#HrefAttributeInformationItem"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#XopPackage">
+    <skos:definition xml:lang="en">A package of one distinguished root part and any optimized parts. As a whole it serializes an original information set. It is not that information set.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#ReconstitutedXmlInfoset"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#OriginalXmlInfoset"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">XOP package</rdfs:label>
+    <cov:clauseNumber>4-xop-packages</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopInfoset"/>
+    <rdfs:subClassOf rdf:nodeID="A10"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A functional complex of parts. This owner axiom is false of infoset:InformationSet as a superclass: an information set is an abstract data set. The package is not a subclass of it.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#contentId"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#PackageConfidentiality">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. XML Encryption has no ontology here. No cipher-data class is declared.</rdfs:comment>
+    <cov:clauseNumber>6-2-xop-package-confidentiality</cov:clauseNumber>
+    <skos:definition xml:lang="en">The limitation that confidentiality of a package is obtained by transforming it to an information set and applying the cited encryption technique. Cipher data that is canonical base64 may itself be optimized.</skos:definition>
+    <rdfs:label xml:lang="en">package confidentiality</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#contentId">
+    <cov:clauseNumber>4-1-mime-multipart-related-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">The content identifier of an optimized part, corresponding to a cid href.</skos:definition>
+    <rdfs:label xml:lang="en">content identifier</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#OptimizedPart"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#PackagePart">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A functional complex. The part is not an information item.</rdfs:comment>
+    <cov:clauseNumber>4-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">One part of a XOP package. The root part and an optimized part are different parts.</skos:definition>
+    <rdfs:label xml:lang="en">package part</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopPackage"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopInfoset"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#PackageParameter">
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind. The value uses xop:parameterValue, a subproperty of gufo:hasQualityValue.</rdfs:comment>
+    <cov:clauseNumber>5-1-registration</cov:clauseNumber>
+    <skos:definition xml:lang="en">A named parameter borne by a serialization or by a MIME package.</skos:definition>
+    <rdfs:label xml:lang="en">package parameter</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#ContentTypeReflection">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The media-type note has no ontology here. This constraint does not declare that note's attribute.</rdfs:comment>
+    <cov:clauseNumber>3-1-creating-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">The guidance that a content-type attribute from the cited media-type note should be reflected in the metadata of the optimized part.</skos:definition>
+    <rdfs:label xml:lang="en">content type reflection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#ContentTypeParameter">
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:SubKind. It inheres in the serialization.</rdfs:comment>
+    <cov:clauseNumber>5-1-registration</cov:clauseNumber>
+    <skos:definition xml:lang="en">The required type parameter of application/xop+xml. It carries the content type of the XML serialization.</skos:definition>
+    <rdfs:label xml:lang="en">type parameter</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A8"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#PackageParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#XmlDeclarationParseConstraint">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The cited level is the Third Edition or XML 1.1. The Fifth Edition ontology is not imported and this constraint is not a subclass of its document.</rdfs:comment>
+    <cov:clauseNumber>3-2-interpreting-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule that the root part is parsed at the XML level named by its declaration, and at the cited XML 1.0 Third Edition when the declaration is absent.</skos:definition>
+    <rdfs:label xml:lang="en">XML declaration parse constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#OptimizedContent">
+    <skos:definition xml:lang="en">The decoded octets removed from an original information set and carried by an optimized part.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopInfoset"/>
+    <cov:clauseNumber>1-1-terminology</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A functional complex of octets. It is not a character information item: that item is one abstract character, and these octets are the decoded body.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopDocument"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:label xml:lang="en">optimized content</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#PartOrderIsInsignificant">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. OWL 2 DL cannot state a sequence in order to say that the sequence does not matter, so the rule is this constraint.</rdfs:comment>
+    <cov:clauseNumber>4-1-mime-multipart-related-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule that MIME part order does not affect XOP processing except when the packaging mechanism uses it to find the root.</skos:definition>
+    <rdfs:label xml:lang="en">part order is insignificant</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#HrefAttributeInformationItem"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#hasHref"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#CanonicalBase64Constraint">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. XML Schema Datatypes Second Edition has no ontology here. The lexical space is not restated.</rdfs:comment>
+    <cov:clauseNumber>a-2-payload</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule that optimized characters are the canonical lexical form of the cited base64Binary datatype and contain no surrounding whitespace.</skos:definition>
+    <rdfs:label xml:lang="en">canonical base64 constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:hasValue></owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#namespaceName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#XopDocument">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. The cited edition is XML 1.0 Third Edition or XML 1.1 and the modeled edition is the Fifth Edition of 26 November 2008, so it is not a subclass and the XML ontology is not imported.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopInfoset"/>
+    <skos:definition xml:lang="en">A serialization of a XOP infoset in a recommendation-level XML edition. It is the content of the root part.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopPackage"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#DocumentInformationItem"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <cov:clauseNumber>5-identifying-xop-documents</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:label xml:lang="en">XOP serialization</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#localName">
+    <cov:clauseNumber>2-1-xop-include-element-information-item</cov:clauseNumber>
+    <skos:definition xml:lang="en">The local name of an information item used by an Include construct.</skos:definition>
+    <rdfs:label xml:lang="en">local name</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#hasHref">
+    <rdfs:comment xml:lang="en">The href is an attribute information item of Include. The information set ontology states no property for that attribute list whose axiom holds of this href. This property is not a subproperty of infoset:hasChild.</rdfs:comment>
+    <cov:clauseNumber>2-1-xop-include-element-information-item</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an Include element information item to its one href attribute information item.</skos:definition>
+    <rdfs:label xml:lang="en">has href</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#HrefAttributeInformationItem"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#IncludeElementInformationItem"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#IncludeElementInformationItem">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>2-1-xop-include-element-information-item</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">An element information item that stands where optimized content was removed and points at the package part that carries the decoded octets.</skos:definition>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No infoset axiom is false. This owner axiom is false of xml1:Element as a superclass: xml1:Element rdfs:subClassOf gufo:FunctionalComplex. Alignment names that axiom. The class is not a functional complex.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdfs:subClassOf rdf:nodeID="A11"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#CharacterInformationItem"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:label xml:lang="en">Include element information item</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#OptimizationSkippedOnFailure">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The failure path does not invent a second infoset class.</rdfs:comment>
+    <cov:clauseNumber>3-1-creating-xop-packages</cov:clauseNumber>
+    <skos:definition xml:lang="en">The guidance that content which cannot be encoded is left in the original information set as if it had not been nominated.</skos:definition>
+    <rdfs:label xml:lang="en">optimization skipped on failure</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#ForeignExtensionPreservesSemantics">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The foreign item is not an Include and not the href.</rdfs:comment>
+    <cov:clauseNumber>2-1-xop-include-element-information-item</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule that an unrecognized namespace-qualified attribute or child of Include does not change Include processing.</skos:definition>
+    <rdfs:label xml:lang="en">foreign extension preserves Include semantics</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

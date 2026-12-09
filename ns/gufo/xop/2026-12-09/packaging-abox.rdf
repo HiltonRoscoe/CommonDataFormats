@@ -1,0 +1,98 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:infoset="https://hiltonroscoe.com/ns/gufo/infoset#"
+    xmlns:xop="https://hiltonroscoe.com/ns/gufo/xop#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#exampleTypeParameter">
+    <xop:parameterValue>text/xml</xop:parameterValue>
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#exampleSerialization"/>
+    <rdfs:label xml:lang="en">example type parameter</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#ContentTypeParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#examplePhotoInPackage">
+    <infoset:hasChild rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#exampleInclude"/>
+    <rdfs:label xml:lang="en">example photo element after optimization</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#exampleStartInfo">
+    <xop:parameterValue>text/xml</xop:parameterValue>
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#examplePackage"/>
+    <rdfs:label xml:lang="en">example start-info parameter</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#StartInfoParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#exampleRoot">
+    <xop:carriesDocument rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#exampleSerialization"/>
+    <rdfs:label xml:lang="en">example root part</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#RootPart"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#exampleXopInfoset">
+    <infoset:containsItem rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#examplePhotoInPackage"/>
+    <rdfs:label xml:lang="en">example XOP infoset</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#XopInfoset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#examplePhotoCharacters">
+    <rdfs:label xml:lang="en">example canonical base64 characters</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#CharacterInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#exampleSerialization">
+    <xop:serializes rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#exampleXopInfoset"/>
+    <rdfs:label xml:lang="en">example application/xop+xml serialization</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#ApplicationXopXml"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#exampleOriginal">
+    <infoset:containsItem rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#examplePhoto"/>
+    <rdfs:label xml:lang="en">example original infoset</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#OriginalXmlInfoset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#exampleOctets">
+    <rdfs:label xml:lang="en">example decoded octets</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#OptimizedContent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#examplePhoto">
+    <infoset:hasChild rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#examplePhotoCharacters"/>
+    <rdfs:label xml:lang="en">example photo element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#OptimizableElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#exampleHref">
+    <xop:referencesPart rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#exampleBinary"/>
+    <xop:normalizedValue>cid:photo@example.org</xop:normalizedValue>
+    <xop:localName>href</xop:localName>
+    <xop:namespaceName></xop:namespaceName>
+    <rdfs:label xml:lang="en">example href attribute information item</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#HrefAttributeInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#examplePackage">
+    <xop:hasPart rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#exampleBinary"/>
+    <xop:hasPart rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#exampleRoot"/>
+    <xop:hasRootPart rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#exampleRoot"/>
+    <rdfs:label xml:lang="en">example multipart/related package</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#MimeMultipartRelatedPackage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#exampleBinary">
+    <xop:carriesContent rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#exampleOctets"/>
+    <xop:contentId>photo@example.org</xop:contentId>
+    <rdfs:label xml:lang="en">example optimized part</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#OptimizedPart"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#packaging-abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xop/2026-12-05/packaging-abox"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xop/2026-12-09/packaging-abox"/>
+    <rdfs:comment xml:lang="en">One original infoset, the XOP infoset built from it, and one multipart/related package. The example is not a SOAP envelope.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-XOP 1.0 examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#exampleInclude">
+    <xop:hasHref rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#exampleHref"/>
+    <xop:localName>Include</xop:localName>
+    <xop:namespaceName>http://www.w3.org/2004/08/xop/include</xop:namespaceName>
+    <rdfs:label xml:lang="en">example Include element information item</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#IncludeElementInformationItem"/>
+  </rdf:Description>
+</rdf:RDF>
