@@ -1,0 +1,101 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:uax15="https://hiltonroscoe.com/ns/gufo/uax15#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax15#nfc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax15#normalization-forms">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/uax15/2026-12-05/normalization-forms"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/uax15/2026-12-09/normalization-forms"/>
+    <rdfs:comment xml:lang="en">Phase 2. The four normalization forms, and no other domain class.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Unicode Normalization Forms normalization forms</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uax15#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax15#nfd">
+    <rdfs:comment xml:lang="en">Canonical decomposition. Precomposed characters are replaced by their canonical parts, and combining marks are placed in canonical order.</rdfs:comment>
+    <rdfs:label xml:lang="en">NFD</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax15#NormalizationForm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax15#nfkc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax15#nfkd">
+    <rdfs:comment xml:lang="en">Compatibility decomposition. Compatibility distinctions are removed, and combining marks are placed in canonical order.</rdfs:comment>
+    <rdfs:label xml:lang="en">NFKD</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax15#NormalizationForm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax15#nfkc">
+    <rdfs:comment xml:lang="en">Compatibility decomposition followed by canonical composition.</rdfs:comment>
+    <rdfs:label xml:lang="en">NFKC</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax15#NormalizationForm"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax15#nfd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax15#nfc">
+    <rdfs:comment xml:lang="en">Canonical decomposition followed by canonical composition.</rdfs:comment>
+    <rdfs:label xml:lang="en">NFC</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax15#NormalizationForm"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:members rdf:nodeID="A6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax15#NormalizationForm">
+    <owl:equivalentClass rdf:nodeID="A7"/>
+    <cov:clauseNumber>1-2-normalization-forms</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The annex defines four forms and no fifth. The set is closed.</rdfs:comment>
+    <skos:definition xml:lang="en">An abstract individual that names one Unicode normalization form.</skos:definition>
+    <rdfs:label xml:lang="en">normalization form</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax15#nfkc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax15#nfc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax15#nfkd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax15#nfd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax15#nfkd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:oneOf rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
