@@ -14,7 +14,7 @@
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
   <rdf:Description rdf:nodeID="A0">
     <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#KeyInfoElement"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureMethodElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#signatureElementDeclaration">
     <cov:clauseNumber>sec-xsdSchema</cov:clauseNumber>
@@ -25,21 +25,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#KeyValueElement"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:members rdf:nodeID="A4"/>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:members rdf:nodeID="A3"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#TransformsElement"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#ReferenceElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#ObjectElement">
     <cov:clauseNumber>sec-Object</cov:clauseNumber>
@@ -78,6 +66,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#ManifestElement"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureMethodElement">
     <cov:clauseNumber>sec-SignatureMethod</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then SubKind. RSA, DSA, ECDSA, and HMAC remain citations.</rdfs:comment>
@@ -107,10 +99,6 @@
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureValue"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureElement"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignedInfoElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureValidation">
     <cov:clauseNumber>sec-SignatureValidation</cov:clauseNumber>
@@ -196,9 +184,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
+  <rdf:Description rdf:nodeID="A6">
     <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureMethodElement"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#DigestMethodElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#AlgorithmIdentifier">
     <cov:clauseNumber>sec-Algorithms</cov:clauseNumber>
@@ -210,6 +198,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignedInfoElement"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#hasReferenceGeneration">
     <cov:clauseNumber>sec-CoreGeneration</cov:clauseNumber>
     <skos:definition xml:lang="en">Relates a signing to a reference-generation event it includes.</skos:definition>
@@ -217,6 +209,10 @@
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#ReferenceGeneration"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#Signing"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#KeyValueElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#ReferenceGeneration">
     <cov:clauseNumber>sec-ReferenceGeneration</cov:clauseNumber>
@@ -247,9 +243,9 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#ObjectElement"/>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureValueElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
@@ -264,6 +260,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#ReferenceElement"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#KeyInfoElement">
     <cov:clauseNumber>sec-KeyInfo</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then SubKind. Certificate and key encodings are citations.</rdfs:comment>
@@ -273,14 +273,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:nodeID="A13"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#DigestValueElement"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#CanonicalizationMethodElement"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#SignedInfoElement">
     <cov:clauseNumber>sec-SignedInfo</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then SubKind.</rdfs:comment>
@@ -289,6 +281,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureSyntaxElement"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#KeyInfoElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#appliesCanonicalization">
     <cov:clauseNumber>sec-CanonicalizationMethod</cov:clauseNumber>
@@ -330,9 +326,9 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureElement"/>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#DigestValueElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#signature">
     <j.1:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
@@ -349,9 +345,9 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A12"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#DigestMethodElement"/>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#ObjectElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#performs">
     <cov:clauseNumber>sec-Editorial</cov:clauseNumber>
@@ -380,9 +376,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureValueElement"/>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignaturePropertiesElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureApplication">
     <cov:clauseNumber>sec-Definitions</cov:clauseNumber>
@@ -393,10 +389,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:nodeID="A14"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#ManifestElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#XmlSignatureRecommendation">
     <skos:definition xml:lang="en">The W3C Recommendation that states XML Signature syntax and processing. The tracked edition is 11 April 2013. XML Signature 2.0 is a later Candidate Recommendation and is not this publication.</skos:definition>
@@ -409,6 +401,10 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <cov:clauseNumber>title</cov:clauseNumber>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#DigestValue">
     <cov:clauseNumber>sec-DigestValue</cov:clauseNumber>
@@ -439,8 +435,8 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignaturePropertiesElement"/>
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#TransformsElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#referenceUri">
     <cov:clauseNumber>sec-URI</cov:clauseNumber>
@@ -476,6 +472,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#CanonicalizationMethodElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#SuccessfulCoreValidation">
     <cov:clauseNumber>sec-CoreValidation</cov:clauseNumber>
