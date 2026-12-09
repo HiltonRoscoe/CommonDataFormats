@@ -9,10 +9,12 @@
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
   <rdf:Description rdf:nodeID="A0">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AnPlusB"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#hasAnPlusB"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#formFeed"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:oneOf rdf:nodeID="A2"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#substringMatch">
     <cov:clauseNumber>6-3-2-substring-matching-attribute-selectors</cov:clauseNumber>
@@ -35,6 +37,22 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#TargetPseudoClass"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#NthLastChild"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#activePseudo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#asciiCaseInsensitive"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#CountsTowardC">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A pattern that adds one to specificity component c: a type selector or a pseudo-element.</rdfs:comment>
     <cov:clauseNumber>9-calculating-a-selector-s-specificity</cov:clauseNumber>
@@ -51,19 +69,6 @@
     <rdfs:label xml:lang="en">:visited</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#LinkPseudoClass"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#emptyPseudo"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Combinator"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#usesCombinator"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#TypeSelector"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#prodNamespacePrefix">
     <rdfs:label xml:lang="en">namespace_prefix</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Production"/>
@@ -74,10 +79,6 @@
     <rdfs:label xml:lang="en">tested element</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Negation"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#OtherSpace">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A space-like character that is not selector whitespace, such as em space or ideographic space.</rdfs:comment>
     <cov:clauseNumber>4-selector-syntax</cov:clauseNumber>
@@ -87,15 +88,15 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#noNamespace"/>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:intersectionOf rdf:nodeID="A11"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#CheckedState">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. :checked.</rdfs:comment>
     <cov:clauseNumber>6-6-4-2-the-checked-pseudo-class</cov:clauseNumber>
     <rdfs:label xml:lang="en">checked state</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A8"/>
+    <rdfs:subClassOf rdf:nodeID="A12"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#UiStatePseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -108,10 +109,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#UniversalSelector"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#DeclaredPrefix">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A prefix token on a type, universal, or attribute selector. The host language declares it. In CSS that declaration is the namespace rule of CSS Namespaces. An undeclared prefix makes the simple selector invalid.</rdfs:comment>
     <cov:clauseNumber>6-1-1-type-selectors-and-namespaces</cov:clauseNumber>
@@ -121,27 +118,39 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#subsequentSiblingCombinator"/>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#NthOfType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <owl:oneOf rdf:nodeID="A15"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#NthChild"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#OnlyOfType">
     <cov:clauseNumber>6-6-5-11-only-of-type-pseudo-class</cov:clauseNumber>
     <rdfs:label xml:lang="en">:only-of-type</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A11"/>
+    <rdfs:subClassOf rdf:nodeID="A17"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#StructuralPseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:nodeID="A13"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#exactMatch"/>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#LastOfType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#RootPseudoClass"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#NthLastOfType">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. :nth-last-of-type(an+b), counting same-type siblings from the end.</rdfs:comment>
     <cov:clauseNumber>6-6-5-5-nth-last-of-type-pseudo-class</cov:clauseNumber>
     <rdfs:label xml:lang="en">:nth-last-of-type</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:nodeID="A21"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#StructuralPseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -163,39 +172,21 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#SimpleSelector"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#OnlyChild">
     <cov:clauseNumber>6-6-5-10-only-child-pseudo-class</cov:clauseNumber>
     <rdfs:label xml:lang="en">:only-child</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A16"/>
+    <rdfs:subClassOf rdf:nodeID="A22"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#StructuralPseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <rdf:rest rdf:nodeID="A18"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#EmptyPseudoClass"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <owl:onClass rdf:nodeID="A20"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#hasArgument"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <owl:unionOf rdf:nodeID="A3"/>
+  <rdf:Description rdf:nodeID="A23">
+    <owl:oneOf rdf:nodeID="A24"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:nodeID="A23"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#IndeterminateState"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <owl:members rdf:nodeID="A25"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:oneOf rdf:nodeID="A25"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#prefixMatch">
     <cov:clauseNumber>6-3-2-substring-matching-attribute-selectors</cov:clauseNumber>
@@ -207,14 +198,6 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Selector"/>
     <rdfs:label xml:lang="en">has component</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#rootPseudo"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <rdf:rest rdf:nodeID="A28"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#lineFeed"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#InvalidSelector">
     <rdfs:comment xml:lang="en">Particular: situation. Stereotype: SituationType. A situation in which a pattern is not a selector because parsing failed: an unrecognized token, a token in the wrong place, an invalid simple selector, an invalid combinator, or an undeclared namespace prefix. A group that contains an invalid selector is invalid.</rdfs:comment>
@@ -228,6 +211,14 @@
     <rdfs:label xml:lang="en">:first-of-type</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#FirstOfType"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AttributeSelector"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <owl:oneOf rdf:nodeID="A29"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#attributeMatcher">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AttributeMatcher"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AttributeSelector"/>
@@ -235,19 +226,9 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AnPlusB"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#hasAnPlusB"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A30">
-    <rdf:rest rdf:nodeID="A31"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#LastOfType"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A32">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#focusPseudo"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AttributeSelector"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#usesCombinator">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Combinator"/>
@@ -255,9 +236,9 @@
     <rdfs:label xml:lang="en">uses combinator</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A33">
-    <rdf:rest rdf:nodeID="A22"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#CheckedState"/>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#NthLastOfType"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#CountsTowardA">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A pattern that adds one to specificity component a. In Level 3 that is an ID selector.</rdfs:comment>
@@ -279,7 +260,7 @@
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. :empty, an element with no element children and no text.</rdfs:comment>
     <cov:clauseNumber>6-6-5-12-empty-pseudo-class</cov:clauseNumber>
     <rdfs:label xml:lang="en">:empty</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A34"/>
+    <rdfs:subClassOf rdf:nodeID="A32"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#StructuralPseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -290,17 +271,13 @@
     <rdfs:label xml:lang="en">group member</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A35">
-    <owl:members rdf:nodeID="A36"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#defaultNamespace">
     <rdfs:label xml:lang="en">default namespace</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#NamespaceForm"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A37">
-    <owl:oneOf rdf:nodeID="A38"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#focusPseudo"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#SubjectAttribute">
     <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: Kind. An attribute of a subject element that an attribute selector tests. The XML attribute grammar is false of an attribute in a non-XML tree.</rdfs:comment>
@@ -310,17 +287,21 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A39">
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:nodeID="A34"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#exactMatch"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#disabledPseudo"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#PseudoClass"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A40">
-    <rdf:rest rdf:nodeID="A41"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#UserActionPseudoClass"/>
+  <rdf:Description rdf:nodeID="A36">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#substringMatch"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A42">
-    <rdf:rest rdf:nodeID="A27"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#tab"/>
+  <rdf:Description rdf:nodeID="A37">
+    <owl:oneOf rdf:nodeID="A38"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#firstChildPseudo">
     <rdfs:label xml:lang="en">:first-child</rdfs:label>
@@ -334,9 +315,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A43">
-    <rdf:rest rdf:nodeID="A44"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#dashMatch"/>
+  <rdf:Description rdf:nodeID="A39">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#nextSiblingCombinator"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#childCombinator">
     <rdfs:comment xml:lang="en">Written as a greater-than sign. The subject is a child of the other sequence's element.</rdfs:comment>
@@ -352,28 +333,28 @@
     <rdfs:label xml:lang="en">em space</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#OtherSpace"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A45">
-    <rdf:rest rdf:nodeID="A32"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#activePseudo"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#namespaceForm">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#NamespaceForm"/>
-    <rdfs:domain rdf:nodeID="A21"/>
+    <rdfs:domain rdf:nodeID="A41"/>
     <rdfs:label xml:lang="en">namespace form</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A42">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Negation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <rdf:rest rdf:nodeID="A44"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#LastChild"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#prodNegation">
     <rdfs:label xml:lang="en">negation</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Production"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <owl:oneOf rdf:nodeID="A46"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A47">
-    <owl:oneOf rdf:nodeID="A48"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A45">
+    <rdf:rest rdf:nodeID="A46"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#LinkPseudoClass"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#prodSimpleSelectorSequence">
     <rdfs:label xml:lang="en">simple_selector_sequence</rdfs:label>
@@ -383,6 +364,10 @@
     <cov:clauseNumber>7-4-the-before-and-after-pseudo-elements</cov:clauseNumber>
     <rdfs:label xml:lang="en">::before</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#PseudoElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A47">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#lastOfTypePseudo"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#activePseudo">
     <rdfs:label xml:lang="en">:active</rdfs:label>
@@ -401,9 +386,17 @@
     <rdfs:label xml:lang="en">:last-of-type</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#LastOfType"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A48">
+    <rdf:rest rdf:nodeID="A49"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#prefixMatch"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#onlyChildPseudo">
     <rdfs:label xml:lang="en">:only-child</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#OnlyChild"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#caseSensitive"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#coefficient">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
@@ -424,22 +417,18 @@
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. :nth-last-child(an+b), counting from the last sibling.</rdfs:comment>
     <cov:clauseNumber>6-6-5-3-nth-last-child-pseudo-class</cov:clauseNumber>
     <rdfs:label xml:lang="en">:nth-last-child</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A49"/>
+    <rdfs:subClassOf rdf:nodeID="A50"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#StructuralPseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <rdf:rest rdf:nodeID="A50"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#RootPseudoClass"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#PseudoElement">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A part of an element that is not itself an element: the first line, the first letter, or generated before or after content. It is not a simple selector. One selector carries at most one. The double-colon spelling and the legacy single-colon spelling name the same four individuals.</rdfs:comment>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#CountsTowardC"/>
-    <rdfs:subClassOf rdf:nodeID="A51"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="en">pseudo-element</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:subClassOf rdf:nodeID="A51"/>
     <cov:clauseNumber>7-pseudo-elements</cov:clauseNumber>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#CountsTowardA"/>
@@ -455,13 +444,13 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A52">
-    <owl:oneOf rdf:nodeID="A53"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:members rdf:nodeID="A45"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#LastOfType">
     <cov:clauseNumber>6-6-5-9-last-of-type-pseudo-class</cov:clauseNumber>
     <rdfs:label xml:lang="en">:last-of-type</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A54"/>
+    <rdfs:subClassOf rdf:nodeID="A53"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#StructuralPseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -473,6 +462,10 @@
     <rdfs:label xml:lang="en">element in</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <owl:unionOf rdf:nodeID="A54"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#Nonconformance">
     <rdfs:comment xml:lang="en">Particular: situation. Stereotype: SituationType. A user agent or a reusing specification fails a requirement of this recommendation. A device limitation is not this situation.</rdfs:comment>
     <cov:clauseNumber>12-conformance-and-requirements</cov:clauseNumber>
@@ -481,15 +474,11 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A41">
-    <rdf:rest rdf:nodeID="A55"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#TargetPseudoClass"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#LangPseudoClass">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. :lang(C). C is compared to the element's language value, case-insensitively in ASCII, either as an exact match or as a prefix before a hyphen. C need not be a valid language name.</rdfs:comment>
     <cov:clauseNumber>6-6-3-the-language-pseudo-class-lang</cov:clauseNumber>
     <rdfs:label xml:lang="en">language pseudo-class</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A56"/>
+    <rdfs:subClassOf rdf:nodeID="A55"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#CountedPseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -499,9 +488,13 @@
     <cov:clauseNumber>8-combinators</cov:clauseNumber>
     <rdfs:label xml:lang="en">combinator</rdfs:label>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#SimpleSelector"/>
-    <rdfs:subClassOf rdf:nodeID="A57"/>
+    <rdfs:subClassOf rdf:nodeID="A14"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A51">
+    <owl:oneOf rdf:nodeID="A56"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#AnPlusB">
@@ -520,19 +513,11 @@
     <rdfs:label xml:lang="en">:focus</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#UserActionPseudoClass"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A58">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#checkedPseudo"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#descendantCombinator">
     <rdfs:comment xml:lang="en">Written as a run of whitespace. The subject is an element that has the other sequence's element as an ancestor.</rdfs:comment>
     <cov:clauseNumber>8-1-descendant-combinator</cov:clauseNumber>
     <rdfs:label xml:lang="en">descendant combinator</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Combinator"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A59">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#indeterminatePseudo"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#PseudoClass">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A simple selector that classifies an element by a state or a structural position rather than by its name or attributes.</rdfs:comment>
@@ -542,13 +527,21 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <owl:oneOf rdf:nodeID="A57"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A58">
+    <rdf:rest rdf:nodeID="A59"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#tab"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#firstLine">
     <cov:clauseNumber>7-1-the-first-line-pseudo-element</cov:clauseNumber>
     <rdfs:label xml:lang="en">::first-line</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#PseudoElement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A60">
-    <owl:oneOf rdf:nodeID="A61"/>
+  <rdf:Description rdf:nodeID="A53">
+    <owl:oneOf rdf:nodeID="A47"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#StructuralPseudoClass">
@@ -563,33 +556,28 @@
     <rdfs:label xml:lang="en">:link</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#LinkPseudoClass"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A60">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#firstChildPseudo"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#hasArgument">
-    <rdfs:range rdf:nodeID="A62"/>
+    <rdfs:range rdf:nodeID="A10"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Negation"/>
     <rdfs:label xml:lang="en">has argument</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A63">
-    <rdf:rest rdf:nodeID="A64"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#IdSelector"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#tab">
     <rdfs:label xml:lang="en">tab</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#WhitespaceCharacter"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A65">
-    <rdf:rest rdf:nodeID="A66"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#TypeSelector"/>
+  <rdf:Description rdf:nodeID="A61">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#disabledPseudo"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A67">
-    <rdf:rest rdf:nodeID="A68"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#NthLastChild"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A69">
-    <owl:someValuesFrom rdf:nodeID="A70"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#hasComponent"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:oneOf rdf:nodeID="A62"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#Matching">
     <rdfs:comment xml:lang="en">An event in which a user agent tests one selector against one element in a document tree.</rdfs:comment>
@@ -599,25 +587,27 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A71">
-    <rdf:rest rdf:nodeID="A30"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#FirstOfType"/>
+  <rdf:Description rdf:nodeID="A59">
+    <rdf:rest rdf:nodeID="A63"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#lineFeed"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A72">
-    <rdf:rest rdf:nodeID="A73"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#descendantCombinator"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A73">
-    <rdf:rest rdf:nodeID="A74"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#childCombinator"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A75">
-    <rdf:rest rdf:nodeID="A39"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#enabledPseudo"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
+  <rdf:Description rdf:nodeID="A64">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#defaultNamespace"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#checkedPseudo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A65">
+    <owl:oneOf rdf:nodeID="A66"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A55">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#SelectorIdentifier"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#hasLanguageArgument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A67">
+    <rdf:rest rdf:nodeID="A68"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#before"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#suffixMatch">
     <cov:clauseNumber>6-3-2-substring-matching-attribute-selectors</cov:clauseNumber>
@@ -632,14 +622,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A76">
-    <rdf:rest rdf:nodeID="A77"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#caseSensitive"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A74">
-    <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#nextSiblingCombinator"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#Specificity">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The triple of counts (a, b, c) for one selector. It is not a quality of an endurant. The sum of an arbitrary selector is arithmetic this ontology does not compute; the contribution of each simple-selector kind is a class.</rdfs:comment>
     <cov:clauseNumber>9-calculating-a-selector-s-specificity</cov:clauseNumber>
@@ -648,18 +630,18 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A43"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#FirstChild"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#NamespaceForm">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The three namespace forms written without a declared prefix: any namespace, no namespace, or the default namespace. A declared prefix is a separate token. Binding that prefix to a namespace URI is CSS Namespaces, cited and not imported.</rdfs:comment>
     <cov:clauseNumber>6-1-1-type-selectors-and-namespaces</cov:clauseNumber>
     <rdfs:label xml:lang="en">namespace form</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A52"/>
+    <rdfs:subClassOf rdf:nodeID="A28"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A78">
-    <rdf:rest rdf:nodeID="A79"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#firstLetter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#SelectorGroup">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A comma-separated list of selectors. The group represents the union of the elements each selector represents. It is not itself one selector chain.</rdfs:comment>
@@ -670,27 +652,31 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A80">
-    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Negation"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#enabledPseudo">
     <rdfs:label xml:lang="en">:enabled</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#EnabledState"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A69">
+    <rdf:rest rdf:nodeID="A39"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#childCombinator"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#FirstOfType">
     <cov:clauseNumber>6-6-5-8-first-of-type-pseudo-class</cov:clauseNumber>
     <rdfs:label xml:lang="en">:first-of-type</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A47"/>
+    <rdfs:subClassOf rdf:nodeID="A65"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#StructuralPseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A70">
+    <rdf:rest rdf:nodeID="A67"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#firstLetter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#AttributeMatcher">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. How an attribute selector compares an attribute: presence, exact value, word inclusion, dash-separated prefix, or one of the three substring matchers.</rdfs:comment>
     <cov:clauseNumber>6-3-1-attribute-presence-and-value-selectors</cov:clauseNumber>
     <rdfs:label xml:lang="en">attribute matcher</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A60"/>
+    <rdfs:subClassOf rdf:nodeID="A71"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -717,43 +703,41 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AttributeSelector"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A44">
-    <rdf:rest rdf:nodeID="A81"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#prefixMatch"/>
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#FirstOfType"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#prodFunctionalPseudo">
     <rdfs:label xml:lang="en">functional_pseudo</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Production"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:nodeID="A82"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#onlyChildPseudo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A72">
+    <rdf:rest rdf:nodeID="A73"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#TypeSelector"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#lastChildPseudo">
     <rdfs:label xml:lang="en">:last-child</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#LastChild"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A56">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#SelectorIdentifier"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#hasLanguageArgument"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#targetPseudo">
     <rdfs:label xml:lang="en">:target</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#TargetPseudoClass"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A83">
-    <rdf:rest rdf:nodeID="A78"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#firstLine"/>
+  <rdf:Description rdf:nodeID="A74">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#UniversalSelector"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A55">
-    <rdf:rest rdf:nodeID="A84"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#LangPseudoClass"/>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:nodeID="A75"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#anyNamespace"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A76">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#visitedPseudo"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#SelectorIdentifier">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A non-empty identifier token used as a selector argument. Character-level escaping is the CSS 2.1 identifier rule, cited and not copied. This token need not be a valid language name, so it is not a BCP 47 language tag.</rdfs:comment>
@@ -761,10 +745,6 @@
     <rdfs:label xml:lang="en">selector identifier</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A57">
-    <owl:oneOf rdf:nodeID="A72"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#hoverPseudo">
@@ -778,19 +758,13 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A49">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AnPlusB"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#hasAnPlusB"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#formFeed">
     <rdfs:label xml:lang="en">form feed</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#WhitespaceCharacter"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A64">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#PseudoClass"/>
+  <rdf:Description rdf:nodeID="A63">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#carriageReturn"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#language">
     <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors/2026-12-05/language"/>
@@ -802,24 +776,12 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A62">
-    <owl:intersectionOf rdf:nodeID="A14"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:nodeID="A43"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#includesMatch"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#prodAttrib">
     <rdfs:label xml:lang="en">attrib</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Production"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A85">
-    <rdf:rest rdf:nodeID="A86"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#linkPseudo"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A87">
-    <owl:oneOf rdf:nodeID="A88"/>
+  <rdf:Description rdf:nodeID="A77">
+    <owl:oneOf rdf:nodeID="A78"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#after">
@@ -827,17 +789,29 @@
     <rdfs:label xml:lang="en">::after</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#PseudoElement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <owl:oneOf rdf:nodeID="A58"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A79"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#SimpleSelector"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#presence">
     <rdfs:label xml:lang="en">presence</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AttributeMatcher"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A66">
+  <rdf:Description rdf:nodeID="A80">
+    <owl:oneOf rdf:nodeID="A81"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A82">
+    <rdf:rest rdf:nodeID="A42"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#EmptyPseudoClass"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A69"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#descendantCombinator"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A83">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#UniversalSelector"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#indeterminatePseudo"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#Production">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. One production of the selector grammar. The grammar is LL(1) and locally LL(2). The character scanner that feeds it is not an OWL class.</rdfs:comment>
@@ -847,18 +821,26 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A51">
-    <owl:oneOf rdf:nodeID="A83"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A84"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#OnlyChild"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#IndeterminateState">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. :indeterminate.</rdfs:comment>
     <cov:clauseNumber>6-6-4-3-the-indeterminate-pseudo-class</cov:clauseNumber>
     <rdfs:label xml:lang="en">indeterminate state</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A89"/>
+    <rdfs:subClassOf rdf:nodeID="A85"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#UiStatePseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A79">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A86"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A87">
+    <rdf:rest rdf:nodeID="A58"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#space"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#noNamespace">
     <rdfs:label xml:lang="en">no namespace</rdfs:label>
@@ -868,9 +850,17 @@
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. :nth-of-type(an+b), counting siblings of the same element type.</rdfs:comment>
     <cov:clauseNumber>6-6-5-4-nth-of-type-pseudo-class</cov:clauseNumber>
     <rdfs:label xml:lang="en">:nth-of-type</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A29"/>
+    <rdfs:subClassOf rdf:nodeID="A88"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#StructuralPseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A89">
+    <owl:oneOf rdf:nodeID="A60"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A85">
+    <owl:oneOf rdf:nodeID="A83"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#indeterminatePseudo">
@@ -878,12 +868,20 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#IndeterminateState"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A90">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A80"/>
+    <owl:unionOf rdf:nodeID="A91"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A91">
-    <rdf:rest rdf:nodeID="A92"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AttributeSelector"/>
+  <rdf:Description rdf:nodeID="A84">
+    <rdf:rest rdf:nodeID="A82"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#OnlyOfType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A68">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#after"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A81">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#hoverPseudo"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#nextSiblingCombinator">
     <rdfs:comment xml:lang="en">Written as a plus sign. The subject is the next sibling element of the other sequence's element.</rdfs:comment>
@@ -891,42 +889,30 @@
     <rdfs:label xml:lang="en">next-sibling combinator</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Combinator"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A81">
-    <rdf:rest rdf:nodeID="A93"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#suffixMatch"/>
+  <rdf:Description rdf:nodeID="A73">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#UniversalSelector"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A94">
-    <rdf:rest rdf:nodeID="A71"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#LastChild"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
+  <rdf:Description rdf:nodeID="A66">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Negation"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <owl:intersectionOf rdf:nodeID="A95"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#firstOfTypePseudo"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#NameCase">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. How a host language compares names. Selector syntax itself, inside ASCII, treats letters as equivalent except where the host language keeps its own case.</rdfs:comment>
     <cov:clauseNumber>3-case-sensitivity</cov:clauseNumber>
     <rdfs:label xml:lang="en">name case</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A96"/>
+    <rdfs:subClassOf rdf:nodeID="A37"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A54">
-    <owl:oneOf rdf:nodeID="A97"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#targetPseudo"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A98">
-    <owl:oneOf rdf:nodeID="A26"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A79">
-    <rdf:rest rdf:nodeID="A99"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#before"/>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A92"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#ClassSelector"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#emptyPseudo">
     <rdfs:label xml:lang="en">:empty</rdfs:label>
@@ -936,53 +922,29 @@
     <rdfs:label xml:lang="en">line feed</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#WhitespaceCharacter"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A100">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#targetPseudo"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A34">
-    <owl:oneOf rdf:nodeID="A1"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A70">
-    <owl:unionOf rdf:nodeID="A65"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A101">
-    <rdf:rest rdf:nodeID="A94"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#FirstChild"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#firstLetter">
     <cov:clauseNumber>7-2-the-first-letter-pseudo-element</cov:clauseNumber>
     <rdfs:label xml:lang="en">::first-letter</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#PseudoElement"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A93">
+    <owl:intersectionOf rdf:nodeID="A94"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#disabledPseudo">
     <rdfs:label xml:lang="en">:disabled</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#EnabledState"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A48">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#firstOfTypePseudo"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A82">
-    <rdf:rest rdf:nodeID="A91"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#UniversalSelector"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A102">
-    <owl:oneOf rdf:nodeID="A103"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A88">
-    <rdf:rest rdf:nodeID="A42"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#space"/>
+  <rdf:Description rdf:nodeID="A95">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#presence"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#CombinedSelector">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A selector that uses at least one combinator. It is not a single sequence.</rdfs:comment>
     <cov:clauseNumber>8-combinators</cov:clauseNumber>
     <rdfs:label xml:lang="en">combined selector</rdfs:label>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#SimpleSelectorSequence"/>
-    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:nodeID="A96"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Selector"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -996,13 +958,25 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A97">
+    <rdf:rest rdf:nodeID="A98"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#CheckedState"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A99">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Negation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#LastChild">
     <cov:clauseNumber>6-6-5-7-last-child-pseudo-class</cov:clauseNumber>
     <rdfs:label xml:lang="en">:last-child</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A102"/>
+    <rdfs:subClassOf rdf:nodeID="A100"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#StructuralPseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A92">
+    <rdf:rest rdf:nodeID="A35"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#IdSelector"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#dashMatch">
     <rdfs:label xml:lang="en">dash prefix</rdfs:label>
@@ -1019,29 +993,35 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A89">
-    <owl:oneOf rdf:nodeID="A59"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A56">
+    <rdf:rest rdf:nodeID="A70"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#firstLine"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A36">
-    <rdf:rest rdf:nodeID="A40"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#LinkPseudoClass"/>
+  <rdf:Description rdf:nodeID="A101">
+    <rdf:rest rdf:nodeID="A48"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#dashMatch"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#carriageReturn">
     <rdfs:label xml:lang="en">carriage return</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#WhitespaceCharacter"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A77">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#asciiCaseInsensitive"/>
+  <rdf:Description rdf:nodeID="A100">
+    <owl:oneOf rdf:nodeID="A102"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A78">
+    <rdf:rest rdf:nodeID="A76"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#linkPseudo"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#rootPseudo">
     <rdfs:label xml:lang="en">:root</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#RootPseudoClass"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A50">
-    <rdf:rest rdf:nodeID="A67"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#NthChild"/>
+  <rdf:Description rdf:nodeID="A103">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AnPlusB"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#hasAnPlusB"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#prodClass">
     <rdfs:label xml:lang="en">class</rdfs:label>
@@ -1051,14 +1031,10 @@
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. :hover, :active, or :focus.</rdfs:comment>
     <cov:clauseNumber>6-6-1-2-the-user-action-pseudo-classes-hover-active-and-focus</cov:clauseNumber>
     <rdfs:label xml:lang="en">user action pseudo-class</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A104"/>
+    <rdfs:subClassOf rdf:nodeID="A80"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#DynamicPseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A31">
-    <rdf:rest rdf:nodeID="A105"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#OnlyChild"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#caseSensitive">
     <rdfs:label xml:lang="en">case-sensitive</rdfs:label>
@@ -1068,14 +1044,26 @@
     <rdfs:label xml:lang="en">combinator</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Production"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A94">
+    <rdf:rest rdf:nodeID="A104"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#SimpleSelector"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#EnabledState">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. :enabled or :disabled. An element is not both.</rdfs:comment>
     <cov:clauseNumber>6-6-4-1-the-enabled-and-disabled-pseudo-classes</cov:clauseNumber>
     <rdfs:label xml:lang="en">enabled state</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A106"/>
+    <rdfs:subClassOf rdf:nodeID="A105"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#UiStatePseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <rdf:rest rdf:nodeID="A101"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#includesMatch"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A104">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A99"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#SelectorProfile">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The subset of this language that a reusing specification accepts, together with the local meaning of that subset. The example profiles in the recommendation are illustrations, not further normative subsets.</rdfs:comment>
@@ -1085,14 +1073,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A95">
-    <rdf:rest rdf:nodeID="A90"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#SimpleSelector"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A105">
-    <rdf:rest rdf:nodeID="A17"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#OnlyOfType"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#offset">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AnPlusB"/>
@@ -1100,17 +1080,13 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A103">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#lastChildPseudo"/>
+  <rdf:Description rdf:nodeID="A106">
+    <rdf:rest rdf:nodeID="A97"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#EnabledState"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#prodPseudo">
     <rdfs:label xml:lang="en">pseudo</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Production"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A99">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#after"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#DeviceLimitation">
     <rdfs:comment xml:lang="en">Particular: situation. Stereotype: SituationType. A device cannot implement some part of the language, for example a non-interactive device and the dynamic pseudo-classes. That situation is not nonconformance.</rdfs:comment>
@@ -1139,9 +1115,29 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A53">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#anyNamespace"/>
+  <rdf:Description rdf:nodeID="A107">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#UniversalSelector"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AnPlusB"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#hasAnPlusB"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A62">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#onlyOfTypePseudo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A98">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#IndeterminateState"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A88">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AnPlusB"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#hasAnPlusB"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#onlyOfTypePseudo">
     <rdfs:label xml:lang="en">:only-of-type</rdfs:label>
@@ -1154,21 +1150,31 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A106">
-    <owl:oneOf rdf:nodeID="A75"/>
+  <rdf:Description rdf:nodeID="A108">
+    <owl:members rdf:nodeID="A72"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A109">
+    <owl:someValuesFrom rdf:nodeID="A90"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#hasComponent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A57">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#emptyPseudo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:oneOf rdf:nodeID="A64"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A84">
-    <rdf:rest rdf:nodeID="A33"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#EnabledState"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <rdf:rest rdf:nodeID="A107"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#carriageReturn"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A38">
+  <rdf:Description rdf:nodeID="A110">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#firstChildPseudo"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#defaultNamespace"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A96">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Combinator"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#usesCombinator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#specificityA">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
@@ -1181,23 +1187,27 @@
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The five characters that count as whitespace between combinators and simple selectors. Other space-like characters do not.</rdfs:comment>
     <cov:clauseNumber>4-selector-syntax</cov:clauseNumber>
     <rdfs:label xml:lang="en">whitespace character</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A87"/>
+    <rdfs:subClassOf rdf:nodeID="A111"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A93">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#substringMatch"/>
+  <rdf:Description rdf:nodeID="A54">
+    <rdf:rest rdf:nodeID="A107"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#TypeSelector"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#NthChild">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. :nth-child(an+b), counting elements among all sibling elements.</rdfs:comment>
     <cov:clauseNumber>6-6-5-2-nth-child-pseudo-class</cov:clauseNumber>
     <rdfs:label xml:lang="en">:nth-child</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A108"/>
+    <rdfs:subClassOf rdf:nodeID="A103"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#StructuralPseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A106"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#LangPseudoClass"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#checkedPseudo">
     <rdfs:label xml:lang="en">:checked</rdfs:label>
@@ -1207,18 +1217,16 @@
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. :first-child. It matches the same elements as :nth-child(1) and is a different pattern.</rdfs:comment>
     <cov:clauseNumber>6-6-5-6-first-child-pseudo-class</cov:clauseNumber>
     <rdfs:label xml:lang="en">:first-child</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A37"/>
+    <rdfs:subClassOf rdf:nodeID="A89"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#StructuralPseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <owl:oneOf rdf:nodeID="A109"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A97">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#lastOfTypePseudo"/>
+  <rdf:Description rdf:nodeID="A50">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AnPlusB"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#hasAnPlusB"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#attributeOf">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#SubjectElement"/>
@@ -1227,15 +1235,11 @@
     <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A68">
-    <rdf:rest rdf:nodeID="A110"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#NthOfType"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#RootPseudoClass">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. :root, the document's root element.</rdfs:comment>
     <cov:clauseNumber>6-6-5-1-root-pseudo-class</cov:clauseNumber>
     <rdfs:label xml:lang="en">:root</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A98"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#StructuralPseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -1248,9 +1252,9 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A109">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#onlyOfTypePseudo"/>
+  <rdf:Description rdf:nodeID="A111">
+    <owl:oneOf rdf:nodeID="A87"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#UniversalSelector">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A simple selector written with an asterisk as the local name. It represents any element type in the namespace form it carries. It adds nothing to specificity. When it is not the only component, the asterisk token may be omitted and this same selector is still present.</rdfs:comment>
@@ -1278,15 +1282,15 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdfs:label xml:lang="en">negation</rdfs:label>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#CountsTowardC"/>
-    <rdfs:subClassOf rdf:nodeID="A19"/>
     <cov:clauseNumber>6-6-7-the-negation-pseudo-class</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. :not(X), where X is one simple selector and is not itself a negation. A pseudo-element is not a simple selector, so it is not an argument. The negation pattern adds nothing to specificity. Its argument still counts.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="A112"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#SimpleSelectorSequence">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A chain of simple selectors with no combinator between them. It contains a type selector or a universal selector. Which component is first is the grammar order, not an OWL position.</rdfs:comment>
     <cov:clauseNumber>4-selector-syntax</cov:clauseNumber>
     <rdfs:label xml:lang="en">simple selector sequence</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A69"/>
+    <rdfs:subClassOf rdf:nodeID="A109"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Selector"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -1295,38 +1299,46 @@
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. :link or :visited. The two are mutually exclusive for one element at one time.</rdfs:comment>
     <cov:clauseNumber>6-6-1-1-the-link-pseudo-classes-link-and-visited</cov:clauseNumber>
     <rdfs:label xml:lang="en">link pseudo-class</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A111"/>
+    <rdfs:subClassOf rdf:nodeID="A77"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#DynamicPseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A49">
+    <rdf:rest rdf:nodeID="A36"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#suffixMatch"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#prodElementName">
     <rdfs:label xml:lang="en">element_name</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Production"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A104">
-    <owl:oneOf rdf:nodeID="A112"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A110">
-    <rdf:rest rdf:nodeID="A101"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#NthLastOfType"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#anyNamespace">
     <rdfs:label xml:lang="en">any namespace</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#NamespaceForm"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A102">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#lastChildPseudo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A46">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#UserActionPseudoClass"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#space">
     <rdfs:label xml:lang="en">space</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#WhitespaceCharacter"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A96">
-    <owl:oneOf rdf:nodeID="A76"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#subsequentSiblingCombinator"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#prodExpression">
     <rdfs:label xml:lang="en">expression</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Production"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A71">
+    <owl:oneOf rdf:nodeID="A95"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#UserAgent">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: Kind. A program that implements selectors. The test of one selector is an event, not this program.</rdfs:comment>
@@ -1344,33 +1356,17 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A46">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#onlyChildPseudo"/>
+  <rdf:Description rdf:nodeID="A105">
+    <owl:oneOf rdf:nodeID="A113"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A107">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#formFeed"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A5"/>
+  <rdf:Description rdf:nodeID="A91">
+    <rdf:rest rdf:nodeID="A74"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#TypeSelector"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#prodTypeSelector">
     <rdfs:label xml:lang="en">type_selector</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Production"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A111">
-    <owl:oneOf rdf:nodeID="A85"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A92">
-    <rdf:rest rdf:nodeID="A63"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#ClassSelector"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A112">
-    <rdf:rest rdf:nodeID="A45"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#hoverPseudo"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#usesNameCase">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#NameCase"/>
@@ -1379,17 +1375,11 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A108">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AnPlusB"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#hasAnPlusB"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#TargetPseudoClass">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. :target, the element identified by the document fragment.</rdfs:comment>
     <cov:clauseNumber>6-6-2-the-target-pseudo-class-target</cov:clauseNumber>
     <rdfs:label xml:lang="en">target pseudo-class</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A113"/>
+    <rdfs:subClassOf rdf:nodeID="A23"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#CountedPseudoClass"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -1403,6 +1393,12 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#SimpleSelector"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A112">
+    <owl:onClass rdf:nodeID="A93"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#hasArgument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#CountedPseudoClass">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A pseudo-class that adds one to component b. Negation is not in this class.</rdfs:comment>
@@ -1421,27 +1417,31 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A113">
-    <owl:oneOf rdf:nodeID="A100"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A61">
-    <rdf:rest rdf:nodeID="A12"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#presence"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#prodSelector">
     <rdfs:label xml:lang="en">selector</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Production"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A113">
+    <rdf:rest rdf:nodeID="A61"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#enabledPseudo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A75">
+    <rdf:rest rdf:nodeID="A110"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#noNamespace"/>
+  </rdf:Description>
   <rdf:Description rdf:nodeID="A86">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#visitedPseudo"/>
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Negation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#matches">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Selector"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#Matching"/>
     <rdfs:label xml:lang="en">matches</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#rootPseudo"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#exactMatch">
     <rdfs:label xml:lang="en">exact value</rdfs:label>
