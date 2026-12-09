@@ -56,10 +56,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#DocumentFragment"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#HTMLCollection">
     <rdfs:comment xml:lang="en">Subkind of node collection, disjoint with node list.</rdfs:comment>
     <cov:clauseNumber>interface-htmlcollection</cov:clauseNumber>
@@ -80,10 +76,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:members rdf:nodeID="A3"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#NamespaceError">
     <rdfs:comment xml:lang="en">Situation type under the DOM exception, disjoint with the invalid-character error.</rdfs:comment>
     <cov:clauseNumber>namespaces</cov:clauseNumber>
@@ -102,10 +94,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#DocumentTypeNode"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#BoundaryPoint">
     <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType.</rdfs:comment>
@@ -204,6 +192,10 @@
     <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Element"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#TreeWalker">
     <rdfs:comment xml:lang="en">Kind of functional complex, disjoint with a node iterator.</rdfs:comment>
     <cov:clauseNumber>interface-treewalker</cov:clauseNumber>
@@ -261,6 +253,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Document"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#LiveRange">
     <rdfs:comment xml:lang="en">Subkind of abstract range, disjoint with a static range. The interface name is Range.</rdfs:comment>
     <cov:clauseNumber>interface-range</cov:clauseNumber>
@@ -271,7 +267,7 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
+  <rdf:Description rdf:nodeID="A1">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#CharacterData"/>
   </rdf:Description>
@@ -294,10 +290,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Element"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#AbstractRange">
     <rdfs:comment xml:lang="en">Kind of functional complex. A boundary point is an abstract individual, not this object.</rdfs:comment>
     <cov:clauseNumber>interface-abstractrange</cov:clauseNumber>
@@ -307,6 +299,10 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:members rdf:nodeID="A2"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#model">
     <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/dom/2026-12-05/model"/>
@@ -346,6 +342,10 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#DocumentFragment"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#Document">
     <rdfs:comment xml:lang="en">Subkind of the tree-node kind. This owner axiom is false: xml1:Document has exactly one document element and exactly one document type and is well-formed XML. Not a subclass of xml1:Document.</rdfs:comment>
@@ -416,6 +416,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#TreeNode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#DocumentTypeNode"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#DOMTokenList">
     <rdfs:comment xml:lang="en">Kind of functional complex. Tokens are not endurants, so this is not a collection of nodes.</rdfs:comment>
@@ -489,10 +493,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#EventTarget"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Category"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Document"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#ShadowRoot">
     <rdfs:comment xml:lang="en">Subkind of document fragment. The host is a role of an element, not a second root class.</rdfs:comment>
