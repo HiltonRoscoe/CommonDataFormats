@@ -1,0 +1,239 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:c14n="https://hiltonroscoe.com/ns/gufo/c14n#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#ReadInput">
+    <cov:clauseNumber>2-1-data-model</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The input the canonicalization event reads. It is not a second node-set class. It is not a subclass of the XPath node-set. Alignment is markup:alignsWith in ontology/alignment.ttl.</rdfs:comment>
+    <skos:definition xml:lang="en">The unordered collection of nodes a canonicalization reads.</skos:definition>
+    <rdfs:label xml:lang="en">read input</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#ExclusiveCanonicalXmlLanguage">
+    <rdfs:comment xml:lang="en">Abstract individual under markup:FormalLanguage. A different rule-set from the inclusive language.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule-set of Exclusive XML Canonicalization 1.0, 18 July 2002. It is not the 2 May 2008 rule-set.</skos:definition>
+    <rdfs:label xml:lang="en">Exclusive XML Canonicalization language</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#CanonicalXmlLanguage"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#emits">
+    <cov:clauseNumber>3-6-utf-8-encoding</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#CanonicalOctetSequence"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#Canonicalization"/>
+    <skos:definition xml:lang="en">The canonical octet sequence the event writes.</skos:definition>
+    <rdfs:label xml:lang="en">emits</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#ExclusiveCanonicalization">
+    <cov:clauseNumber>3-specification-of-exclusive-xml-canonicalization</cov:clauseNumber>
+    <cov:clauseNumber>def-exclusive-XML-canonicalization</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">An event in which the Exclusive XML Canonicalization method of 18 July 2002 is applied. The method is the Canonical XML 1.0 serialization of 15 March 2001 with exceptions: it does not copy ancestor xml:lang or xml:space, and it renders only visibly utilized namespace nodes, plus prefixes named by the inclusive prefix list. It is not the 2 May 2008 inclusive method. The 15 March 2001 text is cited and is not a superclass.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which the Exclusive XML Canonicalization method of 18 July 2002 is applied.</skos:definition>
+    <rdfs:label xml:lang="en">exclusive canonicalization</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#InclusiveCanonicalization"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#Canonicalization"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#OrphanNode">
+    <cov:clauseNumber>2-4-document-subsets</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A role mixin of a functional complex. An element is a complex of parts, so the particular is an object. The class stays in this namespace. It is not a subclass of the XPath element node, and this module does not declare a second element class. The parent in the input tree is outside the subset. This class does not remove that parent and does not assert a new one. Alignment is markup:alignsWith in ontology/alignment.ttl.</rdfs:comment>
+    <skos:definition xml:lang="en">An element whose parent element is not in the document subset being canonicalized.</skos:definition>
+    <rdfs:label xml:lang="en">orphan node</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#RoleMixin"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#RetainedNamespacePrefix">
+    <cov:clauseNumber>4-4-no-namespace-prefix-rewriting</cov:clauseNumber>
+    <cov:clauseNumber>2-3-processing-model</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A constraint. Prefixes are not rewritten. The element that would spell a prefix list is not this rule. The rest of the processing model writes characters, which this class does not restate.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule that the namespace prefix in an output QName is the prefix that appeared in the input.</skos:definition>
+    <rdfs:label xml:lang="en">retained namespace prefix</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#ApexNode">
+    <cov:clauseNumber>2-4-document-subsets</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A role mixin that specializes the orphan. There is no element ancestor in the subset, so the parent element is not in the subset. The class stays in this namespace and is not a subclass of the XPath element node.</rdfs:comment>
+    <skos:definition xml:lang="en">An element in a document subset that has no element ancestor in that subset.</skos:definition>
+    <rdfs:label xml:lang="en">apex node</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#OrphanNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#RoleMixin"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#VisiblyUtilizedNamespace">
+    <cov:clauseNumber>3-specification-of-exclusive-xml-canonicalization</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A role mixin of an intrinsic mode. A namespace binding is an aspect of an element, not a complex of parts. The class stays in this namespace. It is not a subclass of the XPath namespace node, and this module does not declare a second namespace class. Rendering it is a decision of the exclusive event.</rdfs:comment>
+    <skos:definition xml:lang="en">A namespace binding that the exclusive method renders because its prefix is visibly utilized or named in the inclusive prefix list.</skos:definition>
+    <rdfs:label xml:lang="en">visibly utilized namespace</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#RoleMixin"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#CanonicalXmlLanguage">
+    <rdfs:comment xml:lang="en">Abstract individual under markup:FormalLanguage. Not a kind of object.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule-set of Canonical XML 1.1, 2 May 2008. The recommendation that states the rules is an object. This language is the abstract individual those rules define.</skos:definition>
+    <rdfs:label xml:lang="en">Canonical XML 1.1 language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#hasInputNodeSet">
+    <cov:clauseNumber>2-1-data-model</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The range is the input the event reads. That class is not a second node-set class. This property has no range in the XPath namespace.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#ReadInput"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#Canonicalization"/>
+    <skos:definition xml:lang="en">The unordered node-set the event canonicalizes, when the input is a node-set.</skos:definition>
+    <rdfs:label xml:lang="en">has input node-set</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#InclusiveCanonicalization">
+    <cov:clauseNumber>2-4-document-subsets</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">An event in which the Canonical XML 1.1 method of 2 May 2008 is applied. The method copies simple inheritable attributes from ancestors and does not inherit xml:id. xml:base is rendered only when the join is non-empty. The method is not defined for XML 1.1.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which the Canonical XML 1.1 method of 2 May 2008 is applied.</skos:definition>
+    <rdfs:label xml:lang="en">inclusive canonicalization</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#Canonicalization"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#rendersComments">
+    <cov:clauseNumber>2-1-data-model</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#Canonicalization"/>
+    <skos:definition xml:lang="en">True when the event writes comments. False is the required omission of comments.</skos:definition>
+    <rdfs:label xml:lang="en">renders comments</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#OctetSequence">
+    <cov:clauseNumber>2-1-data-model</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual. Not an event and not an object. The input octet stream need not already be canonical.</rdfs:comment>
+    <skos:definition xml:lang="en">A finite sequence of octets. An input to canonicalization may be an octet stream of this class.</skos:definition>
+    <rdfs:label xml:lang="en">octet sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#CanonicalOctetSequence">
+    <cov:clauseNumber>4-1-no-xml-declaration</cov:clauseNumber>
+    <cov:clauseNumber>3-6-utf-8-encoding</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">UTF-8 octets produced by a canonicalization. The XML declaration is omitted and the document type is omitted. A subset serialization need not be one document element. This class is not a subclass of xml1:Document: that class is a functional complex with exactly one document element and exactly one document type, and those axioms are false of these octets. Alignment with the document class is markup:alignsWith in ontology/alignment.ttl, which does not import the XML ontology. The octets are not a node-set and not a sequence of UCS characters. Those classes are not named here, because the XPath data-model fragment is not imported.</rdfs:comment>
+    <skos:definition xml:lang="en">UTF-8 octets produced by a canonicalization. The XML declaration is omitted and the document type is omitted.</skos:definition>
+    <rdfs:label xml:lang="en">canonical octet sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#OctetSequence"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#inclusivePrefix">
+    <cov:clauseNumber>4-use-in-xml-security</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A datatype on the exclusive event. The element that spells the prefix list is not this parameter, and it is not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#ExclusiveCanonicalization"/>
+    <skos:definition xml:lang="en">One prefix token from the InclusiveNamespaces PrefixList parameter of an exclusive canonicalization.</skos:definition>
+    <rdfs:label xml:lang="en">inclusive prefix</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#Canonicalization">
+    <cov:clauseNumber>2-1-data-model</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">An event in which an input node-set or an input octet stream is written as a canonical octet sequence. The two tracked methods are the inclusive event and the exclusive event.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which an input node-set or an input octet stream is written as a canonical octet sequence.</skos:definition>
+    <rdfs:label xml:lang="en">canonicalization</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#canonicalization">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n/2026-12-05/canonicalization"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n/2026-12-09/canonicalization"/>
+    <rdfs:comment xml:lang="en">
+        Domain module for Canonical XML 1.1 (2 May 2008) and Exclusive XML
+        Canonicalization 1.0 (18 July 2002). Decisions are fixed here, before
+        the class axioms.
+
+        Related, different identity. Both recommendations cite XPath 1.0,
+        16 November 1999. That is the edition gUFO-XPath models. The unordered
+        node-set is the same idea. The data-model fragment is not imported.
+        Two of its axioms are not shared: the XML 1.1 lexical regime, and the
+        implementation-dependent relative namespace URI. Canonical XML 1.1 is
+        not defined for XML 1.1. It requires an operation failure on a relative
+        namespace URI and forbids converting that URI to an absolute URI.
+        The shared fact is markup:alignsWith in ontology/alignment.ttl. The
+        input the event reads is c14n:ReadInput. That class aligns with the
+        XPath node-set. It is not a second node-set class. This module does
+        not import the XPath spine or the data-model, expression, location,
+        or function modules. It does not declare a second node-set, element,
+        or namespace class. An apex, an orphan, and a visibly utilized
+        namespace stay in this namespace. They are not subclasses of the XPath
+        classes.
+
+        T2 citation, not an import. Canonical XML 1.1 cites XML 1.0 Fourth
+        Edition, 16 August 2006. Exclusive cites XML 1.0 Second Edition,
+        October 2000. gUFO-XML models the Fifth Edition, 26 November 2008.
+        The octet sequence is not a subclass of that document class. The
+        false owner axiom is: a document is a functional complex with exactly
+        one document element and exactly one document type. A canonical octet
+        sequence is UTF-8 bytes, the declaration and the document type are
+        omitted, and a subset need not be one document element. The method is
+        not defined for XML 1.1. Alignment is ontology/alignment.ttl.
+
+        T2 citation, not an import. Canonical XML 1.1 cites Namespaces in XML
+        1.0 (Second Edition). Exclusive cites Namespaces in XML, January 1999.
+        gUFO-XMLNS models the Third Edition, 8 December 2009. No class here
+        subclasses an expanded name.
+
+        T4 citation. Exclusive is defined as Canonical XML of 15 March 2001
+        with exceptions. That edition is not a superclass of the exclusive
+        event, and it is not the inclusive event. Its HTML is not pinned.
+        Canonical XML 2.0, Candidate Recommendation 24 January 2012, is
+        recorded in ontology/citations.ttl and is not axiomatized.
+
+        The inclusive method copies simple inheritable attributes and does
+        not inherit xml:id. The exclusive method does not copy ancestor
+        xml:lang or xml:space. The exclusive event is therefore not a
+        subclass of the inclusive event. An apex and an orphan stay in this
+        namespace. A visibly utilized namespace stays in this namespace.
+        The prefix list is a datatype on the exclusive event. The element
+        that spells the list is not that parameter.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO canonicalization</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#hasDefaultExpression">
+    <cov:clauseNumber>DefaultExpression</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The event can carry the expression that builds a node-set from an octet stream. The XPath spine and the expression, location, and function modules are not imported, so this property has no range in the XPath namespace.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#Canonicalization"/>
+    <skos:definition xml:lang="en">The expression that builds a node-set from an octet stream.</skos:definition>
+    <rdfs:label xml:lang="en">has default expression</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#hasInputOctetStream">
+    <cov:clauseNumber>2-1-data-model</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#OctetSequence"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#Canonicalization"/>
+    <skos:definition xml:lang="en">The octet stream the event reads, when the input is octets rather than a node-set.</skos:definition>
+    <rdfs:label xml:lang="en">has input octet stream</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>
