@@ -1,0 +1,416 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#AtUserOption">
+    <cov:clauseNumber>1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A mode of a prescription: conforming software may or must behave as described, and if it does, it must let a user enable or disable that behavior.</skos:definition>
+    <rdfs:label xml:lang="en">At user option</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#ForInteroperability">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ForCompatibility"/>
+    <cov:clauseNumber>1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A marker on a non-binding recommendation aimed at SGML processors that predate the WebSGML adaptations. It does not import SGML classes.</skos:definition>
+    <rdfs:label xml:lang="en">For interoperability</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdfs:comment xml:lang="en">Factual reference to a section, production id, constraint id, or erratum id of XML 1.0 Fifth Edition.</rdfs:comment>
+    <rdfs:label xml:lang="en">clause number</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#ContentModel">
+    <rdfs:comment xml:lang="en">Generic candidate. Determinism of the model is a regular-language property recorded on leaf 3.2.1-det; the tree of particles is encoded in the logical module.</rdfs:comment>
+    <cov:clauseNumber>3.2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The pattern of element content or mixed content associated with an element type. XML content models have no inclusions or exclusions.</skos:definition>
+    <rdfs:label xml:lang="en">Content model</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#ValidityConstraint">
+    <cov:clauseNumber>1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A rule that applies to every valid XML document. A violation is an error. A validating processor must report it at user option.</skos:definition>
+    <rdfs:label xml:lang="en">Validity constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#ElementType">
+    <rdfs:comment xml:lang="en">Powertype. Both punning facets are asserted on each specific type. Not an SGML element type.</rdfs:comment>
+    <cov:clauseNumber>3.2.0</cov:clauseNumber>
+    <skos:definition xml:lang="en">A type of elements sharing a name and, when declared, a content specification and attribute definitions.</skos:definition>
+    <rdfs:label xml:lang="en">Element type</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#WellFormednessConstraint">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ValidityConstraint"/>
+    <cov:clauseNumber>1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A rule that applies to every well-formed XML document. A violation is a fatal error.</skos:definition>
+    <rdfs:label xml:lang="en">Well-formedness constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#hasElementType">
+    <cov:clauseNumber>3.0</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ElementType"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+    <skos:definition xml:lang="en">Relates an element to the one element type named by its tags.</skos:definition>
+    <rdfs:label xml:lang="en">has element type</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#hasLiteralValue">
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#AttributeValue"/>
+    <skos:definition xml:lang="en">The character string of one attribute quality. The attribute mode that the quality inheres in is not this value.</skos:definition>
+    <rdfs:label xml:lang="en">has literal value</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#declares">
+    <cov:clauseNumber>2.8</cov:clauseNumber>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#DTD"/>
+    <skos:definition xml:lang="en">Relates a document type definition to a type-level construct it specifies.</skos:definition>
+    <rdfs:label xml:lang="en">declares</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#AttributeValue">
+    <rdfs:comment xml:lang="en">A Kind of quality. It inheres in the attribute mode, and the attribute inheres in the element. The character string is xml1:hasLiteralValue.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The measurable value of one attribute. One value class covers every attribute name.</skos:definition>
+    <rdfs:label xml:lang="en">Attribute value</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ElementType"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasParent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Attribute">
+    <rdfs:comment xml:lang="en">Generic candidate. The XML attribute grammar is not the SGML attribute grammar. The mode is not measurable. xml1:AttributeValue is the quality that inheres in it.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A named quality of an element, other than its type and its content, that inheres in that element.</skos:definition>
+    <rdfs:label xml:lang="en">Attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Conformance">
+    <rdfs:comment xml:lang="en">Generic candidate. XML conformance is well-formedness plus, for validating processors, validity. It is not SGML clause 15.</rdfs:comment>
+    <cov:clauseNumber>5.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation that obtains when a document or a processor meets the provisions of this recommendation that apply to it.</skos:definition>
+    <rdfs:label xml:lang="en">Conformance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Match">
+    <cov:clauseNumber>1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Identity of two strings or names with no case folding; membership of a string in the language of a production; or conformity of an element to its declaration under the element-valid rule.</skos:definition>
+    <rdfs:label xml:lang="en">Match</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Attribute"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#isValueOf"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#">
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xml/2026-12-09"/>
+    <rdfs:comment xml:lang="en">
+        Phase 1 spine for XML 1.0 (Fifth Edition, 26 November 2008).
+
+        REFERENCE DECISIONS, fixed before the axioms below.
+        This module imports gUFO and the markup middle ontology. It does
+        not import https://hiltonroscoe.com/ns/gufo/sgml#. XML rejects SGML constraints
+        (omitted tags, the SGML declaration, CONCUR, rank, DATATAG),
+        so an XML class is not a subclass of the SGML class of the
+        same idea. Each shared idea gets a new IRI here. The optional
+        alignment module (ontology/alignment-sgml.ttl) is the only
+        file that imports both ontologies and asserts markup:alignsWith.
+        ISO 8879 is a cited document, not a parent ontology. Appendix C's
+        non-normative "should" is not encoded as a subclass.
+
+        Document, element, attribute, entity, notation, content model,
+        document type, markup declaration, DTD, parse, and conformance
+        stay in this namespace. The markup ontology owns the publication,
+        the constraint, and the violation. XML-only categories are marked
+        on the class.
+
+        TYPE/TOKEN. ElementType categorizes Element. DocumentType
+        categorizes Document. A specific type is a punned IRI: instance
+        of the powertype and subclass of the base. Both facets are
+        asserted. HermiT does not infer one from the other. Powertypes
+        are gufo:Type, not gufo:Kind, because the domain of
+        gufo:categorizes excludes first-order concrete-individual types.
+
+        gUFO 1.0.0 has no UFO-C categories. Processor and application
+        specialize gufo:Object. Each class comment says why no finer
+        gUFO class applies.
+
+        Definitions are original wording. Clause numbers and token names
+        are factual references. No verbatim recommendation text.
+    </rdfs:comment>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-18</dct:created>
+    <dc:title xml:lang="en">gUFO-XML Foundational Alignment</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RootElement"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasDocumentElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#isValueOf">
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Attribute"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#AttributeValue"/>
+    <skos:definition xml:lang="en">Relates an attribute value to the one attribute it qualifies.</skos:definition>
+    <rdfs:label xml:lang="en">is value of</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Application">
+    <rdfs:comment xml:lang="en">XML-specific. No finer gUFO class applies: the module that receives a processor's report has no functional parts, is not a collection of member objects, and is not a quantity of matter.</rdfs:comment>
+    <cov:clauseNumber>1.0</cov:clauseNumber>
+    <skos:definition xml:lang="en">The module on whose behalf an XML processor reads a document.</skos:definition>
+    <rdfs:label xml:lang="en">Application</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#specQuote">
+    <rdfs:comment xml:lang="en">Development-only quote slot. Never used in committed files. Stripped by the publication transform.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quote</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#MarkupDeclaration">
+    <rdfs:comment xml:lang="en">Generic candidate. There is no SGML declaration in XML.</rdfs:comment>
+    <cov:clauseNumber>2.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">Markup that declares an element type, an attribute list, an entity, or a notation, or that is a document type declaration.</skos:definition>
+    <rdfs:label xml:lang="en">Markup declaration</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Entity"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Notation">
+    <rdfs:comment xml:lang="en">Generic candidate. The XML notation declaration does not carry SGML notation attribute lists.</rdfs:comment>
+    <cov:clauseNumber>4.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">A named interpretation of unparsed entity content or of an element's content, identified by a notation declaration.</skos:definition>
+    <rdfs:label xml:lang="en">Notation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#RootElement">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The one element of a document that is not in the content of any other element.</skos:definition>
+    <rdfs:label xml:lang="en">Root element</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#hasDocumentElement">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RootElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
+    <skos:definition xml:lang="en">Relates a document to its single root element.</skos:definition>
+    <rdfs:label xml:lang="en">has document element</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#DocumentType">
+    <rdfs:comment xml:lang="en">Powertype. Both punning facets are asserted on each specific type. Not an SGML document type.</rdfs:comment>
+    <cov:clauseNumber>2.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A type of documents. A specific document type is an instance of this class and a subclass of Document.</skos:definition>
+    <rdfs:label xml:lang="en">Document type</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#hasDocumentType">
+    <cov:clauseNumber>2.0</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#DocumentType"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
+    <skos:definition xml:lang="en">Relates a document to the one document type that classifies it. This is the powertype link. It does not require a document type declaration to be present in the prolog.</skos:definition>
+    <rdfs:label xml:lang="en">has document type</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol">
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A symbol of the XML grammar. Each production of the Fifth Edition is an individual of this class.</skos:definition>
+    <rdfs:label xml:lang="en">Grammar symbol</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#tokenName">
+    <rdfs:comment xml:lang="en">Factual grammar-symbol name, such as document, Char, or STag.</rdfs:comment>
+    <rdfs:label xml:lang="en">token name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#DTD">
+    <rdfs:comment xml:lang="en">Generic candidate. The XML DTD vocabulary is smaller than the SGML DTD vocabulary.</rdfs:comment>
+    <cov:clauseNumber>2.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">The grammar assembled from a document type declaration: its internal subset, and its external subset when read.</skos:definition>
+    <rdfs:label xml:lang="en">Document type definition</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#hasParent">
+    <rdfs:comment xml:lang="en">The child is the component. The parent is the functional complex.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#NonRootElement"/>
+    <skos:definition xml:lang="en">Relates a non-root element to the unique element in whose content it sits directly.</skos:definition>
+    <rdfs:label xml:lang="en">has parent</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#isComponentOf"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#isAttributeOf">
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Attribute"/>
+    <skos:definition xml:lang="en">Relates an attribute to the element it qualifies.</skos:definition>
+    <rdfs:label xml:lang="en">is attribute of</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasParent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Parse">
+    <rdfs:comment xml:lang="en">Generic candidate. This is not an SGML parse: there is no delimiter-recognition mode and no SGML declaration to initialize.</rdfs:comment>
+    <cov:clauseNumber>5.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which an XML processor reads a document and reports structure to an application, within the behavior this recommendation requires.</skos:definition>
+    <rdfs:label xml:lang="en">Parse</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Element">
+    <rdfs:comment xml:lang="en">Generic candidate. Not a subclass of an SGML element. Omitted tags, CONCUR, and rank are not available.</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <cov:clauseNumber>3.0</cov:clauseNumber>
+    <skos:definition xml:lang="en">A node of the logical tree, delimited by a start-tag and an end-tag or by an empty-element tag, and classified by exactly one element type. Tags are not omitted.</skos:definition>
+    <rdfs:label xml:lang="en">Element</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Entity">
+    <rdfs:comment xml:lang="en">Generic candidate. XML entity kinds (parsed, unparsed, general, parameter) are not the SGML entity taxonomy. No finer gUFO class applies: an entity is one storage unit. Its content is replacement text or a notation payload, not functional parts, so it is not a functional complex, a collection, or a quantity.</rdfs:comment>
+    <cov:clauseNumber>4.0</cov:clauseNumber>
+    <skos:definition xml:lang="en">A storage unit of an XML document. It has content and, except for the document entity, a name.</skos:definition>
+    <rdfs:label xml:lang="en">Entity</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Document">
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <cov:clauseNumber>2.0</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Generic candidate. Not a subclass of an SGML document. Section 1 introduces the class of data objects; section 2 defines well-formedness.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:label xml:lang="en">Document</rdfs:label>
+    <skos:definition xml:lang="en">A data object that is well-formed in the sense of this recommendation: it matches the document production, meets every well-formedness constraint, and every parsed entity it refers to is well-formed. Validity is a further, optional situation.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <cov:clauseNumber>1.0</cov:clauseNumber>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#NonRootElement">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that has exactly one parent element.</skos:definition>
+    <rdfs:label xml:lang="en">Non-root element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RootElement"/>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#ForCompatibility">
+    <cov:clauseNumber>1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A marker on a feature included so that XML stays compatible with SGML. The marker does not import SGML classes.</skos:definition>
+    <rdfs:label xml:lang="en">For compatibility</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#DocumentType"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasDocumentType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#FatalError">
+    <cov:clauseNumber>1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An error that a conforming processor must detect and report. After it, the processor must not continue normal delivery of character data and logical structure.</skos:definition>
+    <rdfs:label xml:lang="en">Fatal error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Error"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Error">
+    <cov:clauseNumber>1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which a rule of this recommendation is violated and the specification assigns no result. Conforming software may detect it and may recover.</skos:definition>
+    <rdfs:label xml:lang="en">Error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#XMLProcessor">
+    <rdfs:comment xml:lang="en">XML-specific. No finer gUFO class applies: the recommendation names one software module and does not divide it into functional parts, member objects, or an amount of matter, so it is not a functional complex, a collection, or a quantity. Validating and non-validating are roles of this Kind.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Application"/>
+    <cov:clauseNumber>1.0</cov:clauseNumber>
+    <skos:definition xml:lang="en">A software module that reads XML documents and provides access to their content and structure on behalf of an application.</skos:definition>
+    <rdfs:label xml:lang="en">XML processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,70 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#SgmlDesignClaim">
+    <cov:clauseNumber>C</cov:clauseNumber>
+    <j.0:cites rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#refWebSGML"/>
+    <j.0:cites rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#refClark"/>
+    <j.0:cites rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#refISO8879"/>
+    <skos:definition xml:lang="en">The non-normative statement that XML is designed so that every XML document should also be a conforming SGML document. The claim cites ISO 8879 and Clark's comparison. It is not a subclass axiom, and this ontology does not infer an SGML document.</skos:definition>
+    <rdfs:label xml:lang="en">SGML design claim</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#SuggestedNamePractice">
+    <cov:clauseNumber>J</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Name"/>
+    <skos:definition xml:lang="en">Non-normative advice on choosing names that will still be legal if the name-character rules are tightened. It does not change production Name.</skos:definition>
+    <rdfs:label xml:lang="en">Suggested name practice</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#ExternalEncodingInformation">
+    <cov:clauseNumber>F.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Encoding information that arrives from outside the entity, and the priority this appendix assigns it relative to the encoding declaration.</skos:definition>
+    <rdfs:label xml:lang="en">External encoding information</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#EncodingAutodetection">
+    <cov:clauseNumber>F.1</cov:clauseNumber>
+    <cov:clauseNumber>F.0</cov:clauseNumber>
+    <skos:definition xml:lang="en">The non-normative procedure by which a processor may guess an entity's encoding from the first bytes when no external encoding information is supplied.</skos:definition>
+    <rdfs:label xml:lang="en">Encoding autodetection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#appendices">
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xml/2026-12-09/appendices"/>
+    <rdfs:comment xml:lang="en">
+        Phase 6. Appendices C through J. Appendix C is a design claim,
+        not a subclass of an SGML document. Appendices D, E, G, H, and I
+        are recorded in the coverage registry rather than axiomatized.
+        This module does not import the SGML ontology.
+    </rdfs:comment>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-18</dct:created>
+    <dc:title xml:lang="en">gUFO-XML non-normative appendices</dc:title>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#conformance"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#cites">
+    <cov:clauseNumber>C</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ReferencedDocument"/>
+    <skos:definition xml:lang="en">Relates a design claim in this recommendation to a referenced document it names.</skos:definition>
+    <rdfs:label xml:lang="en">cites</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>
