@@ -1,0 +1,87 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:selectors="https://hiltonroscoe.com/ns/gufo/selectors#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#specQuote">
+    <rdfs:comment xml:lang="en">Local fidelity annotation. Committed files contain zero triples of this property.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quotation</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/selectors#">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors/2026-12-05"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors/2026-12-09"/>
+    <rdfs:comment xml:lang="en">
+        Spine of Selectors Level 3, W3C Recommendation 6 November 2018.
+        gUFO and markup are imported. No other ontology is imported.
+        This file declares no domain class. Domain classes are in
+        ontology/selectors.ttl. The queue edge is gufo-dom. That repository
+        is not on main, so this spine does not import
+        https://hiltonroscoe.com/ns/gufo/dom#.
+
+        Reference rows, before any axiom of a construct. The same rows are
+        repeated in the language module comment and in docs/clause-map.md.
+
+        gUFO. Import. http://purl.org/nemo/gufo#
+        markup. Import. https://hiltonroscoe.com/ns/gufo/markup#
+        Publication, formal language, constraint, violation, amends, and alignsWith
+        stay in that namespace.
+
+        CSS 2.1, W3C Recommendation 7 June 2011. Normative. gufo-css-core
+        tracks that date and is not on main. T4 while that ontology is absent
+        from main. Citation. No import of https://hiltonroscoe.com/ns/gufo/css#.
+        Identifier escaping, line boxes, and style-attribute specificity stay there.
+        CSS Namespaces Module Level 3. The bibliography prose dates
+        29 September 2011 and links the 20 March 2014 Recommendation.
+        No repository. T4. Citation. Prefix binding stays there.
+        CSS1, 11 April 2008, informative. T4. Citation.
+        XML 1.0 Fifth Edition, 26 November 2008, informative. The spine comment
+        of https://hiltonroscoe.com/ns/gufo/xml# says
+        XML 1.0 (Fifth Edition, 26 November 2008). Same document, edition, and date.
+        Examples are not an XML document class. A selector subject is the same
+        idea as xml1:Element, and this owner axiom is false of it: an element
+        has exactly one XML element type and is a well-formed XML element.
+        T5, related, different identity. markup:alignsWith in ontology/alignment.ttl.
+        Not a subclass. This spine does not import the XML ontology.
+        Namespaces in XML 1.0 (Third Edition, 8 December 2009), informative.
+        gufo-xmlns models that edition. A selector prefix is not an xmlns declaration.
+        T4. No import. No subclass.
+        DOM Level 3 Core, 7 April 2004, informative. gufo-dom is not on main
+        and tracks a different edition. Citation. No import of
+        https://hiltonroscoe.com/ns/gufo/dom#.
+        BCP 47, September 2009, currently RFC 5646, or its successor.
+        gufo-bcp47 models RFC 5646 (September 2009) and RFC 4647 (September 2006).
+        T2. The :lang() argument need not be a valid language name.
+        Citation. No import of https://hiltonroscoe.com/ns/gufo/bcp47#.
+        HTML 4.01 (24 December 1999) and HTML5 (28 October 2014). T4. Citation.
+        MathML 3.0 2nd Edition, 10 April 2014. gufo-mathml models MathML Core,
+        24 June 2025. T2. Citation. No import.
+        SVG 1.1 Second Edition, 16 August 2011. gufo-svg2 models SVG 2,
+        6 October 2026. T2. Citation. No import.
+        STTS3, Unicode 6.2 as updated, UAX #29, Flex, and Yacc. T4. Citation.
+        Selectors Level 3 Proposed Recommendation 11 September 2018 and
+        Recommendation 29 September 2011. T2. This ontology models the
+        Recommendation of 6 November 2018. Citation. No import.
+        Selectors Level 4, W3C Working Draft 22 January 2026. Member, not tracks.
+        Recorded. Not axiomatized. No modeledBy.
+        The errata page for the 6 November 2018 Recommendation lists no erratum.
+        No markup:amends triple.
+
+        Follow gufo-harness/docs/gufo-use-rules.md. Do not paste specification text.
+        selectors:specQuote is declared for local fidelity checks and must stay unused.
+        Clause numbers use https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber, declared below.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Selectors spine</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>
