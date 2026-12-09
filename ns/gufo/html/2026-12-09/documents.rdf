@@ -1,0 +1,365 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:html="https://hiltonroscoe.com/ns/gufo/html#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlmedia#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#RootElement"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasRootElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#HtmlElementType">
+    <rdfs:comment xml:lang="en">Object, then SubKind. Both punning facets are asserted: instance of the element-type powertype, and subclass of element.</rdfs:comment>
+    <cov:clauseNumber>8.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The element type whose local name is html and whose namespace is the HTML namespace. The root of an HTML-syntax document is an element of this type.</skos:definition>
+    <rdfs:label xml:lang="en">html element type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#Element"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#XhtmlSyntax">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of an XML document. The cited XML edition is undated, so the XML ontology is not imported.</rdfs:comment>
+    <cov:clauseNumber>9.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The concrete syntax that is an application of XML, version 5.0 of the XHTML syntax. This recommendation adds no syntax-level requirement beyond the cited XML and Namespaces rules. A resource labeled application/xhtml+xml is processed as XML.</skos:definition>
+    <rdfs:label xml:lang="en">XHTML syntax</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ConcreteSyntax"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#ConcreteSyntax">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A rule-set for transmitting a resource that uses the HTML language. This recommendation defines two such syntaxes.</skos:definition>
+    <rdfs:label xml:lang="en">concrete syntax</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#HtmlRecommendation">
+    <rdfs:comment xml:lang="en">Object, then SubKind. Not a second publication kind. The publication is not the formal language.</rdfs:comment>
+    <skos:definition xml:lang="en">The W3C Recommendation that states the HTML language. The tracked edition is HTML5, 28 October 2014.</skos:definition>
+    <rdfs:label xml:lang="en">HTML recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasContentModel">
+    <cov:clauseNumber>3.2.3</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ContentModel"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ElementType"/>
+    <skos:definition xml:lang="en">Relates an element type to the rule for what that element may contain.</skos:definition>
+    <rdfs:label xml:lang="en">has content model</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#IntendedPurpose">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType, via the markup constraint.</rdfs:comment>
+    <cov:clauseNumber>3.2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The constraint that an element, attribute, or attribute value is used for the meaning this recommendation gives it.</skos:definition>
+    <rdfs:label xml:lang="en">intended purpose</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/html#xhtmlSyntax"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasConcreteSyntax"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#yieldsDocument">
+    <cov:clauseNumber>8.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlParse"/>
+    <skos:definition xml:lang="en">Relates a parse event to the one document that event yields.</skos:definition>
+    <rdfs:label xml:lang="en">yields document</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#HtmlParse">
+    <rdfs:comment xml:lang="en">Event, then EventType. A before/after step of section 8.2 is not a new class.</rdfs:comment>
+    <cov:clauseNumber>8.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a processor applies the HTML-syntax parsing rules to a resource and yields a document. The tokenizer and tree-construction steps are not this class.</skos:definition>
+    <rdfs:label xml:lang="en">HTML parse</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#ElementType">
+    <rdfs:comment xml:lang="en">Types, then Type. No endurant stereotype. Not a relator and not the element.</rdfs:comment>
+    <cov:clauseNumber>2.1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The set of elements that share a local name and a namespace. A specific element type is an instance of this class and a subclass of element. The type is not the element.</skos:definition>
+    <rdfs:label xml:lang="en">element type</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/html#Element"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#ContentModel">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Section 3.2.4's ordering requirement is recorded, not encoded as a sequence.</rdfs:comment>
+    <cov:clauseNumber>3.2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule that says what an element of a given type may contain. The child order of a particular element type is not an OWL sequence.</skos:definition>
+    <rdfs:label xml:lang="en">content model</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#HtmlLanguage">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a document and not a kind of object.</rdfs:comment>
+    <cov:clauseNumber>1.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">The abstract language for documents and applications stated by this recommendation. The HTML syntax and the XHTML syntax are two concrete syntaxes of this one language. A different rule-set is a different language.</skos:definition>
+    <rdfs:label xml:lang="en">HTML language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#ElementNamespace">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a second HTML namespace.</rdfs:comment>
+    <cov:clauseNumber>2.1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A namespace that, with a local name, picks out an element type. The HTML namespace is one. A foreign element in an HTML document uses another.</skos:definition>
+    <rdfs:label xml:lang="en">element namespace</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasConcreteSyntax">
+    <cov:clauseNumber>8.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ConcreteSyntax"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
+    <skos:definition xml:lang="en">Relates a document to the one concrete syntax it is written in.</skos:definition>
+    <rdfs:label xml:lang="en">has concrete syntax</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#Element"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#inheresInElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#HtmlNamespace">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">The namespace http://www.w3.org/1999/xhtml. Elements defined by this recommendation are in this namespace except where a clause says otherwise. In the HTML syntax the colon is not a namespace prefix.</skos:definition>
+    <rdfs:label xml:lang="en">HTML namespace</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ElementNamespace"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasElementType">
+    <cov:clauseNumber>2.1.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ElementType"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#Element"/>
+    <skos:definition xml:lang="en">Relates an element to the one element type named by its local name and namespace.</skos:definition>
+    <rdfs:label xml:lang="en">has element type</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#HtmlSyntax">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with the XHTML syntax and with XML well-formedness. The tokenizer steps are not this class.</rdfs:comment>
+    <cov:clauseNumber>8.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The concrete syntax suggested for most authors, version 5.0 of the HTML syntax. It is not the XML document production and it is not an SGML application. A resource labeled text/html is processed with these rules.</skos:definition>
+    <rdfs:label xml:lang="en">HTML syntax</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/html#XmlWellFormedness"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/html#XhtmlSyntax"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ConcreteSyntax"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#XmlWellFormedness">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A local statement of the owner axiom that is false of an HTML-syntax document. Not a class of https://hiltonroscoe.com/ns/gufo/xml#.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule that a document matches the XML document production and its well-formedness constraints. Stated here because the XML ontology is not imported. An HTML-syntax document does not obey this rule.</skos:definition>
+    <rdfs:label xml:lang="en">XML well-formedness</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ConcreteSyntax"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasConcreteSyntax"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#HtmlProcessor">
+    <rdfs:comment xml:lang="en">Object, then Kind. No finer gUFO class: a processor is not a functional complex of the document, not a collection of documents, and not a quantity.</rdfs:comment>
+    <cov:clauseNumber>2.2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A user agent that processes HTML-syntax or XHTML-syntax documents under this recommendation. Web browsers and non-interactive presentation agents are processors. The processor is not the parse event and not the document.</skos:definition>
+    <rdfs:label xml:lang="en">HTML processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#RootElement">
+    <rdfs:comment xml:lang="en">Object, then SubKind. The parent is the html element type.</rdfs:comment>
+    <cov:clauseNumber>8.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The one element of a document that is not in the content of any other element. It is an html element.</skos:definition>
+    <rdfs:label xml:lang="en">root element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#inNamespace">
+    <cov:clauseNumber>2.1.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ElementNamespace"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ElementType"/>
+    <skos:definition xml:lang="en">Relates an element type to the namespace of its expanded name.</skos:definition>
+    <rdfs:label xml:lang="en">in namespace</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#signaledBy">
+    <cov:clauseNumber>12.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#MediaType"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ConcreteSyntax"/>
+    <skos:definition xml:lang="en">Relates a concrete syntax to the media type whose label selects that syntax.</skos:definition>
+    <rdfs:label xml:lang="en">signaled by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasLocalName">
+    <cov:clauseNumber>2.1.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ElementType"/>
+    <skos:definition xml:lang="en">The local name that, with a namespace, picks out an element type.</skos:definition>
+    <rdfs:label xml:lang="en">has local name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#XhtmlSyntaxDocument">
+    <rdfs:comment xml:lang="en">Object, then SubKind. Not a subclass of https://hiltonroscoe.com/ns/gufo/xml#Document.</rdfs:comment>
+    <cov:clauseNumber>9.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document written in the XHTML syntax. The syntax rules are the cited XML and Namespaces rules. This recommendation adds none. The document is not a subclass of the XML document class, because the cited XML edition is not the modeled Fifth Edition.</skos:definition>
+    <rdfs:label xml:lang="en">XHTML-syntax document</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#namespaceUri">
+    <cov:clauseNumber>2.8</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ElementNamespace"/>
+    <skos:definition xml:lang="en">The namespace name, as an IRI string.</skos:definition>
+    <rdfs:label xml:lang="en">namespace URI</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ElementType"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#ConformingDocument">
+    <rdfs:comment xml:lang="en">Object, then Role. The parent kind is the HTML document. There is no implied link from this role to a user agent.</rdfs:comment>
+    <cov:clauseNumber>2.2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document in its role of meeting every document conformance criterion. The same document is still that document when a checker has not applied the criteria. User-agent conformance is not this role.</skos:definition>
+    <rdfs:label xml:lang="en">conforming document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">HTML document</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <skos:definition xml:lang="en">An authoring document in the HTML language: one functional complex with a single root element and one concrete syntax. It is the document authors and authoring tools produce. It is not the DOM document object.</skos:definition>
+    <cov:clauseNumber>2.2.1</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:comment xml:lang="en">Object, then Kind, under functional complex. Not a subclass of an XML document and not a subclass of an SGML document. Alignment is not subclass.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#Attribute">
+    <rdfs:comment xml:lang="en">Intrinsic mode, then Kind.</rdfs:comment>
+    <cov:clauseNumber>3.2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A characteristic of an element other than its type or its content. It inheres in that one element. Attributes defined by this recommendation have no namespace except where a clause says otherwise.</skos:definition>
+    <rdfs:label xml:lang="en">attribute</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#inheresInElement">
+    <cov:clauseNumber>3.2.3</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#Element"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#Attribute"/>
+    <skos:definition xml:lang="en">Relates an attribute to the element that bears it.</skos:definition>
+    <rdfs:label xml:lang="en">inheres in element</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#HtmlSyntaxDocument">
+    <rdfs:comment xml:lang="en">Object, then SubKind. The parent kind is the HTML document.</rdfs:comment>
+    <cov:clauseNumber>8.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document written in the HTML syntax. Its root is an html element. The order of the BOM, comments, DOCTYPE, and root is a writing rule this class does not sequence.</skos:definition>
+    <rdfs:label xml:lang="en">HTML-syntax document</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/html#XhtmlSyntaxDocument"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#Element">
+    <rdfs:comment xml:lang="en">Object, then Kind, under functional complex. Not a DOM element interface.</rdfs:comment>
+    <cov:clauseNumber>3.2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A node of the authoring tree, classified by exactly one element type. An HTML element is an element in the HTML namespace, whether the document uses the HTML syntax or the XHTML syntax.</skos:definition>
+    <rdfs:label xml:lang="en">element</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#documents">
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/html/2026-12-09/documents"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:comment xml:lang="en">Authoring document, element, syntax, and parse event for HTML5, W3C Recommendation, 28 October 2014. The spine declares no domain class. This module does not import the XML, SGML, or DOM ontologies.</rdfs:comment>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <dc:title xml:lang="en">gUFO-HTML documents</dc:title>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/html/2026-12-05/documents"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#SemanticMisuse">
+    <rdfs:comment xml:lang="en">Situation, then SituationType. An error of this specification is a subclass of markup:Violation.</rdfs:comment>
+    <cov:clauseNumber>3.2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which an element or attribute is used for a purpose other than the meaning this recommendation defines for it.</skos:definition>
+    <rdfs:label xml:lang="en">semantic misuse</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasRootElement">
+    <cov:clauseNumber>8.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#RootElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
+    <skos:definition xml:lang="en">Relates a document to its single root element.</skos:definition>
+    <rdfs:label xml:lang="en">has root element</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/html#htmlSyntax"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasConcreteSyntax"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,145 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:html="https://hiltonroscoe.com/ns/gufo/html#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlmedia#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#xmlWellFormedness">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#htmlSyntax"/>
+    <rdfs:label xml:lang="en">XML well-formedness</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#XmlWellFormedness"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#HtmlElementType">
+    <html:hasContentModel rdf:resource="https://hiltonroscoe.com/ns/gufo/html#htmlContentModel"/>
+    <html:inNamespace rdf:resource="https://hiltonroscoe.com/ns/gufo/html#htmlNamespace"/>
+    <html:hasLocalName>html</html:hasLocalName>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#htmlNamespace">
+    <html:namespaceUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/1999/xhtml</html:namespaceUri>
+    <rdfs:label xml:lang="en">HTML namespace</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlNamespace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasContentModel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#yieldsDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#htmlContentModel">
+    <rdfs:label xml:lang="en">html element content model</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ContentModel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#applicationXhtmlXml">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#textHtml"/>
+    <rdfs:label xml:lang="en">application/xhtml+xml</rdfs:label>
+    <j.1:hasStructuredSyntaxSuffix rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#plusXml"/>
+    <j.1:subtypeName>xhtml+xml</j.1:subtypeName>
+    <j.1:typeName>application</j.1:typeName>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#MediaType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#htmlLanguage">
+    <rdfs:label xml:lang="en">HTML language</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sampleRoot">
+    <html:hasElementType rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlElementType"/>
+    <rdfs:label xml:lang="en">sample root element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#RootElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#xhtmlSyntax">
+    <html:signaledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/html#applicationXhtmlXml"/>
+    <rdfs:label xml:lang="en">XHTML syntax</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#XhtmlSyntax"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasConcreteSyntax">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasElementType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#intendedPurpose">
+    <rdfs:label xml:lang="en">intended purpose of an element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#IntendedPurpose"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#textHtml">
+    <rdfs:label xml:lang="en">text/html</rdfs:label>
+    <j.1:subtypeName>html</j.1:subtypeName>
+    <j.1:typeName>text</j.1:typeName>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#MediaType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sampleMisuse">
+    <markup:violationSubject rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sampleRoot"/>
+    <markup:violates rdf:resource="https://hiltonroscoe.com/ns/gufo/html#intendedPurpose"/>
+    <rdfs:label xml:lang="en">sample semantic misuse</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SemanticMisuse"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#htmlSyntax">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#xhtmlSyntax"/>
+    <html:signaledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/html#textHtml"/>
+    <rdfs:label xml:lang="en">HTML syntax</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlSyntax"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#inNamespace">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#signaledBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#documents-abox">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dc:title xml:lang="en">gUFO-HTML document examples</dc:title>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/html/2026-12-05/documents-abox"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/html#documents"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/html/2026-12-09/documents-abox"/>
+    <rdfs:comment xml:lang="en">One recommendation, one language, the two syntaxes, one HTML-syntax document, and the two media types. No XML import and no DOM individual.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasLocalName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#namespaceUri">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sampleParse">
+    <html:yieldsDocument rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sampleHtmlDocument"/>
+    <rdfs:label xml:lang="en">sample HTML parse</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlParse"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sampleHtmlDocument">
+    <html:hasConcreteSyntax rdf:resource="https://hiltonroscoe.com/ns/gufo/html#htmlSyntax"/>
+    <html:hasRootElement rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sampleRoot"/>
+    <rdfs:label xml:lang="en">sample HTML-syntax document</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ConformingDocument"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlSyntaxDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#html5Recommendation">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/html#htmlLanguage"/>
+    <rdfs:label xml:lang="en">HTML5, W3C Recommendation, 28 October 2014</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlRecommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#inheresInElement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sampleAttribute">
+    <html:inheresInElement rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sampleRoot"/>
+    <rdfs:label xml:lang="en">sample attribute</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasRootElement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sampleProcessor">
+    <rdfs:label xml:lang="en">sample HTML processor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlProcessor"/>
+  </rdf:Description>
+</rdf:RDF>

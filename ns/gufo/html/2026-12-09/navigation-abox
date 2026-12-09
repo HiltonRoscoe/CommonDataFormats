@@ -1,0 +1,112 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:html="https://hiltonroscoe.com/ns/gufo/html#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasSandboxFlag">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sampleTupleOrigin">
+    <html:originPort rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">443</html:originPort>
+    <html:originHost>example.invalid</html:originHost>
+    <html:originScheme>https</html:originScheme>
+    <rdfs:label xml:lang="en">sample tuple origin</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#TupleOrigin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasHistoryEntry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#originPort">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sampleNavigation">
+    <html:yieldsActiveDocument rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sampleHtmlDocument"/>
+    <html:navigatesContext rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sampleBrowsingContext"/>
+    <rdfs:label xml:lang="en">sample navigation</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlNavigation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sampleMasterEntry">
+    <html:cachesDocument rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sampleHtmlDocument"/>
+    <rdfs:label xml:lang="en">sample master cache entry</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#MasterEntry"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#yieldsActiveDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sampleHistoryEntry">
+    <html:entryUrl rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://example.invalid/</html:entryUrl>
+    <rdfs:label xml:lang="en">sample session history entry</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SessionHistoryEntry"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sampleBrowsingContext">
+    <html:hasActiveSandboxFlagSet rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sampleSandboxFlagSet"/>
+    <html:hasSessionHistory rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sampleSessionHistory"/>
+    <html:hasActiveDocument rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sampleHtmlDocument"/>
+    <rdfs:label xml:lang="en">sample browsing context</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#BrowsingContext"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sampleSandboxFlagSet">
+    <html:hasSandboxFlag rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedScriptsFlag"/>
+    <rdfs:label xml:lang="en">sample sandboxing flag set</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SandboxFlagSet"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#navigation-abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/html/2026-12-05/navigation-abox"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdfs:comment xml:lang="en">One browsing context, one opaque origin, one tuple origin, one navigation, and one application cache. No Window individual and no URL individual.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-HTML navigation examples</dc:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/html/2026-12-09/navigation-abox"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/html#navigation"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#originHost">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasCacheEntry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasActiveDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sampleApplicationCache">
+    <html:hasCacheEntry rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sampleMasterEntry"/>
+    <rdfs:label xml:lang="en">sample application cache</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ApplicationCache"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#entryUrl">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sampleSessionHistory">
+    <html:hasHistoryEntry rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sampleHistoryEntry"/>
+    <rdfs:label xml:lang="en">sample session history</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SessionHistory"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasActiveSandboxFlagSet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasSessionHistory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#cachesDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sampleOpaqueOrigin">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sampleTupleOrigin"/>
+    <rdfs:label xml:lang="en">sample opaque origin</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#OpaqueOrigin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#navigatesContext">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#originScheme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>

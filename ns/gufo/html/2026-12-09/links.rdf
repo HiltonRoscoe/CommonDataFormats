@@ -1,0 +1,241 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:html="https://hiltonroscoe.com/ns/gufo/html#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#linkTypeNoreferrer">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#LinkType"/>
+    <cov:clauseNumber>4.8.4.8</cov:clauseNumber>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeSearch"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeTag"/>
+    <skos:definition xml:lang="en">The link type whose effect, while following the hyperlink, is to omit the referrer. That omission is a step of following the hyperlink and is not this individual.</skos:definition>
+    <rdfs:label xml:lang="en">noreferrer</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrefetch"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNext"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrev"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeStylesheet"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#linkTypeSearch">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrev"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNext"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeTag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeStylesheet"/>
+    <cov:clauseNumber>4.8.4.10</cov:clauseNumber>
+    <skos:definition xml:lang="en">The link type for a resource that can be used to search the current document and its related pages.</skos:definition>
+    <rdfs:label xml:lang="en">search</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#LinkType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#linkTypeIcon">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeSearch"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeLicense"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeTag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNext"/>
+    <cov:clauseNumber>4.8.4.5</cov:clauseNumber>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrev"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrefetch"/>
+    <rdfs:label xml:lang="en">icon</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeStylesheet"/>
+    <skos:definition xml:lang="en">The link type for an icon representing the current document.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#LinkType"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNofollow"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNoreferrer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#LinkType">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a closed enumeration.</rdfs:comment>
+    <cov:clauseNumber>4.8.4.14</cov:clauseNumber>
+    <skos:definition xml:lang="en">A keyword of a rel attribute. This recommendation defines some keywords, and further keywords may be registered. The set is not closed.</skos:definition>
+    <rdfs:label xml:lang="en">link type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#relKeyword">
+    <rdfs:comment xml:lang="en">A rel attribute may carry more than one keyword. Splitting the attribute on spaces is not this property.</rdfs:comment>
+    <rdfs:label xml:lang="en">rel keyword</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#LinkType"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#RelAttribute"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#linkTypeBookmark">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#LinkType"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrefetch"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNoreferrer"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeIcon"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeStylesheet"/>
+    <skos:definition xml:lang="en">The link type for a permalink for the nearest ancestor section.</skos:definition>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeSearch"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNofollow"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNext"/>
+    <cov:clauseNumber>4.8.4.3</cov:clauseNumber>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeHelp"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeLicense"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrev"/>
+    <rdfs:label xml:lang="en">bookmark</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeTag"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#linkTypeStylesheet">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrev"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNext"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeTag"/>
+    <cov:clauseNumber>4.8.4.11</cov:clauseNumber>
+    <skos:definition xml:lang="en">The link type for a style sheet that applies to the current document. The style sheet is a CSS resource, and this individual is not a CSS class.</skos:definition>
+    <rdfs:label xml:lang="en">stylesheet</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#LinkType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#linkTypeHelp">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#LinkType"/>
+    <rdfs:label xml:lang="en">help</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeSearch"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNext"/>
+    <cov:clauseNumber>4.8.4.4</cov:clauseNumber>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeLicense"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNoreferrer"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeTag"/>
+    <skos:definition xml:lang="en">The link type for context-sensitive help for the current document or element.</skos:definition>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeIcon"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNofollow"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrefetch"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeStylesheet"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrev"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#RelAttribute">
+    <rdfs:comment xml:lang="en">Intrinsic mode, then SubKind. Both punning facets are asserted: instance of the attribute-type powertype, and subclass of attribute.</rdfs:comment>
+    <cov:clauseNumber>4.8.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute whose tokens are link types. The tokens are a space-separated list; that list order is not this class.</skos:definition>
+    <rdfs:label xml:lang="en">rel attribute type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#Attribute"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#AttributeType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#linkTypeTag">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrev"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNext"/>
+    <cov:clauseNumber>4.8.4.12</cov:clauseNumber>
+    <skos:definition xml:lang="en">The link type for a tag that applies to the current document.</skos:definition>
+    <rdfs:label xml:lang="en">tag</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#LinkType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#linkTypeAlternate">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeAuthor"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeLicense"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#LinkType"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNext"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeSearch"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeHelp"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeStylesheet"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNoreferrer"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNofollow"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrev"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeTag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeIcon"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeBookmark"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrefetch"/>
+    <skos:definition xml:lang="en">The link type for an alternate representation of the current document.</skos:definition>
+    <cov:clauseNumber>4.8.4.1</cov:clauseNumber>
+    <rdfs:label xml:lang="en">alternate</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#linkTypeNext">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrev"/>
+    <cov:clauseNumber>4.8.4.13</cov:clauseNumber>
+    <skos:definition xml:lang="en">The link type for the next document in a sequence. A document may belong to more than one sequence, so this keyword is not a functional property of the document.</skos:definition>
+    <rdfs:label xml:lang="en">next</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#LinkType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#linkTypePrev">
+    <cov:clauseNumber>4.8.4.13</cov:clauseNumber>
+    <skos:definition xml:lang="en">The link type for the previous document in a sequence. A document may belong to more than one sequence, so this keyword is not a functional property of the document.</skos:definition>
+    <rdfs:label xml:lang="en">prev</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#LinkType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#linkTypeAuthor">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrev"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#LinkType"/>
+    <rdfs:label xml:lang="en">author</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeIcon"/>
+    <skos:definition xml:lang="en">The link type for a description of the author of the current document.</skos:definition>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeStylesheet"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeHelp"/>
+    <cov:clauseNumber>4.8.4.2</cov:clauseNumber>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNoreferrer"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNext"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNofollow"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeSearch"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeTag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeBookmark"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeLicense"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrefetch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#linkTypeNofollow">
+    <cov:clauseNumber>4.8.4.7</cov:clauseNumber>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeTag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrev"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeSearch"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrefetch"/>
+    <skos:definition xml:lang="en">The link type for a hyperlink the author does not endorse.</skos:definition>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeStylesheet"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#LinkType"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNoreferrer"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNext"/>
+    <rdfs:label xml:lang="en">nofollow</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#linkTypeLicense">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeTag"/>
+    <cov:clauseNumber>4.8.4.6</cov:clauseNumber>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrefetch"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrev"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#LinkType"/>
+    <skos:definition xml:lang="en">The link type for a license that applies to the current document.</skos:definition>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeSearch"/>
+    <rdfs:label xml:lang="en">license</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNofollow"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeStylesheet"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNoreferrer"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNext"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#linkTypePrefetch">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypePrev"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeNext"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeTag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeStylesheet"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#linkTypeSearch"/>
+    <cov:clauseNumber>4.8.4.9</cov:clauseNumber>
+    <skos:definition xml:lang="en">The link type whose effect is that a user agent may fetch the target before it is needed. That fetch is not this individual.</skos:definition>
+    <rdfs:label xml:lang="en">prefetch</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#LinkType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#Hyperlink">
+    <rdfs:comment xml:lang="en">Object, then Role. Following the hyperlink is an ordered procedure and is not this class.</rdfs:comment>
+    <cov:clauseNumber>4.8.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An a or area element that has an href and therefore creates a link. An a element without an href is not in this role.</skos:definition>
+    <rdfs:label xml:lang="en">hyperlink</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#Element"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#links">
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/html/2026-12-09/links"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/html#elements"/>
+    <dc:title xml:lang="en">gUFO-HTML links</dc:title>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/html/2026-12-05/links"/>
+    <rdfs:comment xml:lang="en">Hyperlinks and rel keywords of HTML5, W3C Recommendation, 28 October 2014. Following a hyperlink, downloading it, and the rel tokenization stay recorded. This module does not import a URL ontology or CSS.</rdfs:comment>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>

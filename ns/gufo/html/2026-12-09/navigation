@@ -1,0 +1,545 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:html="https://hiltonroscoe.com/ns/gufo/html#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#navigation">
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/html#documents"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <dc:title xml:lang="en">gUFO-HTML navigation</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/html/2026-12-05/navigation"/>
+    <rdfs:comment xml:lang="en">Browsing contexts, origins, sandbox flags, session history, the navigation event, and application caches of HTML5, W3C Recommendation, 28 October 2014. Page load, history traversal, and cache selection are Camille machines under eventb/. URL parsing and HTTP fetch stay recorded. This module does not import DOM, Web IDL, ECMAScript, or a URL ontology.</rdfs:comment>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/html/2026-12-09/navigation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedPluginsFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#originPort"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#TopLevelBrowsingContext"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#NestedBrowsingContext">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/html#AuxiliaryBrowsingContext"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/html#TopLevelBrowsingContext"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#BrowsingContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Object, then SubKind.</rdfs:comment>
+    <rdfs:label xml:lang="en">nested browsing context</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <skos:definition xml:lang="en">A browsing context instantiated by an element in another browsing context's document.</skos:definition>
+    <cov:clauseNumber>5.1.1</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedScriptsFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasCacheEntry">
+    <rdfs:label xml:lang="en">has cache entry</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#CacheEntry"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ApplicationCache"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedTopLevelNavigationFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sandboxedAutomaticFeaturesFlag">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedFullscreenFlag"/>
+    <rdfs:label xml:lang="en">sandboxed automatic features browsing context flag</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SandboxFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#originScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#HtmlNavigation">
+    <rdfs:comment xml:lang="en">Event, then EventType. The page-load steps are an ordered procedure and are not this class.</rdfs:comment>
+    <cov:clauseNumber>5.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a browsing context comes to present a document.</skos:definition>
+    <rdfs:label xml:lang="en">navigation</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#OpaqueOrigin">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An origin that is an opaque identifier rather than a scheme, host, and port.</skos:definition>
+    <rdfs:label xml:lang="en">opaque origin</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/html#TupleOrigin"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#Origin"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sandboxedFormsFlag">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedFullscreenFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedAutomaticFeaturesFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedScriptsFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedPointerLockFlag"/>
+    <rdfs:label xml:lang="en">sandboxed forms browsing context flag</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SandboxFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:unionOf rdf:nodeID="A10"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasActiveSandboxFlagSet">
+    <rdfs:label xml:lang="en">has active sandboxing flag set</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SandboxFlagSet"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#BrowsingContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#entryUrl">
+    <rdfs:comment xml:lang="en">The entry's URL string. Not an individual of an unimported URL ontology, and not an RFC 3986 URI.</rdfs:comment>
+    <rdfs:label xml:lang="en">entry URL</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SessionHistoryEntry"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasSessionHistory">
+    <rdfs:label xml:lang="en">has session history</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SessionHistory"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#BrowsingContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#SandboxFlag">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The ten flags are the whole set.</rdfs:comment>
+    <cov:clauseNumber>5.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">One of the ten sandboxing flags a browsing context's flag set can carry.</skos:definition>
+    <rdfs:label xml:lang="en">sandboxing flag</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A11"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SessionHistory"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasSessionHistory"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#cachesDocument">
+    <rdfs:comment xml:lang="en">A master entry records a document. The entry is not the document.</rdfs:comment>
+    <rdfs:label xml:lang="en">caches document</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#MasterEntry"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sandboxedAuxiliaryNavigationFlag">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SandboxFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedAutomaticFeaturesFlag"/>
+    <rdfs:label xml:lang="en">sandboxed auxiliary navigation browsing context flag</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedFullscreenFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedFormsFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedPluginsFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedOriginFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedTopLevelNavigationFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedPointerLockFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedScriptsFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#SessionHistory">
+    <rdfs:comment xml:lang="en">Object, then Kind. The session order is an ordered list, and this class does not state that order.</rdfs:comment>
+    <cov:clauseNumber>5.5.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The collection of session history entries of one browsing context. The entries form a list; the list order is not this class.</skos:definition>
+    <rdfs:label xml:lang="en">session history</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#VariableCollection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasSandboxFlag">
+    <rdfs:label xml:lang="en">has sandbox flag</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SandboxFlag"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SandboxFlagSet"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasHistoryEntry">
+    <rdfs:comment xml:lang="en">Membership only. The session order of entries is not this property.</rdfs:comment>
+    <rdfs:label xml:lang="en">has history entry</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SessionHistoryEntry"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SessionHistory"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#originPort">
+    <rdfs:label xml:lang="en">origin port</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#TupleOrigin"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedFullscreenFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:oneOf rdf:nodeID="A14"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#TopLevelBrowsingContext">
+    <rdfs:comment xml:lang="en">Object, then SubKind.</rdfs:comment>
+    <cov:clauseNumber>5.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A browsing context that is not nested through an element.</skos:definition>
+    <rdfs:label xml:lang="en">top-level browsing context</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#BrowsingContext"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#BrowsingContext"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasParentBrowsingContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#CacheEntry">
+    <rdfs:comment xml:lang="en">Object, then Kind. An entry is not the cache and not an HTML element. No finer gUFO class applies.</rdfs:comment>
+    <cov:clauseNumber>5.7.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A cached resource in an application cache. One resource may fall into more than one entry category.</skos:definition>
+    <rdfs:label xml:lang="en">application cache entry</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#browsingContextName">
+    <rdfs:comment xml:lang="en">Optional. A valid name does not start with U+005F, and underscore names are reserved. That character rule is not a datatype facet.</rdfs:comment>
+    <rdfs:label xml:lang="en">browsing context name</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#BrowsingContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasActiveDocument">
+    <rdfs:label xml:lang="en">has active document</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#BrowsingContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#Origin">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Either an opaque identifier or a tuple of scheme, host, and port. An origin is not an RFC 3986 URI.</skos:definition>
+    <rdfs:label xml:lang="en">origin</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A9"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedFormsFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasActiveDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sandboxedNavigationFlag">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedAuxiliaryNavigationFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedTopLevelNavigationFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedFullscreenFlag"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SandboxFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedScriptsFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedPluginsFlag"/>
+    <rdfs:label xml:lang="en">sandboxed navigation browsing context flag</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedFormsFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedAutomaticFeaturesFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedPointerLockFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedOriginFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SandboxFlagSet"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasActiveSandboxFlagSet"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#originHost"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedOriginFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#FallbackEntry">
+    <rdfs:comment xml:lang="en">Object, then SubKind. Not disjoint with the other entry categories.</rdfs:comment>
+    <cov:clauseNumber>5.7.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A cache entry listed in the manifest's fallback section.</skos:definition>
+    <rdfs:label xml:lang="en">fallback cache entry</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#CacheEntry"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#SandboxFlagSet">
+    <rdfs:comment xml:lang="en">Object, then Kind.</rdfs:comment>
+    <cov:clauseNumber>5.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">The set of sandboxing flags that is active for a browsing context. The set may be empty and may change.</skos:definition>
+    <rdfs:label xml:lang="en">sandboxing flag set</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#VariableCollection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedAutomaticFeaturesFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sandboxedPointerLockFlag">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedFullscreenFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedAutomaticFeaturesFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedScriptsFlag"/>
+    <rdfs:label xml:lang="en">sandboxed pointer lock browsing context flag</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SandboxFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#navigatesContext">
+    <rdfs:label xml:lang="en">navigates context</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#BrowsingContext"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlNavigation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedPointerLockFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#NestedBrowsingContext"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#TupleOrigin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#SecondaryBrowsingContext">
+    <rdfs:comment xml:lang="en">Object, then SubKind. Support is optional, so this is not a superclass of every browsing context.</rdfs:comment>
+    <cov:clauseNumber>5.1.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A browsing context that forms part of the user agent's interface, apart from the main content area. A user agent may support these.</skos:definition>
+    <rdfs:label xml:lang="en">secondary browsing context</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#BrowsingContext"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#yieldsActiveDocument">
+    <rdfs:label xml:lang="en">yields active document</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlNavigation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#BrowsingContext">
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <cov:clauseNumber>5.1</cov:clauseNumber>
+    <owl:equivalentClass rdf:nodeID="A22"/>
+    <rdfs:label xml:lang="en">browsing context</rdfs:label>
+    <skos:definition xml:lang="en">An environment in which a document is presented. One document is the active document. The browsing context is not that document.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A17"/>
+    <rdfs:subClassOf rdf:nodeID="A12"/>
+    <rdfs:comment xml:lang="en">Object, then Kind. A browsing context is not the document, not a collection of elements, and not a quantity. No finer gUFO class applies.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="A18"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#originHost">
+    <rdfs:label xml:lang="en">origin host</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#TupleOrigin"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#OpaqueOrigin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#MasterEntry">
+    <rdfs:comment xml:lang="en">Object, then SubKind.</rdfs:comment>
+    <cov:clauseNumber>5.7.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A cache entry for a document that named this cache. The entry records that document and is not a second document class.</skos:definition>
+    <rdfs:label xml:lang="en">master cache entry</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#CacheEntry"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasParentBrowsingContext">
+    <rdfs:label xml:lang="en">has parent browsing context</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#BrowsingContext"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#NestedBrowsingContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedAuxiliaryNavigationFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#ExplicitEntry">
+    <rdfs:comment xml:lang="en">Object, then SubKind. Not disjoint with the other entry categories.</rdfs:comment>
+    <cov:clauseNumber>5.7.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A cache entry listed in the manifest's explicit section.</skos:definition>
+    <rdfs:label xml:lang="en">explicit cache entry</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#CacheEntry"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sandboxedTopLevelNavigationFlag">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedFullscreenFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedAutomaticFeaturesFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedScriptsFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedPointerLockFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedFormsFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedOriginFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedPluginsFlag"/>
+    <rdfs:label xml:lang="en">sandboxed top-level navigation browsing context flag</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SandboxFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedNavigationFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sandboxedFullscreenFlag">
+    <rdfs:label xml:lang="en">sandboxed fullscreen browsing context flag</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SandboxFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#originScheme">
+    <rdfs:label xml:lang="en">origin scheme</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#TupleOrigin"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sandboxedPluginsFlag">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedFullscreenFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedAutomaticFeaturesFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedScriptsFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedPointerLockFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedFormsFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedOriginFlag"/>
+    <rdfs:label xml:lang="en">sandboxed plugins browsing context flag</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SandboxFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sandboxedOriginFlag">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedFullscreenFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedAutomaticFeaturesFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedScriptsFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedPointerLockFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedFormsFlag"/>
+    <rdfs:label xml:lang="en">sandboxed origin browsing context flag</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SandboxFlag"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#TupleOrigin">
+    <cov:clauseNumber>5.3</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#Origin"/>
+    <skos:definition xml:lang="en">An origin consisting of a scheme, a host, and a port. Extra data may be present and is not required by this class.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A8"/>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The scheme and host are strings in this recommendation's sense, not individuals of an unimported URI class.</rdfs:comment>
+    <rdfs:label xml:lang="en">tuple origin</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="A19"/>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#ManifestEntry">
+    <rdfs:comment xml:lang="en">Object, then SubKind. Not disjoint with the other entry categories.</rdfs:comment>
+    <cov:clauseNumber>5.7.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A cache entry for the cache's manifest resource.</skos:definition>
+    <rdfs:label xml:lang="en">manifest cache entry</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#CacheEntry"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#ApplicationCache">
+    <rdfs:comment xml:lang="en">Object, then Kind.</rdfs:comment>
+    <cov:clauseNumber>5.7.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A set of cached resources grouped for offline use. Downloading and selecting a cache are ordered procedures and are not this class.</skos:definition>
+    <rdfs:label xml:lang="en">application cache</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#VariableCollection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#BrowsingContext"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#openedBy"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#openedBy">
+    <rdfs:label xml:lang="en">opened by</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#BrowsingContext"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/html#AuxiliaryBrowsingContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#AuxiliaryBrowsingContext">
+    <rdfs:comment xml:lang="en">Object, then SubKind.</rdfs:comment>
+    <cov:clauseNumber>5.1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A top-level browsing context created by another browsing context and not nested through an element.</skos:definition>
+    <rdfs:label xml:lang="en">auxiliary browsing context</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A24"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#TopLevelBrowsingContext"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#SessionHistoryEntry">
+    <rdfs:comment xml:lang="en">Object, then Kind. An entry is not the document and not the history. No finer gUFO class applies.</rdfs:comment>
+    <cov:clauseNumber>5.5.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">One entry in a browsing context's session history, identified by a URL string.</skos:definition>
+    <rdfs:label xml:lang="en">session history entry</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#ForeignCacheEntry">
+    <rdfs:comment xml:lang="en">Object, then Role.</rdfs:comment>
+    <cov:clauseNumber>5.7.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An explicit or fallback entry whose own manifest names a different cache.</skos:definition>
+    <rdfs:label xml:lang="en">foreign cache entry</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#CacheEntry"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <owl:unionOf rdf:nodeID="A20"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#sandboxedScriptsFlag">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedFullscreenFlag"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#sandboxedAutomaticFeaturesFlag"/>
+    <rdfs:label xml:lang="en">sandboxed scripts browsing context flag</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SandboxFlag"/>
+  </rdf:Description>
+</rdf:RDF>
