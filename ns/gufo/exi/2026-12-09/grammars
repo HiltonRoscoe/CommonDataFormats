@@ -1,0 +1,250 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:xsdstr="https://hiltonroscoe.com/ns/gufo/xsdstr#"
+    xmlns:exi="https://hiltonroscoe.com/ns/gufo/exi#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:infoset="https://hiltonroscoe.com/ns/gufo/infoset#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xsddt="https://hiltonroscoe.com/ns/gufo/xsddt#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#grammars">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/exi/2026-12-05/grammars"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/exi/2026-12-09/grammars"/>
+    <rdfs:comment xml:lang="en">Built-in and schema-informed grammars. A schema-informed element grammar uses an element declaration and is not that declaration. Information items, declarations, and datatype classes are not redeclared.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-EXI grammars</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#format"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#LocalNamePartition">
+    <cov:clauseNumber>7.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The partition of a string table that stores local names for one URI.</skos:definition>
+    <rdfs:label xml:lang="en">local-name partition</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ComplexTypeDefinition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#SchemaInformedTypeGrammar">
+    <cov:clauseNumber>8.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of xsdstr:ComplexTypeDefinition or xsddt:SimpleTypeDefinition. Those classes are not redeclared.</rdfs:comment>
+    <skos:definition xml:lang="en">A schema-informed grammar derived for one type definition. The grammar is not the type definition. A complex type definition is a powertype. A simple type definition is the datatypes owner's class.</skos:definition>
+    <rdfs:label xml:lang="en">schema-informed type grammar</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleTypeDefinition"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ComplexTypeDefinition"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#SchemaInformedGrammar"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:unionOf rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#SchemaInformedElementGrammar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. This owner axiom is false of this class: an element declaration is a powertype whose instances classify element information items. A grammar is not that powertype. xsdstr:ElementDeclaration and infoset:ElementInformationItem are not redeclared.</rdfs:comment>
+    <rdfs:label xml:lang="en">schema-informed element grammar</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ElementDeclaration"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <skos:definition xml:lang="en">A schema-informed grammar derived for one element declaration. The grammar evaluates the content of elements that the declaration classifies. The grammar is not the declaration and not the element information item.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#SchemaInformedTypeGrammar"/>
+    <cov:clauseNumber>8.5</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#SchemaInformedGrammar"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#LocalNamePartition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#UriPartition">
+    <cov:clauseNumber>7.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The partition of a string table that stores namespace URIs.</skos:definition>
+    <rdfs:label xml:lang="en">URI partition</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ValuePartition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#Channel">
+    <cov:clauseNumber>9.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A channel that collects values of one kind inside a compression block.</skos:definition>
+    <rdfs:label xml:lang="en">compression channel</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#Block"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#PrefixPartition">
+    <cov:clauseNumber>7.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The partition of a string table that stores prefixes for one URI.</skos:definition>
+    <rdfs:label xml:lang="en">prefix partition</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#DatatypeRepresentationMap">
+    <cov:clauseNumber>7.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The bit patterns of the representations are recorded.</rdfs:comment>
+    <skos:definition xml:lang="en">A map from a datatype to the EXI representation used for its values. The datatype is xsddt:Datatype. The value is xsddt:AtomicValue. Neither class is redeclared.</skos:definition>
+    <rdfs:label xml:lang="en">datatype representation map</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#Block">
+    <cov:clauseNumber>9.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The DEFLATE coding of a block is recorded.</rdfs:comment>
+    <skos:definition xml:lang="en">A block of values grouped before a compression coding is applied.</skos:definition>
+    <rdfs:label xml:lang="en">compression block</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#hasStringTable">
+    <cov:clauseNumber>7.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#StringTable"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiStream"/>
+    <skos:definition xml:lang="en">Relates an EXI stream to its string table.</skos:definition>
+    <rdfs:label xml:lang="en">has string table</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#usesGrammar">
+    <cov:clauseNumber>8</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiGrammar"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiStream"/>
+    <skos:definition xml:lang="en">Relates an EXI stream to a grammar that codes its events.</skos:definition>
+    <rdfs:label xml:lang="en">uses grammar</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#SchemaInformedGrammar">
+    <cov:clauseNumber>8.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The element declaration is xsdstr:ElementDeclaration, a powertype, and is not redeclared. This class is not a subclass of that powertype.</rdfs:comment>
+    <skos:definition xml:lang="en">An EXI grammar derived from a schema. It uses the structures ontology for element declarations and type definitions. It is not a declaration and not an element.</skos:definition>
+    <rdfs:label xml:lang="en">schema-informed grammar</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiGrammar"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleTypeDefinition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#GrammarProduction">
+    <cov:clauseNumber>8.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The event-code bit assignment is recorded.</rdfs:comment>
+    <skos:definition xml:lang="en">One production of an EXI grammar. The left-hand side is a nonterminal and the right-hand side names an event. The production is not the event code's bit field.</skos:definition>
+    <rdfs:label xml:lang="en">grammar production</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#StringTable">
+    <cov:clauseNumber>7.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The hit and miss procedure is recorded. The initial entries are a registry and are not a class per name.</rdfs:comment>
+    <skos:definition xml:lang="en">The table of strings a stream has already seen, split into URI, prefix, local-name, and value partitions. A later occurrence can cite an earlier entry.</skos:definition>
+    <rdfs:label xml:lang="en">string table</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#UriPartition"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:members rdf:nodeID="A5"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#EnumerationRepresentation">
+    <cov:clauseNumber>7.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The bit width of the enumeration index is recorded.</rdfs:comment>
+    <skos:definition xml:lang="en">The representation of a value that is one of a finite list of enumerations. The value remains xsddt:AtomicValue.</skos:definition>
+    <rdfs:label xml:lang="en">enumeration representation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#usesElementDeclaration">
+    <cov:clauseNumber>8.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. The declaration is not redeclared.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ElementDeclaration"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#SchemaInformedElementGrammar"/>
+    <skos:definition xml:lang="en">Relates a schema-informed element grammar to the element declaration it was derived from. The declaration is the structures owner's powertype.</skos:definition>
+    <rdfs:label xml:lang="en">uses element declaration</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiGrammar">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A grammar that decides which events are possible at a point in an EXI stream and how those events are coded. The grammar is not the stream and not the encoding run.</skos:definition>
+    <rdfs:label xml:lang="en">EXI grammar</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ValuePartition">
+    <cov:clauseNumber>7.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. xsddt:AtomicValue is not redeclared.</rdfs:comment>
+    <skos:definition xml:lang="en">The partition of a string table that stores values. A value in the table is xsddt:AtomicValue. This class is not that value.</skos:definition>
+    <rdfs:label xml:lang="en">value partition</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#representsDatatype">
+    <cov:clauseNumber>7.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. xsddt:Datatype is a gufo:Type and is not redeclared.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#DatatypeRepresentationMap"/>
+    <skos:definition xml:lang="en">Relates a datatype representation map to a datatype whose values use that representation.</skos:definition>
+    <rdfs:label xml:lang="en">represents datatype</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#PrefixPartition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#usesTypeDefinition">
+    <cov:clauseNumber>8.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. Neither type class is redeclared.</rdfs:comment>
+    <rdfs:range rdf:nodeID="A2"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#SchemaInformedTypeGrammar"/>
+    <skos:definition xml:lang="en">Relates a schema-informed type grammar to the complex type definition or simple type definition it was derived from.</skos:definition>
+    <rdfs:label xml:lang="en">uses type definition</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#BuiltInGrammar">
+    <cov:clauseNumber>8.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. No owner axiom of an EXI grammar is false of a built-in grammar.</rdfs:comment>
+    <skos:definition xml:lang="en">An EXI grammar that accepts a document or a fragment without a schema. It learns productions as new element names appear.</skos:definition>
+    <rdfs:label xml:lang="en">built-in EXI grammar</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#SchemaInformedGrammar"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiGrammar"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
