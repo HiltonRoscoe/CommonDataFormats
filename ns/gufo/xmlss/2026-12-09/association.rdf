@@ -12,11 +12,7 @@
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
     xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlss#" > 
   <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#alternateName"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:rest rdf:nodeID="A1"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#titleName"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#charsetName">
@@ -38,7 +34,7 @@
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The name is not the IRI that is the href value.</rdfs:comment>
     <skos:definition xml:lang="en">One of the six names an xml-stylesheet processing instruction may carry: href, type, title, media, charset, and alternate. No other name is in this set.</skos:definition>
     <rdfs:label xml:lang="en">pseudo-attribute name</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A3"/>
+    <owl:equivalentClass rdf:nodeID="A2"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -52,6 +48,10 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#InstructionTitle"/>
     <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#mediaName"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#hasHref">
     <cov:clauseNumber>4</cov:clauseNumber>
@@ -77,14 +77,14 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#PseudoAttribute">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="en">pseudo-attribute</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A4"/>
     <skos:definition xml:lang="en">An intrinsic mode of an xml-stylesheet processing instruction. It has one name from the closed set. It is not an element attribute.</skos:definition>
-    <rdfs:subClassOf rdf:nodeID="A5"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#InstructionTitle"/>
     <rdfs:comment xml:lang="en">Particular: mode. Stereotype: gufo:Kind. The character-level match of the value is recorded. This class is not an element attribute and not an element class.</rdfs:comment>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
     <cov:clauseNumber>3</cov:clauseNumber>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
@@ -106,17 +106,21 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StylesheetProcessingInstruction"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#hrefName"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#mediaName">
     <rdfs:label xml:lang="en">media</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#PseudoAttributeName"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <owl:members rdf:nodeID="A7"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#alternateNo"/>
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#alternateYes"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#alternateYes"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#PseudoAttributeReport">
     <cov:clauseNumber>4</cov:clauseNumber>
@@ -131,11 +135,6 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#titleName">
     <rdfs:label xml:lang="en">title</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#PseudoAttributeName"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#InstructionTitle"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#indicatesTitle"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#states">
     <cov:clauseNumber>4</cov:clauseNumber>
@@ -155,29 +154,33 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#PseudoAttribute"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#charsetName"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#typeName">
     <rdfs:label xml:lang="en">type</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#PseudoAttributeName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#typeName"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#AlternativeStylesheetInstruction">
     <cov:clauseNumber>4</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Presence of the title quality is stated here. Emptiness of the title text is recorded on clause 4-title.</rdfs:comment>
     <skos:definition xml:lang="en">An xml-stylesheet processing instruction that marks the named style sheet as an alternative and indicates a title. A non-empty title is a character constraint and is not a cardinality.</skos:definition>
     <rdfs:label xml:lang="en">alternative style sheet instruction</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A9"/>
-    <rdfs:subClassOf rdf:nodeID="A12"/>
+    <rdfs:subClassOf rdf:nodeID="A13"/>
+    <rdfs:subClassOf rdf:nodeID="A14"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StylesheetProcessingInstruction"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#alternateName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
     <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StylesheetProcessingInstruction"/>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#hasTitleText"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#InstructionTitle">
@@ -185,38 +188,41 @@
     <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind. The literal uses gufo:hasQualityValue through xmlss:hasTitleText. The quality is not the instruction.</rdfs:comment>
     <skos:definition xml:lang="en">The title quality of an xml-stylesheet processing instruction. The literal is carried by xmlss:hasTitleText.</skos:definition>
     <rdfs:label xml:lang="en">instruction title</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A14"/>
-    <rdfs:subClassOf rdf:nodeID="A13"/>
+    <rdfs:subClassOf rdf:nodeID="A16"/>
+    <rdfs:subClassOf rdf:nodeID="A17"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#alternateYes"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A16"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#mediaName"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <owl:members rdf:nodeID="A18"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#alternateYes"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#hasAlternate"/>
+  <rdf:Description rdf:nodeID="A18">
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StyleSheet"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#alternateYes"/>
+  <rdf:Description rdf:nodeID="A19">
+    <owl:members rdf:nodeID="A10"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A4">
     <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
     <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StylesheetProcessingInstruction"/>
     <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StylesheetProcessingInstruction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#alternateNo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <owl:oneOf rdf:nodeID="A8"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#XmlStylesheetLanguage">
     <cov:clauseNumber>2</cov:clauseNumber>
@@ -226,12 +232,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StylesheetAssociation"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#states"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
@@ -245,41 +245,28 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
+  <rdf:Description rdf:nodeID="A2">
     <owl:oneOf rdf:nodeID="A21"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A22">
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#ConformingDocument"/>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#hasHref"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:nodeID="A25"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#titleName"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#hasTitleText"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#charsetName"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#alternateYes">
     <rdfs:label xml:lang="en">yes</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#AlternateKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#hrefName"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#AlternateKeyword">
     <cov:clauseNumber>4</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
     <skos:definition xml:lang="en">One of the two keywords of the alternate pseudo-attribute. The keywords are yes and no.</skos:definition>
     <rdfs:label xml:lang="en">alternate keyword</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A26"/>
+    <owl:equivalentClass rdf:nodeID="A20"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#PseudoAttributeName"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
@@ -293,27 +280,39 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StylesheetProcessingInstruction"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#typeName"/>
+  <rdf:Description rdf:nodeID="A24">
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#hasHref"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#StylesheetAssociation">
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdfs:comment xml:lang="en">Particular: relator. Stereotype: gufo:Kind. The relator mediates the document and the style sheet. It is not the processing instruction and not an element. This ontology does not declare an element class.</rdfs:comment>
-    <rdfs:subClassOf rdf:nodeID="A28"/>
+    <rdfs:subClassOf rdf:nodeID="A25"/>
+    <rdfs:subClassOf rdf:nodeID="A18"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#SoftwareModule"/>
     <cov:clauseNumber>4</cov:clauseNumber>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
-    <rdfs:subClassOf rdf:nodeID="A22"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <skos:definition xml:lang="en">The relationship an xml-stylesheet processing instruction states between one conforming document and one style sheet. The relator mediates those two endurants.</skos:definition>
     <rdfs:label xml:lang="en">style sheet association</rdfs:label>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#PseudoAttributeName"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#hasName"/>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#InstructionTitle"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#indicatesTitle"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#alternateName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#charsetName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#titleName"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#StyleSheet">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StylesheetAssociation"/>
@@ -327,39 +326,44 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. XSLT 2.0 is a non-normative citation. No template class is declared. The resource is not the processing instruction that names it.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#alternateNo"/>
+  <rdf:Description rdf:nodeID="A28">
+    <owl:members rdf:nodeID="A6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#hrefName">
     <rdfs:label xml:lang="en">href</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#PseudoAttributeName"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#mediaName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#typeName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#alternateYes"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#hasAlternate"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
     <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StyleSheet"/>
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StylesheetAssociation"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#states"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#ConformingDocument"/>
     <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A27"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#hrefName"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#mediaName"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#alternateName"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <owl:oneOf rdf:nodeID="A15"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <rdf:rest rdf:nodeID="A29"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#hrefName"/>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#PseudoAttributeName"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#hasName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#association">
     <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss/2026-12-05/association"/>
@@ -376,9 +380,9 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <rdf:rest rdf:nodeID="A24"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#typeName"/>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#alternateNo"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#IgnoredProcessingInstruction">
     <cov:clauseNumber>4</cov:clauseNumber>
@@ -388,10 +392,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#StylesheetProcessingInstruction"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#charsetName"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#ConformanceRule">
     <cov:clauseNumber>2</cov:clauseNumber>
@@ -430,9 +430,9 @@
     <cov:clauseNumber>4</cov:clauseNumber>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdfs:label xml:lang="en">xml-stylesheet processing instruction</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A20"/>
+    <rdfs:subClassOf rdf:nodeID="A29"/>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. The instruction is not a style sheet and not an XSLT template. The target spelled xml-stylesheet is not the reserved target spelled xml. The cited XML edition is not the modeled Fifth Edition, so this class is not a subclass of the XML processing instruction. ontology/alignment.ttl states markup:alignsWith. The href is an IRI individual. This class is not an IRI class and not an element class.</rdfs:comment>
-    <rdfs:subClassOf rdf:nodeID="A23"/>
+    <rdfs:subClassOf rdf:nodeID="A24"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#SoftwareModule"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#PseudoAttributeParseError"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#PseudoAttribute"/>
