@@ -1,0 +1,49 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:iri="https://hiltonroscoe.com/ns/gufo/iri#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/iri#Coverage-2-1">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IriBeyondUsAscii"/>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/iri#Coverage-1-1">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/iri#coverage">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/iri/2026-12-05/coverage"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/iri/2026-12-09/coverage"/>
+    <rdfs:comment xml:lang="en">One registry entry per Phase 1 leaf. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-RFC 3987 clause coverage</dc:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/iri#Coverage-3-1">
+    <cov:nonAxiomatizationRationale xml:lang="en">The two-step mapping from an IRI character sequence to a URI, including UTF-8 percent-encoding of ucschar and iprivate, is a character-level transduction. OWL 2 DL cannot state that transduction. The identity case of that mapping, that a URI is left unchanged and is an IRI, is the subclass axiom on iri:IRI.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/iri#Coverage-2-2">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IriSyntax"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/iri#Coverage-3-2">
+    <cov:nonAxiomatizationRationale xml:lang="en">The procedure that recovers an IRI from a URI by decoding percent-encoded UTF-8 octets, and that refuses every other character encoding, is a character-level transduction. OWL 2 DL cannot state that transduction.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+</rdf:RDF>

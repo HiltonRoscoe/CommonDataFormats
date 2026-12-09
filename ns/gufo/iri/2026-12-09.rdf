@@ -1,0 +1,144 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:uri="https://hiltonroscoe.com/ns/gufo/uri#"
+    xmlns:iri="https://hiltonroscoe.com/ns/gufo/iri#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/iri#IriBeyondUsAscii">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The URI repertoire axiom is false of this class: a URI is chosen from a limited subset of US-ASCII. The class is disjoint with uri:URI and is not a subclass of uri:URI. It is not a second URI class.</rdfs:comment>
+    <skos:definition xml:lang="en">An IRI whose character sequence contains at least one character outside the US-ASCII repertoire. A URI's character sequence does not contain such a character. Percent-encoding of an octet is still US-ASCII.</skos:definition>
+    <rdfs:label xml:lang="en">IRI beyond US-ASCII</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#URI"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/iri#specQuote">
+    <rdfs:comment xml:lang="en">Local fidelity annotation. Committed files contain zero triples of this property.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quotation</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/iri#IriSyntax">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdfs:label xml:lang="en">IRI syntax</rdfs:label>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The IRI grammar: one rule-set for scheme, hierarchical part, query, and fragment, with ucschar added to the unreserved repertoire and private-use characters admitted only in the query. A different rule-set is a different individual. The publication that states the rules is an object.</skos:definition>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No markup axiom is false of this class. This URI axiom is false of this class: unreserved characters are only the ASCII repertoire. The class is not a subclass of uri:UriSyntax. markup:alignsWith is stated in ontology/alignment.ttl. The character-level match against this grammar is not axiomatized.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#UriSyntax"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#URI"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/iri#">
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdfs:comment xml:lang="en">
+        Phase 1 spine for RFC 3987, January 2005.
+        The spine imports http://purl.org/nemo/gufo#,
+        https://hiltonroscoe.com/ns/gufo/markup#, and
+        https://hiltonroscoe.com/ns/gufo/uri#.
+        The first two imports are not reference-table rows.
+        Publication, formal language, constraint, violation, amends, and alignsWith
+        stay in https://hiltonroscoe.com/ns/gufo/markup#.
+        This module does not declare alignsWith. The grammar alignment is
+        ontology/alignment.ttl.
+
+        Reference rows, before the axioms. The modeled edition of
+        https://hiltonroscoe.com/ns/gufo/uri# is RFC 3986, STD 66, January 2005.
+
+        RFC 3986, STD 66, January 2005, is the URI specification this document
+        extends. The cited edition is that same document and date. T5.
+        Import https://hiltonroscoe.com/ns/gufo/uri# and use uri:URI.
+        This module does not declare a second URI class.
+
+        Identifier. uri:URI is an abstract individual whose character sequence
+        matches the generic URI syntax. An IRI axiom in this module is the
+        extended repertoire, the ban on characters an IRI forbids, and the
+        identity of the IRI-to-URI mapping on a URI. Each of those holds of
+        every URI: the IRI grammar includes the URI repertoire, a URI contains
+        no non-ASCII character and no bidirectional formatting character, and
+        the mapping leaves a URI unchanged. No IRI axiom here is false of a
+        URI, so uri:URI is a subclass of iri:IRI. The converse fails: the URI
+        repertoire axiom is false of an IRI whose character sequence contains
+        a character outside US-ASCII. iri:IRI is not a subclass of uri:URI.
+        That witness is iri:IriBeyondUsAscii, disjoint with uri:URI.
+
+        Grammar. uri:UriSyntax is the URI rule-set, whose unreserved characters
+        are the ASCII repertoire. That axiom is false of the IRI rule-set,
+        which adds ucschar. iri:IriSyntax is not a subclass of uri:UriSyntax.
+        The classes are disjoint. markup:alignsWith is stated in the alignment
+        module, not here.
+
+        RFC 2234, November 1997, is the ABNF notation this specification uses.
+        No ontology models that edition. https://hiltonroscoe.com/ns/gufo/abnf#
+        tracks RFC 5234, a different edition. T4. Citation. This module does not
+        import that IRI and does not declare ABNF classes.
+
+        RFC 3629, November 2003 (STD 63), is the UTF-8 transformation cited for
+        the octet mapping. No ontology models that edition.
+        https://hiltonroscoe.com/ns/gufo/utf8# is not imported. T4. Citation.
+        This module does not declare a UTF-8 class.
+
+        RFC 3490 (March 2003) and RFC 3491 (March 2003) are the IDNA and
+        Nameprep citations for an optional domain-name operation. No ontology
+        models those editions. T4. Citation. This module does not declare
+        IDNA classes. The operation is not a class.
+
+        RFC 2119 (March 1997) is the requirement-keyword convention. T4.
+        Citation. This module does not declare keyword classes.
+
+        ANSI X3.4-1986, ISO/IEC 10646:2003, Unicode 4.0.1 (March 2004),
+        UAX #9 of March 2004, and UAX #15 of April 2003 have no local text.
+        T4. Citation. https://hiltonroscoe.com/ns/gufo/uax15# is not imported.
+        The normalization and bidirectional algorithms are not classes here.
+
+        Legacy Extended IRIs, W3C Note, 3 November 2008, is a later note.
+        It is not a language this specification defines. T4. Citation.
+        This module does not declare a LEIRI class and does not axiomatize
+        a second language.
+
+        iri:IriSyntax narrows markup:FormalLanguage. No owner axiom is false
+        of this class: a formal language is a rule-set, and this grammar is
+        that rule-set. The character-level match against the grammar is not
+        axiomatized. iri:specQuote is declared for local fidelity checks and
+        must stay unused. Definitions are original wording.
+    </rdfs:comment>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/iri/2026-12-05"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/iri/2026-12-09"/>
+    <dc:title xml:lang="en">gUFO-RFC 3987 spine</dc:title>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uri#URI">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/iri#IRI">
+    <owl:disjointWith rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IriSyntax"/>
+    <skos:definition xml:lang="en">An identifier made of a character sequence that matches the IRI grammar. The grammar keeps the URI components and adds UCS characters beyond U+007F to the unreserved repertoire, with private-use characters only in the query. The identifier is not the resource it identifies.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Every URI is an IRI: the IRI grammar includes the URI repertoire, a URI contains none of the characters an IRI forbids, and the IRI-to-URI mapping leaves a URI unchanged. An IRI may contain a character outside US-ASCII, so not every IRI is a URI. This class is not a second URI class. The character-level match is not axiomatized.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:label xml:lang="en">IRI</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>
