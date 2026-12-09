@@ -1,0 +1,147 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:vann="http://purl.org/vocab/vann/"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage">
+    <rdfs:comment xml:lang="en">One registry row for one manifest leaf. Bookkeeping. An abstract individual: the row's identity, not a situation in which the leaf is covered and not a relator that mediates the leaf. The individual's local name in a specification repository has the form Coverage-.</rdfs:comment>
+    <rdfs:label xml:lang="en">Clause Coverage Entry</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseTitle">
+    <rdfs:comment xml:lang="en">The heading of a manifest clause. A name, not the text of the clause.</rdfs:comment>
+    <rdfs:label xml:lang="en">clause title</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#termEncodedBy">
+    <rdfs:comment xml:lang="en">The glossary-term IRI that records this leaf. Used when the status is term-encoded.</rdfs:comment>
+    <rdfs:label xml:lang="en">term encoded by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#regexEncodedBy">
+    <rdfs:comment xml:lang="en">The content-model construct IRI that records this leaf. Used when the status is regex-encoded.</rdfs:comment>
+    <rdfs:label xml:lang="en">regex encoded by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdfs:comment xml:lang="en">The clause number as a string, such as "4.96", "B.2", "NT-1", or "sgml:4.35". Used on a manifest clause, on a coverage entry, and as an annotation on a domain class. No domain, because a domain class is not a Clause. An annotation property only.</rdfs:comment>
+    <rdfs:label xml:lang="en">clause number</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#owningPhase">
+    <rdfs:comment xml:lang="en">The phase token that owns the clause, such as "P1". A leaf with no owning phase is checked only by the global coverage run.</rdfs:comment>
+    <rdfs:label xml:lang="en">owning phase</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/elements/1.1/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#parentClause">
+    <rdfs:comment xml:lang="en">The manifest clause that contains this clause. The value is a Clause. Absent on a top-level clause.</rdfs:comment>
+    <rdfs:label xml:lang="en">parent clause</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#Clause">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+    <rdfs:comment xml:lang="en">A numbered clause, annex, or defined-term heading in a manifest. Bookkeeping. An abstract individual: the heading's identity, not the publication that bears it and not a functional part of that publication. The individual's local name in a specification repository has the form Clause-.</rdfs:comment>
+    <rdfs:label xml:lang="en">Clause</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#addressedBy">
+    <rdfs:comment xml:lang="en">An IRI in the specification ontology that axiomatizes this leaf. Used when the status is encoded.</rdfs:comment>
+    <rdfs:label xml:lang="en">addressed by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#numericLimit">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:comment xml:lang="en">True when the leaf states a numeric limit and is not axiomatized as a class. The status not-applicable is valid only on such a leaf.</rdfs:comment>
+    <rdfs:label xml:lang="en">numeric limit</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#isLeaf">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:comment xml:lang="en">True when the clause is a leaf of the manifest. The registry has one entry per leaf.</rdfs:comment>
+    <rdfs:label xml:lang="en">is leaf</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#status">
+    <rdfs:comment xml:lang="en">
+        A plain string literal, not an individual.
+        The closed set is encoded, shacl-encoded, term-encoded, regex-encoded, not-applicable, and recorded.
+        encoded uses addressedBy and names a term of the specification ontology.
+        shacl-encoded uses shaclValidatedBy and names a shape.
+        term-encoded uses termEncodedBy and names a glossary term.
+        regex-encoded uses regexEncodedBy and names a content-model construct.
+        not-applicable is valid only when the leaf has numericLimit true.
+        recorded has a non-blank nonAxiomatizationRationale.
+        Any other string is not a status.
+    </rdfs:comment>
+    <rdfs:label xml:lang="en">coverage status</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#shaclValidatedBy">
+    <rdfs:comment xml:lang="en">The shape IRI that checks this leaf. Used when the status is shacl-encoded.</rdfs:comment>
+    <rdfs:label xml:lang="en">shacl validated by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/created">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#nonAxiomatizationRationale">
+    <rdfs:comment xml:lang="en">Original wording for why this leaf is recorded and not axiomatized. Required, and non-blank, when the status is recorded.</rdfs:comment>
+    <rdfs:label xml:lang="en">non-axiomatization rationale</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#">
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <rdfs:label xml:lang="en">gUFO coverage vocabulary</rdfs:label>
+    <owl:versionInfo>0.1.0-SNAPSHOT</owl:versionInfo>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage/2026-12-08"/>
+    <vann:preferredNamespacePrefix>cov</vann:preferredNamespacePrefix>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dc:title xml:lang="en">gUFO coverage vocabulary</dc:title>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-22</dct:created>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:comment xml:lang="en">
+        Vocabulary for a leaf-clause manifest and the registry entry of each leaf.
+        Two classes and their properties. No manifest or registry individuals.
+
+        A specification repository uses these IRIs on its own clause and coverage
+        individuals. A reasoned domain module does not owl:imports this ontology:
+        the bookkeeping classes would enter the reasoner. A domain module that
+        annotates a class with a clause number declares clauseNumber locally at
+        this IRI.
+
+        Clause and ClauseCoverage are abstract individuals. Each is a
+        gufo:AbstractIndividualType and a subclass of gufo:AbstractIndividual.
+        The vocabulary imports gUFO for that classification. It specializes no
+        document, legal, bibliographic, or requirements class. Conformance stays
+        in the specification ontology. A file digest and a grove's standard
+        qualifier stay in the repository that computes them.
+    </rdfs:comment>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage/2026-12-09"/>
+    <vann:preferredNamespaceUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://hiltonroscoe.com/ns/gufo/coverage#</vann:preferredNamespaceUri>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#isNormative">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:comment xml:lang="en">True when the source specification marks the clause as normative.</rdfs:comment>
+    <rdfs:label xml:lang="en">is normative</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>
