@@ -14,8 +14,8 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Axis"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#unorderedMode"/>
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#DynamicEvaluationJudgment"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#DynamicEvaluation">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -29,13 +29,29 @@
     <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The event is not the dynamic evaluation judgment. The result is not a function item.</rdfs:comment>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreArithmeticExpression"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#followingAxis">
     <rdfs:label xml:lang="en">following</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Axis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CorePathExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#noPreserveNoInherit"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#namespaceAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveBoundary"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#ImplementationDependentAspect">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -68,6 +84,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#attributeAxis"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#QueryModule">
     <skos:definition xml:lang="en">A main module: a prolog together with one query body.</skos:definition>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
@@ -81,14 +101,6 @@
     <cov:clauseNumber>query-module</cov:clauseNumber>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#ancestorAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:members rdf:nodeID="A5"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#CorePathExpression">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Also a core expression form.</rdfs:comment>
@@ -100,31 +112,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#FormalSemanticsProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <owl:oneOf rdf:nodeID="A8"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreComparisonExpression"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:nodeID="A12"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreFunctionCall"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#childAxis">
     <rdfs:label xml:lang="en">child</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Axis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:nodeID="A14"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreValidateExpression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#CoreLanguage">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -137,9 +127,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A16"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveConstruction"/>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreFilterExpression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#CoreExtensionExpression">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -151,6 +141,10 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreExpressionForm"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#SubtypingJudgment"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#normalizesTo">
     <cov:clauseNumber>processing_dynamic</cov:clauseNumber>
@@ -183,21 +177,21 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <owl:distinctMembers rdf:nodeID="A8"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#precedingSiblingAxis"/>
+  </rdf:Description>
   <rdf:Description rdf:nodeID="A17">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#stripConstruction"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreExtensionExpression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#selfAxis">
     <rdfs:label xml:lang="en">self</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Axis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#orderedMode"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <owl:distinctMembers rdf:nodeID="A21"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#FormalSemanticsRecommendation">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -224,9 +218,17 @@
     <rdfs:label xml:lang="en">empty least</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#EmptyOrderMode"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A22"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreLogicalExpression"/>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveBoundary"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#ancestorOrSelfAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#emptyLeast"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#preserveBoundary">
     <rdfs:label xml:lang="en">preserve</rdfs:label>
@@ -243,10 +245,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <rdf:rest rdf:nodeID="A24"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#attributeAxis"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#CoreSequenceExpression">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Also a core expression form.</rdfs:comment>
@@ -257,10 +255,6 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreExpressionForm"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <owl:distinctMembers rdf:nodeID="A26"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#emptyGreatest">
     <rdfs:label xml:lang="en">empty greatest</rdfs:label>
@@ -284,17 +278,21 @@
     <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <rdf:rest rdf:nodeID="A28"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#DynamicEvaluationJudgment"/>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#followingAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <owl:distinctMembers rdf:nodeID="A30"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#descendantAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A31">
-    <owl:oneOf rdf:nodeID="A32"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#stripBoundary"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#namespaceAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#FormalSemanticsLanguage">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -305,6 +303,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreForExpression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#ModuleEvaluation">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -317,13 +319,17 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#noPreserveInherit"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#BoundarySpacePolicy">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
     <cov:clauseNumber>4-7-1-4-boundary-whitespace</cov:clauseNumber>
     <skos:definition xml:lang="en">The policy that says whether boundary whitespace in a constructor is preserved or stripped.</skos:definition>
     <rdfs:label xml:lang="en">boundary-space policy</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A33"/>
+    <owl:equivalentClass rdf:nodeID="A30"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -332,17 +338,13 @@
     <rdfs:label xml:lang="en">strip</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#ConstructionMode"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:nodeID="A34"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#selfAxis"/>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#followingSiblingAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A35">
-    <rdf:rest rdf:nodeID="A36"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#childAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A37">
-    <rdf:rest rdf:nodeID="A38"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#followingAxis"/>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A32"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreComparisonExpression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#StaticAnalysis">
     <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The event is not the static typing judgment.</rdfs:comment>
@@ -357,13 +359,21 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#DynamicEvaluation"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:nodeID="A34"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#emptyGreatest"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#attributeAxis">
     <rdfs:label xml:lang="en">attribute</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Axis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A33">
-    <owl:oneOf rdf:nodeID="A39"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A35"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#parentAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A36">
+    <rdf:rest rdf:nodeID="A37"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#precedingSiblingAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#SurfaceFLWOR">
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
@@ -377,13 +387,9 @@
     <cov:clauseNumber>for-flwor-expressions</cov:clauseNumber>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A40">
-    <rdf:rest rdf:nodeID="A41"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#followingAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A42">
-    <rdf:rest rdf:nodeID="A43"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreVariableReference"/>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:nodeID="A36"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#followingSiblingAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#SurfaceExpression">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -398,9 +404,9 @@
     <cov:clauseNumber>3-2-1-processing-model</cov:clauseNumber>
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A38">
-    <rdf:rest rdf:nodeID="A23"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#precedingAxis"/>
+  <rdf:Description rdf:nodeID="A39">
+    <owl:oneOf rdf:nodeID="A40"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#CoreSequenceTypeExpression">
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
@@ -420,7 +426,7 @@
     <cov:clauseNumber>doc-xquery-InheritMode</cov:clauseNumber>
     <skos:definition xml:lang="en">The four-way policy for preserving and inheriting namespace bindings on a copied element.</skos:definition>
     <rdfs:label xml:lang="en">copy-namespaces mode</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A44"/>
+    <owl:equivalentClass rdf:nodeID="A41"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -436,9 +442,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A45">
-    <owl:members rdf:nodeID="A46"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  <rdf:Description rdf:nodeID="A42">
+    <owl:oneOf rdf:nodeID="A43"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#Atomization">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -454,25 +460,21 @@
     <rdfs:label xml:lang="en">following-sibling</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Axis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
+  <rdf:Description rdf:nodeID="A44">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#ancestorAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A45">
+    <rdf:rest rdf:nodeID="A46"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreLiteral"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreExtensionExpression"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#noPreserveNoInherit"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A47">
-    <rdf:rest rdf:nodeID="A48"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveNoInherit"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A48">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#noPreserveInherit"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A49">
-    <rdf:rest rdf:nodeID="A50"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#descendantOrSelfAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A50">
-    <rdf:rest rdf:nodeID="A51"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#ancestorOrSelfAxis"/>
+  <rdf:Description rdf:nodeID="A30">
+    <owl:oneOf rdf:nodeID="A18"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#stripBoundary">
     <rdfs:label xml:lang="en">strip</rdfs:label>
@@ -486,25 +488,23 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Prolog"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A47">
+    <owl:distinctMembers rdf:nodeID="A48"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#noPreserveNoInherit">
     <rdfs:label xml:lang="en">no-preserve, no-inherit</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CopyNamespacesMode"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A52">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreStep"/>
+  <rdf:Description rdf:nodeID="A49">
+    <rdf:rest rdf:nodeID="A50"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#NormalizationJudgment"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A44">
-    <owl:oneOf rdf:nodeID="A53"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A54">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#emptyLeast"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A30">
-    <rdf:rest rdf:nodeID="A54"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#emptyGreatest"/>
+  <rdf:Description rdf:nodeID="A51">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#FormalSemanticsProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#CompatibilityMode">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -512,7 +512,7 @@
     <cov:clauseNumber>1-1-normative-and-informative-sections</cov:clauseNumber>
     <skos:definition xml:lang="en">A mode of a formal semantics processor that records whether XPath 1.0 compatibility rules are in effect. The judgments of this recommendation apply when they are not.</skos:definition>
     <rdfs:label xml:lang="en">compatibility mode</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A6"/>
+    <rdfs:subClassOf rdf:nodeID="A52"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -537,17 +537,17 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A55">
-    <rdf:rest rdf:nodeID="A56"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#followingSiblingAxis"/>
+  <rdf:Description rdf:nodeID="A53">
+    <rdf:rest rdf:nodeID="A54"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#noPreserveInherit"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#ancestorOrSelfAxis">
     <rdfs:label xml:lang="en">ancestor-or-self</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Axis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A57">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#stripBoundary"/>
+  <rdf:Description rdf:nodeID="A55">
+    <owl:members rdf:nodeID="A49"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#exampleJudgment">
     <xqsem:hasSubjectPhrase rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#exampleFor"/>
@@ -564,14 +564,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A58">
-    <owl:distinctMembers rdf:nodeID="A59"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A60">
-    <rdf:rest rdf:nodeID="A61"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#ancestorOrSelfAxis"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#Judgment">
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#StaticAnalysis"/>
@@ -586,10 +578,6 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#DynamicEvaluation"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Normalization"/>
     <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The judgment is not the event that derives it and not the phrase.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A34">
-    <rdf:rest rdf:nodeID="A60"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#descendantOrSelfAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#CoreExpressionForm">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -613,9 +601,21 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A56">
+    <rdf:rest rdf:nodeID="A57"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#childAxis"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#orderedMode">
     <rdfs:label xml:lang="en">ordered</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#OrderingMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A58">
+    <owl:members rdf:nodeID="A26"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A59">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreValidateExpression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#preserveInherit">
     <rdfs:label xml:lang="en">preserve, inherit</rdfs:label>
@@ -627,10 +627,14 @@
     <cov:clauseNumber>doc-xquery-OrderingModeDecl</cov:clauseNumber>
     <skos:definition xml:lang="en">The policy that says whether path results keep document order.</skos:definition>
     <rdfs:label xml:lang="en">ordering mode</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A62"/>
+    <owl:equivalentClass rdf:nodeID="A60"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:nodeID="A61"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveConstruction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#StaticTypingJudgment">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -643,9 +647,17 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A62">
+    <owl:distinctMembers rdf:nodeID="A63"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
   <rdf:Description rdf:nodeID="A63">
-    <rdf:rest rdf:nodeID="A27"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#StaticTypingJudgment"/>
+    <rdf:rest rdf:nodeID="A64"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveInherit"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A65">
+    <rdf:rest rdf:nodeID="A66"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveConstruction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#FormalSemanticsProcessor">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -664,9 +676,13 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#DynamicEvaluation"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A61">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#namespaceAxis"/>
+  <rdf:Description rdf:nodeID="A48">
+    <rdf:rest rdf:nodeID="A67"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#orderedMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A37">
+    <rdf:rest rdf:nodeID="A68"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#followingAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#hasProlog">
     <cov:clauseNumber>jd_is_target_namespace_of_modules</cov:clauseNumber>
@@ -677,19 +693,9 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A64">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#FormalSemanticsProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A53">
-    <rdf:rest rdf:nodeID="A65"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveInherit"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A66"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#emptyGreatest"/>
+  <rdf:Description rdf:nodeID="A69">
+    <rdf:rest rdf:nodeID="A44"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#parentAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#EmptyOrderMode">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -697,7 +703,7 @@
     <cov:clauseNumber>doc-xquery-EmptyOrderDecl</cov:clauseNumber>
     <skos:definition xml:lang="en">The policy that places the empty sequence greatest or least in an order by comparison.</skos:definition>
     <rdfs:label xml:lang="en">empty-order mode</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A7"/>
+    <owl:equivalentClass rdf:nodeID="A70"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -712,6 +718,14 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreExpressionForm"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A46">
+    <rdf:rest rdf:nodeID="A71"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreVariableReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A50">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#StaticTypingJudgment"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#Normalization">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#DynamicEvaluation"/>
@@ -730,10 +744,6 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#preserveConstruction">
     <rdfs:label xml:lang="en">preserve</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#ConstructionMode"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A66">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#emptyLeast"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#DynamicError">
     <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. Subclass of markup:Violation.</rdfs:comment>
@@ -755,6 +765,24 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Judgment"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A72">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#unorderedMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A52">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#FormalSemanticsProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A73">
+    <rdf:rest rdf:nodeID="A72"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#orderedMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A74">
+    <rdf:rest rdf:nodeID="A45"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreConstructor"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#VariableDeclaration">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <cov:clauseNumber>doc-xquery-VarDecl</cov:clauseNumber>
@@ -766,10 +794,6 @@
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The declaration is not a variable reference.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A67">
-    <rdf:rest rdf:nodeID="A49"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#selfAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#hasConstructionMode">
     <cov:clauseNumber>doc-core-ConstructionDecl</cov:clauseNumber>
@@ -791,29 +815,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A36">
-    <rdf:rest rdf:nodeID="A68"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#descendantAxis"/>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A75"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreLetExpression"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A68">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#parentAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A43">
-    <rdf:rest rdf:nodeID="A69"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreContextItem"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A70">
-    <rdf:rest rdf:nodeID="A37"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#precedingSiblingAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A71">
-    <rdf:rest rdf:nodeID="A67"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#attributeAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A72">
-    <rdf:rest rdf:nodeID="A42"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreLiteral"/>
+    <rdf:rest rdf:nodeID="A76"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#precedingAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#hasStaticEnvironment">
     <cov:clauseNumber>jd_isin</cov:clauseNumber>
@@ -843,41 +851,57 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A63"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#NormalizationJudgment"/>
+  <rdf:Description rdf:nodeID="A70">
+    <owl:oneOf rdf:nodeID="A77"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A73">
-    <rdf:rest rdf:nodeID="A55"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#ancestorAxis"/>
+  <rdf:Description rdf:nodeID="A78">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreSequenceExpression"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A41">
-    <rdf:rest rdf:nodeID="A71"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#precedingAxis"/>
+  <rdf:Description rdf:nodeID="A79">
+    <owl:distinctMembers rdf:nodeID="A65"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A80">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveNoInherit"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#StaticTypingFeature">
+    <rdfs:subClassOf rdf:nodeID="A51"/>
     <rdfs:comment xml:lang="en">Particular: mode. Stereotype: gufo:Kind. Subclass of gufo:IntrinsicMode, so it inheres in exactly one bearer, and that bearer is a formal semantics processor.</rdfs:comment>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CompatibilityMode"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <skos:definition xml:lang="en">A feature of a formal semantics processor that records whether static type errors are raised.</skos:definition>
-    <rdfs:subClassOf rdf:nodeID="A64"/>
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdfs:label xml:lang="en">static typing feature</rdfs:label>
     <cov:clauseNumber>6-1-1-static-typing-extensions</cov:clauseNumber>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A74">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#stripBoundary"/>
+  <rdf:Description rdf:nodeID="A35">
+    <rdf:rest rdf:nodeID="A38"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#ancestorAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A76">
+    <rdf:rest rdf:nodeID="A81"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#attributeAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A71">
+    <rdf:rest rdf:nodeID="A78"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreContextItem"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#precedingAxis">
     <rdfs:label xml:lang="en">preceding</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Axis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A32">
-    <rdf:rest rdf:nodeID="A75"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#childAxis"/>
+  <rdf:Description rdf:nodeID="A82">
+    <owl:distinctMembers rdf:nodeID="A33"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A74"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreFunctionCall"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#parentAxis">
     <rdfs:label xml:lang="en">parent</rdfs:label>
@@ -896,13 +920,25 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="en">static type error</rdfs:label>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A67">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#unorderedMode"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#namespaceAxis">
     <rdfs:label xml:lang="en">namespace</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Axis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A56">
-    <rdf:rest rdf:nodeID="A40"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#precedingSiblingAxis"/>
+  <rdf:Description rdf:nodeID="A64">
+    <rdf:rest rdf:nodeID="A53"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveNoInherit"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A77">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#emptyGreatest"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A83">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#descendantOrSelfAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#ConstructionMode">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -910,7 +946,7 @@
     <cov:clauseNumber>doc-core-ConstructionDecl</cov:clauseNumber>
     <skos:definition xml:lang="en">The policy that says whether a constructed element keeps the type annotations of its content.</skos:definition>
     <rdfs:label xml:lang="en">construction mode</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A76"/>
+    <owl:equivalentClass rdf:nodeID="A39"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -925,14 +961,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A75">
-    <rdf:rest rdf:nodeID="A77"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#descendantAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A78">
-    <owl:distinctMembers rdf:nodeID="A79"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#CoreFilterExpression">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -952,17 +980,9 @@
     <xqsem:hasConstructionMode rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#stripConstruction"/>
     <xqsem:hasBoundarySpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveBoundary"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#orderedMode"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A65">
-    <rdf:rest rdf:nodeID="A80"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveNoInherit"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A59">
-    <rdf:rest rdf:nodeID="A57"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveBoundary"/>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A83"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#selfAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#hasBoundarySpace">
     <cov:clauseNumber>4-7-1-4-boundary-whitespace</cov:clauseNumber>
@@ -972,6 +992,14 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#StaticEnvironment"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A84">
+    <rdf:rest rdf:nodeID="A85"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#descendantOrSelfAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A59"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreSequenceTypeExpression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#CoreLetExpression">
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreExpression"/>
@@ -985,9 +1013,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A81">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreArithmeticExpression"/>
+  <rdf:Description rdf:nodeID="A86">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreQuantifiedExpression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#CoreForExpression">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -1011,9 +1039,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#SubtypingJudgment"/>
+  <rdf:Description rdf:nodeID="A81">
+    <rdf:rest rdf:nodeID="A84"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#selfAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#FormalSequenceType">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#FormalItemType"/>
@@ -1026,18 +1054,6 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreExpression"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <cov:clauseNumber>sequencetype</cov:clauseNumber>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A80">
-    <rdf:rest rdf:nodeID="A82"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#noPreserveInherit"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A70"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#followingSiblingAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:nodeID="A83"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreFilterExpression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#hasDynamicEnvironment">
     <cov:clauseNumber>jd_has_type</cov:clauseNumber>
@@ -1054,13 +1070,9 @@
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A79">
-    <rdf:rest rdf:nodeID="A17"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveConstruction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A69">
-    <rdf:rest rdf:nodeID="A81"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreSequenceExpression"/>
+  <rdf:Description rdf:nodeID="A60">
+    <owl:oneOf rdf:nodeID="A73"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#SubtypingJudgment">
     <skos:definition xml:lang="en">A situation in which one formal sequence type is a subtype of another.</skos:definition>
@@ -1086,6 +1098,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#stripBoundary"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#CoreExpression">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#StaticEnvironment"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Judgment"/>
@@ -1099,21 +1115,29 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#DynamicEnvironment"/>
     <cov:clauseNumber>prod-core-Char</cov:clauseNumber>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A82">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#noPreserveNoInherit"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#noPreserveInherit">
     <rdfs:label xml:lang="en">no-preserve, inherit</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CopyNamespacesMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <owl:oneOf rdf:nodeID="A87"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#ancestorAxis">
     <rdfs:label xml:lang="en">ancestor</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Axis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A83">
-    <rdf:rest rdf:nodeID="A13"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreSequenceTypeExpression"/>
+  <rdf:Description rdf:nodeID="A61">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#stripConstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A85">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#ancestorOrSelfAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#childAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#unorderedMode">
     <rdfs:label xml:lang="en">unordered</rdfs:label>
@@ -1130,14 +1154,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <rdf:rest rdf:nodeID="A47"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveInherit"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A84">
-    <owl:distinctMembers rdf:nodeID="A35"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#AuxiliaryFunction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
@@ -1150,17 +1166,13 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The function bodies stay recorded. The owner signature is a function item, which is false here.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A85">
-    <rdf:rest rdf:nodeID="A86"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreIfExpression"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
+  <rdf:Description rdf:nodeID="A34">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#unorderedMode"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#emptyLeast"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A39">
-    <rdf:rest rdf:nodeID="A74"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveBoundary"/>
+  <rdf:Description rdf:nodeID="A54">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#noPreserveNoInherit"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#hasOrderingMode">
     <cov:clauseNumber>doc-xquery-OrderingModeDecl</cov:clauseNumber>
@@ -1171,10 +1183,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A86">
-    <rdf:rest rdf:nodeID="A87"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreQuantifiedExpression"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#CoreStep">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Also a core expression form. The step is not the axis.</rdfs:comment>
@@ -1184,10 +1192,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreExpression"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreExpressionForm"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A76">
-    <owl:oneOf rdf:nodeID="A15"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#FunctionDeclaration">
@@ -1210,10 +1214,6 @@
     <rdfs:label xml:lang="en">descendant-or-self</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Axis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#stripConstruction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#DynamicEnvironment">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Its static components are the 2010 components.</rdfs:comment>
@@ -1225,17 +1225,21 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A46">
-    <rdf:rest rdf:nodeID="A88"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreForExpression"/>
+  <rdf:Description rdf:nodeID="A88">
+    <owl:distinctMembers rdf:nodeID="A56"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A51">
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreLogicalExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A87">
+    <rdf:rest rdf:nodeID="A80"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#preserveInherit"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A66">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#namespaceAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A77">
-    <rdf:rest rdf:nodeID="A73"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#parentAxis"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#stripConstruction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#CoreArithmeticExpression">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
@@ -1260,10 +1264,6 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Prolog"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreExpression"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A62">
-    <owl:oneOf rdf:nodeID="A18"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#hasFocus">
     <cov:clauseNumber>jd_func_qname_expands_to</cov:clauseNumber>
     <skos:definition xml:lang="en">Relates a dynamic environment to its focus.</skos:definition>
@@ -1280,9 +1280,9 @@
     <skos:definition xml:lang="en">One of the thirteen axes of the 14 December 2010 formal semantics, including the namespace axis.</skos:definition>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdfs:label xml:lang="en">axis</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A42"/>
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreExpression"/>
-    <owl:equivalentClass rdf:nodeID="A31"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreStep"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
@@ -1303,13 +1303,13 @@
     <rdfs:label xml:lang="en">preserve, no-inherit</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CopyNamespacesMode"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A88">
-    <rdf:rest rdf:nodeID="A85"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreLetExpression"/>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#precedingAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:nodeID="A72"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreConstructor"/>
+  <rdf:Description rdf:nodeID="A75">
+    <rdf:rest rdf:nodeID="A86"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CoreIfExpression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#XQuery10Language">
     <rdfs:label xml:lang="en">XQuery 1.0 language</rdfs:label>
@@ -1323,10 +1323,6 @@
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#FormalSemanticsLanguage"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A87">
-    <rdf:rest rdf:nodeID="A52"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#CorePathExpression"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqsem#NormalizationJudgment">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#language"/>
     <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
@@ -1337,5 +1333,9 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#Judgment"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A57">
+    <rdf:rest rdf:nodeID="A69"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqsem#descendantAxis"/>
   </rdf:Description>
 </rdf:RDF>
