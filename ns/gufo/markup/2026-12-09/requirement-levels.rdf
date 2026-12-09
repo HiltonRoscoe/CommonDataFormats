@@ -45,41 +45,33 @@
     <owl:oneOf rdf:nodeID="A0"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mayLevel"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustNotLevel"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldLevel"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldNotLevel"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#mustLevel">
     <cov:clauseNumber>13</cov:clauseNumber>
     <skos:definition xml:lang="en">Absolute requirement level denoted by the uppercase key words MUST, REQUIRED, or SHALL.</skos:definition>
     <rdfs:label xml:lang="en">MUST requirement level</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#RequirementLevel"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mayLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldNotLevel"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#mustNotLevel">
     <cov:clauseNumber>13</cov:clauseNumber>
     <skos:definition xml:lang="en">Absolute prohibition level denoted by the uppercase key words MUST NOT or SHALL NOT.</skos:definition>
     <rdfs:label xml:lang="en">MUST NOT requirement level</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#RequirementLevel"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustNotLevel"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#Bcp14CaseRule">
     <cov:clauseNumber>15</cov:clauseNumber>
@@ -88,10 +80,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mayLevel"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#requirement-levels">
     <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/markup/2026-12-05/requirement-levels"/>
@@ -118,6 +106,10 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldLevel"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#shouldNotLevel">
     <cov:clauseNumber>13</cov:clauseNumber>
     <skos:definition xml:lang="en">Discouraged requirement level denoted by the uppercase key words SHOULD NOT or NOT RECOMMENDED, where particular circumstances may permit the behavior.</skos:definition>
@@ -130,26 +122,34 @@
     <rdfs:label xml:lang="en">SHOULD requirement level</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#RequirementLevel"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldNotLevel"/>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustNotLevel"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A9">
     <owl:distinctMembers rdf:nodeID="A10"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldLevel"/>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldNotLevel"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustNotLevel"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#mayLevel">
     <cov:clauseNumber>13</cov:clauseNumber>
     <skos:definition xml:lang="en">Optional requirement level denoted by the uppercase key words MAY or OPTIONAL.</skos:definition>
     <rdfs:label xml:lang="en">MAY requirement level</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#RequirementLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mayLevel"/>
   </rdf:Description>
 </rdf:RDF>
