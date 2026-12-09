@@ -34,10 +34,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#DateTimeOperator"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#ContextFunction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The body of a member is not an axiom of this class.</rdfs:comment>
@@ -49,6 +45,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:members rdf:nodeID="A1"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#NumericOperator">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The body of a member is not an axiom of this class.</rdfs:comment>
@@ -59,6 +59,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#OperatorSignature"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#QNameOperator"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#NamespaceBinding">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
@@ -81,9 +85,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#NumericFunction"/>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#UriFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#BooleanOperator"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#usesDynamicContext">
     <cov:clauseNumber>1.7.4</cov:clauseNumber>
@@ -100,14 +108,6 @@
     <fo31:prefix>err</fo31:prefix>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#NamespaceBinding"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#DurationOperator"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#SequenceFunction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#FocusDependentFunction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The focus stays in XPath 3.1. A zero-argument form of another signature is not this class.</rdfs:comment>
@@ -119,10 +119,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#ConstructorFunction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#castResult">
     <cov:clauseNumber>19</cov:clauseNumber>
     <skos:definition xml:lang="en">Relates a cast to the sequence it produces. The conversion table does not compute that sequence.</skos:definition>
@@ -131,6 +127,10 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#Cast"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#ArrayFunction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#RegularExpression">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
@@ -144,11 +144,19 @@
   </rdf:Description>
   <rdf:Description rdf:nodeID="A9">
     <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#SequenceFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A6"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#NumericOperator"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:nodeID="A12"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#UriFunction"/>
+    <owl:members rdf:nodeID="A12"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#MapFunction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#definesSignature">
     <cov:clauseNumber>1.1</cov:clauseNumber>
@@ -190,17 +198,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A13"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#MapFunction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#NodeFunction"/>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#ContextFunction"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A16"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#BinaryOperator"/>
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#StringFunction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#namespaceUri">
     <cov:clauseNumber>1.2</cov:clauseNumber>
@@ -222,6 +226,10 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#BinaryOperator"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#BinaryOperator">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
@@ -251,16 +259,16 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <owl:members rdf:nodeID="A9"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#arrayNamespace">
     <rdfs:comment xml:lang="en">The prefix for functions that read or build an array. The array itself stays in the data model.</rdfs:comment>
     <rdfs:label xml:lang="en">array</rdfs:label>
     <fo31:namespaceUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/2005/xpath-functions/array</fo31:namespaceUri>
     <fo31:prefix>array</fo31:prefix>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#NamespaceBinding"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#BooleanFunction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#applies">
     <cov:clauseNumber>1.7.4</cov:clauseNumber>
@@ -269,10 +277,6 @@
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#Signature"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#FunctionApplication"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#BooleanOperator"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#QNameFunction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
@@ -330,6 +334,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#QNameFunction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#Cast">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
     <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The table of allowed pairs is not an axiom of this class. A cast is not a function signature.</rdfs:comment>
@@ -365,6 +373,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#DurationFunction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#Accessor">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The body of a member is not an axiom of this class.</rdfs:comment>
@@ -375,10 +387,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#FunctionSignature"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:nodeID="A14"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#QNameFunction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#DurationFunction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
@@ -391,13 +399,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdf:rest rdf:nodeID="A20"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#DurationFunction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
+  <rdf:Description rdf:nodeID="A14">
     <rdf:rest rdf:nodeID="A21"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#ContextFunction"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#HigherOrderFunction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#HigherOrderFunction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
@@ -410,9 +414,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#QNameOperator"/>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#DateTimeOperator"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#castSource">
     <cov:clauseNumber>19</cov:clauseNumber>
@@ -433,6 +437,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#NotationOperator"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#FunctionFailure">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
     <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. Error codes are a registry, not one class per code. The failure is not the signature.</rdfs:comment>
@@ -443,6 +451,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicError"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#NodeFunction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#ContextDependentFunction">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -499,15 +511,15 @@
     <fo31:prefix>math</fo31:prefix>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#NamespaceBinding"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#NumericFunction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#opPrefix">
     <rdfs:comment xml:lang="en">The conventional prefix for operator signatures. No namespace URI is assigned, and an implementation need not expose these signatures as function items.</rdfs:comment>
     <rdfs:label xml:lang="en">op</rdfs:label>
     <fo31:prefix>op</fo31:prefix>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#NamespaceBinding"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#ArrayFunction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#codepointCollation">
     <cov:clauseNumber>5.3.2</cov:clauseNumber>
@@ -535,10 +547,6 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#FunctionApplication"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#StringFunction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#prefix">
     <cov:clauseNumber>1.2</cov:clauseNumber>
@@ -578,10 +586,6 @@
     <fo31:prefix>output</fo31:prefix>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#NamespaceBinding"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A18"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#DateTimeFunction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#UriFunction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The body of a member is not an axiom of this class.</rdfs:comment>
@@ -600,14 +604,6 @@
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#NamespaceBinding"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#Signature"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <owl:members rdf:nodeID="A23"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <rdf:rest rdf:nodeID="A24"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#HigherOrderFunction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#QNameOperator">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
@@ -659,6 +655,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#DateTimeFunction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#BooleanOperator">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The body of a member is not an axiom of this class.</rdfs:comment>
@@ -679,8 +679,8 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#BooleanFunction"/>
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#Accessor"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#JsonFunction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
@@ -704,9 +704,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#Accessor"/>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#ConstructorFunction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#DurationOperator">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
@@ -747,14 +747,6 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#FunctionApplication"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#NotationOperator"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#JsonFunction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#DecimalFormat">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A format is not a numeric value.</rdfs:comment>
@@ -787,6 +779,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#JsonFunction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#StringFunction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#library"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The body of a member is not an axiom of this class.</rdfs:comment>
@@ -808,6 +804,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#FunctionSignature"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#DurationOperator"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#hasArgument">
     <cov:clauseNumber>1.4</cov:clauseNumber>
