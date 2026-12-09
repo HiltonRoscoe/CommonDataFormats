@@ -1,0 +1,818 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xsddt="https://hiltonroscoe.com/ns/gufo/xsddt#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#ENTITY">
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <rdfs:label xml:lang="en">ENTITY</rdfs:label>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from NCName. It is not disjoint with ID or IDREF.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#NCName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#normalizedString">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#replace"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#string"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from string by replacing each tab, line feed, and carriage return with a space.</skos:definition>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">normalizedString</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#double"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#decimal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderTotal"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdfs:label xml:lang="en">decimal</rdfs:label>
+    <skos:definition xml:lang="en">The primitive datatype of decimal numbers of arbitrary precision.</skos:definition>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#NMTOKENS">
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#listVariety"/>
+    <skos:definition xml:lang="en">An ordinary list datatype whose item type is NMTOKEN. The base type is anySimpleType.</skos:definition>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anySimpleType"/>
+    <rdfs:label xml:lang="en">NMTOKENS</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ListDatatype"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:itemType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#NMTOKEN"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#dateTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <skos:definition xml:lang="en">The primitive datatype of date and time values with an optional timezone. The seven-property construction stays recorded.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdfs:label xml:lang="en">dateTime</rdfs:label>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderPartial"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#base64Binary"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#dayTimeDuration">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdfs:label xml:lang="en">dayTimeDuration</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#duration"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from duration whose year and month components are zero. Ordering stays partial.</skos:definition>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderPartial"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#gMonthDay"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#time"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#gYearMonth"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#NOTATION">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">The primitive datatype whose values are QNames of notations declared in the current schema. Its derivation base is anyAtomicType. Its value space is a subset of QName. The lexical mapping depends on namespace context.</skos:definition>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <rdfs:label xml:lang="en">NOTATION</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#hexBinary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#ID">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#NCName"/>
+    <rdfs:label xml:lang="en">ID</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from NCName. It is not disjoint with IDREF or ENTITY.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#QName">
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdfs:label xml:lang="en">QName</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <skos:definition xml:lang="en">The primitive datatype of qualified names. The lexical mapping depends on namespace context, so there is no canonical mapping. A value may use a URI namespace name or, under the 1.1-based definitions, a non-URI IRI.</skos:definition>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:members rdf:nodeID="A14"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#IDREFS">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <xsddt:itemType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#IDREF"/>
+    <skos:definition xml:lang="en">An ordinary list datatype whose item type is IDREF. The base type is anySimpleType.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">IDREFS</rdfs:label>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#listVariety"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anySimpleType"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ListDatatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#duration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <skos:definition xml:lang="en">The primitive datatype of durations with year, month, day, hour, minute, and second components. Ordering is partial.</skos:definition>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderPartial"/>
+    <rdfs:label xml:lang="en">duration</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#builtins">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:comment xml:lang="en">Primitive, ordinary, and list built-in datatypes of XSD 1.1 Part 2. No XDM class.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-XSD 1.1 Part 2 built-in datatypes</dc:title>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt/2026-12-09/builtins"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#values"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt/2026-12-05/builtins"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#int">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#long"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderTotal"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from long. The closed 32-bit range is a numeric limit and is not a separate class.</skos:definition>
+    <rdfs:label xml:lang="en">int</rdfs:label>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyURI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#unsignedShort">
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from unsignedInt. The closed unsigned 16-bit range is a numeric limit.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#unsignedInt"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderTotal"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdfs:label xml:lang="en">unsignedShort</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#string">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <rdfs:label xml:lang="en">string</rdfs:label>
+    <skos:definition xml:lang="en">The primitive datatype of character strings, with no whitespace replacement.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#preserve"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#float">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">float</rdfs:label>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderPartial"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <skos:definition xml:lang="en">The primitive datatype of IEEE 754-2008 binary32 values, including NaN and the infinities. The numeric construction stays recorded.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#integer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from decimal whose values have no fractional part.</skos:definition>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#decimal"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdfs:label xml:lang="en">integer</rdfs:label>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderTotal"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#NMTOKEN">
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from token whose values are XML name tokens.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#token"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <rdfs:label xml:lang="en">NMTOKEN</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#time">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <skos:definition xml:lang="en">The primitive datatype of time-of-day values with an optional timezone.</skos:definition>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderPartial"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdfs:label xml:lang="en">time</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#language">
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#token"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdfs:label xml:lang="en">language</rdfs:label>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from token whose lexical forms are language tags. The tag grammar is BCP 47, cited and not re-axiomatized.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#anyURI">
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdfs:label xml:lang="en">anyURI</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <skos:definition xml:lang="en">The primitive datatype of IRIs. The character grammar is not re-axiomatized here.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#gDay"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#boolean">
+    <skos:definition xml:lang="en">The primitive datatype whose values are the two truth values.</skos:definition>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">boolean</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#base64Binary">
+    <skos:definition xml:lang="en">The primitive datatype of binary octets written in base64. The alphabet is the one in RFC 3548.</skos:definition>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdfs:label xml:lang="en">base64Binary</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#duration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#token">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#normalizedString"/>
+    <rdfs:label xml:lang="en">token</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from normalizedString by collapsing whitespace and trimming the ends.</skos:definition>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#byte">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdfs:label xml:lang="en">byte</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderTotal"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#short"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from short. The closed 8-bit range is a numeric limit and is not a separate class.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#gYearMonth">
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <skos:definition xml:lang="en">The primitive datatype of a year and a month, with an optional timezone.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderPartial"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdfs:label xml:lang="en">gYearMonth</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#hexBinary">
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <skos:definition xml:lang="en">The primitive datatype of binary octets written in hexadecimal.</skos:definition>
+    <rdfs:label xml:lang="en">hexBinary</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#gMonthDay">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderPartial"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <skos:definition xml:lang="en">The primitive datatype of a month and a day, with an optional timezone.</skos:definition>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdfs:label xml:lang="en">gMonthDay</rdfs:label>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#QName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#ENTITIES">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anySimpleType"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#listVariety"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <rdfs:label xml:lang="en">ENTITIES</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:itemType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ENTITY"/>
+    <skos:definition xml:lang="en">An ordinary list datatype whose item type is ENTITY. The base type is anySimpleType.</skos:definition>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ListDatatype"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#negativeInteger">
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#nonNegativeInteger"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderTotal"/>
+    <rdfs:label xml:lang="en">negativeInteger</rdfs:label>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from nonPositiveInteger whose values are less than zero.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#nonPositiveInteger"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#double">
+    <rdfs:label xml:lang="en">double</rdfs:label>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <skos:definition xml:lang="en">The primitive datatype of IEEE 754-2008 binary64 values, including NaN and the infinities. The numeric construction stays recorded.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderPartial"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#yearMonthDuration">
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#duration"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from duration whose day, hour, minute, and second components are zero. Ordering stays partial.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <rdfs:label xml:lang="en">yearMonthDuration</rdfs:label>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#dayTimeDuration"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderPartial"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#unsignedLong">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <rdfs:label xml:lang="en">unsignedLong</rdfs:label>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from nonNegativeInteger. The closed unsigned 64-bit range is a numeric limit.</skos:definition>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#nonNegativeInteger"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderTotal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#gMonth">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderPartial"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">The primitive datatype of a month, with an optional timezone.</skos:definition>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">gMonth</rdfs:label>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#dateTimeStamp">
+    <rdfs:label xml:lang="en">dateTimeStamp</rdfs:label>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderPartial"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from dateTime whose timezone is present.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#dateTime"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#IDREF">
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#NCName"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdfs:label xml:lang="en">IDREF</rdfs:label>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from NCName. It is not disjoint with ID or ENTITY.</skos:definition>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#nonNegativeInteger">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">nonNegativeInteger</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#integer"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from integer whose values are greater than or equal to zero. Zero is also a non-positive integer.</skos:definition>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderTotal"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#short">
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#int"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderTotal"/>
+    <rdfs:label xml:lang="en">short</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from int. The closed 16-bit range is a numeric limit and is not a separate class.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#unsignedByte">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderTotal"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#unsignedShort"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdfs:label xml:lang="en">unsignedByte</rdfs:label>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from unsignedShort. The closed unsigned 8-bit range is a numeric limit.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#date">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderPartial"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdfs:label xml:lang="en">date</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <skos:definition xml:lang="en">The primitive datatype of calendar dates with an optional timezone. Year zero is included.</skos:definition>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#gDay">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdfs:label xml:lang="en">gDay</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderPartial"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <skos:definition xml:lang="en">The primitive datatype of a day of the month, with an optional timezone.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#positiveInteger">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#nonPositiveInteger"/>
+    <rdfs:label xml:lang="en">positiveInteger</rdfs:label>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#nonNegativeInteger"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderTotal"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from nonNegativeInteger whose values are greater than zero.</skos:definition>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#NCName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Name"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <rdfs:label xml:lang="en">NCName</rdfs:label>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from Name whose values contain no colon.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#nonPositiveInteger">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderTotal"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#integer"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from integer whose values are less than or equal to zero. Zero is also a non-negative integer.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdfs:label xml:lang="en">nonPositiveInteger</rdfs:label>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#gMonth"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#unsignedInt">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#unsignedLong"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderTotal"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdfs:label xml:lang="en">unsignedInt</rdfs:label>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from unsignedLong. The closed unsigned 32-bit range is a numeric limit.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#Name">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#token"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from token whose values are XML names.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#gYear"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#long">
+    <rdfs:label xml:lang="en">long</rdfs:label>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <skos:definition xml:lang="en">An ordinary atomic datatype derived from integer. The closed 64-bit range is a numeric limit and is not a separate class.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#integer"/>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderTotal"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#gYear">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype class is not an abstract individual and is not a subclass of the value it classifies.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">gYear</rdfs:label>
+    <xsddt:hasOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderPartial"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <skos:definition xml:lang="en">The primitive datatype of a year, with an optional timezone.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <xsddt:hasWhiteSpace rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+  </rdf:Description>
+</rdf:RDF>

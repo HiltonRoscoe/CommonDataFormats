@@ -1,0 +1,577 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xsddt="https://hiltonroscoe.com/ns/gufo/xsddt#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SpecialDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#LocalNameValue">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The local-name part of a QName value.</skos:definition>
+    <rdfs:label xml:lang="en">local name value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#LexicalSpace">
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The set of lexical forms that a lexical mapping sends to values of a datatype.</skos:definition>
+    <rdfs:label xml:lang="en">lexical space</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType">
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdfs:label xml:lang="en">anyAtomicType</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <skos:definition xml:lang="en">The special atomic datatype whose value space is every atomic value. Every primitive datatype is derived from it.</skos:definition>
+    <rdfs:comment xml:lang="en">Types, then Type. Not an abstract individual and not a subclass of AtomicValue. Not a primitive.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SpecialDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anySimpleType"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#unionVariety">
+    <rdfs:label xml:lang="en">union</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Variety"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#Xml11BasedDefinitions">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a class of https://hiltonroscoe.com/ns/gufo/xml11#.</rdfs:comment>
+    <skos:definition xml:lang="en">The datatype definitions that follow XML 1.1 and Namespaces in XML 1.1. A namespace name in that family is an IRI and need not be a URI.</skos:definition>
+    <rdfs:label xml:lang="en">XML 1.1-based datatype definitions</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#XmlEditionDefinitions"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#Xsd11DatatypesRecommendation">
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The parent is markup:Recommendation.</rdfs:comment>
+    <skos:definition xml:lang="en">The W3C Recommendation that states XSD 1.1 Part 2: Datatypes. The edition of 5 April 2012 is the tracked edition. XML Schema Part 2: Datatypes Second Edition, 28 October 2004, is an earlier edition, cited and not imported.</skos:definition>
+    <rdfs:label xml:lang="en">XSD 1.1 Part 2 recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#hasLexicalSpace">
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#LexicalSpace"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <skos:definition xml:lang="en">Relates a datatype to its lexical space.</skos:definition>
+    <rdfs:label xml:lang="en">has lexical space</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#memberType">
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#UnionDatatype"/>
+    <skos:definition xml:lang="en">Relates a union datatype to one datatype whose values belong to the union. A special datatype is not a member.</skos:definition>
+    <rdfs:label xml:lang="en">member type</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleTypeDefinition">
+    <cov:clauseNumber>4.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with the element.</rdfs:comment>
+    <skos:definition xml:lang="en">A schema component that describes one datatype. Two simple type definitions can describe the same datatype. The definition is not the element that spells it and not the datatype.</skos:definition>
+    <rdfs:label xml:lang="en">simple type definition</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleTypeElement"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#Xml11CharacterRules">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a class of https://hiltonroscoe.com/ns/gufo/xml11#.</rdfs:comment>
+    <skos:definition xml:lang="en">The character rules of XML 1.1 Second Edition, including NEL. Stated here because that ontology is not imported.</skos:definition>
+    <rdfs:label xml:lang="en">XML 1.1 character rules</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#CharacterRuleSet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype">
+    <cov:clauseNumber>2.4.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Types, then Type. An atomic datatype classifies atomic values. It is not itself an atomic value and it is not a subclass of AtomicValue.</rdfs:comment>
+    <skos:definition xml:lang="en">A datatype whose value space is a set of atomic values. anyAtomicType and every datatype derived from it by restriction are atomic datatypes.</skos:definition>
+    <rdfs:label xml:lang="en">atomic datatype</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#NamespaceNameValue">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A namespace name carried by a QName value. Under the 1.0-based definitions it is a URI. Under the 1.1-based definitions it is an IRI and need not be a URI.</skos:definition>
+    <rdfs:label xml:lang="en">namespace name value</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AbsentNamespace"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#NamespaceSlot"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#CharacterRuleSet">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not an element.</rdfs:comment>
+    <skos:definition xml:lang="en">The character rules of one XML edition, including which characters may appear in a simple-type spelling.</skos:definition>
+    <rdfs:label xml:lang="en">character rule set</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#QNameValue">
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of the QName datatype and not an expanded name.</rdfs:comment>
+    <skos:definition xml:lang="en">An atomic value classified by the QName datatype. It is the value, not the datatype.</skos:definition>
+    <rdfs:label xml:lang="en">QName value</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety">
+    <rdfs:label xml:lang="en">atomic</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Variety"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#AbsentNamespace">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The empty namespace slot of an unprefixed QName that is not bound to a namespace.</skos:definition>
+    <rdfs:label xml:lang="en">absent namespace</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#NamespaceSlot"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#XmlEditionDefinitions">
+    <cov:clauseNumber>1.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not an import of either edition.</rdfs:comment>
+    <skos:definition xml:lang="en">The XML and Namespaces in XML definitions that a processor uses for the datatypes that depend on them. Section 1.3 leaves the choice between the 1.0 definitions and the 1.1 definitions implementation-defined.</skos:definition>
+    <rdfs:label xml:lang="en">XML edition definitions</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#unionVariety"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#hasVariety"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#anyType">
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Types, then Type. No particular superclass: complex values are outside this part. Not an atomic value and not an XDM node.</rdfs:comment>
+    <skos:definition xml:lang="en">The ur-type. Every simple value and every complex value is in its value space. This part does not model complex values as elements or as abstract individuals.</skos:definition>
+    <rdfs:label xml:lang="en">anyType</rdfs:label>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#absentVariety"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SpecialDatatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#Xsd11DatatypesLanguage">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The formal language of datatypes, lexical mappings, and facets defined by this Recommendation.</skos:definition>
+    <rdfs:label xml:lang="en">XSD 1.1 datatype language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#absentVariety"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:allValuesFrom rdf:nodeID="A0"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#memberType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#hasDatatype">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. Does not make the datatype a subclass of the value.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Value"/>
+    <skos:definition xml:lang="en">Relates a value to a datatype that classifies it. The value is the abstract individual. The datatype is a type and is not that value.</skos:definition>
+    <rdfs:label xml:lang="en">has datatype</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#unionVariety"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#hasVariety"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#UriNamespaceName">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a second IRI class from another specification.</rdfs:comment>
+    <skos:definition xml:lang="en">A namespace name that is a URI. The 1.0-based QName datatype requires this.</skos:definition>
+    <rdfs:label xml:lang="en">URI namespace name</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#NonUriIriNamespaceName"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#NamespaceNameValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#hasItem">
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ListValue"/>
+    <skos:definition xml:lang="en">Relates a list value to one atomic value in the sequence.</skos:definition>
+    <rdfs:label xml:lang="en">has item</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#hasVariety">
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Variety"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <skos:definition xml:lang="en">Relates a datatype to its one variety.</skos:definition>
+    <rdfs:label xml:lang="en">has variety</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ListDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleValue">
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A value in the value space of a simple datatype. Complex values are not simple values.</skos:definition>
+    <rdfs:label xml:lang="en">simple value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Value"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#spells">
+    <rdfs:comment xml:lang="en">Not a relator. The two ends are an object and an abstract individual, so this property does not mediate two endurants.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleTypeDefinition"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleTypeElement"/>
+    <skos:definition xml:lang="en">Relates a simple-type element to the simple type definition it spells. The element is not the definition.</skos:definition>
+    <rdfs:label xml:lang="en">spells</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#Literal">
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not an element.</rdfs:comment>
+    <skos:definition xml:lang="en">A lexical form paired with the datatype that maps it. The literal is not the value it denotes.</skos:definition>
+    <rdfs:label xml:lang="en">literal</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#values">
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <dc:title xml:lang="en">gUFO-XSD 1.1 Part 2 value decision</dc:title>
+    <rdfs:comment xml:lang="en">
+        Value decision for XSD 1.1 Part 2 Datatypes, before any XDM class.
+        A datatype that classifies values is a gufo:Type and is not an abstract individual.
+        It is not a subclass of the value it classifies.
+        An atomic value is the abstract individual.
+        No class in https://hiltonroscoe.com/ns/gufo/xdm# is declared.
+        The spine imports gUFO and markup only.
+    </rdfs:comment>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt/2026-12-05/values"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt/2026-12-09/values"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#Xml10CharacterRules">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A local statement of the owner axiom that is false of an XML 1.1 element. Not a class of https://hiltonroscoe.com/ns/gufo/xml#.</rdfs:comment>
+    <skos:definition xml:lang="en">The character rules of XML 1.0 Fifth Edition, stated here because that ontology is not imported. NEL is not a character in that edition.</skos:definition>
+    <rdfs:label xml:lang="en">XML 1.0 character rules</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Xml11CharacterRules"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#CharacterRuleSet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#absentVariety">
+    <rdfs:label xml:lang="en">absent</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Variety"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue">
+    <cov:clauseNumber>2.4.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with list values.</rdfs:comment>
+    <skos:definition xml:lang="en">An elementary value that is not a list built from other values of this datatype system.</skos:definition>
+    <rdfs:label xml:lang="en">atomic value</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ListValue"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#denotes">
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">An object property. Not a relator. The literal and the value are abstract individuals, not endurants.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Value"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Literal"/>
+    <skos:definition xml:lang="en">The lexical mapping from a literal to the value it denotes. QName and NOTATION have no canonical mapping because the mapping depends on namespace context.</skos:definition>
+    <rdfs:label xml:lang="en">denotes</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype is not an abstract individual and is not a subclass of the value it classifies. anyType classifies complex values that this part does not model as individuals.</rdfs:comment>
+    <skos:definition xml:lang="en">A datatype that classifies values. It has a value space, a lexical space, and a lexical mapping. It is not the simple type definition that describes it.</skos:definition>
+    <rdfs:label xml:lang="en">datatype</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#baseType">
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <skos:definition xml:lang="en">Relates a datatype to the datatype it is derived from. For a list, the base is anySimpleType and not the item type.</skos:definition>
+    <rdfs:label xml:lang="en">base type</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#NamespaceSlot"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#namespaceNameValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#anySimpleType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">The special datatype whose value space is every simple value. It is the base of every list datatype and every union datatype.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdfs:label xml:lang="en">anySimpleType</rdfs:label>
+    <rdfs:comment xml:lang="en">Types, then Type. Not an abstract individual and not a subclass of SimpleValue.</rdfs:comment>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SpecialDatatype"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#absentVariety"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype">
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Types, then Type. A primitive is an atomic datatype. It is not a special datatype.</rdfs:comment>
+    <skos:definition xml:lang="en">An atomic datatype whose value space is defined by this Recommendation rather than by derivation from another primitive.</skos:definition>
+    <rdfs:label xml:lang="en">primitive datatype</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SpecialDatatype"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#YearZeroDate">
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a datatype and not a subclass of the date datatype.</rdfs:comment>
+    <skos:definition xml:lang="en">A date value whose year number is zero, in the astronomical numbering this edition uses. The earlier edition excluded year zero. The value is not the date datatype.</skos:definition>
+    <rdfs:label xml:lang="en">year-zero date</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Xsd10Date"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#localNameValue">
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#LocalNameValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#QNameValue"/>
+    <skos:definition xml:lang="en">Relates a QName value to its one local name.</skos:definition>
+    <rdfs:label xml:lang="en">local name value</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:allValuesFrom rdf:nodeID="A10"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#itemType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#usesCharacterRules">
+    <rdfs:comment xml:lang="en">Not a relator. The element is not the rule set.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#CharacterRuleSet"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleTypeElement"/>
+    <skos:definition xml:lang="en">Relates a simple-type element to the one character-rule set of the XML edition it is spelled in.</skos:definition>
+    <rdfs:label xml:lang="en">uses character rules</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:distinctMembers rdf:nodeID="A1"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#NamespaceSlot">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The namespace part of a QName value: either a namespace name or the absence of one.</skos:definition>
+    <rdfs:label xml:lang="en">namespace slot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#NonUriIriNamespaceName">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with URI namespace names.</rdfs:comment>
+    <skos:definition xml:lang="en">A namespace name that is an IRI and not a URI. The 1.1-based definitions admit it. The 1.0-based QName datatype does not.</skos:definition>
+    <rdfs:label xml:lang="en">non-URI IRI namespace name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#NamespaceNameValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#itemType">
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ListDatatype"/>
+    <skos:definition xml:lang="en">Relates a list datatype to the datatype of the atomic values in each list. The item type is not a list datatype.</skos:definition>
+    <rdfs:label xml:lang="en">item type</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#ListValue">
+    <cov:clauseNumber>2.4.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with atomic values.</rdfs:comment>
+    <skos:definition xml:lang="en">A finite sequence of atomic values. A list value is not itself an atomic value.</skos:definition>
+    <rdfs:label xml:lang="en">list value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#describesDatatype">
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleTypeDefinition"/>
+    <skos:definition xml:lang="en">Relates a simple type definition to the one datatype it describes.</skos:definition>
+    <rdfs:label xml:lang="en">describes datatype</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#SpecialDatatype">
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Types, then Type.</rdfs:comment>
+    <skos:definition xml:lang="en">One of the three special datatypes anyType, anySimpleType, and anyAtomicType. A special datatype is not a primitive and not an ordinary derived datatype.</skos:definition>
+    <rdfs:label xml:lang="en">special datatype</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#namespaceNameValue">
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#NamespaceSlot"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#QNameValue"/>
+    <skos:definition xml:lang="en">Relates a QName value to its one namespace slot.</skos:definition>
+    <rdfs:label xml:lang="en">namespace name value</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#ListDatatype">
+    <rdfs:subClassOf rdf:nodeID="A13"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <cov:clauseNumber>2.4.1</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#UnionDatatype"/>
+    <rdfs:subClassOf rdf:nodeID="A11"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A list datatype classifies list values. It is not a subclass of ListValue.</rdfs:comment>
+    <skos:definition xml:lang="en">A datatype whose values are finite sequences of values of an item type. The item type is not itself a list datatype. The derivation base of a list is anySimpleType, not the item type.</skos:definition>
+    <rdfs:label xml:lang="en">list datatype</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#UnionDatatype">
+    <rdfs:subClassOf rdf:nodeID="A9"/>
+    <rdfs:label xml:lang="en">union datatype</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ListDatatype"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A union datatype classifies simple values. It is not a subclass of SimpleValue.</rdfs:comment>
+    <skos:definition xml:lang="en">A datatype whose value space is the union of the value spaces of its member datatypes, or a facet restriction of such a union. A special datatype is not a member of a union.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A8"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <cov:clauseNumber>2.4.1</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#Xml10BasedDefinitions">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with the 1.1-based definitions. Not a class of https://hiltonroscoe.com/ns/gufo/xml#.</rdfs:comment>
+    <skos:definition xml:lang="en">The datatype definitions that follow XML 1.0 and Namespaces in XML 1.0. A namespace name in that family is a URI.</skos:definition>
+    <rdfs:label xml:lang="en">XML 1.0-based datatype definitions</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Xml11BasedDefinitions"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#XmlEditionDefinitions"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#Value">
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a quality and not an XDM item.</rdfs:comment>
+    <skos:definition xml:lang="en">An abstraction in a value space. The specification prescribes no internal representation of a value.</skos:definition>
+    <rdfs:label xml:lang="en">value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#listVariety"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#LocalNameValue"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#localNameValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleTypeElement">
+    <cov:clauseNumber>4.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Kind, under functional complex. Section 1.3 makes the XML edition implementation-defined, so this element is not a subclass of an XML 1.1 element or an XML 1.0 element. This owner axiom is false of it: the element obeys XML 1.1 character rules, including NEL. A simple-type spelling may use XML 1.0 character rules.</rdfs:comment>
+    <skos:definition xml:lang="en">An element in the XML transfer syntax that spells a simple type definition. The element is not the definition and not the datatype.</skos:definition>
+    <rdfs:label xml:lang="en">simple type element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype">
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Types, then Type.</rdfs:comment>
+    <skos:definition xml:lang="en">A datatype derived by restriction, list, or union from another datatype. Built-in ordinary datatypes and user-derived datatypes are both ordinary.</skos:definition>
+    <rdfs:label xml:lang="en">ordinary datatype</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#PrimitiveDatatype"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SpecialDatatype"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#listVariety">
+    <rdfs:label xml:lang="en">list</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Variety"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#Variety">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The atomic, list, union, or absent variety of a datatype.</skos:definition>
+    <rdfs:label xml:lang="en">variety</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#listVariety"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#hasVariety"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#Xsd10Date">
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with year-zero dates. Not an import of the earlier edition.</rdfs:comment>
+    <skos:definition xml:lang="en">A date as the earlier edition constrained it, with year zero excluded. This class is a local witness of that excluded axiom. It is not a datatype of this Recommendation and it is not imported from an XSD 1.0 ontology.</skos:definition>
+    <rdfs:label xml:lang="en">XSD 1.0 date</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

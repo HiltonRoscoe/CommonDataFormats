@@ -1,0 +1,339 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xsddt="https://hiltonroscoe.com/ns/gufo/xsddt#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#timezoneOptional">
+    <rdfs:label xml:lang="en">optional</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#TimezonePresence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#ExplicitTimezoneFacet">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A constraint, not a quality.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraining facet that requires, prohibits, or leaves optional an explicit timezone.</skos:definition>
+    <rdfs:label xml:lang="en">explicitTimezone facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ConstrainingFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#timezoneRequired">
+    <rdfs:label xml:lang="en">required</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#TimezonePresence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#LengthFacet">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A constraint, not a quality.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraining facet that fixes the number of units in a value.</skos:definition>
+    <rdfs:label xml:lang="en">length facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ConstrainingFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#AssertionFacet">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A constraint, not a quality.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraining facet that carries an XPath 2.0 assertion. Evaluating the assertion uses the XDM representation of the value. That evaluation is recorded. This class is not an XDM class.</skos:definition>
+    <rdfs:label xml:lang="en">assertions facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ConstrainingFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#facets">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt/2026-12-09/facets"/>
+    <rdfs:comment xml:lang="en">Fundamental and constraining facets. No XDM class. No XPath 2.0 import.</rdfs:comment>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <dc:title xml:lang="en">gUFO-XSD 1.1 Part 2 facets</dc:title>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt/2026-12-05/facets"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#values"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#MinLengthFacet">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A constraint, not a quality.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraining facet that sets a minimum number of units.</skos:definition>
+    <rdfs:label xml:lang="en">minLength facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ConstrainingFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#hasOrder">
+    <cov:clauseNumber>4.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a quality value and not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrderValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <skos:definition xml:lang="en">Relates a datatype to its ordered fundamental-facet value.</skos:definition>
+    <rdfs:label xml:lang="en">has order</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#MinExclusiveFacet">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A constraint, not a quality.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraining facet that sets an exclusive lower bound.</skos:definition>
+    <rdfs:label xml:lang="en">minExclusive facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ConstrainingFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#collapse">
+    <rdfs:label xml:lang="en">collapse</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#WhiteSpaceValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#replace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#FundamentalFacet">
+    <cov:clauseNumber>4.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A facet that reports a property of a value space, such as its order or its cardinality. It is not a quality of an endurant.</skos:definition>
+    <rdfs:label xml:lang="en">fundamental facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#hasWhiteSpace">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a quality value and not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#WhiteSpaceValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <skos:definition xml:lang="en">Relates a datatype to its whiteSpace facet value.</skos:definition>
+    <rdfs:label xml:lang="en">has whiteSpace</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#preserve">
+    <rdfs:label xml:lang="en">preserve</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#WhiteSpaceValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#EnumerationFacet">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A constraint, not a quality.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraining facet that restricts a value space to a listed set of values.</skos:definition>
+    <rdfs:label xml:lang="en">enumeration facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ConstrainingFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#timezoneRequired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#PatternFacet">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A constraint, not a quality.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraining facet that requires a lexical form to match a regular expression. The regular-expression language is recorded, not axiomatized.</skos:definition>
+    <rdfs:label xml:lang="en">pattern facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ConstrainingFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#ConstrainingFacet">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The parent constraint is markup:Constraint.</rdfs:comment>
+    <skos:definition xml:lang="en">A facet that restricts the value space or the lexical space of a datatype. The facet is the constraint. It is not a quality.</skos:definition>
+    <rdfs:label xml:lang="en">constraining facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#orderTotal">
+    <rdfs:label xml:lang="en">ordered total</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrderValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:distinctMembers rdf:nodeID="A5"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#TotalDigitsFacet">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A constraint, not a quality.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraining facet that limits the number of significant digits. The numeric bound is a limit, not an OWL enumeration.</skos:definition>
+    <rdfs:label xml:lang="en">totalDigits facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ConstrainingFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#orderPartial">
+    <rdfs:label xml:lang="en">ordered partial</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrderValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#timezoneOptional"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#WhiteSpaceValue">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The whiteSpace constraining-facet value: preserve, replace, or collapse.</skos:definition>
+    <rdfs:label xml:lang="en">whiteSpace value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#WhiteSpaceFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderPartial"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:distinctMembers rdf:nodeID="A2"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#CardinalityFacet">
+    <cov:clauseNumber>4.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The fundamental facet that records whether a value space is finite or infinite.</skos:definition>
+    <rdfs:label xml:lang="en">cardinality facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#FundamentalFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#MaxInclusiveFacet">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A constraint, not a quality.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraining facet that sets an inclusive upper bound.</skos:definition>
+    <rdfs:label xml:lang="en">maxInclusive facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ConstrainingFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#OrderValue">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The ordered fundamental-facet value of a datatype: false, partial, or total.</skos:definition>
+    <rdfs:label xml:lang="en">order value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrderedFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#OrderedFacet">
+    <cov:clauseNumber>4.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The fundamental facet that records whether a value space is unordered, partially ordered, or totally ordered.</skos:definition>
+    <rdfs:label xml:lang="en">ordered facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#FundamentalFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#timezoneProhibited">
+    <rdfs:label xml:lang="en">prohibited</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#TimezonePresence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#TimezonePresence">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The explicitTimezone value: required, prohibited, or optional.</skos:definition>
+    <rdfs:label xml:lang="en">timezone presence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ExplicitTimezoneFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderTotal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#BoundedFacet">
+    <cov:clauseNumber>4.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The fundamental facet that records whether a value space has a bound.</skos:definition>
+    <rdfs:label xml:lang="en">bounded facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#FundamentalFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#MaxLengthFacet">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A constraint, not a quality.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraining facet that sets a maximum number of units.</skos:definition>
+    <rdfs:label xml:lang="en">maxLength facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ConstrainingFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#replace">
+    <rdfs:label xml:lang="en">replace</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#WhiteSpaceValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#FractionDigitsFacet">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A constraint, not a quality.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraining facet that limits the number of fractional digits.</skos:definition>
+    <rdfs:label xml:lang="en">fractionDigits facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ConstrainingFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse">
+    <rdfs:label xml:lang="en">ordered false</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrderValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:distinctMembers rdf:nodeID="A11"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#WhiteSpaceFacet">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A constraint, not a quality.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraining facet that selects preserve, replace, or collapse processing of whitespace.</skos:definition>
+    <rdfs:label xml:lang="en">whiteSpace facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ConstrainingFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#collapse"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#orderFalse"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#NumericFacet">
+    <cov:clauseNumber>4.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The fundamental facet that records whether a value space is numeric.</skos:definition>
+    <rdfs:label xml:lang="en">numeric facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#FundamentalFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#timezoneProhibited"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#MaxExclusiveFacet">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A constraint, not a quality.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraining facet that sets an exclusive upper bound.</skos:definition>
+    <rdfs:label xml:lang="en">maxExclusive facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ConstrainingFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#MinInclusiveFacet">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A constraint, not a quality.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraining facet that sets an inclusive lower bound.</skos:definition>
+    <rdfs:label xml:lang="en">minInclusive facet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ConstrainingFacet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#preserve"/>
+  </rdf:Description>
+</rdf:RDF>

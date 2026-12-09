@@ -1,0 +1,144 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xsddt="https://hiltonroscoe.com/ns/gufo/xsddt#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#xml10Definitions">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#xml11Definitions"/>
+    <rdfs:label xml:lang="en">XML 1.0-based datatype definitions</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Xml10BasedDefinitions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#sampleUnion">
+    <rdfs:label xml:lang="en">sample union</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anySimpleType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#unionVariety"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A user-derived union of string and decimal. It is not an abstract individual and not a subclass of SimpleValue. Members are not special datatypes.</rdfs:comment>
+    <xsddt:memberType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#string"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#UnionDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:memberType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#sampleYearZero">
+    <rdfs:label xml:lang="en">sample year-zero date</rdfs:label>
+    <xsddt:hasDatatype rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#date"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#YearZeroDate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#xml11Definitions">
+    <rdfs:label xml:lang="en">XML 1.1-based datatype definitions</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Xml11BasedDefinitions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#sampleSimpleType">
+    <xsddt:describesDatatype rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#string"/>
+    <rdfs:label xml:lang="en">sample simple type definition</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleTypeDefinition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#sampleInteger">
+    <rdfs:label xml:lang="en">sample integer</rdfs:label>
+    <xsddt:hasDatatype rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#integer"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#xml10CharacterRules">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#xml11CharacterRules"/>
+    <rdfs:label xml:lang="en">XML 1.0 character rules</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Xml10CharacterRules"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#sampleElement">
+    <xsddt:spells rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#sampleSimpleType"/>
+    <xsddt:usesCharacterRules rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#xml10CharacterRules"/>
+    <rdfs:label xml:lang="en">sample simple type element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleTypeElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#sampleString">
+    <rdfs:label xml:lang="en">sample string value</rdfs:label>
+    <xsddt:hasDatatype rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#string"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#sampleConstraint">
+    <rdfs:label xml:lang="en">sample datatype constraint</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#DatatypeConstraint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#sampleAssessment">
+    <xsddt:usesDatatypeDefinitions rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#xml10Definitions"/>
+    <xsddt:performedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#sampleProcessor"/>
+    <rdfs:label xml:lang="en">sample assessment</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Assessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#values-abox">
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt/2026-12-09/values-abox"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#builtins"/>
+    <dc:title xml:lang="en">gUFO-XSD 1.1 Part 2 examples</dc:title>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#conformance"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#values"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt/2026-12-05/values-abox"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <rdfs:comment xml:lang="en">Examples for the value decision, a non-URI QName, a year-zero date, and an XML 1.0-based assessment.</rdfs:comment>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#facets"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#thisLanguage">
+    <rdfs:label xml:lang="en">XSD 1.1 datatype language</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Xsd11DatatypesLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#xml11CharacterRules">
+    <rdfs:label xml:lang="en">XML 1.1 character rules</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Xml11CharacterRules"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#sampleProcessor">
+    <rdfs:label xml:lang="en">sample datatype processor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#DatatypeProcessor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#sampleNmToken">
+    <rdfs:label xml:lang="en">sample NMTOKEN</rdfs:label>
+    <xsddt:hasDatatype rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#NMTOKEN"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#sampleQName">
+    <xsddt:localNameValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#sampleLocalName"/>
+    <xsddt:namespaceNameValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#sampleNonUriNamespace"/>
+    <rdfs:label xml:lang="en">sample QName</rdfs:label>
+    <xsddt:hasDatatype rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#QName"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#QNameValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#sampleInvalid">
+    <markup:violates rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#sampleConstraint"/>
+    <rdfs:label xml:lang="en">sample datatype invalidity</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#DatatypeInvalidity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#sampleNmtokens">
+    <xsddt:hasItem rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#sampleNmToken"/>
+    <rdfs:label xml:lang="en">sample NMTOKENS</rdfs:label>
+    <xsddt:hasDatatype rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#NMTOKENS"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#ListValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#sampleLocalName">
+    <rdfs:label xml:lang="en">sample local name</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#LocalNameValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#sampleNonUriNamespace">
+    <rdfs:label xml:lang="en">sample non-URI IRI namespace name</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#NonUriIriNamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#sampleLiteral">
+    <xsddt:denotes rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#sampleString"/>
+    <rdfs:label xml:lang="en">sample literal</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Literal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#thisRecommendation">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#thisLanguage"/>
+    <rdfs:label xml:lang="en">XSD 1.1 Part 2: Datatypes, 5 April 2012</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Xsd11DatatypesRecommendation"/>
+  </rdf:Description>
+</rdf:RDF>
