@@ -1,0 +1,264 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:ttml2="https://hiltonroscoe.com/ns/gufo/ttml2#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xsddt="https://hiltonroscoe.com/ns/gufo/xsddt#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#duration"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#hasDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#time">
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <dc:title xml:lang="en">gUFO-Timed Text Markup Language 2 time</dc:title>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#builtins"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2/2026-12-09/time"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2/2026-12-05/time"/>
+    <rdfs:comment xml:lang="en">Time expressions, time coordinates as atomic values, and timing magnitudes as qualities. Datatype and value classes are imported.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#hasTimeBase">
+    <cov:clauseNumber>12.3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimeBase"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimeExpression"/>
+    <skos:definition xml:lang="en">Relates a time expression to the time base it is read against.</skos:definition>
+    <rdfs:label xml:lang="en">has time base</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#clockTimeBase"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#hasTimeBase"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#ClockTimeExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#mediaTimeBase"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#smpteTimeBase">
+    <rdfs:label xml:lang="en">SMPTE time base</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimeBase"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#OffsetTimeExpression">
+    <cov:clauseNumber>12.3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A time expression written as an offset, such as a duration count.</skos:definition>
+    <rdfs:label xml:lang="en">offset time expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimeExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#ClockTimeExpression">
+    <cov:clauseNumber>12.3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A time expression written as a clock time.</skos:definition>
+    <rdfs:label xml:lang="en">clock time expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimeExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#measuresCoordinate">
+    <cov:clauseNumber>12.3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. The quality and the atomic value stay distinct.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimeCoordinate"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimingMagnitude"/>
+    <skos:definition xml:lang="en">Relates a timing magnitude to the time coordinate it measures.</skos:definition>
+    <rdfs:label xml:lang="en">measures coordinate</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#dateTime"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#hasDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#TimingMagnitude">
+    <cov:clauseNumber>12.3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then Kind. The lexical form uses gufo:hasQualityValue.</rdfs:comment>
+    <skos:definition xml:lang="en">A magnitude of time that inheres in a timed element. The lexical form is a quality value. The coordinate it measures is an abstract individual, not this quality.</skos:definition>
+    <rdfs:label xml:lang="en">timing magnitude</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:members rdf:nodeID="A8"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#hasImplicitDuration">
+    <cov:clauseNumber>12.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#OffsetCoordinate"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimeContainer"/>
+    <skos:definition xml:lang="en">Relates a time container to the offset coordinate of its implicit duration.</skos:definition>
+    <rdfs:label xml:lang="en">has implicit duration</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#OffsetTimeExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#denotesCoordinate">
+    <cov:clauseNumber>12.3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. Not xsddt:denotes.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimeCoordinate"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimeExpression"/>
+    <skos:definition xml:lang="en">Relates a time expression to the one time coordinate it denotes. This is not xsddt:denotes, whose subject is a literal.</skos:definition>
+    <rdfs:label xml:lang="en">denotes coordinate</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#OffsetCoordinate">
+    <cov:clauseNumber>12.3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Classified by the imported duration datatype.</rdfs:comment>
+    <skos:definition xml:lang="en">A time coordinate classified by the duration datatype.</skos:definition>
+    <rdfs:label xml:lang="en">offset coordinate</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A10"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimeCoordinate"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#WallclockTimeExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#mediaTimeBase">
+    <rdfs:label xml:lang="en">media time base</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimeBase"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#hasTimeLexical">
+    <cov:clauseNumber>12.3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A subproperty of gufo:hasQualityValue. The value is the lexical form, not the atomic coordinate.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimingMagnitude"/>
+    <skos:definition xml:lang="en">The lexical form of a timing magnitude.</skos:definition>
+    <rdfs:label xml:lang="en">time lexical form</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#TimeExpression">
+    <cov:clauseNumber>12.3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of xsddt:Literal.</rdfs:comment>
+    <skos:definition xml:lang="en">A syntactic expression that denotes a coordinate in a time base. The expression is not the coordinate and not the datatype.</skos:definition>
+    <rdfs:label xml:lang="en">time expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#smpteTimeBase"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#duration"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#hasDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#ClockCoordinate">
+    <cov:clauseNumber>12.3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Classified by the imported duration datatype.</rdfs:comment>
+    <skos:definition xml:lang="en">A time coordinate of a clock-time expression, classified by the duration datatype.</skos:definition>
+    <rdfs:label xml:lang="en">clock coordinate</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimeCoordinate"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#TimeBase">
+    <cov:clauseNumber>12.3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The parameter that says which clock a time expression is read against: clock, media, or SMPTE.</skos:definition>
+    <rdfs:label xml:lang="en">time base</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#WallclockCoordinate">
+    <cov:clauseNumber>12.3.1</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#ClockCoordinate"/>
+    <rdfs:label xml:lang="en">wallclock coordinate</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">A time coordinate of a wallclock expression, classified by the dateTime datatype.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A6"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#OffsetCoordinate"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimeCoordinate"/>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Classified by the imported dateTime datatype. Disjoint with duration coordinates.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#TimeCoordinate">
+    <cov:clauseNumber>12.3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a datatype and not a subclass of xsddt:duration or xsddt:dateTime.</rdfs:comment>
+    <skos:definition xml:lang="en">An atomic value that a time expression denotes. The coordinate is the abstract individual. It is not the datatype that classifies it and not a quality.</skos:definition>
+    <rdfs:label xml:lang="en">time coordinate</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#inheresInTimed">
+    <cov:clauseNumber>12.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A subproperty of gufo:inheresIn.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#ContentElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimingMagnitude"/>
+    <skos:definition xml:lang="en">Relates a timing magnitude to the content element it inheres in.</skos:definition>
+    <rdfs:label xml:lang="en">inheres in timed element</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#WallclockTimeExpression">
+    <cov:clauseNumber>12.3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The clock time base is the value of hasTimeBase.</rdfs:comment>
+    <skos:definition xml:lang="en">A time expression written as a wallclock time. It is used when the time base is clock.</skos:definition>
+    <rdfs:label xml:lang="en">wallclock time expression</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimeExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#clockTimeBase"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:members rdf:nodeID="A9"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#TimeContainer">
+    <cov:clauseNumber>12.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Role. The parent is ttml2:ContentElement. par and seq element types are later vocabulary and are not leaves of this claim.</rdfs:comment>
+    <skos:definition xml:lang="en">A content element in its role as the container of the timing of its children.</skos:definition>
+    <rdfs:label xml:lang="en">time container</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#ContentElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#clockTimeBase">
+    <rdfs:label xml:lang="en">clock time base</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimeBase"/>
+  </rdf:Description>
+</rdf:RDF>
