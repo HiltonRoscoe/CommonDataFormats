@@ -1,0 +1,130 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:xsdstr="https://hiltonroscoe.com/ns/gufo/xsdstr#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:infoset="https://hiltonroscoe.com/ns/gufo/infoset#"
+    xmlns:xsddt="https://hiltonroscoe.com/ns/gufo/xsddt#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#purchaseOrderItem">
+    <rdfs:label xml:lang="en">one purchase-order element information item</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#purchaseOrderDeclaration"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#codeAttributeDeclaration">
+    <rdfs:label xml:lang="en">code attribute declaration</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#AttributeDeclaration"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#xml11BasedDatatypes">
+    <rdfs:label xml:lang="en">XML 1.1-based datatype definitions</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#Xml11BasedDatatypes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#quantitySimpleType">
+    <rdfs:label xml:lang="en">quantity simple type definition</rdfs:label>
+    <xsddt:describesDatatype rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleTypeDefinition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#sampleRun">
+    <rdfs:label xml:lang="en">one validation run</rdfs:label>
+    <gufo:broughtAbout rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#sampleInvalid"/>
+    <xsdstr:usesDatatypeDefinitions rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#xml10BasedDatatypes"/>
+    <xsdstr:assesses rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#purchaseOrderItem"/>
+    <xsdstr:performedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#sampleProcessor"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ValidationRun"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#purchaseOrderTypedItem">
+    <rdfs:label xml:lang="en">one element information item of the purchase-order type</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#purchaseOrderType"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#purchaseOrderType">
+    <rdfs:label xml:lang="en">purchase-order complex type</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ComplexTypeDefinition"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#xml10CharacterRules">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#xml11CharacterRules"/>
+    <rdfs:label xml:lang="en">XML 1.0 character rules</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#Xml10CharacterRules"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#sampleAssertion">
+    <rdfs:label xml:lang="en">one assertion</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#Assertion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#sampleQuantity">
+    <rdfs:label xml:lang="en">one atomic value of the quantity</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#xml10BasedDatatypes">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#xml11BasedDatatypes"/>
+    <rdfs:label xml:lang="en">XML 1.0-based datatype definitions</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#Xml10BasedDatatypes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#thisRecommendation">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#thisLanguage"/>
+    <rdfs:label xml:lang="en">XSD 1.1 Part 1: Structures, 5 April 2012</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#Xsd11StructuresRecommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#quantityDeclaration">
+    <rdfs:label xml:lang="en">quantity element declaration</rdfs:label>
+    <xsdstr:nillable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</xsdstr:nillable>
+    <xsdstr:hasTypeDefinition rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#quantitySimpleType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ElementDeclaration"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#purchaseOrderDeclaration">
+    <rdfs:label xml:lang="en">purchase-order element declaration</rdfs:label>
+    <xsdstr:nillable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</xsdstr:nillable>
+    <xsdstr:hasTypeDefinition rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#purchaseOrderType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ElementDeclaration"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#examples">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr/2026-12-05/examples"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr/2026-12-09/examples"/>
+    <rdfs:comment xml:lang="en">Examples for a powertype declaration, an assertion, and one validation run. Each specific declaration is explicitly an instance of its powertype and a higher-order type. It is not a subclass of the information item and not an abstract individual. Information items are instances of the specific declaration.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-XSD 1.1 Part 1 examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#alignment"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#validation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#sampleInvalid">
+    <rdfs:label xml:lang="en">one invalid outcome</rdfs:label>
+    <markup:violates rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#sampleAssertion"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#InvalidOutcome"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#codeAttributeItem">
+    <rdfs:label xml:lang="en">one attribute information item of the code declaration</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#codeAttributeDeclaration"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#sampleSchemaElement">
+    <rdfs:label xml:lang="en">the element that spells the purchase-order declaration</rdfs:label>
+    <xsdstr:spells rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#purchaseOrderDeclaration"/>
+    <xsdstr:usesCharacterRules rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#xml10CharacterRules"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaDocumentElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#thisLanguage">
+    <rdfs:label xml:lang="en">XSD 1.1 structures language</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#Xsd11StructuresLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#xml11CharacterRules">
+    <rdfs:label xml:lang="en">XML 1.1 character rules</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#Xml11CharacterRules"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#sampleProcessor">
+    <rdfs:label xml:lang="en">one conforming schema processor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ConformingProcessor"/>
+  </rdf:Description>
+</rdf:RDF>

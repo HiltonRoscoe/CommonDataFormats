@@ -1,0 +1,412 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:infoset="https://hiltonroscoe.com/ns/gufo/infoset#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:xsdstr="https://hiltonroscoe.com/ns/gufo/xsdstr#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xsddt="https://hiltonroscoe.com/ns/gufo/xsddt#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaConstraint">
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The parent constraint is markup:Constraint.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraint that belongs to the schema abstract data model. It is the rule, not the situation in which the rule fails, and not the run that applies it.</skos:definition>
+    <rdfs:label xml:lang="en">schema constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaComponent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#spells">
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. The element is an object. A declaration is a type. A simple type definition is the datatypes owner's abstract individual.</rdfs:comment>
+    <rdfs:range rdf:nodeID="A0"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaDocumentElement"/>
+    <skos:definition xml:lang="en">Relates a schema-document element to the component or declaration it spells. The element is not that component.</skos:definition>
+    <rdfs:label xml:lang="en">spells</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#DatatypeDefinitionChoice">
+    <cov:clauseNumber>1.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Section 1.4 names both editions, so neither XML ontology is imported.</rdfs:comment>
+    <skos:definition xml:lang="en">The implementation-defined choice, for one assessment, between the XML 1.0-based datatype definitions and the XML 1.1-based datatype definitions.</skos:definition>
+    <rdfs:label xml:lang="en">datatype definition choice</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:unionOf rdf:nodeID="A2"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#AttributeDeclaration"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:unionOf rdf:nodeID="A5"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#usesCharacterRules">
+    <cov:clauseNumber>1.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#CharacterRuleSet"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaDocumentElement"/>
+    <skos:definition xml:lang="en">Relates a schema-document element to the one character-rule set of the XML edition it is spelled in.</skos:definition>
+    <rdfs:label xml:lang="en">uses character rules</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#Xsd11StructuresRecommendation">
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The parent is markup:Recommendation.</rdfs:comment>
+    <skos:definition xml:lang="en">The W3C Recommendation that states XSD 1.1 Part 1: Structures. The edition of 5 April 2012 is the tracked edition. The Primer and the 1.0 edition are cited and not imported.</skos:definition>
+    <rdfs:label xml:lang="en">XSD 1.1 Part 1 recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ModelGroup"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#AttributeUse">
+    <cov:clauseNumber>3.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not an attribute information item.</rdfs:comment>
+    <skos:definition xml:lang="en">A component that pairs an attribute declaration with a complex type, including whether the attribute is required. It is not a relator: the two ends are not both endurants.</skos:definition>
+    <rdfs:label xml:lang="en">attribute use</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaComponent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#ElementDeclaration">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ComplexTypeDefinition"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <skos:definition xml:lang="en">A powertype whose instances classify element information items. The declaration is not an element and not an element information item.</skos:definition>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdfs:comment xml:lang="en">Types, then Type. Not an abstract individual: a type is disjoint from an individual. Not a subclass of infoset:ElementInformationItem. That class is not redeclared. No owner axiom of the information item is false of the items a declaration classifies.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#AttributeDeclaration"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdfs:label xml:lang="en">element declaration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#hasTypeDefinition">
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. The simple-type end is the datatypes owner's class.</rdfs:comment>
+    <rdfs:range rdf:nodeID="A1"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ElementDeclaration"/>
+    <skos:definition xml:lang="en">Relates an element declaration to the one complex type definition or simple type definition that governs its elements.</skos:definition>
+    <rdfs:label xml:lang="en">has type definition</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#Particle">
+    <cov:clauseNumber>3.9</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not an element information item.</rdfs:comment>
+    <skos:definition xml:lang="en">A term in a content model with a minimum and maximum number of occurrences. The particle is not the element it admits.</skos:definition>
+    <rdfs:label xml:lang="en">particle</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaComponent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaDocumentElement">
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Kind, under functional complex. Section 1.4 makes the XML edition implementation-defined, so this element is not a subclass of an XML 1.1 element or an XML 1.0 element. This owner axiom is false of it: the element obeys XML 1.1 character rules, including NEL. A schema document may use XML 1.0 character rules. There is no class named Document.</rdfs:comment>
+    <skos:definition xml:lang="en">An element in the XML transfer syntax that spells a schema component or a declaration. The element is not the component and not the declaration.</skos:definition>
+    <rdfs:label xml:lang="en">schema document element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaComponent"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#AttributeGroupDefinition">
+    <cov:clauseNumber>3.6</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A named bundle of attribute uses and wildcards that a complex type can include.</skos:definition>
+    <rdfs:label xml:lang="en">attribute group definition</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaComponent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaComponent">
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not an information item and not an XML element.</rdfs:comment>
+    <skos:definition xml:lang="en">A term of the schema abstract data model whose instances are individuals. Declarations and type definitions that classify information items are types, and a type is not an individual.</skos:definition>
+    <rdfs:label xml:lang="en">schema component</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:members rdf:nodeID="A9"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ModelGroupDefinition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#CharacterRuleSet">
+    <cov:clauseNumber>1.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a class of an XML ontology.</rdfs:comment>
+    <skos:definition xml:lang="en">The character rules of one XML edition, stated locally because that ontology is not imported.</skos:definition>
+    <rdfs:label xml:lang="en">character rule set</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#Particle"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#ModelGroup">
+    <cov:clauseNumber>3.8</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not an element.</rdfs:comment>
+    <skos:definition xml:lang="en">A compositor over particles: all of them, one of them, or a sequence of them. The group is not the element information items it constrains.</skos:definition>
+    <rdfs:label xml:lang="en">model group</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaComponent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#Annotation">
+    <cov:clauseNumber>3.15</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">Application information or human-readable documentation carried by a component. It does not by itself constrain instances.</skos:definition>
+    <rdfs:label xml:lang="en">annotation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaComponent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#ModelGroupDefinition">
+    <cov:clauseNumber>3.7</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A named model group that particles can refer to.</skos:definition>
+    <rdfs:label xml:lang="en">model group definition</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaComponent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleTypeDefinition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#NotationDeclaration">
+    <cov:clauseNumber>3.14</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with the infoset notation item. That item is not redeclared.</rdfs:comment>
+    <skos:definition xml:lang="en">A schema component that names a notation. It is not the notation information item of a document type declaration.</skos:definition>
+    <rdfs:label xml:lang="en">notation declaration</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#NotationInformationItem"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaComponent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ElementDeclaration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#Xsd11StructuresLanguage">
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The formal language of schema components, assessment, and the XML transfer syntax for schemas.</skos:definition>
+    <rdfs:label xml:lang="en">XSD 1.1 structures language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#Assertion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#components">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <rdfs:comment xml:lang="en">Schema components. Element declarations are powertypes over element information items. Simple type definitions and datatypes stay in the datatypes ontology.</rdfs:comment>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#validation"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#values"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr/2026-12-05/components"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dc:title xml:lang="en">gUFO-XSD 1.1 Part 1 schema components</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#information-items"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr/2026-12-09/components"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#TypeAlternative">
+    <cov:clauseNumber>3.12</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The XPath test has no ontology. This class does not import XPath 1.0 or XPath 3.1.</rdfs:comment>
+    <skos:definition xml:lang="en">A conditional alternative type for an element declaration. The test that selects it is an XPath 2.0 expression and is not axiomatized.</skos:definition>
+    <rdfs:label xml:lang="en">type alternative</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaComponent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#Wildcard">
+    <cov:clauseNumber>3.10</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not an element.</rdfs:comment>
+    <skos:definition xml:lang="en">A component that admits elements or attributes from a namespace set without naming each declaration.</skos:definition>
+    <rdfs:label xml:lang="en">wildcard</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaComponent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#NotationDeclaration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#Xml11CharacterRules">
+    <cov:clauseNumber>1.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a class of https://hiltonroscoe.com/ns/gufo/xml11#.</rdfs:comment>
+    <skos:definition xml:lang="en">The character rules of XML 1.1 Second Edition, including NEL.</skos:definition>
+    <rdfs:label xml:lang="en">XML 1.1 character rules</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#CharacterRuleSet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#Schema"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#IdentityConstraintDefinition"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleTypeDefinition"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#Assertion">
+    <cov:clauseNumber>3.13</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Subclass of markup:Constraint. No ontology models XPath 2.0 Second Edition of 14 December 2010. This class is not an import of XPath 1.0 or XPath 3.1, and it is not an XDM class.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraint, on a type or on an identity constraint, whose test is an XPath 2.0 expression. The constraint is not the event that evaluates it.</skos:definition>
+    <rdfs:label xml:lang="en">assertion</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ValidationRun"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#AttributeUse"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#nillable">
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A flag of the declaration. Not a quality and not hasQualityValue: the declaration is a type, not an endurant.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ElementDeclaration"/>
+    <skos:definition xml:lang="en">True when an element declaration admits the nil marker on an element information item.</skos:definition>
+    <rdfs:label xml:lang="en">nillable</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#AttributeGroupDefinition"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#TypeAlternative"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ComplexTypeDefinition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#Xml10CharacterRules">
+    <cov:clauseNumber>1.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A local statement of the owner axiom that is false of an XML 1.1 element.</rdfs:comment>
+    <skos:definition xml:lang="en">The character rules of XML 1.0 Fifth Edition. NEL is not a character in that edition.</skos:definition>
+    <rdfs:label xml:lang="en">XML 1.0 character rules</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#Xml11CharacterRules"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#CharacterRuleSet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#Schema">
+    <cov:clauseNumber>3.17</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a document.</rdfs:comment>
+    <skos:definition xml:lang="en">The schema component that gathers the declarations and definitions in scope for one assessment. It is not the schema document that spells it.</skos:definition>
+    <rdfs:label xml:lang="en">schema</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaComponent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#IdentityConstraintDefinition">
+    <cov:clauseNumber>3.11</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A constraint, not the validation run.</rdfs:comment>
+    <skos:definition xml:lang="en">A uniqueness, key, or key-reference constraint on a set of nodes selected from an element. The XPath selectors are recorded with the assertion language, which has no ontology.</skos:definition>
+    <rdfs:label xml:lang="en">identity-constraint definition</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#Annotation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ComplexTypeDefinition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#ComplexTypeDefinition">
+    <rdfs:label xml:lang="en">complex type definition</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <skos:definition xml:lang="en">A powertype whose instances classify element information items by their attributes and content. A complex type definition is not an element declaration and not an element.</skos:definition>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ElementDeclaration"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdfs:comment xml:lang="en">Types, then Type. Not a subclass of infoset:ElementInformationItem. The simple type definition it is not is xsddt:SimpleTypeDefinition, which this module does not redeclare.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#AttributeDeclaration">
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Types, then Type. Not a subclass of infoset:AttributeInformationItem. That class is not redeclared.</rdfs:comment>
+    <skos:definition xml:lang="en">A powertype whose instances classify attribute information items. The declaration is not an attribute information item and not an element.</skos:definition>
+    <rdfs:label xml:lang="en">attribute declaration</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#Xml10BasedDatatypes">
+    <cov:clauseNumber>1.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The datatype definitions that follow XML 1.0 and Namespaces in XML 1.0. One assessment uses this set or the 1.1 set, not both.</skos:definition>
+    <rdfs:label xml:lang="en">XML 1.0-based datatypes</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#Xml11BasedDatatypes"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#DatatypeDefinitionChoice"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#Xml11BasedDatatypes">
+    <cov:clauseNumber>1.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with the 1.0-based set.</rdfs:comment>
+    <skos:definition xml:lang="en">The datatype definitions that follow XML 1.1 and Namespaces in XML 1.1.</skos:definition>
+    <rdfs:label xml:lang="en">XML 1.1-based datatypes</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#DatatypeDefinitionChoice"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#Wildcard"/>
+  </rdf:Description>
+</rdf:RDF>

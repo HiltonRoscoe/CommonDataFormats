@@ -1,0 +1,116 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:xsdstr="https://hiltonroscoe.com/ns/gufo/xsdstr#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:infoset="https://hiltonroscoe.com/ns/gufo/infoset#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#usesDatatypeDefinitions">
+    <cov:clauseNumber>1.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#DatatypeDefinitionChoice"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ValidationRun"/>
+    <skos:definition xml:lang="en">Relates a validation run to the one XML-edition datatype definition set it applies. Section 1.4 leaves that choice implementation-defined.</skos:definition>
+    <rdfs:label xml:lang="en">uses datatype definitions</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#performedBy">
+    <cov:clauseNumber>5.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. The run is the event and the processor is the object.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaProcessor"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ValidationRun"/>
+    <skos:definition xml:lang="en">Relates a validation run to the schema processor that performs it.</skos:definition>
+    <rdfs:label xml:lang="en">performed by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#assesses">
+    <cov:clauseNumber>2.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. The information item is not redeclared.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ValidationRun"/>
+    <skos:definition xml:lang="en">Relates a validation run to an element information item it assesses. The item is the infoset owner's class.</skos:definition>
+    <rdfs:label xml:lang="en">assesses</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#ConformingProcessor">
+    <cov:clauseNumber>5.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The parent kind is SchemaProcessor.</rdfs:comment>
+    <skos:definition xml:lang="en">A schema processor that meets the responsibilities this Recommendation states for the conformance options it claims.</skos:definition>
+    <rdfs:label xml:lang="en">conforming schema processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaProcessor"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaProcessor">
+    <cov:clauseNumber>2.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Kind, under functional complex. A processor is a functional complex of implementation parts. It is not the validation run and not an element.</rdfs:comment>
+    <skos:definition xml:lang="en">A schema-aware processor that performs schema-validity assessment. It is an object, not the assessment event.</skos:definition>
+    <rdfs:label xml:lang="en">schema processor</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ValidationRun"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#InvalidOutcome">
+    <cov:clauseNumber>2.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Situation, then SituationType. A violation. The subject may be an information item, which is an abstract individual, so this class does not use markup:violationSubject.</rdfs:comment>
+    <skos:definition xml:lang="en">A situation in which an assessed item fails a schema constraint.</skos:definition>
+    <rdfs:label xml:lang="en">invalid outcome</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ValidationOutcome"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#ValidationOutcome">
+    <cov:clauseNumber>2.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Situation, then SituationType. The outcome is not the run and not the processor. No document class is declared for the assessed document; the document information item stays in the infoset.</rdfs:comment>
+    <skos:definition xml:lang="en">A situation that a validation run brings about for the items it assessed.</skos:definition>
+    <rdfs:label xml:lang="en">validation outcome</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#validation">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr/2026-12-05/validation"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr/2026-12-09/validation"/>
+    <rdfs:comment xml:lang="en">Schema processor, validation run, and validation outcome. The processor is an object. The run is an event. The outcome is a situation.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-XSD 1.1 Part 1 validation</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#components"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#ValidationRun">
+    <cov:clauseNumber>5.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Event, then EventType. The processor is an object. This event is not that object, and an assertion is not this event.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which a schema processor assesses element information items against a schema and brings about a validation outcome.</skos:definition>
+    <rdfs:label xml:lang="en">validation run</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#Assertion"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaProcessor"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#ValidOutcome">
+    <cov:clauseNumber>2.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Situation, then SituationType. Disjoint with an invalid outcome.</rdfs:comment>
+    <skos:definition xml:lang="en">A validation outcome in which the assessed items satisfy the constraints that apply to them.</skos:definition>
+    <rdfs:label xml:lang="en">valid outcome</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#InvalidOutcome"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ValidationOutcome"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
