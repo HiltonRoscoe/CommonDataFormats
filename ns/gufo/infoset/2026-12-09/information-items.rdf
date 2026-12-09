@@ -1,0 +1,205 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:infoset="https://hiltonroscoe.com/ns/gufo/infoset#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#UnexpandedEntityReferenceInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/infoset#UnexpandedEntityReferenceInformationItem">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. xml1:EntityReference is the reference markup. That axiom is false of this item.</rdfs:comment>
+    <cov:clauseNumber>2.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">An abstract description standing where a general entity reference was not replaced by its replacement text.</skos:definition>
+    <rdfs:label xml:lang="en">unexpanded entity reference information item</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/infoset#DocumentTypeDeclarationInformationItem">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. The item is not the document type declaration markup.</rdfs:comment>
+    <cov:clauseNumber>2.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">An abstract description of the document type declaration, when the document has one.</skos:definition>
+    <rdfs:label xml:lang="en">document type declaration information item</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#DocumentTypeDeclarationInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#CharacterInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. This owner axiom is false of this class: the element is the markup. An information item is not a subclass of an element. This module does not declare that class.</rdfs:comment>
+    <cov:clauseNumber>2.0</cov:clauseNumber>
+    <skos:definition xml:lang="en">An abstract description of one part of a document. The description has named properties. It is not the markup it describes.</skos:definition>
+    <rdfs:label xml:lang="en">information item</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationSet"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:members rdf:nodeID="A9"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#DocumentInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/infoset#NotationInformationItem">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. The item is not the notation of the modeled XML edition.</rdfs:comment>
+    <cov:clauseNumber>2.10</cov:clauseNumber>
+    <skos:definition xml:lang="en">An abstract description of one notation declared for the document.</skos:definition>
+    <rdfs:label xml:lang="en">notation information item</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/infoset#containsItem">
+    <skos:definition xml:lang="en">Relates an information set to an information item that belongs to it.</skos:definition>
+    <rdfs:label xml:lang="en">contains item</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationSet"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. The description corresponds to an element and is not the element.</rdfs:comment>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An abstract description of one element. One of them is the document element. The others are reached through children of an element description.</skos:definition>
+    <rdfs:label xml:lang="en">element information item</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/infoset#UnparsedEntityInformationItem">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. xml1:Entity is a storage unit and includes parsed entities. Those axioms are false of this item.</rdfs:comment>
+    <cov:clauseNumber>2.9</cov:clauseNumber>
+    <skos:definition xml:lang="en">An abstract description of one unparsed entity declared in the document type declaration. Parsed entities are not this item.</skos:definition>
+    <rdfs:label xml:lang="en">unparsed entity information item</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#NotationInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ProcessingInstructionInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/infoset#hasChild">
+    <skos:definition xml:lang="en">Relates an information item to an information item reached directly from it in the order the recommendation describes.</skos:definition>
+    <rdfs:label xml:lang="en">has child</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/infoset#NamespaceInformationItem">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. The binding is not the attribute that spells it. It is not a relator: a relator mediates endurants, and this item does not.</rdfs:comment>
+    <cov:clauseNumber>2.11</cov:clauseNumber>
+    <skos:definition xml:lang="en">An abstract description of one prefix binding in scope for an element, including the built-in binding of the xml prefix.</skos:definition>
+    <rdfs:label xml:lang="en">namespace information item</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. xml1:Attribute inheres in an element. That axiom is false of this description.</rdfs:comment>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An abstract description of one attribute, including a namespace declaration attribute. The description is not the attribute mode and not the element.</skos:definition>
+    <rdfs:label xml:lang="en">attribute information item</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/infoset#InformationSet">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. The set is not an information item and not an XML document.</rdfs:comment>
+    <cov:clauseNumber>1.0</cov:clauseNumber>
+    <skos:definition xml:lang="en">An abstract data set of information items for one document that meets the well-formedness and namespace conditions of the cited specifications.</skos:definition>
+    <rdfs:label xml:lang="en">information set</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/infoset#DocumentInformationItem">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. The item describes a document. It is not that document.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The information item from which the other items of a parsed document are reached. A set built by other means is not given the cardinalities of a parsed document.</skos:definition>
+    <rdfs:label xml:lang="en">document information item</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#CommentInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/infoset#information-items">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset/2026-12-05/information-items"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset/2026-12-09/information-items"/>
+    <rdfs:comment xml:lang="en">Phase 2. The information set and the eleven item types. Abstract individuals. Not XML elements.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-XML Information Set information items</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#UnparsedEntityInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/infoset#CommentInformationItem">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. xml1:Comment is markup. That axiom is false of this item.</rdfs:comment>
+    <cov:clauseNumber>2.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">An abstract description of one comment. The description is not the comment markup.</skos:definition>
+    <rdfs:label xml:lang="en">comment information item</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#NamespaceInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/infoset#CharacterInformationItem">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. The item is not the character production of the modeled XML edition.</rdfs:comment>
+    <cov:clauseNumber>2.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">An abstract description of one data character. The ISO/IEC 10646 code chart is not axiomatized: the citation says the latest version, and that text is not pinned here.</skos:definition>
+    <rdfs:label xml:lang="en">character information item</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/infoset#ProcessingInstructionInformationItem">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. The owner markup class is not this item.</rdfs:comment>
+    <cov:clauseNumber>2.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">An abstract description of one processing instruction. The description is not the processing-instruction markup.</skos:definition>
+    <rdfs:label xml:lang="en">processing instruction information item</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
