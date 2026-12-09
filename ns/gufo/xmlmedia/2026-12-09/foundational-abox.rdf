@@ -1,0 +1,46 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlmedia#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#exampleDtd">
+    <rdfs:label xml:lang="en">example external DTD subset</rdfs:label>
+    <j.1:hasMediaType rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXmlDtd"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#ExternalDtdSubset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#exampleBom">
+    <rdfs:label xml:lang="en">example leading byte-order mark</rdfs:label>
+    <j.1:hasByteOrderMarkForm>fe-ff</j.1:hasByteOrderMarkForm>
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#exampleUtf16Entity"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#LeadingByteOrderMark"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#foundational-abox">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia/2026-12-09/foundational-abox"/>
+    <rdfs:comment xml:lang="en">Examples for the one media-type class: a document-entity MIME entity, its charset quality, a UTF-16 entity with a leading byte-order mark, and an external DTD subset labeled application/xml-dtd.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-RFC 7303 XML Media Types examples</dc:title>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#exampleCharset">
+    <rdfs:label xml:lang="en">example charset parameter</rdfs:label>
+    <j.1:hasCharsetName>utf-8</j.1:hasCharsetName>
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#exampleDocumentEntity"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#CharsetParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#exampleUtf16Entity">
+    <rdfs:label xml:lang="en">example UTF-16 entity without an endian-specific label</rdfs:label>
+    <j.1:hasMediaType rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXml"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#Utf16NotEndianLabelled"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlmedia#exampleDocumentEntity">
+    <rdfs:label xml:lang="en">example document MIME entity</rdfs:label>
+    <j.1:hasMediaType rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#applicationXml"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#XmlDocumentEntity"/>
+  </rdf:Description>
+</rdf:RDF>
