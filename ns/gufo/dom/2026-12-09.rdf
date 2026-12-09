@@ -1,0 +1,97 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:dom="https://hiltonroscoe.com/ns/gufo/dom#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/dom/2026-12-05"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/dom/2026-12-09"/>
+    <rdfs:comment xml:lang="en">
+        Spine for the DOM Standard Review Draft published 15 June 2020,
+        also the W3C Recommendation snapshot at
+        https://dom.spec.whatwg.org/review-drafts/2020-06/
+        (document revision 118f0055ba76860de5ce1acd04d3a69093a67523).
+        Pinned file: references/dom-review-draft-2020-06-15.html.
+        This module imports gUFO and markup only. No domain class is declared here.
+        Domain classes are in ontology/model.ttl. The reference rows below are
+        copied from docs/clause-map.md and are fixed before those axioms.
+
+        XML 1.0 Fifth Edition, 26 November 2008. The bibliographic entry names
+        that edition and that date. gUFO-XML models "XML 1.0 (Fifth Edition,
+        26 November 2008)". T5, related different identity. This owner axiom
+        is false of a DOM document: xml1:Document has exactly one document
+        element and exactly one document type, and it is well-formed XML.
+        A DOM document may have neither, and it may be an HTML tree.
+        This owner axiom is false of a DOM element: xml1:Element has exactly
+        one xml1:ElementType and is tag-delimited. A DOM element need not.
+        This owner axiom is false of a DOM attribute: xml1:Attribute is not a
+        node, and xml1:RootElement has no parent, while a DOM document element
+        has the document as parent. Not an import. Not a subclass.
+        markup:alignsWith is in ontology/alignment.ttl.
+
+        Namespaces in XML 1.0 Third Edition, 8 December 2009. The entry names
+        that edition and that date. gUFO-XMLNS models "Namespaces in XML 1.0
+        (Third Edition, 8 December 2009)". T5 does not import it. A
+        namespace-well-formed element is a subkind of an XML element. The XML
+        element axioms above are already false, so a DOM element is not that
+        subkind. The qualified-name check is dom:QualifiedNameValidation.
+        Not an import. Not a subclass of xmlns:ExpandedName.
+
+        XPath 1.0, 16 November 1999. Informative. gUFO-XPath models
+        "XPath 1.0, W3C Recommendation 16 November 1999." The review draft
+        says the XPath interface definitions are incomplete, and the W3C
+        status marks them non-normative. T4. Not an import. No XPath class
+        is declared here. xpath:Expression stays in that ontology.
+        A DOM node is not an XPath node: an XPath tree node is built from a
+        namespace-conformant XML source and is not a live HTML node.
+        Alignment only.
+
+        XML Information Set (Second Edition), 4 February 2004, is modeled by
+        https://hiltonroscoe.com/ns/gufo/infoset#. This review draft does not
+        cite it. The family queue edge is not an owl:imports. This owner
+        axiom is false of a DOM node: an information item is an abstract
+        description of an XML document. A DOM node is a live tree object and
+        may be HTML. Alignment only. No infoset class is redeclared.
+
+        HTML Standard, Living Standard, undated latest-version URL. T2 does
+        not get an edition match from "latest". gufo-html is a wave-10
+        sibling and is not on main. Citation. Not an import. No Window class.
+
+        Selectors Level 4, undated draft. gufo-selectors is a wave-10 sibling
+        and is not on main. Citation. Not an import. No selector class.
+
+        DOM Level 3 Core, 7 April 2004, is informative. No ontology. T4.
+        Section 9 removes interfaces rather than defining them. They are not
+        redeclared. DOM Level 3 Load and Save and DOM Level 3 Validation are
+        family members and are not incorporated by this review draft.
+        DOM Level 3 Events is the 7 November 2003 note, informative. UI Events
+        is an undated normative draft. Event types stay with those documents.
+        The event object and dispatch are defined here.
+
+        Infra, Web IDL, URL, Encoding, and the other normative entries have
+        no ontology in this family. T4. Citation. Their classes are not
+        declared here. Grove is not named by this review draft and is not
+        imported.
+
+        XDM, the function library, and serialization are not cited. Not T1.
+        Not imported.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Document Object Model spine</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#specQuote">
+    <rdfs:comment xml:lang="en">Local fidelity annotation. Committed files contain zero triples of this property.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quotation</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>

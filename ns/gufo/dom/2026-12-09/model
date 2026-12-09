@@ -1,0 +1,563 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:dom="https://hiltonroscoe.com/ns/gufo/dom#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#NamedNodeMap">
+    <rdfs:comment xml:lang="en">Kind of collection. Not a node list.</rdfs:comment>
+    <cov:clauseNumber>interface-namednodemap</cov:clauseNumber>
+    <skos:definition xml:lang="en">A collection of the attributes of one element.</skos:definition>
+    <rdfs:label xml:lang="en">named node map</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Collection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#Abort">
+    <rdfs:comment xml:lang="en">Event, then gufo:EventType. The controller is not this event.</rdfs:comment>
+    <cov:clauseNumber>interface-abortcontroller</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which an abort controller sets its signal to aborted.</skos:definition>
+    <rdfs:label xml:lang="en">abort</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#CDATASection">
+    <rdfs:comment xml:lang="en">Subkind of text. Not a new tree-node kind.</rdfs:comment>
+    <cov:clauseNumber>interface-cdatasection</cov:clauseNumber>
+    <skos:definition xml:lang="en">A text node that came from a CDATA section. It is still text.</skos:definition>
+    <rdfs:label xml:lang="en">CDATA section</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Text"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#Attr">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. This owner axiom is false: xml1:Attribute is not a node. The edition test does not make this a subclass. A detached attribute has no owner element, so inhering in an element is not a class axiom.</rdfs:comment>
+    <cov:clauseNumber>interface-attr</cov:clauseNumber>
+    <skos:definition xml:lang="en">A named intrinsic mode that implements the node interface and inheres in at most one element. It is not a child of that element.</skos:definition>
+    <rdfs:label xml:lang="en">attribute</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Element"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Node"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#CustomEvent">
+    <rdfs:comment xml:lang="en">Subkind of the event-object kind.</rdfs:comment>
+    <cov:clauseNumber>interface-customevent</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event object that also carries a detail value.</skos:definition>
+    <rdfs:label xml:lang="en">custom event</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#EventObject"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#DocumentFragment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#HTMLCollection">
+    <rdfs:comment xml:lang="en">Subkind of node collection, disjoint with node list.</rdfs:comment>
+    <cov:clauseNumber>interface-htmlcollection</cov:clauseNumber>
+    <skos:definition xml:lang="en">A node collection exposed as an HTMLCollection.</skos:definition>
+    <rdfs:label xml:lang="en">HTML collection</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#NodeList"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#NodeCollection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#NodeCollection">
+    <rdfs:comment xml:lang="en">Kind of collection. Live and static are subkinds.</rdfs:comment>
+    <cov:clauseNumber>old-style-collections</cov:clauseNumber>
+    <skos:definition xml:lang="en">A collection that represents a list of nodes. It is either live or static.</skos:definition>
+    <rdfs:label xml:lang="en">node collection</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#NamedNodeMap"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Collection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:members rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#NamespaceError">
+    <rdfs:comment xml:lang="en">Situation type under the DOM exception, disjoint with the invalid-character error.</rdfs:comment>
+    <cov:clauseNumber>namespaces</cov:clauseNumber>
+    <skos:definition xml:lang="en">The DOM exception for a prefix and namespace pair that fails the namespace check.</skos:definition>
+    <rdfs:label xml:lang="en">namespace error</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#InvalidCharacterError"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#DomException"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#DOMImplementation">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. No finer gUFO class applies: the factory is not a functional complex of nodes, not a collection, and not a quantity.</rdfs:comment>
+    <cov:clauseNumber>interface-domimplementation</cov:clauseNumber>
+    <skos:definition xml:lang="en">A factory object that can create a document. It is not a document.</skos:definition>
+    <rdfs:label xml:lang="en">DOM implementation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#DocumentTypeNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#BoundaryPoint">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>boundary-points</cov:clauseNumber>
+    <skos:definition xml:lang="en">A position given by a tree node and an offset. It is not the node and not the range object.</skos:definition>
+    <rdfs:label xml:lang="en">boundary point</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#EventDispatch">
+    <rdfs:comment xml:lang="en">Event, then gufo:EventType. The path order is not a class axiom. The event object is not this event.</rdfs:comment>
+    <cov:clauseNumber>dispatching-events</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which an event object is taken through the dispatch path of a target.</skos:definition>
+    <rdfs:label xml:lang="en">event dispatch</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#DomLanguage">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. The language is not the recommendation object and not an XML grammar.</rdfs:comment>
+    <cov:clauseNumber>goals</cov:clauseNumber>
+    <cov:clauseNumber>abstract</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set for events, aborting, and node trees in this review draft. The publication that states the rules is an object.</skos:definition>
+    <rdfs:label xml:lang="en">DOM language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#EventTarget">
+    <rdfs:comment xml:lang="en">Category. Direct subclasses name an object and, through the node category, an intrinsic mode. The category is not a kind.</rdfs:comment>
+    <cov:clauseNumber>interface-eventtarget</cov:clauseNumber>
+    <skos:definition xml:lang="en">A category of objects at which an event object can be dispatched. Nodes are event targets. An abort signal is an event target and is not a node.</skos:definition>
+    <rdfs:label xml:lang="en">event target</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Category"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#CharacterData">
+    <rdfs:comment xml:lang="en">Subkind of the tree-node kind. The string is not a separate quality class.</rdfs:comment>
+    <cov:clauseNumber>interface-characterdata</cov:clauseNumber>
+    <skos:definition xml:lang="en">A tree node whose data is a character string. Text, comments, and processing instructions are its subkinds.</skos:definition>
+    <rdfs:label xml:lang="en">character data</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#TreeNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#ProcessingInstruction">
+    <rdfs:comment xml:lang="en">Subkind of character data. The interface extends character data in this review draft.</rdfs:comment>
+    <cov:clauseNumber>interface-processinginstruction</cov:clauseNumber>
+    <skos:definition xml:lang="en">Character data that is a processing instruction, with a target.</skos:definition>
+    <rdfs:label xml:lang="en">processing instruction</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Comment"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Text"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#CharacterData"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#ParentChild">
+    <rdfs:comment xml:lang="en">Particular: relator. Stereotype: gufo:Kind. Tree order and the allowed child kinds are not this class.</rdfs:comment>
+    <cov:clauseNumber>trees</cov:clauseNumber>
+    <skos:definition xml:lang="en">A relator that connects one tree node as parent to one tree node as child. The link is not either node.</skos:definition>
+    <rdfs:label xml:lang="en">parent-child link</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#MutationObserver">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. No finer gUFO class applies: an observer is not a functional complex of nodes, not a collection, and not a quantity. The microtask queue stays with HTML and is not imported.</rdfs:comment>
+    <cov:clauseNumber>interface-mutationobserver</cov:clauseNumber>
+    <skos:definition xml:lang="en">An object that receives records of tree mutations. It is not a mutation.</skos:definition>
+    <rdfs:label xml:lang="en">mutation observer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#TreeNode">
+    <rdfs:comment xml:lang="en">Kind of functional complex under the node category. The five subkinds are disjoint. An attribute is not one of them.</rdfs:comment>
+    <cov:clauseNumber>node-trees</cov:clauseNumber>
+    <skos:definition xml:lang="en">A node that participates in a node tree: a document, a document type, a document fragment, an element, or character data.</skos:definition>
+    <rdfs:label xml:lang="en">tree node</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Attr"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Node"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#parentEnd">
+    <cov:clauseNumber>trees</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#TreeNode"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#ParentChild"/>
+    <skos:definition xml:lang="en">The parent tree node mediated by a parent-child link.</skos:definition>
+    <rdfs:label xml:lang="en">parent end</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#TreeWalker">
+    <rdfs:comment xml:lang="en">Kind of functional complex, disjoint with a node iterator.</rdfs:comment>
+    <cov:clauseNumber>interface-treewalker</cov:clauseNumber>
+    <skos:definition xml:lang="en">An object that walks a subtree and can move to the current node's relatives. It is not the walk.</skos:definition>
+    <rdfs:label xml:lang="en">tree walker</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#NodeIterator"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#EventListener">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. No finer gUFO class applies: a callback is not a functional complex of nodes, not a collection, and not a quantity. The invocation order is not this class.</rdfs:comment>
+    <cov:clauseNumber>interface-eventtarget</cov:clauseNumber>
+    <skos:definition xml:lang="en">A callback object invoked with an event object. It is not the dispatch.</skos:definition>
+    <rdfs:label xml:lang="en">event listener</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#StaticRange">
+    <rdfs:comment xml:lang="en">Subkind of abstract range.</rdfs:comment>
+    <cov:clauseNumber>interface-staticrange</cov:clauseNumber>
+    <skos:definition xml:lang="en">A range object that does not move when the tree is mutated.</skos:definition>
+    <rdfs:label xml:lang="en">static range</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#AbstractRange"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#SyntaxError">
+    <rdfs:comment xml:lang="en">Situation type. The selector language is not declared here.</rdfs:comment>
+    <cov:clauseNumber>selectors</cov:clauseNumber>
+    <skos:definition xml:lang="en">The DOM exception for a selectors string that fails to parse. The parser stays with Selectors.</skos:definition>
+    <rdfs:label xml:lang="en">syntax error</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#NamespaceError"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#InvalidCharacterError"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#DomException"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#QualifiedNameValidation">
+    <rdfs:comment xml:lang="en">Event, then gufo:EventType. The ordered prefix checks are not class axioms. This is not an import of the Namespaces ontology.</rdfs:comment>
+    <cov:clauseNumber>namespaces</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a qualified name is checked and either accepted or rejected.</skos:definition>
+    <rdfs:label xml:lang="en">qualified-name validation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#Slot">
+    <rdfs:comment xml:lang="en">Role of the element subkind.</rdfs:comment>
+    <cov:clauseNumber>shadow-tree-slots</cov:clauseNumber>
+    <skos:definition xml:lang="en">The role of an element that is assigned slottables.</skos:definition>
+    <rdfs:label xml:lang="en">slot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Element"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#LiveRange">
+    <rdfs:comment xml:lang="en">Subkind of abstract range, disjoint with a static range. The interface name is Range.</rdfs:comment>
+    <cov:clauseNumber>interface-range</cov:clauseNumber>
+    <skos:definition xml:lang="en">A range object that tracks positions in a live tree.</skos:definition>
+    <rdfs:label xml:lang="en">live range</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#StaticRange"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#AbstractRange"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#CharacterData"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#Comment">
+    <rdfs:comment xml:lang="en">Subkind of character data, disjoint with text.</rdfs:comment>
+    <cov:clauseNumber>interface-comment</cov:clauseNumber>
+    <skos:definition xml:lang="en">Character data that is a comment node.</skos:definition>
+    <rdfs:label xml:lang="en">comment</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Text"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#CharacterData"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#MutationRecord">
+    <rdfs:comment xml:lang="en">Kind of functional complex. Queuing the record is not this class.</rdfs:comment>
+    <cov:clauseNumber>interface-mutationrecord</cov:clauseNumber>
+    <skos:definition xml:lang="en">An object that describes one mutation already performed. It is not the mutation.</skos:definition>
+    <rdfs:label xml:lang="en">mutation record</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Element"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#AbstractRange">
+    <rdfs:comment xml:lang="en">Kind of functional complex. A boundary point is an abstract individual, not this object.</rdfs:comment>
+    <cov:clauseNumber>interface-abstractrange</cov:clauseNumber>
+    <cov:clauseNumber>introduction-to-dom-ranges</cov:clauseNumber>
+    <skos:definition xml:lang="en">An object that has a start boundary and an end boundary.</skos:definition>
+    <rdfs:label xml:lang="en">abstract range</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#model">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/dom/2026-12-05/model"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/dom/2026-12-09/model"/>
+    <rdfs:comment xml:lang="en">Domain module for the 15 June 2020 review draft. The spine imports gUFO and markup only.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-DOM node, event, and tree model</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#DomException">
+    <rdfs:comment xml:lang="en">Situation, then gufo:SituationType. An error in this ontology is a subclass of markup:Violation.</rdfs:comment>
+    <cov:clauseNumber>namespaces</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which a DOM operation fails of a subject. The failure is not a node.</skos:definition>
+    <rdfs:label xml:lang="en">DOM exception</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Node"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#EventFiring">
+    <rdfs:comment xml:lang="en">Event, then gufo:EventType. The historical note that fire is not a synonym of dispatch is this disjointness.</rdfs:comment>
+    <cov:clauseNumber>firing-events</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which an event object is initialized and then dispatched. Firing is not the same event as dispatch.</skos:definition>
+    <rdfs:label xml:lang="en">event firing</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#EventDispatch"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#TreeMutation">
+    <rdfs:comment xml:lang="en">Event, then gufo:EventType. The ordered pre-insert and remove steps are not class axioms. Mutation events from DOM Level 3 are not this class; the review draft removes them.</rdfs:comment>
+    <cov:clauseNumber>mutation-algorithms</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a node tree gains, loses, or moves a child.</skos:definition>
+    <rdfs:label xml:lang="en">tree mutation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#Document">
+    <rdfs:comment xml:lang="en">Subkind of the tree-node kind. This owner axiom is false: xml1:Document has exactly one document element and exactly one document type and is well-formed XML. Not a subclass of xml1:Document.</rdfs:comment>
+    <cov:clauseNumber>interface-document</cov:clauseNumber>
+    <cov:clauseNumber>document-trees</cov:clauseNumber>
+    <skos:definition xml:lang="en">A tree node that can be the root of a document tree. It may have no element child and no document type.</skos:definition>
+    <rdfs:label xml:lang="en">document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#TreeNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#childEnd">
+    <cov:clauseNumber>trees</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#TreeNode"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#ParentChild"/>
+    <skos:definition xml:lang="en">The child tree node mediated by a parent-child link.</skos:definition>
+    <rdfs:label xml:lang="en">child end</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#EventObject">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#EventFiring"/>
+    <cov:clauseNumber>interface-event</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#EventDispatch"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Node"/>
+    <rdfs:comment xml:lang="en">Kind of functional complex. The occurrence is dom:EventDispatch. This class is not a gufo:Event.</rdfs:comment>
+    <cov:clauseNumber>introduction-to-dom-events</cov:clauseNumber>
+    <rdfs:label xml:lang="en">event object</rdfs:label>
+    <skos:definition xml:lang="en">An object that carries a type, a target, and the flags of one occurrence. It is not the dispatch.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#Slotable">
+    <rdfs:comment xml:lang="en">Role of the tree-node kind.</rdfs:comment>
+    <cov:clauseNumber>light-tree-slotables</cov:clauseNumber>
+    <skos:definition xml:lang="en">The role of a tree node that can be assigned to a slot.</skos:definition>
+    <rdfs:label xml:lang="en">slotable</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#TreeNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#StaticCollection">
+    <rdfs:comment xml:lang="en">Subkind, disjoint with a live collection.</rdfs:comment>
+    <cov:clauseNumber>old-style-collections</cov:clauseNumber>
+    <skos:definition xml:lang="en">A node collection that keeps a snapshot.</skos:definition>
+    <rdfs:label xml:lang="en">static collection</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#LiveCollection"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#NodeCollection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#AbortController">
+    <rdfs:comment xml:lang="en">Kind of functional complex. The signal is a separate object. Aborting is dom:Abort.</rdfs:comment>
+    <cov:clauseNumber>interface-abortcontroller</cov:clauseNumber>
+    <cov:clauseNumber>aborting-ongoing-activities</cov:clauseNumber>
+    <skos:definition xml:lang="en">An object that owns one abort signal and can abort it.</skos:definition>
+    <rdfs:label xml:lang="en">abort controller</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#DocumentFragment">
+    <rdfs:comment xml:lang="en">Subkind of the tree-node kind.</rdfs:comment>
+    <cov:clauseNumber>interface-documentfragment</cov:clauseNumber>
+    <skos:definition xml:lang="en">A tree node that holds children without being a document.</skos:definition>
+    <rdfs:label xml:lang="en">document fragment</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#TreeNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#DOMTokenList">
+    <rdfs:comment xml:lang="en">Kind of functional complex. Tokens are not endurants, so this is not a collection of nodes.</rdfs:comment>
+    <cov:clauseNumber>interface-domtokenlist</cov:clauseNumber>
+    <skos:definition xml:lang="en">An object that holds an ordered set of tokens. The legacy name is not a second class.</skos:definition>
+    <rdfs:label xml:lang="en">DOM token list</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#DocumentTypeNode">
+    <rdfs:comment xml:lang="en">Subkind of the tree-node kind. Not xml1:DocumentType, which categorizes XML documents.</rdfs:comment>
+    <cov:clauseNumber>interface-documenttype</cov:clauseNumber>
+    <skos:definition xml:lang="en">A tree node that records a document type name. It is not a powertype of documents.</skos:definition>
+    <rdfs:label xml:lang="en">document type node</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#TreeNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#NodeList">
+    <rdfs:comment xml:lang="en">Subkind of node collection.</rdfs:comment>
+    <cov:clauseNumber>interface-nodelist</cov:clauseNumber>
+    <skos:definition xml:lang="en">A node collection exposed as a NodeList.</skos:definition>
+    <rdfs:label xml:lang="en">node list</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#NodeCollection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#NodeFilter">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. No finer gUFO class applies: a filter callback is not a functional complex of nodes, not a collection, and not a quantity.</rdfs:comment>
+    <cov:clauseNumber>interface-nodefilter</cov:clauseNumber>
+    <skos:definition xml:lang="en">A callback that accepts or rejects a node for an iterator or a walker.</skos:definition>
+    <rdfs:label xml:lang="en">node filter</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#Element">
+    <rdfs:comment xml:lang="en">Subkind of the tree-node kind. This owner axiom is false: xml1:Element has exactly one xml1:ElementType. Not a subclass of xml1:Element or of an infoset element information item.</rdfs:comment>
+    <cov:clauseNumber>interface-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">A tree node with a local name and an optional namespace. It can be created without tags and need not have an XML element type.</skos:definition>
+    <rdfs:label xml:lang="en">element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#TreeNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#ShadowHost">
+    <rdfs:comment xml:lang="en">Role of the element subkind. The shadow root is not the host.</rdfs:comment>
+    <cov:clauseNumber>shadow-trees</cov:clauseNumber>
+    <skos:definition xml:lang="en">The role of an element that has a shadow root attached.</skos:definition>
+    <rdfs:label xml:lang="en">shadow host</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Element"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#InvalidCharacterError">
+    <rdfs:comment xml:lang="en">Situation type under the DOM exception.</rdfs:comment>
+    <cov:clauseNumber>namespaces</cov:clauseNumber>
+    <skos:definition xml:lang="en">The DOM exception for a qualified name that fails the name check.</skos:definition>
+    <rdfs:label xml:lang="en">invalid character error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#DomException"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#Node">
+    <rdfs:comment xml:lang="en">Category over dom:TreeNode and dom:Attr. Not a subclass of xml1:Element, xml1:Document, xpath:Node, or an infoset item. The interface is abstract: it is not itself a node kind.</rdfs:comment>
+    <cov:clauseNumber>interface-node</cov:clauseNumber>
+    <cov:clauseNumber>introduction-to-the-dom</cov:clauseNumber>
+    <skos:definition xml:lang="en">A category of the node interface. Tree participants are functional complexes. An attribute is an intrinsic mode and is not a child in the node tree.</skos:definition>
+    <rdfs:label xml:lang="en">node</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#EventTarget"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Category"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Document"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#ShadowRoot">
+    <rdfs:comment xml:lang="en">Subkind of document fragment. The host is a role of an element, not a second root class.</rdfs:comment>
+    <cov:clauseNumber>interface-shadowroot</cov:clauseNumber>
+    <cov:clauseNumber>shadow-trees</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document fragment that is the root of a shadow tree and is attached to a host element.</skos:definition>
+    <rdfs:label xml:lang="en">shadow root</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#DocumentFragment"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#LiveCollection">
+    <rdfs:comment xml:lang="en">Subkind. The per-call reading of the tree is not a further class.</rdfs:comment>
+    <cov:clauseNumber>old-style-collections</cov:clauseNumber>
+    <skos:definition xml:lang="en">A node collection whose operations read the current tree rather than a snapshot.</skos:definition>
+    <rdfs:label xml:lang="en">live collection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#NodeCollection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#NodeIterator">
+    <rdfs:comment xml:lang="en">Kind of functional complex. The filter callback and the active flag are not this class's steps.</rdfs:comment>
+    <cov:clauseNumber>interface-nodeiterator</cov:clauseNumber>
+    <skos:definition xml:lang="en">An object that walks a subtree from a root under a filter. It is not the walk.</skos:definition>
+    <rdfs:label xml:lang="en">node iterator</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#hasDocumentElement">
+    <cov:clauseNumber>document-trees</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Element"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Document"/>
+    <skos:definition xml:lang="en">Relates a document to its element child, when it has one. A document may have none.</skos:definition>
+    <rdfs:label xml:lang="en">has document element</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#XMLDocument">
+    <rdfs:comment xml:lang="en">Subkind of dom:Document. The XML well-formedness axiom remains false, so this is not a subclass of xml1:Document.</rdfs:comment>
+    <cov:clauseNumber>interface-document</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document node created for XML. It is still a DOM document node, so it need not match the XML document production.</skos:definition>
+    <rdfs:label xml:lang="en">XML document node</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Document"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#Text">
+    <rdfs:comment xml:lang="en">Subkind of character data.</rdfs:comment>
+    <cov:clauseNumber>interface-text</cov:clauseNumber>
+    <skos:definition xml:lang="en">Character data that is a text node.</skos:definition>
+    <rdfs:label xml:lang="en">text</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#CharacterData"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#AbortSignal">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. No finer gUFO class applies: the signal is not a functional complex of nodes, not a collection, and not a quantity.</rdfs:comment>
+    <cov:clauseNumber>interface-AbortSignal</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event target whose aborted state other APIs can observe. It is not a node.</skos:definition>
+    <rdfs:label xml:lang="en">abort signal</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#Node"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#EventTarget"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
