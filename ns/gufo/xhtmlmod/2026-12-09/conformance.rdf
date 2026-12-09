@@ -1,0 +1,177 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xhtmlmod="https://hiltonroscoe.com/ns/gufo/xhtmlmod#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#RequirementKeywordReading">
+    <rdfs:comment xml:lang="en">RFC 2119 is a citation. It is not imported.</rdfs:comment>
+    <cov:clauseNumber>s_conform</cov:clauseNumber>
+    <skos:definition xml:lang="en">The reading of the uppercase requirement keywords in this recommendation. They are read as the cited RFC 2119 reads them.</skos:definition>
+    <rdfs:label xml:lang="en">requirement-keyword reading</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#TextModule"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#includesModule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#conformance">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod/2026-12-05/conformance"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod/2026-12-09/conformance"/>
+    <rdfs:label xml:lang="en">XHTML modularization conformance</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#QualifiedAttributeMisuse">
+    <rdfs:comment xml:lang="en">The attribute collections in that section are editorial names. This situation is the normative error.</rdfs:comment>
+    <cov:clauseNumber>s_commonatts</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which an attribute that is already in the XHTML namespace is written with an XHTML-namespace qualifier on an element that is also in that namespace.</skos:definition>
+    <rdfs:label xml:lang="en">qualified-attribute misuse</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent">
+    <rdfs:comment xml:lang="en">No finer gUFO class applies. The program parses a document for XML well-formedness. One that claims to validate also checks the referenced schema. An unrecognized element does not stop the reading of its children. An unrecognized attribute is ignored. An entity reference with no processed declaration is shown as its source characters. A recognized character that cannot be rendered is shown so that the gap is visible. DOM Level 1 is cited and not imported.</rdfs:comment>
+    <cov:clauseNumber>s_conform_user_agent</cov:clauseNumber>
+    <skos:definition xml:lang="en">A program that reads an XHTML family document and presents it.</skos:definition>
+    <rdfs:label xml:lang="en">user agent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#StructureModule"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#includesModule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#FamilyDocument">
+    <rdfs:subClassOf rdf:nodeID="A2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#AdditionalElementNamespace">
+    <cov:clauseNumber>s_integration_document_type</cov:clauseNumber>
+    <cov:clauseNumber>s_conform_document_type</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule that an element or attribute added beyond the included XHTML modules belongs to a namespace of its own.</skos:definition>
+    <rdfs:label xml:lang="en">additional-element namespace</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#IntegrationSetDocumentType">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#DocumentType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#HostLanguageDocumentType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <skos:definition xml:lang="en">A document type whose public identifier contains the characters XHTML and does not begin with them. It includes at least the hypertext, text, and list modules. It is not required to include the structure module.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:label xml:lang="en">integration-set document type</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <cov:clauseNumber>s_integration_document_type</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#ListModule"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#includesModule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModuleRevision">
+    <cov:clauseNumber>s_conform_commitment</cov:clauseNumber>
+    <skos:definition xml:lang="en">A revision of a module. It replaces that module's formal public identifier and its system identifier.</skos:definition>
+    <rdfs:label xml:lang="en">module revision</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#TextModule"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#includesModule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#HostLanguageDocumentType">
+    <rdfs:subClassOf rdf:nodeID="A6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">The four module inclusions are hasValue restrictions. The identifier prefix is stated here and is not a second string datatype.</rdfs:comment>
+    <skos:definition xml:lang="en">A document type whose public identifier begins with the characters XHTML, defined by an XML DTD or an XML Schema, and including at least the structure, text, hypertext, and list modules. Added elements and attributes are in a namespace of their own.</skos:definition>
+    <cov:clauseNumber>s_conform_document_type</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#DocumentType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:label xml:lang="en">host-language document type</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#PublicIdentifier">
+    <rdfs:comment xml:lang="en">The character constraints contradict, so the two document-type classes are disjoint. The strings are not enumerated.</rdfs:comment>
+    <cov:clauseNumber>s_conform_naming_rules</cov:clauseNumber>
+    <skos:definition xml:lang="en">The unique identifier of a document type or a module. A host-language identifier begins with XHTML. An integration-set identifier contains XHTML and does not begin with it.</skos:definition>
+    <rdfs:label xml:lang="en">public identifier</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#HypertextModule"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#includesModule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#ProsePrecedence">
+    <cov:clauseNumber>s_conform_module</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule that a module's prose definition binds when it disagrees with a schema implementation of that module.</skos:definition>
+    <rdfs:label xml:lang="en">prose precedence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#XhtmlNamespaceBinding">
+    <cov:clauseNumber>s_structuremodule</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule that the xmlns attribute, when an XHTML module uses it, has the XHTML namespace name as its value.</skos:definition>
+    <rdfs:label xml:lang="en">XHTML namespace binding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#WellFormednessEvaluation">
+    <rdfs:comment xml:lang="en">The cited XML edition is the Fourth Edition. This event is not a subclass of that edition's parse.</rdfs:comment>
+    <cov:clauseNumber>s_conform_user_agent</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a user agent decides whether a document is XML-well-formed.</skos:definition>
+    <rdfs:label xml:lang="en">well-formedness evaluation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#ListModule"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#includesModule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#HostLanguageDocumentType"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#hasDocumentType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xhtmlmod#Validation">
+    <cov:clauseNumber>s_intro_validation</cov:clauseNumber>
+    <skos:definition xml:lang="en">Checking a document against the schema its document type names. This recommendation does not define behavior for a document that fails that check.</skos:definition>
+    <rdfs:label xml:lang="en">validation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#HypertextModule"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xhtmlmod#includesModule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+</rdf:RDF>
