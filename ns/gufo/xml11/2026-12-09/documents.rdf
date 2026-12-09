@@ -1,0 +1,219 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xml11#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#RootElement">
+    <rdfs:comment xml:lang="en">Object, then SubKind. The parent kind is Element.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The one element of a document that is not in the content of any other element.</skos:definition>
+    <rdfs:label xml:lang="en">root element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#Element"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#Xml10FifthEditionCharacterRules">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A local statement of the owner axiom that is false of an XML 1.1 document. Not a class of https://hiltonroscoe.com/ns/gufo/xml#.</rdfs:comment>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The character rules of the modeled XML 1.0 Fifth Edition, stated here because that ontology is not imported. Char there excludes NEL and the C0 controls, and it allows U+007F through U+0084 and U+0086 through U+009F as literal characters. This class is not the XML 1.0 document class.</skos:definition>
+    <rdfs:label xml:lang="en">XML 1.0 Fifth Edition character rules</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#CharacterRules"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#documents">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11/2026-12-05/documents"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11/2026-12-09/documents"/>
+    <rdfs:comment xml:lang="en">Document, element, character, name, and line-break classes for XML 1.1 (Second Edition), 16 August 2006. The spine imports gUFO and markup only. This module does not import https://hiltonroscoe.com/ns/gufo/xml#.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-XML 1.1 documents</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#Xml11Language">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a document and not a kind of object.</rdfs:comment>
+    <skos:definition xml:lang="en">The formal language this recommendation defines: its productions and well-formedness constraints. A different rule-set, including XML 1.0, is a different language.</skos:definition>
+    <rdfs:label xml:lang="en">XML 1.1 language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#hasElementType">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#ElementType"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#Element"/>
+    <skos:definition xml:lang="en">Relates an element to the one element type named by its tags.</skos:definition>
+    <rdfs:label xml:lang="en">has element type</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#RootElement"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#hasDocumentElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#hasDocumentElement">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#RootElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#Document"/>
+    <skos:definition xml:lang="en">Relates a document to its single root element.</skos:definition>
+    <rdfs:label xml:lang="en">has document element</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#hasCharacterRules">
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#CharacterRules"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#Document"/>
+    <skos:definition xml:lang="en">Relates a document to the one character-rule set its characters obey.</skos:definition>
+    <rdfs:label xml:lang="en">has character rules</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#LineBreakNormalization">
+    <rdfs:comment xml:lang="en">Event, then EventType. The processor that performs the normalization is not this event. Using NEL inside the XML declaration is a fatal error and is not a second class of document.</rdfs:comment>
+    <cov:clauseNumber>2.11</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which line breaks in an external parsed entity, including the document entity, are normalized to U+000A before parsing. The breaks include the two-character sequence U+000D U+000A, the sequence U+000D U+0085, a lone U+0085 (NEL), a lone U+2028, and a U+000D that is not followed by U+000A or U+0085.</skos:definition>
+    <rdfs:label xml:lang="en">line-break normalization</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#xml11CharacterRules"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#hasCharacterRules"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#NameCharacter">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The Fourth Edition difference is why the document is not a subclass. The Fifth Edition name productions are not a false axiom.</rdfs:comment>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A character that may occur in a Name under XML 1.1. The first character of a name is a name-start character, and every other character is a name character. Token names NameStartChar and NameChar. Those two productions are the same productions later printed in XML 1.0 Fifth Edition. They are not the closed name list of the cited Fourth Edition.</skos:definition>
+    <rdfs:label xml:lang="en">name character</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#Character"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#ElementType"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#hasElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#admitsInChar">
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#Character"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#CharacterRules"/>
+    <skos:definition xml:lang="en">Relates a character-rule set to a character that set counts as a legal character.</skos:definition>
+    <rdfs:label xml:lang="en">admits in Char</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#NameRules">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A rule-set for which characters may start a name and which characters may continue one. The code-point list is not an OWL enumeration; ISO/IEC 10646 has no local text.</skos:definition>
+    <rdfs:label xml:lang="en">name rules</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#Element">
+    <rdfs:comment xml:lang="en">Object, then Kind, under functional complex. Element content is subject to the same character rules as the document, so this class is not a subclass of an XML 1.0 element.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A node of the logical tree, delimited by a start-tag and an end-tag or by an empty-element tag, and classified by exactly one element type. Tags are not omitted.</skos:definition>
+    <rdfs:label xml:lang="en">element</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#Xml11Recommendation">
+    <rdfs:comment xml:lang="en">Object, then SubKind. Not a second publication kind. The publication is not the formal language.</rdfs:comment>
+    <skos:definition xml:lang="en">The W3C Recommendation that states XML 1.1. The Second Edition of 16 August 2006 is the tracked edition. The First Edition of 4 February 2004 is an earlier edition, cited and not modeled here.</skos:definition>
+    <rdfs:label xml:lang="en">XML 1.1 recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#NelCharacter">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with the restricted controls.</rdfs:comment>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The character U+0085 (NEL). It is in Char, it is not a restricted character, and clause 2.11 normalizes it as a line ending. Fifth Edition Char does not include it.</skos:definition>
+    <rdfs:label xml:lang="en">NEL character</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#RestrictedChar"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#Character"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#RestrictedChar">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The literal-versus-reference rule is the control-character difference.</rdfs:comment>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A character that an XML 1.1 document may contain only as a character reference: U+0001 through U+0008, U+000B, U+000C, U+000E through U+001F, U+007F through U+0084, and U+0086 through U+009F. Token name RestrictedChar. Fifth Edition Char excludes the C0 controls in this set and admits U+007F through U+0084 and U+0086 through U+009F as literal characters.</skos:definition>
+    <rdfs:label xml:lang="en">restricted character</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#Character"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#ElementType">
+    <rdfs:comment xml:lang="en">Types, then Type. No endurant stereotype. Not a relator and not the element.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A type of elements that share a name. A specific element type is an instance of this class. The type is not the element that spells a name.</skos:definition>
+    <rdfs:label xml:lang="en">element type</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#Element"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#Xml11CharacterRules">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with the Fifth Edition character rules.</rdfs:comment>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The character rules of XML 1.1 Second Edition. NEL is included. Restricted controls appear only as character references.</skos:definition>
+    <rdfs:label xml:lang="en">XML 1.1 character rules</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#Xml10FifthEditionCharacterRules"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#CharacterRules"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#Document">
+    <skos:definition xml:lang="en">A textual object that matches the document production, meets every well-formedness constraint of XML 1.1, and whose referenced parsed entities are well-formed. It has one root element. It obeys the XML 1.1 character rules, including NEL as a character and as a line ending.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">document</rdfs:label>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:comment xml:lang="en">Object, then Kind, under functional complex. Not a subclass of https://hiltonroscoe.com/ns/gufo/xml#Document. The cited Fourth Edition name list differs. NEL and the control-character rules differ from Fifth Edition Char. Alignment is not subclass.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#Character">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An atomic unit of text in an XML 1.1 parsed entity. The legal scalar values are U+0001 through U+D7FF, U+E000 through U+FFFD, and U+10000 through U+10FFFF. Token name Char. The code-point chart is ISO/IEC 10646, which has no local text, so this class is not an enumeration of code points.</skos:definition>
+    <rdfs:label xml:lang="en">character</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#CharacterRules">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a document.</rdfs:comment>
+    <skos:definition xml:lang="en">A rule-set that decides which characters a document may contain and which of those may appear only as character references.</skos:definition>
+    <rdfs:label xml:lang="en">character rules</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
