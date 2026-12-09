@@ -11,6 +11,10 @@
     xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StoreStep"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#StaticError">
     <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The code list is a registry. One code is not its own class.</rdfs:comment>
     <cov:clauseNumber>6.1</cov:clauseNumber>
@@ -20,9 +24,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:nodeID="A1"/>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#EscapeMarkupStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#WrapSequenceStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#XProcConformance">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Optional steps and implementation-defined choices are not extra classes.</rdfs:comment>
@@ -33,13 +41,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#FilterStep"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#UnescapeMarkupStep"/>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#LoadStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#Port">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
@@ -56,8 +60,8 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#Connection">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:nodeID="A5"/>
     <skos:definition xml:lang="en">A connection associates a port with a data source. It mediates those two endurants. It is not the element that spells the binding.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A8"/>
     <rdfs:comment xml:lang="en">Particular: relator. Stereotype: gufo:Kind. The two mediated endurants are the port and the source document. The relator is not xmlbase:XmlElement. xml1:Element is not named here: the XML edition is not imported, and naming that class would declare it.</rdfs:comment>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
@@ -81,10 +85,6 @@
     <rdfs:label xml:lang="en">namespace-rename step</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#WrapStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#AddAttributeStep">
     <skos:definition xml:lang="en">The p:add-attribute step type. An instance puts one attribute on elements chosen by a match pattern.</skos:definition>
@@ -120,9 +120,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
+  <rdf:Description rdf:nodeID="A5">
     <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#LoadStep"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#XIncludeStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#SinkStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
@@ -148,14 +152,22 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
     <rdfs:label xml:lang="en">sink step</rdfs:label>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#DeleteStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#ErrorStep"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#Option">
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdfs:subClassOf rdf:nodeID="A15"/>
     <skos:definition xml:lang="en">A named option value borne by a step.</skos:definition>
     <rdfs:label xml:lang="en">option</rdfs:label>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Port"/>
     <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind. The value uses xproc:hasOptionValue, a subproperty of gufo:hasQualityValue. The option is not the step.</rdfs:comment>
-    <rdfs:subClassOf rdf:nodeID="A10"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <cov:clauseNumber>2.10</cov:clauseNumber>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -201,16 +213,6 @@
     <skos:definition xml:lang="en">The p:store step type. An instance writes a document to an address.</skos:definition>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:nodeID="A12"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#AddAttributeStep"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#ReplaceStep">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
@@ -247,8 +249,16 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A13"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#WrapSequenceStep"/>
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#MakeAbsoluteUrisStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#XsltStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#RenameStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#LabelElementsStep">
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
@@ -276,6 +286,14 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#IdentityStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#CompareStep"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetPort">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The stylesheet is bound here. The port is not an XSLT template.</rdfs:comment>
     <cov:clauseNumber>7.1.31</cov:clauseNumber>
@@ -284,10 +302,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Port"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#SetAttributesStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#StepRun">
     <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. A run of a step is an event. The processor that performs it is not this class.</rdfs:comment>
@@ -323,15 +337,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:nodeID="A16"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#XIncludeStep"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:onClass rdf:resource="http://purl.org/nemo/gufo#Endurant"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#AddAttributeStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#AddXmlBaseStep">
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
@@ -345,6 +353,10 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element. xmlbase:BaseUri stays the quality. This class is not a base-URI quality and not a URI class. xml1:Element stays undeclared.</rdfs:comment>
     <rdfs:label xml:lang="en">add-xml-base step</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#InsertStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The stylesheet is the document on the port. XSLT 1.0 and XSLT 2.0 are citations. No template class is declared here.</rdfs:comment>
@@ -377,9 +389,9 @@
     <skos:definition xml:lang="en">The p:count step type. An instance counts the documents in a sequence.</skos:definition>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <rdf:rest rdf:nodeID="A18"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#DeleteStep"/>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#SplitSequenceStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#MakeAbsoluteUrisStep">
     <cov:clauseNumber>7.1.15</cov:clauseNumber>
@@ -431,12 +443,20 @@
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#ErrorStep"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#HttpRequestStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#WrapStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#SetAttributesStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#ErrorStep">
     <rdfs:label xml:lang="en">error step</rdfs:label>
@@ -465,10 +485,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="en">directory-list step</rdfs:label>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A21"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StoreStep"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#InsertStep">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="en">insert step</rdfs:label>
@@ -481,11 +497,6 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetPort"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#hasPort"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#SplitSequenceStep">
     <skos:definition xml:lang="en">The p:split-sequence step type. An instance divides a sequence where a test matches.</skos:definition>
@@ -512,10 +523,6 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
     <rdfs:label xml:lang="en">identity step</rdfs:label>
     <skos:definition xml:lang="en">The p:identity step type. An instance copies its source documents to its result.</skos:definition>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A23"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#SinkStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#pipeline">
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#base-uri"/>
@@ -557,9 +564,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
-    <rdfs:subClassOf rdf:nodeID="A22"/>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration, the punned declaration of this type. Each required step in section 7.1, from p:add-attribute through p:xslt, is a step declaration. This class is the p:xslt declaration. No owner axiom of an XSLT template applies, because the stylesheet is a document on a port and the step may use XSLT 1.0 or XSLT 2.0. This class is not a subclass of a template. No XSLT template class is imported.</rdfs:comment>
     <cov:clauseNumber>7.1.31</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A29"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="en">XSLT step</rdfs:label>
@@ -578,6 +585,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StringReplaceStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#carriesInformationSet">
     <rdfs:comment xml:lang="en">No infoset class is redeclared. The range is infoset:InformationSet.</rdfs:comment>
@@ -601,17 +612,14 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StringReplaceStep"/>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#AddXmlBaseStep"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A24"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#HttpRequestStep"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <rdf:rest rdf:nodeID="A20"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#SplitSequenceStep"/>
+  <rdf:Description rdf:nodeID="A29">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetPort"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#hasPort"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#SetAttributesStep">
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
@@ -626,18 +634,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:nodeID="A25"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#IdentityStep"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <rdf:rest rdf:nodeID="A27"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#ParametersStep"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#XsltStep"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#ParametersStep">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
@@ -650,6 +646,14 @@
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
     <cov:clauseNumber>7.1.18</cov:clauseNumber>
     <rdfs:label xml:lang="en">parameters step</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#UnwrapStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#CountStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#HttpRequestStep">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element. Request, response, and protocol subsections stay recorded as algorithms. This class is the step declaration.</rdfs:comment>
@@ -664,14 +668,6 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <rdf:rest rdf:nodeID="A29"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#NamespaceRenameStep"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A30">
-    <rdf:rest rdf:nodeID="A14"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#ReplaceStep"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The bearer is xmlbase:XmlDocument because the XML Base edition matches and no owner axiom is false: a pipeline document is a document entity that carries a base URI. XML 1.0 and XML 1.1 are an implementation-defined pair, so this class is not a subclass of the Fifth Edition document class. It is not an information item. ontology/alignment.ttl states markup:alignsWith.</rdfs:comment>
     <cov:clauseNumber>4.1</cov:clauseNumber>
@@ -681,9 +677,11 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:nodeID="A31"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#AddXmlBaseStep"/>
+  <rdf:Description rdf:nodeID="A15">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#XIncludeStep">
     <cov:clauseNumber>7.1.30</cov:clauseNumber>
@@ -711,21 +709,15 @@
     <skos:definition xml:lang="en">The p:escape-markup step type. An instance turns markup into escaped text.</skos:definition>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#DirectoryListStep"/>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:onClass rdf:resource="http://purl.org/nemo/gufo#Endurant"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
+  <rdf:Description rdf:nodeID="A16">
     <rdf:rest rdf:nodeID="A32"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#InsertStep"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <rdf:rest rdf:nodeID="A30"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#RenameStep"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A33">
-    <rdf:rest rdf:nodeID="A17"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#CountStep"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#NamespaceRenameStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#StepError">
     <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. A step error is not the run, though the run is when it is raised.</rdfs:comment>
@@ -738,21 +730,29 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A34">
-    <owl:members rdf:nodeID="A11"/>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#FilterStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A33">
+    <owl:members rdf:nodeID="A23"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A32">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#LabelElementsStep"/>
+  <rdf:Description rdf:nodeID="A34">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#ParametersStep"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
+  <rdf:Description rdf:nodeID="A18">
     <rdf:rest rdf:nodeID="A28"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#MakeAbsoluteUrisStep"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#ReplaceStep"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <rdf:rest rdf:nodeID="A26"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PackStep"/>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#UnescapeMarkupStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#DirectoryListStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#hasPort">
     <cov:clauseNumber>2.2</cov:clauseNumber>
@@ -762,9 +762,9 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A31">
-    <rdf:rest rdf:nodeID="A33"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#CompareStep"/>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#LabelElementsStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#hasOptionValue">
     <cov:clauseNumber>2.10</cov:clauseNumber>
@@ -801,9 +801,9 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#UnwrapStep"/>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A34"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PackStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#WrapSequenceStep">
     <rdfs:label xml:lang="en">wrap-sequence step</rdfs:label>
