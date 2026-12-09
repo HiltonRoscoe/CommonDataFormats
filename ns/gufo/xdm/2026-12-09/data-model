@@ -1,0 +1,612 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:infoset="https://hiltonroscoe.com/ns/gufo/infoset#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:xdm="https://hiltonroscoe.com/ns/gufo/xdm#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xsddt="https://hiltonroscoe.com/ns/gufo/xsddt#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#data-model">
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#values"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm/2026-12-09/data-model"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dc:title xml:lang="en">gUFO XDM 3.1 data model</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#information-items"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <rdfs:comment xml:lang="en">
+        Items, sequences, nodes, function items, maps, arrays, the two added datatypes,
+        and the infoset mapping. Particular, then stereotype, on every class that is not a type.
+        A datatype is a gufo:Type and is not an abstract individual.
+        Definitions are original wording. No specification quotation is copied.
+    </rdfs:comment>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#CommentNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#sourceItem">
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#InfosetConstruction"/>
+    <skos:definition xml:lang="en">The information item a construction reads.</skos:definition>
+    <rdfs:label xml:lang="en">source item</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#NamespaceNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#FunctionItem">
+    <cov:clauseNumber>2.8.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The static context and the dynamic context are not classes here. Signature subtyping belongs to XPath and is not an axiom. The function library is not imported.</rdfs:comment>
+    <skos:definition xml:lang="en">An item that can be called. The callable body is not part of this class.</skos:definition>
+    <rdfs:label xml:lang="en">function item</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Item"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#InfosetConstruction">
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a relator and not an event. The per-kind property tables are the same mapping, not a second class per column.</rdfs:comment>
+    <skos:definition xml:lang="en">A mapping from one information item to one node. The node is a different individual from the information item.</skos:definition>
+    <rdfs:label xml:lang="en">infoset construction</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ElementNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#Item">
+    <cov:clauseNumber>2.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Every atomic value is an item. The value class is the datatype owner's class.</rdfs:comment>
+    <skos:definition xml:lang="en">A node, a function item, or an atomic value. The same individual is a sequence of length one.</skos:definition>
+    <rdfs:label xml:lang="en">item</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A6"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#AttributeNode">
+    <cov:clauseNumber>6.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not an XML attribute and not an intrinsic mode.</rdfs:comment>
+    <skos:definition xml:lang="en">A node that pairs a name with a string value and a typed value.</skos:definition>
+    <rdfs:label xml:lang="en">attribute node</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#localName">
+    <cov:clauseNumber>2.6</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A literal.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ExpandedQName"/>
+    <skos:definition xml:lang="en">The local name of an expanded QName.</skos:definition>
+    <rdfs:label xml:lang="en">local name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ProcessingInstructionNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#CommentNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#CommentNode">
+    <cov:clauseNumber>6.6</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A node that carries comment text.</skos:definition>
+    <rdfs:label xml:lang="en">comment node</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#precedes">
+    <cov:clauseNumber>2.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. Asymmetry is not an OWL 2 DL axiom, so it is not stated.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <skos:definition xml:lang="en">Document order between two nodes. The order is stable for one tree.</skos:definition>
+    <rdfs:label xml:lang="en">precedes</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ProcessingInstructionNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#untyped">
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#absentVariety"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">The datatype of an element that has not been validated. Its base is anyType. No further derivation is added here.</skos:definition>
+    <rdfs:label xml:lang="en">untyped</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#Datatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:comment xml:lang="en">Types, then Type. A datatype is not an abstract individual and is not a value. This is not a second copy of anyType.</rdfs:comment>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyType"/>
+    <cov:clauseNumber>2.7.2</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ElementNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#nilled">
+    <cov:clauseNumber>5.8</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A literal.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ElementNode"/>
+    <skos:definition xml:lang="en">True when an element node is nilled.</skos:definition>
+    <rdfs:label xml:lang="en">nilled</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#ArrayItem">
+    <cov:clauseNumber>2.8.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. An array is a function item. Unlike a sequence, a member need not be flattened to a single item.</rdfs:comment>
+    <skos:definition xml:lang="en">A function item that holds an ordered list of members. A member may itself be a sequence.</skos:definition>
+    <rdfs:label xml:lang="en">array</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#FunctionItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#children">
+    <cov:clauseNumber>5.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. The child is a node, not an information item.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <rdfs:domain rdf:nodeID="A14"/>
+    <skos:definition xml:lang="en">Relates a document node or an element node to one child node.</skos:definition>
+    <rdfs:label xml:lang="en">children</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#namespaceName">
+    <cov:clauseNumber>2.6</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A literal. Not required to be a valid URI or IRI. Not a second URI class.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ExpandedQName"/>
+    <skos:definition xml:lang="en">The namespace name of an expanded QName, compared as a character string.</skos:definition>
+    <rdfs:label xml:lang="en">namespace name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#typeName">
+    <cov:clauseNumber>5.13</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. The type name is not the datatype individual.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ExpandedQName"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <skos:definition xml:lang="en">The expanded name of the type annotation of a node.</skos:definition>
+    <rdfs:label xml:lang="en">type name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#prefix">
+    <cov:clauseNumber>6.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A literal.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#NamespaceNode"/>
+    <skos:definition xml:lang="en">The prefix of a namespace node. It is not part of an expanded name.</skos:definition>
+    <rdfs:label xml:lang="en">prefix</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#isId">
+    <cov:clauseNumber>5.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A literal. Not the xml:id attribute class.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <skos:definition xml:lang="en">True when the node is an identifier in the sense of the is-id accessor.</skos:definition>
+    <rdfs:label xml:lang="en">is id</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <owl:unionOf rdf:nodeID="A15"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#nodeName">
+    <cov:clauseNumber>5.10</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ExpandedQName"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <skos:definition xml:lang="en">The expanded name of a node, when the node kind has a name.</skos:definition>
+    <rdfs:label xml:lang="en">node name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#resultItem">
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#InfosetMapping"/>
+    <skos:definition xml:lang="en">The information item an infoset mapping builds. It is not the source node.</skos:definition>
+    <rdfs:label xml:lang="en">result item</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#namespaceNodes">
+    <cov:clauseNumber>5.7</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#NamespaceNode"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ElementNode"/>
+    <skos:definition xml:lang="en">Relates an element node to one namespace node in scope.</skos:definition>
+    <rdfs:label xml:lang="en">namespace nodes</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#arrayMember">
+    <cov:clauseNumber>2.8.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ArrayItem"/>
+    <skos:definition xml:lang="en">One member of an array. The member may be a sequence and is not flattened by this property.</skos:definition>
+    <rdfs:label xml:lang="en">array member</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#unparsedEntitySystemId">
+    <cov:clauseNumber>5.16</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A literal.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#DocumentNode"/>
+    <skos:definition xml:lang="en">A system identifier of an unparsed entity known to a document node.</skos:definition>
+    <rdfs:label xml:lang="en">unparsed entity system id</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#Sequence">
+    <cov:clauseNumber>2.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of a node-set. A sequence may repeat an item and may hold an atomic value or a function item.</rdfs:comment>
+    <skos:definition xml:lang="en">An ordered flat collection of zero or more items. A member is an item. A nested sequence is not a member.</skos:definition>
+    <rdfs:label xml:lang="en">sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#baseUri">
+    <cov:clauseNumber>5.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A literal. Not a second URI class and not a quality.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <skos:definition xml:lang="en">The base URI of a node, when the node has one.</skos:definition>
+    <rdfs:label xml:lang="en">base URI</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#sourceNode">
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#InfosetMapping"/>
+    <skos:definition xml:lang="en">The node an infoset mapping reads.</skos:definition>
+    <rdfs:label xml:lang="en">source node</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#TextNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#entryValue">
+    <cov:clauseNumber>2.8.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#MapItem"/>
+    <skos:definition xml:lang="en">The value associated with a key of a map. The value may be a sequence.</skos:definition>
+    <rdfs:label xml:lang="en">entry value</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#XdmProcessor">
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Kind, under functional complex. The implementation is not the mapping.</rdfs:comment>
+    <skos:definition xml:lang="en">An implementation that builds instances of this data model.</skos:definition>
+    <rdfs:label xml:lang="en">XDM processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#documentUri">
+    <cov:clauseNumber>5.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A literal. Not a second URI class.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#DocumentNode"/>
+    <skos:definition xml:lang="en">The URI a document node was retrieved from, when that URI is known.</skos:definition>
+    <rdfs:label xml:lang="en">document URI</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#stringValue">
+    <cov:clauseNumber>5.12</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A literal. Not a quality.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <skos:definition xml:lang="en">The string value of a node.</skos:definition>
+    <rdfs:label xml:lang="en">string value</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#TextNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#XdmRecommendation">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The parent kind is the normative publication.</rdfs:comment>
+    <skos:definition xml:lang="en">The recommendation that states this data model.</skos:definition>
+    <rdfs:label xml:lang="en">XDM recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:unionOf rdf:nodeID="A7"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Item"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#FunctionItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#unparsedEntityPublicId">
+    <cov:clauseNumber>5.15</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A literal.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#DocumentNode"/>
+    <skos:definition xml:lang="en">A public identifier of an unparsed entity known to a document node.</skos:definition>
+    <rdfs:label xml:lang="en">unparsed entity public id</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#DocumentNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#NamespaceNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#AttributeNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#ElementNode">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#AttributeNode"/>
+    <cov:clauseNumber>6.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not an XML element.</rdfs:comment>
+    <skos:definition xml:lang="en">A node that has a name and may have child nodes, attributes, and namespace nodes.</skos:definition>
+    <rdfs:label xml:lang="en">element node</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#MapItem">
+    <cov:clauseNumber>2.8.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A map is a function item.</rdfs:comment>
+    <skos:definition xml:lang="en">A function item that pairs each atomic key with one value.</skos:definition>
+    <rdfs:label xml:lang="en">map</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ArrayItem"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#FunctionItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#XdmLanguage">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The publication that states the rules is an object.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule-set of this data model.</skos:definition>
+    <rdfs:label xml:lang="en">XDM language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#untypedAtomic">
+    <rdfs:comment xml:lang="en">Types, then Type. Not an atomic value and not a subclass of the value it classifies. yearMonthDuration and dayTimeDuration are not redeclared.</rdfs:comment>
+    <cov:clauseNumber>2.7.2</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">The atomic datatype of text that has not been given a more specific type. Its base is anyAtomicType.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicDatatype"/>
+    <xsddt:hasVariety rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#atomicVariety"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <xsddt:baseType rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#anyAtomicType"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#OrdinaryDatatype"/>
+    <rdfs:label xml:lang="en">untyped atomic</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ElementNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#DocumentNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <owl:members rdf:nodeID="A17"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#Node">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#FunctionItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <skos:definition xml:lang="en">A node with its own identity, apart from its name and its string value.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of an information item, an XML element, or an element node of XPath 1.0.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Item"/>
+    <rdfs:subClassOf rdf:nodeID="A21"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue"/>
+    <rdfs:label xml:lang="en">node</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#DocumentNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#typedValue">
+    <cov:clauseNumber>5.14</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. The value is the datatype owner's abstract individual.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <skos:definition xml:lang="en">One atomic value in the typed value of a node.</skos:definition>
+    <rdfs:label xml:lang="en">typed value</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#attributes">
+    <cov:clauseNumber>5.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#AttributeNode"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ElementNode"/>
+    <skos:definition xml:lang="en">Relates an element node to one attribute node.</skos:definition>
+    <rdfs:label xml:lang="en">attributes</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <owl:unionOf rdf:nodeID="A22"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#parent">
+    <cov:clauseNumber>5.11</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. At most one parent.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <skos:definition xml:lang="en">The one parent node, when the node has a parent.</skos:definition>
+    <rdfs:label xml:lang="en">parent</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#hasMember">
+    <cov:clauseNumber>2.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Item"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <skos:definition xml:lang="en">Relates a sequence to one item in order. The member is not a nested sequence.</skos:definition>
+    <rdfs:label xml:lang="en">has member</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#ExpandedQName">
+    <cov:clauseNumber>2.6</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The namespace name is a character string. Processors are not required to check that it is a URI or an IRI.</rdfs:comment>
+    <skos:definition xml:lang="en">A name made of a namespace name and a local name. The prefix is not part of the name.</skos:definition>
+    <rdfs:label xml:lang="en">expanded QName</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#NamespaceNode">
+    <cov:clauseNumber>6.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a prefix binding and not a namespace information item. Namespace 1.0 and Namespace 1.1 are both cited, so neither is a superclass.</rdfs:comment>
+    <skos:definition xml:lang="en">A node that records one prefix binding in scope on an element.</skos:definition>
+    <rdfs:label xml:lang="en">namespace node</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#isIdrefs">
+    <cov:clauseNumber>5.6</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A literal.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <skos:definition xml:lang="en">True when the node is a list of identifier references.</skos:definition>
+    <rdfs:label xml:lang="en">is idrefs</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#isId"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#XmlIdAttributeNode">
+    <cov:clauseNumber>5.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The edition of xml:id matches. This node is not a subclass of the intrinsic mode that ontology assigns to an attribute.</rdfs:comment>
+    <skos:definition xml:lang="en">An attribute node whose is-id accessor is true.</skos:definition>
+    <rdfs:label xml:lang="en">xml id attribute node</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A23"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#AttributeNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#ProcessingInstructionNode">
+    <cov:clauseNumber>6.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A node that carries a target name and an instruction string.</skos:definition>
+    <rdfs:label xml:lang="en">processing instruction node</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#AttributeNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#TextNode">
+    <cov:clauseNumber>6.7</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a character information item.</rdfs:comment>
+    <skos:definition xml:lang="en">A node that carries character data from the document.</skos:definition>
+    <rdfs:label xml:lang="en">text node</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#entryKey">
+    <cov:clauseNumber>2.8.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#MapItem"/>
+    <skos:definition xml:lang="en">An atomic key of a map.</skos:definition>
+    <rdfs:label xml:lang="en">entry key</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#DocumentNode">
+    <cov:clauseNumber>6.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not an XML document and not a document information item.</rdfs:comment>
+    <skos:definition xml:lang="en">A node that holds one tree of nodes.</skos:definition>
+    <rdfs:label xml:lang="en">document node</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#InfosetMapping">
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a relator and not an event. The image is not the node.</rdfs:comment>
+    <skos:definition xml:lang="en">A mapping from a node to an information item, for a node kind that has an infoset image.</skos:definition>
+    <rdfs:label xml:lang="en">infoset mapping</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xdm#resultNode">
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Node"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#InfosetConstruction"/>
+    <skos:definition xml:lang="en">The node a construction builds. It is not the source item.</skos:definition>
+    <rdfs:label xml:lang="en">result node</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>
