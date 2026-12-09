@@ -41,6 +41,10 @@
     <rdfs:label xml:lang="en">CData</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ProcessingInstruction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#GS_intSubset">
     <cov:clauseNumber>2.8</cov:clauseNumber>
     <cov:clauseNumber>NT-28b</cov:clauseNumber>
@@ -67,6 +71,10 @@
     <skos:definition xml:lang="en">A markup declaration is an element, attribute-list, entity, or notation declaration, a processing instruction, a comment, or a parameter-entity reference where the grammar allows one.</skos:definition>
     <rdfs:label xml:lang="en">markupdecl</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Comment"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#GS_extSubset">
     <cov:clauseNumber>2.8</cov:clauseNumber>
@@ -126,10 +134,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <owl:oneOf rdf:nodeID="A1"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#CharacterData">
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
     <rdfs:label xml:lang="en">Character data</rdfs:label>
@@ -142,10 +146,6 @@
     <rdfs:comment xml:lang="en">No finer gUFO class applies. Character data is one span of text. Its characters are abstract individuals, not functional parts, so it is not a functional complex. It is not a collection of member objects and not a quantity of matter.</rdfs:comment>
     <cov:clauseNumber>2.4</cov:clauseNumber>
     <j.0:tokenName>CharData</j.0:tokenName>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#standaloneNo"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#VC_ProperDeclarationPENesting">
     <cov:clauseNumber>2.8</cov:clauseNumber>
@@ -172,6 +172,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#CDATASection"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#GS_Nmtokens">
     <cov:clauseNumber>2.3</cov:clauseNumber>
     <cov:clauseNumber>NT-8</cov:clauseNumber>
@@ -179,11 +183,6 @@
     <skos:definition xml:lang="en">A name-token list is one or more name tokens separated by white space.</skos:definition>
     <rdfs:label xml:lang="en">Nmtokens</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#version1_0"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasVersion"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#LanguageIdentification">
     <cov:clauseNumber>2.12</cov:clauseNumber>
@@ -253,6 +252,10 @@
     <rdfs:label xml:lang="en">has standalone value</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#standaloneYes"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#VC_RootElementType">
     <cov:clauseNumber>2.8</cov:clauseNumber>
     <cov:clauseNumber>VC-vc-roottype</cov:clauseNumber>
@@ -267,6 +270,11 @@
     <skos:definition xml:lang="en">A document type declaration names the root element type and may identify an external subset and enclose an internal subset.</skos:definition>
     <rdfs:label xml:lang="en">doctypedecl</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#version1_0"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasVersion"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#GS_CDEnd">
     <cov:clauseNumber>2.7</cov:clauseNumber>
@@ -333,10 +341,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#standaloneYes"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#GS_Eq">
     <cov:clauseNumber>2.8</cov:clauseNumber>
     <cov:clauseNumber>NT-25</cov:clauseNumber>
@@ -361,9 +365,9 @@
     <rdfs:label xml:lang="en">CDStart</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#CDATASection"/>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#XMLDeclaration"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#GS_AttValue">
     <cov:clauseNumber>2.3</cov:clauseNumber>
@@ -396,14 +400,6 @@
     <rdfs:label xml:lang="en">prolog</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Comment"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#XMLDeclaration"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#GS_SystemLiteral">
     <cov:clauseNumber>2.3</cov:clauseNumber>
     <cov:clauseNumber>NT-11</cov:clauseNumber>
@@ -412,9 +408,9 @@
     <rdfs:label xml:lang="en">SystemLiteral</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <owl:members rdf:nodeID="A7"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#standaloneNo"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#StandaloneDocumentDeclaration">
     <j.0:tokenName>SDDecl</j.0:tokenName>
@@ -459,10 +455,6 @@
     <rdfs:label xml:lang="en">xml</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ReservedXmlTarget"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ProcessingInstruction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#GS_SDDecl">
     <cov:clauseNumber>2.9</cov:clauseNumber>
     <cov:clauseNumber>NT-32</cov:clauseNumber>
@@ -484,7 +476,7 @@
     <cov:clauseNumber>2.8</cov:clauseNumber>
     <skos:definition xml:lang="en">The optional declaration at the start of the document entity. This edition's version number is 1.0.</skos:definition>
     <rdfs:label xml:lang="en">XML declaration</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Markup"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -494,7 +486,7 @@
     <skos:definition xml:lang="en">The closed pair of standalone flags, yes and no.</skos:definition>
     <rdfs:label xml:lang="en">Standalone value</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
-    <owl:equivalentClass rdf:nodeID="A0"/>
+    <owl:equivalentClass rdf:nodeID="A8"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
@@ -505,6 +497,14 @@
     <rdfs:label xml:lang="en">Internal subset</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:members rdf:nodeID="A2"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:oneOf rdf:nodeID="A5"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#WFC_ExternalSubset">
@@ -547,6 +547,12 @@
     <rdfs:label xml:lang="en">Name</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#PITarget"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasTarget"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#WFC_PEBetweenDeclarations">
     <cov:clauseNumber>2.8</cov:clauseNumber>
     <cov:clauseNumber>WFC-PE-between-Decls</cov:clauseNumber>
@@ -570,12 +576,6 @@
     <skos:definition xml:lang="en">An external-subset declaration is a markup declaration, a conditional section, or a declaration separator.</skos:definition>
     <rdfs:label xml:lang="en">extSubsetDecl</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#PITarget"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasTarget"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#ReservedXmlTarget">
     <cov:clauseNumber>2.6</cov:clauseNumber>

@@ -26,15 +26,12 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentRule"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A0">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ReferenceKind"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#forReferenceKind"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RefParameter"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasEntityName"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentNotRecognized"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#EntityReference">
     <j.0:tokenName>EntityRef</j.0:tokenName>
@@ -45,12 +42,16 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:oneOf rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#GeneralEntity">
     <j.0:tokenName>GEDecl</j.0:tokenName>
     <cov:clauseNumber>4.2.0</cov:clauseNumber>
     <skos:definition xml:lang="en">An entity that is referred to by a general-entity reference. It has a name.</skos:definition>
     <rdfs:label xml:lang="en">General entity</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Entity"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -60,9 +61,13 @@
     <skos:definition xml:lang="en">One of the nine ways a processor handles a reference, as defined for the treatment table.</skos:definition>
     <rdfs:label xml:lang="en">Entity treatment</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
-    <owl:equivalentClass rdf:nodeID="A3"/>
+    <owl:equivalentClass rdf:nodeID="A6"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentNotify"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Rule_DTD_InternalGeneral">
     <cov:clauseNumber>4.4.0</cov:clauseNumber>
@@ -77,6 +82,10 @@
     <skos:definition xml:lang="en">A parameter-entity reference in the DTD is expanded, with a leading and trailing space added to its replacement text.</skos:definition>
     <rdfs:label xml:lang="en">IncludedAsPE</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#EntityTreatment"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentError"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Rule_AttributeValue_Unparsed">
     <cov:clauseNumber>4.4.0</cov:clauseNumber>
@@ -153,11 +162,9 @@
     <rdfs:label xml:lang="en">InternalGeneral</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ReferenceKind"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ReferenceContext"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#inContext"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextEntityValue"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#GS_PublicID">
     <cov:clauseNumber>4.7</cov:clauseNumber>
@@ -166,11 +173,6 @@
     <skos:definition xml:lang="en">A public identifier in a notation declaration is a public-identifier literal.</skos:definition>
     <rdfs:label xml:lang="en">PublicID</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasEntityName"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Rule_EntityValue_Parameter">
     <cov:clauseNumber>4.4.0</cov:clauseNumber>
@@ -188,10 +190,6 @@
     <j.0:inContext rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextContent"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentRule"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextEntityValue"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#EntityDeclaration">
     <j.0:tokenName>EntityDecl</j.0:tokenName>
     <cov:clauseNumber>4.2.0</cov:clauseNumber>
@@ -207,10 +205,6 @@
     <rdfs:label xml:lang="en">DTD</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ReferenceContext"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RefCharacter"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#GS_TextDecl">
     <cov:clauseNumber>4.3.1</cov:clauseNumber>
     <cov:clauseNumber>NT-77</cov:clauseNumber>
@@ -218,6 +212,10 @@
     <skos:definition xml:lang="en">A text declaration may open an external parsed entity. When present, it states an encoding, and it may state version 1.0.</skos:definition>
     <rdfs:label xml:lang="en">TextDecl</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextContent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#TreatmentError">
     <cov:clauseNumber>4.4.9</cov:clauseNumber>
@@ -235,16 +233,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentForbidden"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#EntityTreatment"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#appliesTreatment"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#hasNotation">
     <cov:clauseNumber>4.2.2</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Notation"/>
@@ -257,7 +245,7 @@
     <cov:clauseNumber>4.8</cov:clauseNumber>
     <skos:definition xml:lang="en">The entity that is the starting point of the processor. It has no name and it is not classified as internal or external.</skos:definition>
     <rdfs:label xml:lang="en">Document entity</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:nodeID="A14"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ParsedEntity"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -277,10 +265,9 @@
     <j.0:inContext rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextAttributeValue"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentRule"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#DocumentEntity"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasDocumentEntity"/>
+  <rdf:Description rdf:nodeID="A14">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasEntityName"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#ExternalEntity">
@@ -301,14 +288,9 @@
     <j.0:inContext rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextEntityValue"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentRule"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:nodeID="A14"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextAttributeValue"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasEntityName"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RefUnparsed"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Rule_Content_Unparsed">
     <cov:clauseNumber>4.4.0</cov:clauseNumber>
@@ -318,6 +300,12 @@
     <j.0:inContext rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextContent"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentRule"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#DocumentEntity"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasDocumentEntity"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Rule_OccursAsAttributeValue_ExternalParsedGeneral">
     <cov:clauseNumber>4.4.0</cov:clauseNumber>
     <rdfs:label xml:lang="en">OccursAsAttributeValue / ExternalParsedGeneral</rdfs:label>
@@ -326,16 +314,12 @@
     <j.0:inContext rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextOccursAsAttributeValue"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentRule"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A16"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RefParameter"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#ReferenceContext">
     <cov:clauseNumber>4.4.0</cov:clauseNumber>
     <skos:definition xml:lang="en">A row of the entity-treatment table: content, attribute value, occurs as attribute value, entity value, or DTD.</skos:definition>
     <rdfs:label xml:lang="en">Reference context</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
-    <owl:equivalentClass rdf:nodeID="A17"/>
+    <owl:equivalentClass rdf:nodeID="A18"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
@@ -362,6 +346,12 @@
     <rdfs:label xml:lang="en">ExternalParsedGeneral</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ReferenceKind"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ReferenceContext"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#inContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Rule_EntityValue_InternalGeneral">
     <cov:clauseNumber>4.4.0</cov:clauseNumber>
     <rdfs:label xml:lang="en">EntityValue / InternalGeneral</rdfs:label>
@@ -369,10 +359,6 @@
     <j.0:forReferenceKind rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RefInternalGeneral"/>
     <j.0:inContext rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextEntityValue"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentRule"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentIncludedAsPE"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#GS_ExternalID">
     <cov:clauseNumber>4.2.2</cov:clauseNumber>
@@ -387,10 +373,6 @@
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#EntityTreatment"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentRule"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A13"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextContent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#referencesEntity">
     <cov:clauseNumber>4.1</cov:clauseNumber>
@@ -430,13 +412,17 @@
     <rdfs:label xml:lang="en">CharRef</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentIncludedInLiteral"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#ParameterEntity">
     <j.0:tokenName>PEDecl</j.0:tokenName>
     <cov:clauseNumber>4.2.0</cov:clauseNumber>
     <skos:definition xml:lang="en">An entity that is referred to by a parameter-entity reference and is used inside the DTD. It is parsed and it has a name.</skos:definition>
     <rdfs:label xml:lang="en">Parameter entity</rdfs:label>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GeneralEntity"/>
-    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:nodeID="A21"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ParsedEntity"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -449,22 +435,26 @@
     <rdfs:label xml:lang="en">NotationDecl</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RefUnparsed"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentIncludedIfValidating"/>
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextOccursAsAttributeValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RefInternalGeneral"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#ReferenceKind">
     <cov:clauseNumber>4.4.0</cov:clauseNumber>
     <skos:definition xml:lang="en">A column of the entity-treatment table: parameter, internal general, external parsed general, unparsed, or character.</skos:definition>
     <rdfs:label xml:lang="en">Reference kind</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
-    <owl:equivalentClass rdf:nodeID="A23"/>
+    <owl:equivalentClass rdf:nodeID="A4"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentBypassed"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#gt">
     <cov:clauseNumber>4.6</cov:clauseNumber>
@@ -489,6 +479,11 @@
     <rdfs:label xml:lang="en">GEDecl</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasEntityName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#GS_EntityDef">
     <cov:clauseNumber>4.2.0</cov:clauseNumber>
     <cov:clauseNumber>NT-73</cov:clauseNumber>
@@ -510,15 +505,15 @@
     <rdfs:label xml:lang="en">Entity declared</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ValidityConstraint"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RefCharacter"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#TreatmentNotify">
     <cov:clauseNumber>4.4.6</cov:clauseNumber>
     <skos:definition xml:lang="en">The processor does not include the unparsed entity. It tells the application the entity name and its notation.</skos:definition>
     <rdfs:label xml:lang="en">Notify</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#EntityTreatment"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextDTD"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#WFC_InDTD">
     <cov:clauseNumber>4.1</cov:clauseNumber>
@@ -532,10 +527,6 @@
     <skos:definition xml:lang="en">The reference is included as it is expanded inside a literal, with the quote and reference rules of that case.</skos:definition>
     <rdfs:label xml:lang="en">IncludedInLiteral</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#EntityTreatment"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:nodeID="A25"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentNotRecognized"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#ContextEntityValue">
     <cov:clauseNumber>4.4.0</cov:clauseNumber>
@@ -559,9 +550,14 @@
     <j.0:inContext rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextDTD"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentRule"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A26"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentIncludedInLiteral"/>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentForbidden"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasEntityName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#UnparsedEntity">
     <j.0:tokenName>NDataDecl</j.0:tokenName>
@@ -597,13 +593,19 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#logical"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#EntityTreatment"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#appliesTreatment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#TreatmentRule">
     <cov:clauseNumber>4.4.0</cov:clauseNumber>
     <skos:definition xml:lang="en">One cell of the normative table that says how a processor treats one kind of reference in one context.</skos:definition>
     <rdfs:label xml:lang="en">Treatment rule</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A11"/>
-    <rdfs:subClassOf rdf:nodeID="A0"/>
-    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:nodeID="A26"/>
+    <rdfs:subClassOf rdf:nodeID="A27"/>
+    <rdfs:subClassOf rdf:nodeID="A19"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -623,9 +625,11 @@
     <rdfs:label xml:lang="en">Unique notation name</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ValidityConstraint"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A27"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RefInternalGeneral"/>
+  <rdf:Description rdf:nodeID="A27">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ReferenceKind"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#forReferenceKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#NotationDeclaration">
     <j.0:tokenName>NotationDecl</j.0:tokenName>
@@ -644,10 +648,6 @@
     <j.0:inContext rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextContent"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentRule"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <owl:oneOf rdf:nodeID="A20"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#GS_EntityDecl">
     <cov:clauseNumber>4.2.0</cov:clauseNumber>
     <cov:clauseNumber>NT-70</cov:clauseNumber>
@@ -656,8 +656,8 @@
     <rdfs:label xml:lang="en">EntityDecl</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:oneOf rdf:nodeID="A24"/>
+  <rdf:Description rdf:nodeID="A18">
+    <owl:oneOf rdf:nodeID="A12"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#ParsedEntity">
@@ -739,11 +739,11 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Document">
-    <rdfs:subClassOf rdf:nodeID="A12"/>
+    <rdfs:subClassOf rdf:nodeID="A17"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <owl:oneOf rdf:nodeID="A15"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentIncludedIfValidating"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Rule_OccursAsAttributeValue_Unparsed">
     <cov:clauseNumber>4.4.0</cov:clauseNumber>
@@ -767,8 +767,8 @@
     <rdfs:label xml:lang="en">declares notation</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:nodeID="A22"/>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A28"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentIncluded"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#TreatmentForbidden">
@@ -786,6 +786,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:oneOf rdf:nodeID="A2"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#hasDocumentEntity">
     <cov:clauseNumber>4.8</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#DocumentEntity"/>
@@ -793,10 +797,6 @@
     <skos:definition xml:lang="en">Relates a document to its single document entity.</skos:definition>
     <rdfs:label xml:lang="en">has document entity</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <rdf:rest rdf:nodeID="A18"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentBypassed"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#TreatmentBypassed">
     <cov:clauseNumber>4.4.7</cov:clauseNumber>
@@ -848,13 +848,13 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentRule"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextOccursAsAttributeValue"/>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextAttributeValue"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
+  <rdf:Description rdf:nodeID="A11">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentError"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextDTD"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#TreatmentIncluded">
     <cov:clauseNumber>4.4.2</cov:clauseNumber>
@@ -885,6 +885,10 @@
     <j.0:inContext rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContextAttributeValue"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentRule"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentIncludedAsPE"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#EntityReplacementText">
     <cov:clauseNumber>4.5</cov:clauseNumber>
     <skos:definition xml:lang="en">The text substituted for an included reference, after the character and entity references that the construction rules say are expanded have been expanded.</skos:definition>
@@ -909,6 +913,10 @@
     <rdfs:label xml:lang="en">EncName</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RefExternalParsedGeneral"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#TextDeclaration">
     <j.0:tokenName>TextDecl</j.0:tokenName>
     <cov:clauseNumber>4.3.1</cov:clauseNumber>
@@ -923,14 +931,6 @@
     <skos:definition xml:lang="en">The reference's entity occurs as an attribute value rather than being expanded as a reference in content.</skos:definition>
     <rdfs:label xml:lang="en">OccursAsAttributeValue</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ReferenceContext"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <rdf:rest rdf:nodeID="A21"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RefExternalParsedGeneral"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <rdf:rest rdf:nodeID="A28"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#TreatmentNotify"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#WFC_NoRecursion">
     <cov:clauseNumber>4.1</cov:clauseNumber>

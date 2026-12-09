@@ -67,6 +67,12 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasParent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#hasElementType">
     <cov:clauseNumber>3.0</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ElementType"/>
@@ -97,22 +103,10 @@
     <cov:clauseNumber>3.1</cov:clauseNumber>
     <skos:definition xml:lang="en">The measurable value of one attribute. One value class covers every attribute name.</skos:definition>
     <rdfs:label xml:lang="en">Attribute value</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ElementType"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasElementType"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasParent"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Attribute">
     <rdfs:comment xml:lang="en">Generic candidate. The XML attribute grammar is not the SGML attribute grammar. The mode is not measurable. xml1:AttributeValue is the quality that inheres in it.</rdfs:comment>
@@ -122,6 +116,12 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#DocumentType"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasDocumentType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Conformance">
     <rdfs:comment xml:lang="en">Generic candidate. XML conformance is well-formedness plus, for validating processors, validity. It is not SGML clause 15.</rdfs:comment>
@@ -140,14 +140,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Attribute"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#isValueOf"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasParent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#">
     <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
@@ -192,12 +191,6 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
     <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RootElement"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasDocumentElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#isValueOf">
     <cov:clauseNumber>3.1</cov:clauseNumber>
@@ -245,7 +238,7 @@
     <cov:clauseNumber>2.1</cov:clauseNumber>
     <skos:definition xml:lang="en">The one element of a document that is not in the content of any other element.</skos:definition>
     <rdfs:label xml:lang="en">Root element</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -266,6 +259,18 @@
     <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RootElement"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasDocumentElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ElementType"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#hasDocumentType">
     <cov:clauseNumber>2.0</cov:clauseNumber>
@@ -316,11 +321,6 @@
     <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasParent"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Parse">
     <rdfs:comment xml:lang="en">Generic candidate. This is not an SGML parse: there is no delimiter-recognition mode and no SGML declaration to initialize.</rdfs:comment>
     <cov:clauseNumber>5.1</cov:clauseNumber>
@@ -330,13 +330,19 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Attribute"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#isValueOf"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Element">
     <rdfs:comment xml:lang="en">Generic candidate. Not a subclass of an SGML element. Omitted tags, CONCUR, and rank are not available.</rdfs:comment>
     <owl:disjointWith rdf:resource="http://purl.org/nemo/gufo#Event"/>
     <cov:clauseNumber>3.0</cov:clauseNumber>
     <skos:definition xml:lang="en">A node of the logical tree, delimited by a start-tag and an end-tag or by an empty-element tag, and classified by exactly one element type. Tags are not omitted.</skos:definition>
     <rdfs:label xml:lang="en">Element</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -352,12 +358,12 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Document">
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
     <cov:clauseNumber>2.0</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Generic candidate. Not a subclass of an SGML document. Section 1 introduces the class of data objects; section 2 defines well-formedness.</rdfs:comment>
-    <rdfs:subClassOf rdf:nodeID="A3"/>
     <rdfs:label xml:lang="en">Document</rdfs:label>
     <skos:definition xml:lang="en">A data object that is well-formed in the sense of this recommendation: it matches the document production, meets every well-formedness constraint, and every parsed entity it refers to is well-formed. Validity is a further, optional situation.</skos:definition>
-    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <cov:clauseNumber>1.0</cov:clauseNumber>
@@ -368,7 +374,7 @@
     <skos:definition xml:lang="en">An element that has exactly one parent element.</skos:definition>
     <rdfs:label xml:lang="en">Non-root element</rdfs:label>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RootElement"/>
-    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -380,12 +386,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#DocumentType"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#hasDocumentType"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#FatalError">
     <cov:clauseNumber>1.2</cov:clauseNumber>
