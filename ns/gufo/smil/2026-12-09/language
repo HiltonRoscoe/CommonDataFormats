@@ -1,0 +1,67 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:smil="https://hiltonroscoe.com/ns/gufo/smil#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#smilNamespace">
+    <cov:clauseNumber>2.5.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The namespace name http://www.w3.org/ns/SMIL that host-language documents use. The namespace grammar is a citation, not an import.</rdfs:comment>
+    <rdfs:label xml:lang="en">SMIL namespace</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#smil30Errata">
+    <rdfs:comment xml:lang="en">The errata document amends the recommendation. It is not a second publication kind.</rdfs:comment>
+    <rdfs:label xml:lang="en">Errata for the SMIL 3.0 Recommendation</rdfs:label>
+    <markup:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#smil30Recommendation"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Erratum"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#language">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/smil/2026-12-05/language"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/smil/2026-12-09/language"/>
+    <rdfs:comment xml:lang="en">The recommendation, the language it defines, and the errata that amend it.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-SMIL 3.0 language</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#Smil30Recommendation">
+    <cov:clauseNumber>1.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A W3C Recommendation that states Synchronized Multimedia Integration Language 3.0.</skos:definition>
+    <rdfs:label xml:lang="en">SMIL 3.0 recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#smil30Recommendation">
+    <rdfs:label xml:lang="en">SMIL 3.0 Recommendation of 1 December 2008</rdfs:label>
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#smilLanguage"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#Smil30Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#SmilLanguage">
+    <cov:clauseNumber>1.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">The formal language defined by the SMIL 3.0 Recommendation of 1 December 2008.</skos:definition>
+    <rdfs:label xml:lang="en">SMIL language</rdfs:label>
+    <owl:disjointWith rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#smilLanguage">
+    <rdfs:label xml:lang="en">SMIL 3.0</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilLanguage"/>
+  </rdf:Description>
+</rdf:RDF>

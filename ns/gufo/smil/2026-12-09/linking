@@ -1,0 +1,103 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:smil="https://hiltonroscoe.com/ns/gufo/smil#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#AreaElement">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#ElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">An anchor whose element name is area.</skos:definition>
+    <cov:clauseNumber>9.7</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#AnchorElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <rdfs:label xml:lang="en">area element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#LinkElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#sampleTraversal">
+    <rdfs:label xml:lang="en">sample traversal</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#Traversal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#linking">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/smil/2026-12-05/linking"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/smil/2026-12-09/linking"/>
+    <rdfs:comment xml:lang="en">Hyperlinks, anchors, and traversal. No XLink import.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-SMIL 3.0 linking</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#hasElementType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#LinkElement">
+    <cov:clauseNumber>9.7</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An anchor whose element name is a.</skos:definition>
+    <rdfs:label xml:lang="en">a element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#AnchorElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#ElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#Traversal">
+    <cov:clauseNumber>9.7</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. Activation is not the relator.</rdfs:comment>
+    <skos:definition xml:lang="en">The activation of one hyperlink.</skos:definition>
+    <rdfs:label xml:lang="en">link traversal</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#AnchorElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#Hyperlink"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#sampleLink">
+    <rdfs:label xml:lang="en">sample hyperlink</rdfs:label>
+    <gufo:mediates rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#sampleVideo"/>
+    <gufo:mediates rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#sampleAnchor"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#Hyperlink"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#sampleAnchor">
+    <rdfs:label xml:lang="en">sample anchor</rdfs:label>
+    <smil:hasElementType rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#LinkElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#LinkElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#AnchorElement">
+    <cov:clauseNumber>9.7</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that carries a hyperlink.</skos:definition>
+    <rdfs:label xml:lang="en">anchor element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#Hyperlink"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#ElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#Hyperlink">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#LinkElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#Traversal"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#AnchorElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#AreaElement"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+    <rdfs:comment xml:lang="en">Particular: relator. Stereotype: gufo:Kind. The link is not the a element and not the area element. Section 9.7 describes uni-directional single-headed in-line links.</rdfs:comment>
+    <rdfs:label xml:lang="en">hyperlink</rdfs:label>
+    <skos:definition xml:lang="en">A one-way link from an anchor to a target.</skos:definition>
+    <cov:clauseNumber>9.7</cov:clauseNumber>
+  </rdf:Description>
+</rdf:RDF>

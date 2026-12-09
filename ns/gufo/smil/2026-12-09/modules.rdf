@@ -1,0 +1,157 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:smil="https://hiltonroscoe.com/ns/gufo/smil#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#sampleSpeed">
+    <rdfs:label xml:lang="en">sample playback speed</rdfs:label>
+    <smil:hasSpeedValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</smil:hasSpeedValue>
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#sampleVideo"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#PlaybackSpeed"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#modules">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/smil/2026-12-05/modules"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/smil/2026-12-09/modules"/>
+    <rdfs:comment xml:lang="en">Switch, smilText, metadata, transitions, state, and playback speed.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-SMIL 3.0 remaining modules</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#MetaElement">
+    <cov:clauseNumber>10.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that carries one name and value pair of metadata.</skos:definition>
+    <rdfs:label xml:lang="en">meta element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#ElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#sampleExpr">
+    <rdfs:label xml:lang="en">sample expr</rdfs:label>
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#sampleSwitch"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#ExprAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#sampleSwitch">
+    <rdfs:label xml:lang="en">sample switch</rdfs:label>
+    <smil:hasElementType rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SwitchElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SwitchElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#hasElementType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#sampleText">
+    <rdfs:label xml:lang="en">sample smilText</rdfs:label>
+    <smil:hasElementType rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilTextElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilTextElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#TransitionDefinition">
+    <cov:clauseNumber>11.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The definition is not the transition.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that defines a transition type for later use.</skos:definition>
+    <rdfs:label xml:lang="en">transition element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#TransitionRun"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#ElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#UserState">
+    <cov:clauseNumber>13.6</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Section 13.3 is informative and is not an import of XPath or XForms.</rdfs:comment>
+    <skos:definition xml:lang="en">A functional complex of data values that a SMIL document reads and writes.</skos:definition>
+    <rdfs:label xml:lang="en">user state</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilDocument"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#SmilTextElement">
+    <cov:clauseNumber>8.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The smilText profile uses this element as its root.</rdfs:comment>
+    <skos:definition xml:lang="en">A timed element that contains text rendered by the smilText model.</skos:definition>
+    <rdfs:label xml:lang="en">smilText element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#TimedElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#ElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#hasSpeedValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#MetadataElement">
+    <cov:clauseNumber>10.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. RDF is not imported.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that carries metadata from another vocabulary.</skos:definition>
+    <rdfs:label xml:lang="en">metadata element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#MetaElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#ElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#ExprAttribute">
+    <cov:clauseNumber>13.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. Evaluation at runtime is recorded on leaf 13.5-eval. The expression language is not an XPath class.</rdfs:comment>
+    <skos:definition xml:lang="en">An intrinsic mode whose value is an expression tested while the document is shown.</skos:definition>
+    <rdfs:label xml:lang="en">expr attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#hasSpeedValue">
+    <rdfs:label xml:lang="en">speed value</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#PlaybackSpeed"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#TransitionRun">
+    <cov:clauseNumber>11.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The taxonomy tables are recorded on leaf 11.10.</rdfs:comment>
+    <skos:definition xml:lang="en">The visual change from one presentation state to the next.</skos:definition>
+    <rdfs:label xml:lang="en">transition</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#TransitionDefinition"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#SwitchElement">
+    <cov:clauseNumber>6.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. First-match order is not an OWL class axiom.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that selects one child whose tests succeed.</skos:definition>
+    <rdfs:label xml:lang="en">switch element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#ElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#PlaybackSpeed">
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <cov:clauseNumber>14.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind. The time-filter function is not an OWL class axiom.</rdfs:comment>
+    <skos:definition xml:lang="en">The quality of a timed element that scales its playback.</skos:definition>
+    <rdfs:label xml:lang="en">playback speed</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
