@@ -12,16 +12,7 @@
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
   <rdf:Description rdf:nodeID="A0">
     <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#lowercase"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WindowFeature"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:withRestrictions rdf:nodeID="A5"/>
-    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextLanguage"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#MildNotSelection">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -37,9 +28,11 @@
     <rdfs:label xml:lang="en">uppercase</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CaseOption"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Phrase"/>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#CardinalitySelection">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -70,11 +63,6 @@
     <rdfs:label xml:lang="en">start position</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#startPosition"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#Scoring">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
     <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The score variable is not this event.</rdfs:comment>
@@ -86,16 +74,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <owl:members rdf:nodeID="A9"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#AnyMode">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted.</rdfs:comment>
@@ -106,14 +84,6 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AnyAllMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:nodeID="A12"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#caseSensitive"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <owl:members rdf:nodeID="A14"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#FullTextRecommendation">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -144,9 +114,31 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A16"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DiacriticsOption"/>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#lowercase"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TimesFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:members rdf:nodeID="A9"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#IgnoreOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:members rdf:nodeID="A13"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#AnchoringSelection">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -157,6 +149,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withWildcards"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#AndSelection">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -179,9 +175,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#uppercase"/>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ContentFeature"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#IgnoreFeature">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -195,13 +191,28 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DynamicFullTextError"/>
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#OrSelection"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <owl:withRestrictions rdf:nodeID="A20"/>
-    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Scoring"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Phrase"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Weight"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#caseInsensitive"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#UnitFeature"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#Phrase">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -213,10 +224,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#endPosition"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AnchoringSelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Sentence"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#UnitFeature">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -224,7 +238,7 @@
     <cov:clauseNumber>id-Negation-Restriction-2</cov:clauseNumber>
     <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements a choice of full-text unit or big unit.</skos:definition>
     <rdfs:label xml:lang="en">unit feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A22"/>
+    <rdfs:subClassOf rdf:nodeID="A30"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -233,10 +247,17 @@
     <rdfs:label xml:lang="en">with stemming</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StemOption"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <owl:someValuesFrom rdf:nodeID="A19"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#tokenText"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A31">
+    <owl:oneOf rdf:nodeID="A32"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StaticFullTextError"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Scoring"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#containedInParagraph">
     <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
@@ -246,6 +267,10 @@
     <rdfs:label xml:lang="en">contained in paragraph</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withoutWildcards"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#WindowSelection">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -257,21 +282,38 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:nodeID="A25"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#lowercase"/>
+  <rdf:Description rdf:nodeID="A36">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#uppercase"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <rdf:rest rdf:nodeID="A27"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextLanguage"/>
+  <rdf:Description rdf:nodeID="A37">
+    <owl:someValuesFrom rdf:nodeID="A38"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#tokenText"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <rdf:rest rdf:nodeID="A29"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AllMode"/>
+  <rdf:Description rdf:nodeID="A39">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AllWordsMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <rdf:rest rdf:nodeID="A42"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#IgnoreFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <rdf:rest rdf:nodeID="A35"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withWildcards"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#caseSensitive">
     <rdfs:label xml:lang="en">case sensitive</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CaseOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A44">
+    <rdf:rest rdf:nodeID="A45"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StringInclude"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DynamicFullTextError"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#tokenText">
     <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
@@ -281,9 +323,18 @@
     <rdfs:label xml:lang="en">token text</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A30">
-    <rdf:rest rdf:nodeID="A28"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AnyMode"/>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#uppercase"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A46">
+    <owl:withRestrictions rdf:nodeID="A47"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A48">
+    <rdf:rest rdf:nodeID="A49"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#LanguageOption"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#ExtensionSelection">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -295,9 +346,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A31">
-    <rdf:rest rdf:nodeID="A32"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#IgnoreFeature"/>
+  <rdf:Description rdf:nodeID="A50">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withoutStemming"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#MildNotFeature">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -305,18 +356,14 @@
     <cov:clauseNumber>5-2-1-ftmildnot-operator</cov:clauseNumber>
     <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements mild-not. Without it, a mild-not selection raises a static full-text error.</skos:definition>
     <rdfs:label xml:lang="en">mild-not feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A33"/>
+    <rdfs:subClassOf rdf:nodeID="A51"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A34">
-    <rdf:rest rdf:nodeID="A35"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Token"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#Weight">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
-    <rdfs:subClassOf rdf:nodeID="A36"/>
+    <rdfs:subClassOf rdf:nodeID="A52"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A weight is not a quality, because a quality would inhere in an endurant and a selection is abstract.</rdfs:comment>
     <cov:clauseNumber>dt-ftprimary</cov:clauseNumber>
     <skos:definition xml:lang="en">A magnitude applied to a selection or a score variable. Its absolute value is a decimal from 0.0 through 1000.0.</skos:definition>
@@ -325,14 +372,28 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A37">
-    <rdf:rest rdf:nodeID="A38"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withWildcards"/>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withoutWildcards"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A53">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#caseSensitive"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A54">
+    <rdf:rest rdf:nodeID="A55"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CaseOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A56">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#performedBy">
     <cov:clauseNumber>2-1-processing-model</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
-    <rdfs:domain rdf:nodeID="A39"/>
+    <rdfs:domain rdf:nodeID="A57"/>
     <skos:definition xml:lang="en">Relates a tokenization, a full-text evaluation, or a scoring event to the processor that carries it out.</skos:definition>
     <rdfs:label xml:lang="en">performed by</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -364,33 +425,34 @@
     <cov:clauseNumber>5-2-15-weights</cov:clauseNumber>
     <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor accepts a weight. A negative weight, when rejected, raises a dynamic full-text error.</skos:definition>
     <rdfs:label xml:lang="en">weight feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A10"/>
+    <rdfs:subClassOf rdf:nodeID="A58"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A40">
-    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</xsd:minInclusive>
+  <rdf:Description rdf:nodeID="A47">
+    <rdf:rest rdf:nodeID="A59"/>
+    <rdf:first rdf:nodeID="A60"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A41"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#diacriticsSensitive"/>
+  <rdf:Description rdf:nodeID="A61">
+    <rdf:rest rdf:nodeID="A62"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ScopeFeature"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#diacriticsSensitive">
     <rdfs:label xml:lang="en">diacritics sensitive</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DiacriticsOption"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A42">
-    <owl:members rdf:nodeID="A34"/>
+  <rdf:Description rdf:nodeID="A63">
+    <owl:members rdf:nodeID="A48"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A43">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Paragraph"/>
+  <rdf:Description rdf:nodeID="A64">
+    <rdf:rest rdf:nodeID="A41"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#LanguageFeature"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A44">
-    <owl:members rdf:nodeID="A45"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  <rdf:Description rdf:nodeID="A59">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A65"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -403,10 +465,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#uppercase"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#AllMode">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted.</rdfs:comment>
@@ -418,9 +476,15 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A32">
-    <rdf:rest rdf:nodeID="A46"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ScoringFeature"/>
+  <rdf:Description rdf:nodeID="A66">
+    <rdf:rest rdf:nodeID="A67"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextContainsExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A68">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#NotSelection">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -432,20 +496,31 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A69">
+    <owl:oneOf rdf:nodeID="A70"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A60">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</xsd:minInclusive>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#DistanceFeature">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
     <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The section titled 5.2.7 FTDistance Operator carries this extractor id.</rdfs:comment>
     <cov:clauseNumber>id-Window-Operator-Restriction</cov:clauseNumber>
     <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements distance selection.</skos:definition>
     <rdfs:label xml:lang="en">distance feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A47"/>
+    <rdfs:subClassOf rdf:nodeID="A71"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A45">
+  <rdf:Description rdf:nodeID="A72">
     <rdf:rest rdf:nodeID="A18"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StaticFullTextError"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CardinalitySelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A73">
+    <rdf:rest rdf:nodeID="A74"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#NotSelection"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#FullTextUnit">
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
@@ -459,25 +534,31 @@
     <rdfs:comment xml:lang="en">Stereotype: gufo:Type. It categorizes tokenized span. No local classifies property. A phrase is not an instance of this type.</rdfs:comment>
     <rdfs:label xml:lang="en">full-text unit</rdfs:label>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A48">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A75">
+    <rdf:rest rdf:nodeID="A64"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StopWordFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A76">
+    <rdf:rest rdf:nodeID="A77"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A78">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Token"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#Token">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="en">token</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A37"/>
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted: subclass of tokenized span, and instance of full-text unit.</rdfs:comment>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TokenizedSpan"/>
-    <rdfs:subClassOf rdf:nodeID="A23"/>
     <skos:definition xml:lang="en">A tokenized span of one or more characters derived from the string value of one item. It sits in at most one sentence and at most one paragraph.</skos:definition>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextUnit"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
+  <rdf:Description rdf:nodeID="A79">
     <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
     <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
     <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
@@ -493,6 +574,10 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
     <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A80">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ScopeSelection"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#ScoreVariable">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -510,19 +595,14 @@
     <cov:clauseNumber>id-Order-Operator-Restriction</cov:clauseNumber>
     <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements scope selection.</skos:definition>
     <rdfs:label xml:lang="en">scope feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A49"/>
+    <rdfs:subClassOf rdf:nodeID="A68"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A36">
-    <owl:someValuesFrom rdf:nodeID="A4"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#absoluteValue"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A50">
-    <rdf:rest rdf:nodeID="A51"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextEvaluation"/>
+  <rdf:Description rdf:nodeID="A81">
+    <rdf:rest rdf:nodeID="A80"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DistanceSelection"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#absoluteValue">
     <cov:clauseNumber>dt-ftprimary</cov:clauseNumber>
@@ -532,29 +612,32 @@
     <rdfs:label xml:lang="en">absolute value</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A52">
-    <rdf:rest rdf:nodeID="A53"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Tokenization"/>
+  <rdf:Description rdf:nodeID="A30">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A82">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withoutStemming"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A38">
+    <owl:withRestrictions rdf:nodeID="A83"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A84">
+    <rdf:rest rdf:nodeID="A54"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StemOption"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#lowercase">
     <rdfs:label xml:lang="en">lowercase</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CaseOption"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A54">
-    <rdf:rest rdf:nodeID="A31"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#LanguageFeature"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A55">
+  <rdf:Description rdf:nodeID="A85">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ExtensionSelection"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A35">
-    <rdf:rest rdf:nodeID="A43"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Sentence"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A56">
-    <rdf:rest rdf:nodeID="A57"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CaseFeature"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#diacriticsInsensitive"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#StopWordFeature">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -562,10 +645,14 @@
     <cov:clauseNumber>5-2-11-ftstopwordoption</cov:clauseNumber>
     <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements the stop-word option.</skos:definition>
     <rdfs:label xml:lang="en">stop-word feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A58"/>
+    <rdfs:subClassOf rdf:nodeID="A86"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A67">
+    <rdf:rest rdf:nodeID="A87"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#ScoringFeature">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -573,22 +660,19 @@
     <cov:clauseNumber>5-2-14-scoring</cov:clauseNumber>
     <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements scoring.</skos:definition>
     <rdfs:label xml:lang="en">scoring feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A59"/>
+    <rdfs:subClassOf rdf:nodeID="A88"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A60">
-    <rdf:rest rdf:nodeID="A61"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ScoreVariable"/>
+  <rdf:Description rdf:nodeID="A89">
+    <rdf:rest rdf:nodeID="A73"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MildNotSelection"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A62">
-    <rdf:rest rdf:nodeID="A60"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Scoring"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A63"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DistanceFeature"/>
+  <rdf:Description rdf:nodeID="A90">
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#absoluteValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#StopWordOption">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -611,9 +695,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A64">
-    <rdf:rest rdf:nodeID="A65"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MildNotSelection"/>
+  <rdf:Description rdf:nodeID="A91">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#UnaryNotFeature"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#DiacriticsOption">
     <rdfs:label xml:lang="en">diacritics option</rdfs:label>
@@ -623,17 +707,9 @@
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted. The section titled 3.4.6 Diacritics Option carries this extractor id.</rdfs:comment>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption"/>
-    <owl:equivalentClass rdf:nodeID="A66"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOptionGroup"/>
     <cov:clauseNumber>dt-ftcaseoption</cov:clauseNumber>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A67">
-    <rdf:rest rdf:nodeID="A68"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AnchoringSelection"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <rdf:rest rdf:nodeID="A69"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AnyWordMode"/>
+    <owl:equivalentClass rdf:nodeID="A31"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#IgnoreOption">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -645,15 +721,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A46">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WeightFeature"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A70">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <rdf:rest rdf:nodeID="A92"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#caseSensitive"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#hasLanguage">
     <cov:clauseNumber>dt-match-option-order</cov:clauseNumber>
@@ -663,17 +733,9 @@
     <rdfs:label xml:lang="en">has language</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A71">
-    <rdf:rest rdf:nodeID="A72"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withWildcards"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:nodeID="A24"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#caseInsensitive"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#DefaultWeight">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
-    <rdfs:subClassOf rdf:nodeID="A73"/>
+    <rdfs:subClassOf rdf:nodeID="A90"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
     <cov:clauseNumber>doc-xquery30-LetBinding</cov:clauseNumber>
     <skos:definition xml:lang="en">The weight a scoring algorithm uses when a score variable states no explicit weight. That magnitude is 1.0.</skos:definition>
@@ -682,13 +744,18 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A74">
-    <rdf:rest rdf:nodeID="A75"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WildcardOption"/>
+  <rdf:Description rdf:nodeID="A93">
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#startPosition"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A76">
+  <rdf:Description rdf:nodeID="A94">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Weight"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ExtensionOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A95">
+    <owl:members rdf:nodeID="A96"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#Tokenization">
     <rdfs:label xml:lang="en">tokenization</rdfs:label>
@@ -702,35 +769,32 @@
     <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The token is not the event. Character boundaries follow Unicode Standard Annex #29, revision 11, 2006, which has no ontology in this closure.</rdfs:comment>
     <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A97">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DistanceFeature"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#ContentFeature">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
     <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
     <cov:clauseNumber>5-2-9-ftcontent-operator</cov:clauseNumber>
     <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements anchoring selection.</skos:definition>
     <rdfs:label xml:lang="en">content feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A77"/>
+    <rdfs:subClassOf rdf:nodeID="A98"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A68">
-    <rdf:rest rdf:nodeID="A55"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#IgnoreOption"/>
+  <rdf:Description rdf:nodeID="A96">
+    <rdf:rest rdf:nodeID="A99"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AnyMode"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A73">
-    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</owl:hasValue>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#absoluteValue"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A83">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A100"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A78">
-    <rdf:rest rdf:nodeID="A79"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#caseSensitive"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A80">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A92">
+    <rdf:rest rdf:nodeID="A101"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#caseInsensitive"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#StringInclude">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -742,23 +806,19 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:nodeID="A81"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WordsSelection"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#StemOption">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="en">stem option</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption"/>
-    <owl:equivalentClass rdf:nodeID="A82"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOptionGroup"/>
     <cov:clauseNumber>dt-ftthesaurusoption</cov:clauseNumber>
     <skos:definition xml:lang="en">A match option that turns stemming of tokens on or off.</skos:definition>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted. The section titled 3.4.4 Stemming Option carries this extractor id.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="A102"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A49">
+  <rdf:Description rdf:nodeID="A103">
     <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
     <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
     <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
@@ -774,19 +834,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A83"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A53">
-    <rdf:rest rdf:nodeID="A62"/>
+  <rdf:Description rdf:nodeID="A104">
+    <rdf:rest rdf:nodeID="A20"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextEvaluation"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A105">
+    <rdf:rest rdf:nodeID="A39"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AnyWordMode"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#OrSelection">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -804,21 +858,25 @@
     <cov:clauseNumber>5-2-6-ftwindow-operator</cov:clauseNumber>
     <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements window selection.</skos:definition>
     <rdfs:label xml:lang="en">window feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A84"/>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A85">
+  <rdf:Description rdf:nodeID="A106">
+    <owl:members rdf:nodeID="A107"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A45">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#PhraseMode"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StringExclude"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A86">
-    <rdf:rest rdf:nodeID="A87"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#UnaryNotFeature"/>
+  <rdf:Description rdf:nodeID="A100">
+    <xsd:minLength rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</xsd:minLength>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A88">
-    <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000.0</xsd:maxInclusive>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A72"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WordsSelection"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#TimesFeature">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -826,26 +884,10 @@
     <cov:clauseNumber>id-Distance-Operator-Restriction</cov:clauseNumber>
     <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements cardinality selection.</skos:definition>
     <rdfs:label xml:lang="en">times feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A70"/>
+    <rdfs:subClassOf rdf:nodeID="A79"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A89">
-    <rdf:rest rdf:nodeID="A52"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A72">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withoutWildcards"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A90">
-    <rdf:rest rdf:nodeID="A64"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AndSelection"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <rdf:rest rdf:nodeID="A91"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#FullTextContainsExpression">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -859,16 +901,13 @@
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The comparison is not the evaluation event. Alignment names the owner axioms that forbid a subclass of xpath31:Expression and of xml1:Element.</rdfs:comment>
     <rdfs:label xml:lang="en">full-text contains expression</rdfs:label>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A61">
-    <rdf:rest rdf:nodeID="A92"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption"/>
+  <rdf:Description rdf:nodeID="A62">
+    <rdf:rest rdf:nodeID="A97"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WindowFeature"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A83">
-    <xsd:minLength rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</xsd:minLength>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A93"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StopWordOption"/>
+  <rdf:Description rdf:nodeID="A55">
+    <rdf:rest rdf:nodeID="A108"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DiacriticsOption"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#PredeclaredPrefix">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -880,29 +919,17 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A94">
-    <owl:members rdf:nodeID="A71"/>
+  <rdf:Description rdf:nodeID="A109">
+    <owl:members rdf:nodeID="A110"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A95">
-    <owl:oneOf rdf:nodeID="A37"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A42">
+    <rdf:rest rdf:nodeID="A111"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ScoringFeature"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A96">
-    <owl:members rdf:nodeID="A97"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A41">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#diacriticsInsensitive"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A98">
-    <rdf:rest rdf:nodeID="A99"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StemOption"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A57">
-    <rdf:rest rdf:nodeID="A54"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StopWordFeature"/>
+  <rdf:Description rdf:nodeID="A112">
+    <rdf:rest rdf:nodeID="A81"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WindowSelection"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#LanguageFeature">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -910,26 +937,14 @@
     <cov:clauseNumber>5-2-12-ftlanguageoption</cov:clauseNumber>
     <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements the language option.</skos:definition>
     <rdfs:label xml:lang="en">language feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A100"/>
+    <rdfs:subClassOf rdf:nodeID="A56"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A63">
-    <rdf:rest rdf:nodeID="A101"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TimesFeature"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A81">
-    <rdf:rest rdf:nodeID="A102"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CardinalitySelection"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A103">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A88"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A102">
-    <rdf:rest rdf:nodeID="A90"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#OrSelection"/>
+  <rdf:Description rdf:nodeID="A113">
+    <owl:members rdf:nodeID="A53"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#endPosition">
     <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
@@ -939,13 +954,9 @@
     <rdfs:label xml:lang="en">end position</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A103"/>
-    <rdf:first rdf:nodeID="A40"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A87">
-    <rdf:rest rdf:nodeID="A104"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#UnitFeature"/>
+  <rdf:Description rdf:nodeID="A114">
+    <rdf:rest rdf:nodeID="A50"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withStemming"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#LanguageIdentifier">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -957,11 +968,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A33">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A49">
+    <rdf:rest rdf:nodeID="A115"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WildcardOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#PhraseMode"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#StringExclude">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -973,37 +986,29 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A105">
-    <rdf:rest rdf:nodeID="A106"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withStemming"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A93">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ExtensionOption"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#withoutWildcards">
-    <rdfs:label xml:lang="en">without wildcards</rdfs:label>
-    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WildcardOption"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A107">
-    <rdf:rest rdf:nodeID="A50"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Tokenization"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A79">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#caseInsensitive"/>
+  <rdf:Description rdf:nodeID="A116">
+    <owl:members rdf:nodeID="A14"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A77">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TokenizedSpan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A71">
     <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
     <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
     <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#withoutWildcards">
+    <rdfs:label xml:lang="en">without wildcards</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WildcardOption"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#WildcardOption">
-    <owl:equivalentClass rdf:nodeID="A95"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption"/>
     <cov:clauseNumber>dt-ftlanguageoption</cov:clauseNumber>
+    <owl:equivalentClass rdf:nodeID="A117"/>
     <rdfs:label xml:lang="en">wildcard option</rdfs:label>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted. The section titled 3.4.2 Wildcard Option carries this extractor id.</rdfs:comment>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -1011,27 +1016,17 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOptionGroup"/>
     <skos:definition xml:lang="en">A match option that turns wildcard interpretation of query tokens on or off.</skos:definition>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A47">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#TokenizedSpan">
-    <rdfs:subClassOf rdf:nodeID="A7"/>
-    <rdfs:subClassOf rdf:nodeID="A21"/>
     <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The base categorized by full-text unit.</rdfs:comment>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdfs:label xml:lang="en">tokenized span</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A93"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <skos:definition xml:lang="en">A span of tokenized text with an integer start position and an integer end position. The start is not after the end.</skos:definition>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A108">
-    <rdf:rest rdf:nodeID="A109"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#OrderedSelection"/>
+    <rdfs:subClassOf rdf:nodeID="A118"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#MatchOptionGroup">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -1044,6 +1039,17 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A65">
+    <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000.0</xsd:maxInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A119">
+    <owl:members rdf:nodeID="A44"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A120">
+    <rdf:rest rdf:nodeID="A121"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Tokenization"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#OrderedSelection">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The section titled 3.6.1 Ordered Selection carries this extractor id.</rdfs:comment>
@@ -1054,31 +1060,21 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A110">
-    <owl:oneOf rdf:nodeID="A78"/>
+  <rdf:Description rdf:nodeID="A117">
+    <owl:oneOf rdf:nodeID="A43"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A111">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ScopeFeature"/>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A61"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#OrderFeature"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A112">
-    <owl:members rdf:nodeID="A113"/>
+  <rdf:Description rdf:nodeID="A122">
+    <owl:members rdf:nodeID="A123"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A84">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A69">
-    <rdf:rest rdf:nodeID="A85"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AllWordsMode"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A114">
-    <owl:members rdf:nodeID="A115"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  <rdf:Description rdf:nodeID="A57">
+    <owl:unionOf rdf:nodeID="A120"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#WordsSelection">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -1101,16 +1097,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A58">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A65">
-    <rdf:rest rdf:nodeID="A108"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#NotSelection"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#AllMatches">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The value is not a sequence.</rdfs:comment>
@@ -1130,16 +1116,14 @@
     <cov:clauseNumber>5-2-4-ftorder-operator</cov:clauseNumber>
     <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements ordered selection.</skos:definition>
     <rdfs:label xml:lang="en">order feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A48"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A100">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A124">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#diacriticsInsensitive"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#AnyAllMode">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -1152,9 +1136,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A101">
-    <rdf:rest rdf:nodeID="A56"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ContentFeature"/>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A76"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ScoreVariable"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#StaticFullTextError">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -1166,16 +1150,14 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A116">
-    <owl:members rdf:nodeID="A11"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  <rdf:Description rdf:nodeID="A98">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A117">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#diacriticsInsensitive"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A39">
-    <owl:unionOf rdf:nodeID="A107"/>
+  <rdf:Description rdf:nodeID="A102">
+    <owl:oneOf rdf:nodeID="A114"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#FullTextLanguage">
@@ -1188,29 +1170,29 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A118">
-    <rdf:rest rdf:nodeID="A117"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#diacriticsSensitive"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A99">
-    <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CaseOption"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A119">
-    <owl:members rdf:nodeID="A30"/>
+  <rdf:Description rdf:nodeID="A125">
+    <owl:members rdf:nodeID="A0"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A106">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withoutStemming"/>
+  <rdf:Description rdf:nodeID="A126">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A58">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#withoutStemming">
     <rdfs:label xml:lang="en">without stemming</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StemOption"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A97">
-    <rdf:rest rdf:nodeID="A120"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withStemming"/>
+  <rdf:Description rdf:nodeID="A111">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WeightFeature"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#Sentence">
     <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
@@ -1224,13 +1206,15 @@
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A82">
-    <owl:oneOf rdf:nodeID="A105"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A88">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A121">
-    <owl:members rdf:nodeID="A26"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A66"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#sentenceInParagraph">
     <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
@@ -1247,10 +1231,20 @@
     <cov:clauseNumber>5-2-2-ftunarynot-operator</cov:clauseNumber>
     <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements unary not beyond the restrictions it enforces.</skos:definition>
     <rdfs:label xml:lang="en">unary-not feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A80"/>
+    <rdfs:subClassOf rdf:nodeID="A103"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A121">
+    <rdf:rest rdf:nodeID="A34"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextEvaluation"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
@@ -1278,39 +1272,22 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A66">
-    <owl:oneOf rdf:nodeID="A118"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A122">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+  <rdf:Description rdf:nodeID="A118">
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#endPosition"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A123">
-    <rdf:rest rdf:nodeID="A124"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StringInclude"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#CaseOption">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption"/>
+    <owl:equivalentClass rdf:nodeID="A69"/>
     <rdfs:label xml:lang="en">case option</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <skos:definition xml:lang="en">A match option that chooses case sensitive, case insensitive, lowercase, or uppercase matching.</skos:definition>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
-    <owl:equivalentClass rdf:nodeID="A110"/>
     <cov:clauseNumber>dt-ftstemoption</cov:clauseNumber>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOptionGroup"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted. The section titled 3.4.5 Case Option carries this extractor id.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A115">
-    <rdf:rest rdf:nodeID="A86"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MildNotFeature"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A109">
-    <rdf:rest rdf:nodeID="A125"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WindowSelection"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -1321,6 +1298,10 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ExtensionSelection"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#DistanceSelection">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -1341,19 +1322,25 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A126">
-    <owl:members rdf:nodeID="A123"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  <rdf:Description rdf:nodeID="A99">
+    <rdf:rest rdf:nodeID="A105"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AllMode"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A51">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Scoring"/>
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A113">
-    <rdf:rest rdf:nodeID="A74"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#LanguageOption"/>
+  <rdf:Description rdf:nodeID="A87">
+    <rdf:rest rdf:nodeID="A104"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Tokenization"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A59">
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Paragraph"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A86">
     <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
     <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
     <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
@@ -1363,13 +1350,13 @@
     <rdfs:label xml:lang="en">with wildcards</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WildcardOption"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A75">
-    <rdf:rest rdf:nodeID="A98"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ThesaurusOption"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#diacriticsInsensitive">
     <rdfs:label xml:lang="en">diacritics insensitive</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DiacriticsOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A107">
+    <rdf:rest rdf:nodeID="A82"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withStemming"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#DynamicFullTextError">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -1381,24 +1368,24 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A123">
+    <rdf:rest rdf:nodeID="A91"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MildNotFeature"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#CaseFeature">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
     <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
     <cov:clauseNumber>5-2-10-ftcaseoption</cov:clauseNumber>
     <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements the case choices.</skos:definition>
     <rdfs:label xml:lang="en">case feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A122"/>
+    <rdfs:subClassOf rdf:nodeID="A126"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A92">
-    <rdf:rest rdf:nodeID="A76"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TokenizedSpan"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A125">
-    <rdf:rest rdf:nodeID="A127"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DistanceSelection"/>
+  <rdf:Description rdf:nodeID="A101">
+    <rdf:rest rdf:nodeID="A36"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#lowercase"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#LanguageOption">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -1431,9 +1418,18 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A104">
-    <rdf:rest rdf:nodeID="A111"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#OrderFeature"/>
+  <rdf:Description rdf:nodeID="A74">
+    <rdf:rest rdf:nodeID="A112"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#OrderedSelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A52">
+    <owl:someValuesFrom rdf:nodeID="A46"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#absoluteValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A85"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#diacriticsSensitive"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#PrimaryFullTextSelection">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -1445,9 +1441,25 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A120">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withoutStemming"/>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A89"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AndSelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A110">
+    <rdf:rest rdf:nodeID="A124"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#diacriticsSensitive"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A75"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CaseFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A115">
+    <rdf:rest rdf:nodeID="A84"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ThesaurusOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A108">
+    <rdf:rest rdf:nodeID="A94"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StopWordOption"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#PhraseMode">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
@@ -1472,25 +1484,13 @@
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted.</rdfs:comment>
     <rdfs:label xml:lang="en">paragraph</rdfs:label>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A127">
-    <rdf:rest rdf:nodeID="A67"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ScopeSelection"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A91">
-    <rdf:rest rdf:nodeID="A89"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextContainsExpression"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#caseInsensitive">
     <rdfs:label xml:lang="en">case insensitive</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CaseOption"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A38">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withoutWildcards"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A124">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StringExclude"/>
+  <rdf:Description rdf:nodeID="A127">
+    <owl:members rdf:nodeID="A78"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#AnyWordMode">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
