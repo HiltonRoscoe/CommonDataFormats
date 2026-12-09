@@ -1,0 +1,821 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:xproc="https://hiltonroscoe.com/ns/gufo/xproc#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:infoset="https://hiltonroscoe.com/ns/gufo/infoset#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlbase#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#StaticError">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The code list is a registry. One code is not its own class.</rdfs:comment>
+    <cov:clauseNumber>6.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which a pipeline is rejected before evaluation.</skos:definition>
+    <rdfs:label xml:lang="en">static error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#EscapeMarkupStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#XProcConformance">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Optional steps and implementation-defined choices are not extra classes.</rdfs:comment>
+    <cov:clauseNumber>A</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule a processor meets when it implements the required features of this recommendation.</skos:definition>
+    <rdfs:label xml:lang="en">XProc conformance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#FilterStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#UnescapeMarkupStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#Port">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <skos:definition xml:lang="en">A named input or output of a step. Documents are associated with a port by a connection.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:label xml:lang="en">port</rdfs:label>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A functional complex. The port is not the connection and not the element that spells p:input or p:output.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#Connection">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <skos:definition xml:lang="en">A connection associates a port with a data source. It mediates those two endurants. It is not the element that spells the binding.</skos:definition>
+    <rdfs:comment xml:lang="en">Particular: relator. Stereotype: gufo:Kind. The two mediated endurants are the port and the source document. The relator is not xmlbase:XmlElement. xml1:Element is not named here: the XML edition is not imported, and naming that class would declare it.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <cov:clauseNumber>2.4</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Port"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdfs:label xml:lang="en">connection</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#NamespaceRenameStep">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <cov:clauseNumber>7.1.16</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <skos:definition xml:lang="en">The p:namespace-rename step type. An instance changes namespace names on elements or attributes.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:label xml:lang="en">namespace-rename step</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#WrapStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#AddAttributeStep">
+    <skos:definition xml:lang="en">The p:add-attribute step type. An instance puts one attribute on elements chosen by a match pattern.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">add-attribute step</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <cov:clauseNumber>7.1.1</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#Step">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A functional complex of ports. The element that spells a step is not this class, and this class is not a subclass of xml1:Element. The evaluation of a step is xproc:StepRun.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The basic computational unit of a pipeline. A step has ports, options, and connections. The declaration of its type is a different individual, and so is a run of the step.</skos:definition>
+    <rdfs:label xml:lang="en">step</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#DynamicError">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
+    <cov:clauseNumber>6.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which evaluation of a pipeline fails.</skos:definition>
+    <rdfs:label xml:lang="en">dynamic error</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StaticError"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#LoadStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#portName">
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The name of a port on its step.</skos:definition>
+    <rdfs:label xml:lang="en">port name</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Port"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#SinkStep">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>7.1.22</cov:clauseNumber>
+    <skos:definition xml:lang="en">The p:sink step type. An instance discards the documents it receives.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:label xml:lang="en">sink step</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#Option">
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <skos:definition xml:lang="en">A named option value borne by a step.</skos:definition>
+    <rdfs:label xml:lang="en">option</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Port"/>
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind. The value uses xproc:hasOptionValue, a subproperty of gufo:hasQualityValue. The option is not the step.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="A10"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <cov:clauseNumber>2.10</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Connection"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#PackStep">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <skos:definition xml:lang="en">The p:pack step type. An instance pairs documents from two sequences.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">pack step</rdfs:label>
+    <cov:clauseNumber>7.1.17</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#WrapStep">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <cov:clauseNumber>7.1.28</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">The p:wrap step type. An instance wraps matched nodes in one new element.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdfs:label xml:lang="en">wrap step</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#StoreStep">
+    <rdfs:label xml:lang="en">store step</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <cov:clauseNumber>7.1.24</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element. No URI class is declared. xml1:Element stays undeclared.</rdfs:comment>
+    <skos:definition xml:lang="en">The p:store step type. An instance writes a document to an address.</skos:definition>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#AddAttributeStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#ReplaceStep">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <skos:definition xml:lang="en">The p:replace step type. An instance substitutes nodes chosen by a match pattern.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <cov:clauseNumber>7.1.20</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:label xml:lang="en">replace step</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#XProcLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The recommendation is the publication. This class is the rule-set.</rdfs:comment>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set of XProc 1.0: pipelines, steps, ports, options, and connections.</skos:definition>
+    <rdfs:label xml:lang="en">XProc language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#UnescapeMarkupStep">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <cov:clauseNumber>7.1.26</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <skos:definition xml:lang="en">The p:unescape-markup step type. An instance turns escaped text back into markup.</skos:definition>
+    <rdfs:label xml:lang="en">unescape-markup step</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#WrapSequenceStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#LabelElementsStep">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <skos:definition xml:lang="en">The p:label-elements step type. An instance writes a label attribute onto elements.</skos:definition>
+    <rdfs:label xml:lang="en">label-elements step</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <cov:clauseNumber>7.1.13</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#CompareStep">
+    <cov:clauseNumber>7.1.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">The p:compare step type. An instance compares two documents.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:label xml:lang="en">compare step</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetPort">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The stylesheet is bound here. The port is not an XSLT template.</rdfs:comment>
+    <cov:clauseNumber>7.1.31</cov:clauseNumber>
+    <skos:definition xml:lang="en">The port on which an XSLT step receives its stylesheet document.</skos:definition>
+    <rdfs:label xml:lang="en">stylesheet port</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Port"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#SetAttributesStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#StepRun">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. A run of a step is an event. The processor that performs it is not this class.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdfs:label xml:lang="en">step run</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">A run of a step. The run is the evaluation. It is not the step, not the declaration, and not the pipeline document.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#containsStep">
+    <cov:clauseNumber>4.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a pipeline document to a step written in it.</skos:definition>
+    <rdfs:label xml:lang="en">contains step</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#StringReplaceStep">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdfs:label xml:lang="en">string-replace step</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <cov:clauseNumber>7.1.25</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">The p:string-replace step type. An instance replaces text chosen by a pattern.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#XIncludeStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:onClass rdf:resource="http://purl.org/nemo/gufo#Endurant"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#AddXmlBaseStep">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <cov:clauseNumber>7.1.2</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <skos:definition xml:lang="en">The p:add-xml-base step type. An instance writes an xml:base attribute onto elements chosen by a match pattern.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element. xmlbase:BaseUri stays the quality. This class is not a base-URI quality and not a URI class. xml1:Element stays undeclared.</rdfs:comment>
+    <rdfs:label xml:lang="en">add-xml-base step</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The stylesheet is the document on the port. XSLT 1.0 and XSLT 2.0 are citations. No template class is declared here.</rdfs:comment>
+    <cov:clauseNumber>7.1.31</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document bound to the stylesheet port of an XSLT step. The document is not the step and not an XSLT template.</skos:definition>
+    <rdfs:label xml:lang="en">stylesheet document</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#optionName">
+    <cov:clauseNumber>2.10</cov:clauseNumber>
+    <skos:definition xml:lang="en">The name of an option.</skos:definition>
+    <rdfs:label xml:lang="en">option name</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Option"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#CountStep">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <cov:clauseNumber>7.1.4</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <rdfs:label xml:lang="en">count step</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <skos:definition xml:lang="en">The p:count step type. An instance counts the documents in a sequence.</skos:definition>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#DeleteStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#MakeAbsoluteUrisStep">
+    <cov:clauseNumber>7.1.15</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <skos:definition xml:lang="en">The p:make-absolute-uris step type. An instance resolves relative references against a base.</skos:definition>
+    <rdfs:label xml:lang="en">make-absolute-uris step</rdfs:label>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element. xmlbase:BaseUri stays the quality. No URI class is declared. xml1:Element stays undeclared.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">step declaration</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <skos:definition xml:lang="en">The type and signature of a step: the ports and options every step of that type has. A declaration is not a step and not a run.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdfs:comment xml:lang="en">Particular: types. Stereotype: gufo:Type. Instances are step types, punned as classes that specialize xproc:Step. The declaration individual is not the pipeline document and not the run.</rdfs:comment>
+    <cov:clauseNumber>5.8</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#XPathContext">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The context is not the expression and not the run of a step. It is not a subclass of the XPath 1.0 evaluation context, because an XPath 2.0 processor is allowed.</rdfs:comment>
+    <cov:clauseNumber>2.6.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The situation in which an XProc processor evaluates one XPath expression, including the document used as the context node.</skos:definition>
+    <rdfs:label xml:lang="en">XPath context</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#XPathExpression"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#DeleteStep">
+    <rdfs:label xml:lang="en">delete step</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <cov:clauseNumber>7.1.5</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <skos:definition xml:lang="en">The p:delete step type. An instance removes nodes chosen by a match pattern.</skos:definition>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#ErrorStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#ErrorStep">
+    <rdfs:label xml:lang="en">error step</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepError"/>
+    <cov:clauseNumber>7.1.7</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <skos:definition xml:lang="en">The p:error step type. An instance is a step whose evaluation raises a step error. The step is not that error situation.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element. xproc:StepError is the situation. This class is the step.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#DirectoryListStep">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <skos:definition xml:lang="en">The p:directory-list step type. An instance lists the entries of a directory.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <cov:clauseNumber>7.1.6</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">directory-list step</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StoreStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#InsertStep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">insert step</rdfs:label>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <skos:definition xml:lang="en">The p:insert step type. An instance places a document at a position chosen by a match pattern.</skos:definition>
+    <cov:clauseNumber>7.1.12</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetPort"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#hasPort"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#SplitSequenceStep">
+    <skos:definition xml:lang="en">The p:split-sequence step type. An instance divides a sequence where a test matches.</skos:definition>
+    <rdfs:label xml:lang="en">split-sequence step</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>7.1.23</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#IdentityStep">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <cov:clauseNumber>7.1.11</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <rdfs:label xml:lang="en">identity step</rdfs:label>
+    <skos:definition xml:lang="en">The p:identity step type. An instance copies its source documents to its result.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#SinkStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#pipeline">
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#base-uri"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <rdfs:label xml:lang="en">XProc constructs</rdfs:label>
+    <rdfs:comment xml:lang="en">
+        Phase 2. Three individuals stay distinct: the pipeline document,
+        the step declaration, and a run of the step.
+        A step has ports, options, and connections.
+        Each required standard step in section 7.1, from p:add-attribute
+        through p:xslt, is a step declaration. p:xslt is one of them.
+        p:xslt binds a stylesheet document on a port.
+        That step is not a subclass of an XSLT template.
+        No XSLT template class is imported.
+        A run of a step is an event.
+    </rdfs:comment>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc/2026-12-05/pipeline"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc/2026-12-09/pipeline"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#information-items"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#FilterStep">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <rdfs:label xml:lang="en">filter step</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <skos:definition xml:lang="en">The p:filter step type. An instance keeps nodes chosen by a match pattern.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <cov:clauseNumber>7.1.9</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#XsltStep">
+    <skos:definition xml:lang="en">The p:xslt step type. An instance applies a stylesheet document received on the stylesheet port. The step is not an XSLT template.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <rdfs:subClassOf rdf:nodeID="A22"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration, the punned declaration of this type. Each required step in section 7.1, from p:add-attribute through p:xslt, is a step declaration. This class is the p:xslt declaration. No owner axiom of an XSLT template applies, because the stylesheet is a document on a port and the step may use XSLT 1.0 or XSLT 2.0. This class is not a subclass of a template. No XSLT template class is imported.</rdfs:comment>
+    <cov:clauseNumber>7.1.31</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">XSLT step</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#RenameStep">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdfs:label xml:lang="en">rename step</rdfs:label>
+    <skos:definition xml:lang="en">The p:rename step type. An instance changes the name of an element, an attribute, or a processing instruction.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <cov:clauseNumber>7.1.19</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#carriesInformationSet">
+    <rdfs:comment xml:lang="en">No infoset class is redeclared. The range is infoset:InformationSet.</rdfs:comment>
+    <cov:clauseNumber>A.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a port to the information set of a document on that port. The information set is the infoset owner's class.</skos:definition>
+    <rdfs:label xml:lang="en">carries information set</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationSet"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Port"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#UnwrapStep">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <rdfs:label xml:lang="en">unwrap step</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <cov:clauseNumber>7.1.27</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <skos:definition xml:lang="en">The p:unwrap step type. An instance replaces a matched element with its children.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StringReplaceStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#HttpRequestStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#SplitSequenceStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#SetAttributesStep">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <skos:definition xml:lang="en">The p:set-attributes step type. An instance sets attributes on elements chosen by a match pattern.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:label xml:lang="en">set-attributes step</rdfs:label>
+    <cov:clauseNumber>7.1.21</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#IdentityStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#ParametersStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#XsltStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#ParametersStep">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <skos:definition xml:lang="en">The p:parameters step type. An instance collects a set of parameters.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <cov:clauseNumber>7.1.18</cov:clauseNumber>
+    <rdfs:label xml:lang="en">parameters step</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#HttpRequestStep">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element. Request, response, and protocol subsections stay recorded as algorithms. This class is the step declaration.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:label xml:lang="en">HTTP request step</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <skos:definition xml:lang="en">The p:http-request step type. An instance sends one HTTP request and receives the response.</skos:definition>
+    <cov:clauseNumber>7.1.10</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#NamespaceRenameStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#ReplaceStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The bearer is xmlbase:XmlDocument because the XML Base edition matches and no owner axiom is false: a pipeline document is a document entity that carries a base URI. XML 1.0 and XML 1.1 are an implementation-defined pair, so this class is not a subclass of the Fifth Edition document class. It is not an information item. ontology/alignment.ttl states markup:alignsWith.</rdfs:comment>
+    <cov:clauseNumber>4.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XML document whose pipeline is written in XProc. XML Base assigns it a base URI. It is one of three distinct individuals, beside the step declaration and a run of a step.</skos:definition>
+    <rdfs:label xml:lang="en">pipeline document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#AddXmlBaseStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#XIncludeStep">
+    <cov:clauseNumber>7.1.30</cov:clauseNumber>
+    <rdfs:label xml:lang="en">XInclude step</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <skos:definition xml:lang="en">The p:xinclude step type. An instance applies XInclude to its source documents.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element. The XInclude recommendation stays a citation. This class is not an inclusion element. No XInclude ontology is imported.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#EscapeMarkupStep">
+    <cov:clauseNumber>7.1.8</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:label xml:lang="en">escape-markup step</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <skos:definition xml:lang="en">The p:escape-markup step type. An instance turns markup into escaped text.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#DirectoryListStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A32"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#InsertStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#RenameStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#CountStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#StepError">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. A step error is not the run, though the run is when it is raised.</rdfs:comment>
+    <cov:clauseNumber>6.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which one step reports a failure of its own processing.</skos:definition>
+    <rdfs:label xml:lang="en">step error</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#DynamicError"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StaticError"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <owl:members rdf:nodeID="A11"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#LabelElementsStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#MakeAbsoluteUrisStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PackStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#hasPort">
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a step to one of its input or output ports.</skos:definition>
+    <rdfs:label xml:lang="en">has port</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Port"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#CompareStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#hasOptionValue">
+    <cov:clauseNumber>2.10</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an option quality to its literal value.</skos:definition>
+    <rdfs:label xml:lang="en">has option value</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Option"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#LoadStep">
+    <skos:definition xml:lang="en">The p:load step type. An instance reads a document from an address.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element. No URI class is declared. xml1:Element stays undeclared.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdfs:label xml:lang="en">load step</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <cov:clauseNumber>7.1.14</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#XPathExpression">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:label xml:lang="en">XPath expression</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Connection"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The edition test failed, so this class is not a subclass of the XPath 1.0 expression class. ontology/alignment.ttl states markup:alignsWith. XPath 3.1 is not imported.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <skos:definition xml:lang="en">An expression an XProc processor evaluates. The processor may use XPath 1.0 or XPath 2.0.</skos:definition>
+    <cov:clauseNumber>2.6</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#UnwrapStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#WrapSequenceStep">
+    <rdfs:label xml:lang="en">wrap-sequence step</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">The p:wrap-sequence step type. An instance wraps a sequence of documents in one document.</skos:definition>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Step"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepDeclaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of xproc:StepDeclaration. The pipeline document, this declaration, and a run of the step are three individuals. The run is an event. This class is not an information item and not an XML element.</rdfs:comment>
+    <cov:clauseNumber>7.1.29</cov:clauseNumber>
+  </rdf:Description>
+</rdf:RDF>
