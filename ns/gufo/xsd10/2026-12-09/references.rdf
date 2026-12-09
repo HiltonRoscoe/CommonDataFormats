@@ -1,0 +1,60 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xsd10="https://hiltonroscoe.com/ns/gufo/xsd10#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:cit="https://hiltonroscoe.com/ns/gufo/citation#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/citation#modeledBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/citation#citedEdition">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#structuresCitation">
+    <rdfs:comment xml:lang="en">The bibliographic entry is XML Schema Part 1: Structures Second Edition, W3C Recommendation 28 October 2004. The modeled edition is W3C XML Schema Definition Language (XSD) 1.1 Part 1: Structures, W3C Recommendation 5 April 2012. The strings are not the same document, edition, and date, so the spine does not import https://hiltonroscoe.com/ns/gufo/xsdstr# and does not subclass its classes. The owner axiom that is false of xsdstr:SchemaDocumentElement is that section 1.4 makes the XML edition implementation-defined. Part 1 section 2.2 builds schema documents on XML 1.0 (Second Edition). markup:alignsWith names that axiom. Stopped, because no owner axiom can be named: section 3.8.6 All Group Limited, section 3.10 wildcard namespace forms, sections 2.2.2.2 and 3.3 substitution-group cardinality, and section 3.11 identity-constraint selectors.</rdfs:comment>
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#"/>
+    <cit:citedEdition>XML Schema Part 1: Structures Second Edition, W3C Recommendation 28 October 2004</cit:citedEdition>
+    <rdfs:label xml:lang="en">XML Schema Part 1: Structures Second Edition</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#references">
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10/2026-12-09/references"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10/2026-12-05/references"/>
+    <rdfs:comment xml:lang="en">Bibliographic entries for the two Second Edition recommendations. The modeled editions are the XSD 1.1 pins. No import.</rdfs:comment>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/citation#"/>
+    <dc:title xml:lang="en">gUFO-XSD 1.0 mapping citation records</dc:title>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdstr#">
+    <cit:modeledEdition>W3C XML Schema Definition Language (XSD) 1.1 Part 1: Structures, W3C Recommendation 5 April 2012</cit:modeledEdition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#datatypesCitation">
+    <rdfs:comment xml:lang="en">The bibliographic entry is XML Schema Part 2: Datatypes Second Edition, W3C Recommendation 28 October 2004. The modeled edition is W3C XML Schema Definition Language (XSD) 1.1 Part 2: Datatypes, W3C Recommendation 5 April 2012. The strings are not the same document, edition, and date, so the spine does not import https://hiltonroscoe.com/ns/gufo/xsddt# and does not subclass its classes. Owner axioms that are false, each named again by markup:alignsWith: xsddt:anyAtomicType says Every primitive datatype is derived from it, and each primitive has xsddt:baseType xsddt:anyAtomicType, which is false of Part 2 section 2.5.2; xsddt:date says Year zero is included, which is false of sections 3.2.7 and 3.2.9 and appendix D.3.2; xsddt:anyURI says The primitive datatype of IRIs, which is false of section 3.2.17; xsddt:QName admits a non-URI IRI and xsddt:NonUriIriNamespaceName says the 1.0-based QName datatype does not, which is false of section 3.2.18. Stopped for dateTime, gYearMonth, and gYear: the owner states Year zero is included only on xsddt:date.</rdfs:comment>
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#"/>
+    <cit:citedEdition>XML Schema Part 2: Datatypes Second Edition, W3C Recommendation 28 October 2004</cit:citedEdition>
+    <rdfs:label xml:lang="en">XML Schema Part 2: Datatypes Second Edition</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/citation#modeledEdition">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsddt#">
+    <cit:modeledEdition>W3C XML Schema Definition Language (XSD) 1.1 Part 2: Datatypes, W3C Recommendation 5 April 2012</cit:modeledEdition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+</rdf:RDF>

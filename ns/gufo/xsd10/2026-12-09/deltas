@@ -1,0 +1,232 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xsd10="https://hiltonroscoe.com/ns/gufo/xsd10#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#deltas">
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10/2026-12-05/deltas"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10/2026-12-09/deltas"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <rdfs:comment xml:lang="en">Local classes for 1.0 axioms that are false of the 1.1 owner class. Alignment is ontology/alignment.ttl.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-XSD 1.0 mapping deltas</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#derivesFrom">
+    <rdfs:comment xml:lang="en">Functional. Every instance of PrimitiveDatatype derives from anySimpleTypeBase. A second base, anyAtomicTypeBase, contradicts the Part 2 section 2.5.2 axiom.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#DerivationBase"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#PrimitiveDatatype"/>
+    <skos:definition xml:lang="en">Relates a primitive datatype to the one datatype it is derived from.</skos:definition>
+    <rdfs:label xml:lang="en">derives from</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#SchemaDocumentElement">
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Kind, under functional complex. The element is not the schema component. There is no class named Document. The 1.0 axiom that is false of xsdstr:SchemaDocumentElement is Part 1 section 2.2: schema documents and assessment candidates are well-formed under XML 1.0 (Second Edition). The owner axiom named here is that section 1.4 makes the XML edition implementation-defined, so the element is not fixed to XML 1.1 character rules, including NEL, and a schema document may use XML 1.0 character rules. This class is not a subclass of xsdstr:SchemaDocumentElement and this module does not import https://hiltonroscoe.com/ns/gufo/xsdstr#.</rdfs:comment>
+    <skos:definition xml:lang="en">An element in the XML transfer syntax that spells a schema component, fixed to XML 1.0 (Second Edition).</skos:definition>
+    <rdfs:label xml:lang="en">schema document element</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#anySimpleTypeBase"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#derivesFrom"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#CharacterRuleSet">
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not an import of an XML ontology.</rdfs:comment>
+    <skos:definition xml:lang="en">The character rules of one XML edition.</skos:definition>
+    <rdfs:label xml:lang="en">character rule set</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#usesCharacterRules">
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Functional. A 1.0 schema document uses XML 1.0 character rules.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#CharacterRuleSet"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#SchemaDocumentElement"/>
+    <skos:definition xml:lang="en">Relates a schema-document element to the one character-rule set of the XML edition it is spelled in.</skos:definition>
+    <rdfs:label xml:lang="en">uses character rules</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#anyAtomicTypeBase">
+    <rdfs:comment xml:lang="en">The base named by the owner axiom that every primitive datatype is derived from anyAtomicType. Not the class xsddt:anyAtomicType and not a 1.0 datatype.</rdfs:comment>
+    <rdfs:label xml:lang="en">anyAtomicType base</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#anySimpleTypeBase"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#DerivationBase"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#AnyURI">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#Primitive"/>
+    <cov:clauseNumber>3.2.17</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#PrimitiveDatatype"/>
+    <rdfs:comment xml:lang="en">Types, then Type. An instance of PrimitiveDatatype. The 1.0 axiom that is false of xsddt:anyURI is Part 2 section 3.2.17: anyURI is a URI reference in the sense of RFC 2396 as amended by RFC 2732, not an IRI. The owner axiom named here is the definition of xsddt:anyURI, The primitive datatype of IRIs. This class is not a subclass of xsddt:anyURI.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <xsd10:derivesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#anySimpleTypeBase"/>
+    <rdfs:label xml:lang="en">anyURI</rdfs:label>
+    <skos:definition xml:lang="en">The primitive datatype of URI references in XML Schema 1.0 Second Edition.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#xml11CharacterRules">
+    <rdfs:comment xml:lang="en">A witness for XML 1.1 character rules, including NEL. A 1.0 schema document does not use this set. Not an import of an XML 1.1 ontology.</rdfs:comment>
+    <rdfs:label xml:lang="en">XML 1.1 character rules</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#xml10CharacterRules"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#CharacterRuleSet"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#xml10CharacterRules"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#usesCharacterRules"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#UriNamespaceName">
+    <cov:clauseNumber>3.2.18</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with NonUriIriNamespace.</rdfs:comment>
+    <skos:definition xml:lang="en">A namespace name that is a URI reference, as a 1.0 QName requires.</skos:definition>
+    <rdfs:label xml:lang="en">URI namespace name</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#NonUriIriNamespace"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#QName">
+    <skos:definition xml:lang="en">The primitive datatype of qualified names in XML Schema 1.0 Second Edition, whose namespace name is a URI reference.</skos:definition>
+    <rdfs:label xml:lang="en">QName</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#Primitive"/>
+    <xsd10:derivesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#anySimpleTypeBase"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#PrimitiveDatatype"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Types, then Type. An instance of PrimitiveDatatype. The 1.0 axiom that is false of xsddt:QName is Part 2 section 3.2.18: the namespace name is an anyURI, and that anyURI is a URI reference. The owner axiom named here is the definition of xsddt:QName, which admits a non-URI IRI under the 1.1-based definitions, and the statement on xsddt:NonUriIriNamespaceName that the 1.0-based QName datatype does not admit it. This class is not a subclass of xsddt:QName.</rdfs:comment>
+    <cov:clauseNumber>3.2.18</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#NonUriIri">
+    <cov:clauseNumber>3.2.17</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a value of xsd10:AnyURI.</rdfs:comment>
+    <skos:definition xml:lang="en">An IRI that is not a URI reference, excluded from the 1.0 anyURI datatype.</skos:definition>
+    <rdfs:label xml:lang="en">non-URI IRI</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#hasDatatype">
+    <rdfs:comment xml:lang="en">Not a classifies property. The datatype is a type. The value is not a subclass of that type.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#PrimitiveDatatype"/>
+    <skos:definition xml:lang="en">Relates an admitted value to the primitive datatype that admits it.</skos:definition>
+    <rdfs:label xml:lang="en">has datatype</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#NonUriIriNamespace">
+    <cov:clauseNumber>3.2.18</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The owner class xsddt:NonUriIriNamespaceName says the 1.0-based QName datatype does not admit this. This class is not that class and is not a subclass of it.</rdfs:comment>
+    <skos:definition xml:lang="en">A namespace name that is a non-URI IRI, excluded from the 1.0 QName datatype.</skos:definition>
+    <rdfs:label xml:lang="en">non-URI IRI namespace</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#YearZeroDate">
+    <cov:clauseNumber>3.2.9</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a 1.0 date value. Not the class xsddt:YearZeroDate and not a subclass of xsddt:date. The owner axiom Year zero is included is false of xsd10:Date.</rdfs:comment>
+    <skos:definition xml:lang="en">A calendar value whose year field is 0000, excluded from the 1.0 date datatype.</skos:definition>
+    <rdfs:label xml:lang="en">year-zero date</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#xml10CharacterRules">
+    <rdfs:comment xml:lang="en">The character rules of XML 1.0 (Second Edition), the edition Part 1 section 2.2 requires of a schema document.</rdfs:comment>
+    <rdfs:label xml:lang="en">XML 1.0 character rules</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#CharacterRuleSet"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#PrimitiveDatatype">
+    <cov:clauseNumber>2.5.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Types, then Type. This class categorizes Primitive, and each instance subclasses that base. The 1.0 axiom that is false of xsddt:PrimitiveDatatype is Part 2 section 2.5.2: anySimpleType is the base type of every primitive datatype. The owner axiom named here is the definition of xsddt:anyAtomicType, Every primitive datatype is derived from it, together with xsddt:baseType xsddt:anyAtomicType on each primitive. This class is not a subclass of xsddt:PrimitiveDatatype, and this module does not import https://hiltonroscoe.com/ns/gufo/xsddt#.</rdfs:comment>
+    <skos:definition xml:lang="en">The higher-order type of the primitive datatypes of XML Schema 1.0 Second Edition, each derived from anySimpleType.</skos:definition>
+    <rdfs:label xml:lang="en">primitive datatype</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#Primitive"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#Primitive">
+    <cov:clauseNumber>2.5.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Types, then Type. Instances of PrimitiveDatatype subclass this class. It is not a value and not a subclass of a 1.1 datatype.</rdfs:comment>
+    <skos:definition xml:lang="en">The categorized base of a primitive datatype in XML Schema 1.0 Second Edition.</skos:definition>
+    <rdfs:label xml:lang="en">primitive</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#DerivationBase">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. anySimpleTypeBase is the 1.0 base. anyAtomicTypeBase is the base the 1.1 primitives use. The second individual is not the class xsddt:anyAtomicType.</rdfs:comment>
+    <skos:definition xml:lang="en">A datatype from which a primitive datatype is derived.</skos:definition>
+    <rdfs:label xml:lang="en">derivation base</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#anySimpleTypeBase">
+    <rdfs:comment xml:lang="en">The base type of every primitive datatype in XML Schema 1.0 Second Edition, Part 2 section 2.5.2. Not a datatype class and not xsddt:anySimpleType.</rdfs:comment>
+    <rdfs:label xml:lang="en">anySimpleType base</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#DerivationBase"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#DateValue">
+    <cov:clauseNumber>3.2.9</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A value admitted by Date. Disjoint with YearZeroDate. Not a subclass of the datatype and not a subclass of xsddt:date.</rdfs:comment>
+    <skos:definition xml:lang="en">A date value whose year field is not 0000.</skos:definition>
+    <rdfs:label xml:lang="en">date value</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#YearZeroDate"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#UriReference">
+    <cov:clauseNumber>3.2.17</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with NonUriIri. The owner axiom The primitive datatype of IRIs is false of xsd10:AnyURI.</rdfs:comment>
+    <skos:definition xml:lang="en">A URI reference as anyURI admits it in XML Schema 1.0 Second Edition.</skos:definition>
+    <rdfs:label xml:lang="en">URI reference</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#NonUriIri"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsd10#Date">
+    <skos:definition xml:lang="en">The primitive datatype of calendar dates in XML Schema 1.0 Second Edition, whose year field excludes 0000.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">date</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#PrimitiveDatatype"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#Primitive"/>
+    <rdfs:comment xml:lang="en">Types, then Type. An instance of PrimitiveDatatype, so it subclasses Primitive and derives from anySimpleType. The 1.0 axiom that is false of xsddt:date is Part 2 sections 3.2.7 and 3.2.9 together with appendix D.3.2: the year field 0000 is excluded from date. The owner axiom named here is the definition of xsddt:date, Year zero is included. This class is not a subclass of xsddt:date.</rdfs:comment>
+    <cov:clauseNumber>3.2.9</cov:clauseNumber>
+    <xsd10:derivesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsd10#anySimpleTypeBase"/>
+  </rdf:Description>
+</rdf:RDF>
