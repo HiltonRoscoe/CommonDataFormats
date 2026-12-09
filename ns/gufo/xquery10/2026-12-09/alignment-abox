@@ -1,0 +1,129 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xquery10="https://hiltonroscoe.com/ns/gufo/xquery10#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleNode">
+    <rdfs:label xml:lang="en">a 1.0 node constructor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#NodeConstructor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleDynamic">
+    <xquery10:refersToStaticContext rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#sampleContext"/>
+    <rdfs:label xml:lang="en">a 1.0 dynamic context</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10DynamicContext"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleDirect">
+    <rdfs:label xml:lang="en">a 1.0 direct element constructor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#DirectElementConstructor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleSchemaValidation">
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#sampleProcessor"/>
+    <rdfs:label xml:lang="en">schema validation on a 1.0 processor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#SchemaValidationFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleFullAxis">
+    <xquery10:supportsOptionalAxis rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#precedingSiblingAxis"/>
+    <xquery10:supportsOptionalAxis rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#precedingAxis"/>
+    <xquery10:supportsOptionalAxis rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#followingSiblingAxis"/>
+    <xquery10:supportsOptionalAxis rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#followingAxis"/>
+    <xquery10:supportsOptionalAxis rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ancestorOrSelfAxis"/>
+    <xquery10:supportsOptionalAxis rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ancestorAxis"/>
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#sampleProcessor"/>
+    <rdfs:label xml:lang="en">full axis on a 1.0 processor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#FullAxisFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#supportsOptionalAxis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#refersToStaticContext">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#alignment-abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10/2026-12-05/alignment-abox"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10/2026-12-09/alignment-abox"/>
+    <rdfs:comment xml:lang="en">Examples of the delta classes. The Second Edition defines the 1.0 language. Optional features inhere in one XQuery 1.0 processor. A dynamic context refers to one 1.0 static context. A full-axis feature supports the six optional axes.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO XQuery 1.0 mapping examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleBody">
+    <rdfs:label xml:lang="en">a 1.0 query body</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#QueryBody"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleFlwor">
+    <rdfs:label xml:lang="en">a 1.0 FLWOR</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#FlworExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleTypeswitch">
+    <rdfs:label xml:lang="en">a 1.0 typeswitch</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#TypeswitchExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleUnordered">
+    <rdfs:label xml:lang="en">a 1.0 unordered expression</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#UnorderedExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#xquery10Language">
+    <rdfs:label xml:lang="en">the XQuery 1.0 language</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Language"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleTyping">
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#sampleProcessor"/>
+    <rdfs:label xml:lang="en">static typing on a 1.0 processor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#StaticTypingFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleProcessor">
+    <rdfs:label xml:lang="en">a 1.0 processor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Processor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleContext">
+    <rdfs:label xml:lang="en">a 1.0 static context</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10StaticContext"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#secondEdition">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#xquery10Language"/>
+    <rdfs:label xml:lang="en">XQuery 1.0 Second Edition</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#XQuery10Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleSchemaImport">
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#sampleProcessor"/>
+    <rdfs:label xml:lang="en">schema import on a 1.0 processor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#SchemaImportFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleSerialization">
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#sampleProcessor"/>
+    <rdfs:label xml:lang="en">serialization on a 1.0 processor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#SerializationFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleOrdered">
+    <rdfs:label xml:lang="en">a 1.0 ordered expression</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#OrderedExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleExtension">
+    <rdfs:label xml:lang="en">a 1.0 extension expression</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ExtensionExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleFunction">
+    <rdfs:label xml:lang="en">a 1.0 function declaration</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#FunctionDeclaration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleModule">
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#sampleProcessor"/>
+    <rdfs:label xml:lang="en">module feature on a 1.0 processor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ModuleFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleValidate">
+    <rdfs:label xml:lang="en">a 1.0 validate expression</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#ValidateExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery10#sampleMatching">
+    <rdfs:label xml:lang="en">a 1.0 sequence-type match</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery10#SequenceTypeMatching"/>
+  </rdf:Description>
+</rdf:RDF>
