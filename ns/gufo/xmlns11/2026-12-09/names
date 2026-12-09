@@ -19,19 +19,14 @@
     <rdfs:label xml:lang="en">uses namespace name</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#ScopeNamespace"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#hasNamespaceName"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#ExpandedName">
     <rdfs:label xml:lang="en">expanded name</rdfs:label>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of an element type. The element keeps its element type. The expanded name is a second object.</rdfs:comment>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <skos:definition xml:lang="en">A pair of one namespace slot and one local name. Applications compare this pair. It is not an element type. A DTD still constrains the uninterpreted name of the tags.</skos:definition>
@@ -39,7 +34,6 @@
     <cov:clauseNumber>2.1</cov:clauseNumber>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#ElementType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:nodeID="A1"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#hasExpandedName">
     <cov:clauseNumber>7</cov:clauseNumber>
@@ -51,15 +45,15 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#AbsentNamespaceName"/>
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#XMLNamespace">
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a document and not an element type.</rdfs:comment>
     <cov:clauseNumber>2.1</cov:clauseNumber>
     <skos:definition xml:lang="en">A vocabulary of names identified by one IRI reference. The reference is not the empty string.</skos:definition>
     <rdfs:label xml:lang="en">XML namespace</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -90,7 +84,7 @@
     <cov:clauseNumber>2.1</cov:clauseNumber>
     <skos:definition xml:lang="en">Either a namespace name or the explicit absence of one.</skos:definition>
     <rdfs:label xml:lang="en">namespace slot</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A4"/>
+    <owl:equivalentClass rdf:nodeID="A5"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -101,21 +95,11 @@
     <cov:clauseNumber>6.1</cov:clauseNumber>
     <skos:definition xml:lang="en">An association of one prefix with one namespace name. The name is an IRI reference and is not the empty string.</skos:definition>
     <rdfs:label xml:lang="en">prefixed namespace binding</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:nodeID="A6"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#identifiedBy"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#identifiedBy">
     <cov:clauseNumber>2.1</cov:clauseNumber>
@@ -157,12 +141,12 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:unionOf rdf:nodeID="A6"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:unionOf rdf:nodeID="A2"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#hasDeclaredNamespaceName">
     <cov:clauseNumber>6.1</cov:clauseNumber>
@@ -191,6 +175,12 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#hasDeclaredNamespaceName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#AbsentNamespaceName">
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
     <cov:clauseNumber>2.1</cov:clauseNumber>
@@ -202,23 +192,9 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#hasDeclaredNamespaceName"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#LocalName"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#hasLocalName"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#ExpandedName"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#hasExpandedName"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#AbsentNamespaceName"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#EmptyString">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -242,6 +218,18 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#identifiedBy"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#LocalName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#hasLocalName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#PrefixUndeclaration">
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a namespace name and not a prefixed binding. Not every document has one. Namespaces in XML 1.0 has no class for this removal.</rdfs:comment>
     <cov:clauseNumber>6.1</cov:clauseNumber>
@@ -252,6 +240,12 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#ScopeNamespace"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#hasNamespaceName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#hasNamespaceName">
     <cov:clauseNumber>2.1</cov:clauseNumber>
@@ -271,6 +265,12 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#ExpandedName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#hasExpandedName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName">
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a second URI class. RFC 3986 and RFC 3987 are cited and not imported.</rdfs:comment>
