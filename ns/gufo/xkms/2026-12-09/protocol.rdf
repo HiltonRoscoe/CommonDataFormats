@@ -10,6 +10,10 @@
     xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ValidityIntervalElement"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ReissueRequestElement">
     <cov:clauseNumber>7-3-1-reissue-request-element-reissuerequest</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
@@ -20,10 +24,6 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#pending"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RecoverResultElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_324</cov:clauseNumber>
@@ -45,10 +45,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#success"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RevocationCodeElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_304</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
@@ -69,10 +65,6 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#StatusRequestElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#KeyBindingElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_198</cov:clauseNumber>
@@ -123,6 +115,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#versionMismatch"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#XkmsService">
     <cov:clauseNumber>XKMS_2_0_Paragraph_14</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then Kind. A separate kind from the application, because a service system is what performs the operations.</rdfs:comment>
@@ -145,9 +141,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#UnverifiedKeyBindingElement"/>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RecoverResultElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#NotBoundAuthenticationElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_295</cov:clauseNumber>
@@ -159,13 +155,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyUsageElement"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#receiver"/>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#OpaqueClientDataElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RevokeResultElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_320</cov:clauseNumber>
@@ -178,9 +170,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#UseKeyWithElement"/>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#TimeInstantElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RequestSignatureValueElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_122</cov:clauseNumber>
@@ -201,13 +193,9 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <owl:members rdf:nodeID="A13"/>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:members rdf:nodeID="A10"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#sender"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType">
     <cov:clauseNumber>3-1-message-base</cov:clauseNumber>
@@ -228,6 +216,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#PendingNotificationElement"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#XkmsApplication">
     <cov:clauseNumber>XKMS_2_0_Paragraph_14</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then Kind.</rdfs:comment>
@@ -236,10 +228,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A16"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#represent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#Revoke">
     <cov:clauseNumber>I9a894fff4149d2351c24241886e3900e</cov:clauseNumber>
@@ -251,9 +239,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <rdf:rest rdf:nodeID="A14"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#versionMismatch"/>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RecoverRequestElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RegisterRequestElement">
     <cov:clauseNumber>7-2-1-register-request-element-registerrequest</cov:clauseNumber>
@@ -299,10 +287,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#TimeInstantElement"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#UnverifiedKeyBindingElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_187</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
@@ -312,6 +296,18 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyBindingAuthenticationElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <owl:oneOf rdf:nodeID="A17"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#mechanismRepresent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#protocol">
     <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms/2026-12-05/protocol"/>
@@ -332,7 +328,15 @@
   </rdf:Description>
   <rdf:Description rdf:nodeID="A20">
     <rdf:rest rdf:nodeID="A21"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#CompoundRequestElement"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#LocateRequestElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RevokeResultElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#usageExchange"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ConformingService">
     <cov:clauseNumber>XKMS_2_0_Paragraph_343</cov:clauseNumber>
@@ -342,6 +346,18 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsService"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#usageSignature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RevocationCodeElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#mechanismRequestSignatureValue"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#TwoPhaseExchange">
     <cov:clauseNumber>XKMS_2_0_Paragraph_36</cov:clauseNumber>
@@ -363,10 +379,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:nodeID="A23"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#PrivateKeyElement"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RsaKeyPairElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_341</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
@@ -377,10 +389,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#represent"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#inheresIn">
     <skos:definition xml:lang="en">Relates a validity quality to the one key binding it qualifies.</skos:definition>
     <rdfs:label xml:lang="en">inheres in</rdfs:label>
@@ -390,13 +398,17 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:nodeID="A25"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ValidateResultElement"/>
+  <rdf:Description rdf:nodeID="A27">
+    <owl:members rdf:nodeID="A28"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdf:rest rdf:nodeID="A26"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#AuthenticationElement"/>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RespondWithElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#usageEncryption"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#hasResponseMechanism">
     <skos:definition xml:lang="en">Relates a request to a response mechanism it allows.</skos:definition>
@@ -405,9 +417,9 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RequestElement"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <rdf:rest rdf:nodeID="A28"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#PendingRequestElement"/>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ValidateResultElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#Register">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#Reissue"/>
@@ -430,13 +442,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <rdf:rest rdf:nodeID="A30"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RegisterResultElement"/>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ReissueRequestElement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A31">
-    <rdf:rest rdf:nodeID="A32"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResponseMechanismElement"/>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A34"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RequestSignatureValueElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#receiver">
     <rdfs:label xml:lang="en">Receiver</rdfs:label>
@@ -452,17 +464,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A33">
-    <rdf:rest rdf:nodeID="A34"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#mechanismPending"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#represent">
     <rdfs:label xml:lang="en">Represent</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MajorResultCode"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A30">
+  <rdf:Description rdf:nodeID="A26">
     <rdf:rest rdf:nodeID="A35"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ReissueRequestElement"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RevocationCodeIdentifierElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#Reissue">
     <cov:clauseNumber>Ia500663f4e4e578447407a38b9049c8b</cov:clauseNumber>
@@ -485,12 +493,8 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A36">
-    <rdf:rest rdf:nodeID="A31"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#OpaqueClientDataElement"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A37">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RsaKeyPairElement"/>
+    <owl:members rdf:nodeID="A20"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ReasonCode">
     <cov:clauseNumber>XKMS_2_0_Paragraph_207</cov:clauseNumber>
@@ -500,10 +504,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A38"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#versionMismatch"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#PendingNotificationElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_106</cov:clauseNumber>
@@ -539,10 +539,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A34">
-    <rdf:rest rdf:nodeID="A39"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#mechanismRepresent"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RevokeRequestElement">
     <cov:clauseNumber>7-4-1-revoke-request-element-revokerequest</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
@@ -574,14 +570,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <rdf:rest rdf:nodeID="A40"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyBindingAuthenticationElement"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A41">
-    <rdf:rest rdf:nodeID="A17"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#success"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#KeyRegistrationService">
     <cov:clauseNumber>XKMS_2_0_Paragraph_227</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then SubKind.</rdfs:comment>
@@ -591,13 +579,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A42">
-    <rdf:rest rdf:nodeID="A20"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RecoverResultElement"/>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A37"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#CompoundRequestElement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A43">
-    <rdf:rest rdf:nodeID="A44"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#usageSignature"/>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#pending"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#QueryKeyBindingElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_210</cov:clauseNumber>
@@ -609,10 +597,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A39">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#mechanismRequestSignatureValue"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#spells">
     <skos:definition xml:lang="en">Relates a key-binding element to the one binding it spells.</skos:definition>
     <rdfs:label xml:lang="en">spells</rdfs:label>
@@ -621,25 +605,13 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A45">
-    <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#PrototypeKeyBindingElement"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#CompoundResultElement"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A46">
-    <owl:oneOf rdf:nodeID="A41"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#pending">
     <rdfs:label xml:lang="en">Pending</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MajorResultCode"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A47">
-    <rdf:rest rdf:nodeID="A24"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ValidateRequestElement"/>
+  <rdf:Description rdf:nodeID="A39">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RevokeRequestElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#XkmsNamespace">
     <cov:clauseNumber>XKMS_2_0_Paragraph_20a</cov:clauseNumber>
@@ -650,9 +622,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A48">
-    <rdf:rest rdf:nodeID="A37"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RevocationCodeIdentifierElement"/>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#NotBoundAuthenticationElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
@@ -664,6 +636,14 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsNamespace"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <rdf:rest rdf:nodeID="A42"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#StatusResultElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MessageExtensionElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ValidityIntervalElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_190</cov:clauseNumber>
@@ -685,10 +665,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:nodeID="A18"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ValidityIntervalElement"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#performs">
     <skos:definition xml:lang="en">Relates a service to an exchange it carries out.</skos:definition>
     <rdfs:label xml:lang="en">performs</rdfs:label>
@@ -705,10 +681,6 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A45"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#QueryKeyBindingElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#StatusRequestElement">
     <cov:clauseNumber>3-5-1-element-statusrequest</cov:clauseNumber>
@@ -732,9 +704,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A49">
-    <rdf:rest rdf:nodeID="A50"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#LocateRequestElement"/>
+  <rdf:Description rdf:nodeID="A44">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#mechanismPending"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#UseKeyWithElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_178</cov:clauseNumber>
@@ -758,9 +730,9 @@
     <skos:definition xml:lang="en">An element in the XKMS namespace. It is not a service exchange and not a signature element.</skos:definition>
     <rdfs:label xml:lang="en">XKMS element</rdfs:label>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A51">
-    <rdf:rest rdf:nodeID="A52"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RequestSignatureValueElement"/>
+  <rdf:Description rdf:nodeID="A45">
+    <owl:members rdf:nodeID="A44"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ReissueResultElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_316</cov:clauseNumber>
@@ -773,13 +745,17 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A46">
+    <rdf:rest rdf:nodeID="A47"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#represent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A48">
+    <rdf:rest rdf:nodeID="A49"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyUsageElement"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#usageSignature">
     <rdfs:label xml:lang="en">Signature</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyUsageValue"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A53">
-    <rdf:rest rdf:nodeID="A51"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#PendingNotificationElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ValidBinding">
     <cov:clauseNumber>XKMS_2_0_Paragraph_201</cov:clauseNumber>
@@ -795,6 +771,10 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#mechanismRequestSignatureValue">
     <rdfs:label xml:lang="en">RequestSignatureValue</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResponseMechanismValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A50"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RegisterRequestElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RevocationCodeIdentifierElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_283</cov:clauseNumber>
@@ -826,6 +806,18 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A51"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#success"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A52">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ValidateRequestElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A53">
+    <rdf:rest rdf:nodeID="A54"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#sender"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#LocateRequestElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_218</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
@@ -836,6 +828,10 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A37">
+    <rdf:rest rdf:nodeID="A55"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#CompoundResultElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#PrivateKeyElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_302</cov:clauseNumber>
@@ -857,6 +853,10 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A56">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#PrivateKeyElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#XkmsRecommendation">
     <cov:clauseNumber>W3C-doctype</cov:clauseNumber>
@@ -890,10 +890,6 @@
     <rdfs:comment xml:lang="en">Event, then EventType.</rdfs:comment>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ServiceExchange"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A38">
-    <rdf:rest rdf:nodeID="A54"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#sender"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#CompoundResultElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_129</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
@@ -905,6 +901,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A47">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#pending"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#OpaqueClientDataElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_93</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
@@ -915,33 +915,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A54">
-    <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#receiver"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A52">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyBindingElement"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A55">
-    <rdf:rest rdf:nodeID="A56"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RevokeRequestElement"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A57">
-    <rdf:rest rdf:nodeID="A42"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RecoverRequestElement"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A40">
-    <rdf:rest rdf:nodeID="A58"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#NotBoundAuthenticationElement"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <rdf:rest rdf:nodeID="A36"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MessageExtensionElement"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:nodeID="A43"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#usageEncryption"/>
+  <rdf:Description rdf:nodeID="A50">
+    <rdf:rest rdf:nodeID="A32"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RegisterResultElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#MessageSigning">
     <cov:clauseNumber>XKMS_2_0_Paragraph_14</cov:clauseNumber>
@@ -953,6 +929,10 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#success"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#KeyBindingAuthenticationElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_292</cov:clauseNumber>
@@ -967,6 +947,10 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#success">
     <rdfs:label xml:lang="en">Success</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MajorResultCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A51">
+    <rdf:rest rdf:nodeID="A53"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#versionMismatch"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RegisterResultElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_312</cov:clauseNumber>
@@ -988,13 +972,37 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A57">
+    <rdf:rest rdf:nodeID="A58"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#receiver"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <rdf:rest rdf:nodeID="A59"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyBindingElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RsaKeyPairElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A42">
+    <rdf:rest rdf:nodeID="A43"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#PendingRequestElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A55">
+    <rdf:rest rdf:nodeID="A41"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#StatusRequestElement"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#usageEncryption">
     <rdfs:label xml:lang="en">Encryption</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyUsageValue"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A59">
-    <owl:members rdf:nodeID="A1"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  <rdf:Description rdf:nodeID="A60">
+    <rdf:rest rdf:nodeID="A61"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#QueryKeyBindingElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#AuthenticationElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#MessageElement">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#UseKeyWithElement"/>
@@ -1029,6 +1037,10 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#OpaqueClientDataElement"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#PendingNotificationElement"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A59">
+    <rdf:rest rdf:nodeID="A60"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#UnverifiedKeyBindingElement"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#mechanismPending">
     <rdfs:label xml:lang="en">Pending</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResponseMechanismValue"/>
@@ -1055,10 +1067,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#pending"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#KeyUsageValue">
     <cov:clauseNumber>XKMS_2_0_Paragraph_174</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The cryptographic algorithm is a citation.</rdfs:comment>
@@ -1067,6 +1075,14 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:nodeID="A56"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ProofOfPossessionElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A61">
+    <rdf:rest rdf:nodeID="A48"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#PrototypeKeyBindingElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RequestElement">
     <cov:clauseNumber>XKMS_2_0_Paragraph_96</cov:clauseNumber>
@@ -1080,10 +1096,6 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:nodeID="A29"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RegisterRequestElement"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#hasNotOnOrAfterValue">
     <skos:definition xml:lang="en">The date-time literal of a not-on-or-after quality.</skos:definition>
     <rdfs:label xml:lang="en">not-on-or-after value</rdfs:label>
@@ -1093,36 +1105,36 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A50">
-    <rdf:rest rdf:nodeID="A47"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#LocateResultElement"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#versionMismatch">
     <rdfs:label xml:lang="en">VersionMismatch</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MajorResultCode"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A35">
-    <rdf:rest rdf:nodeID="A55"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ReissueResultElement"/>
+  <rdf:Description rdf:nodeID="A49">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#UseKeyWithElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A57"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#sender"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A58">
-    <rdf:rest rdf:nodeID="A22"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ProofOfPossessionElement"/>
+    <rdf:rest rdf:nodeID="A38"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#represent"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A27"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#StatusResultElement"/>
+  <rdf:Description rdf:nodeID="A54">
+    <rdf:rest rdf:nodeID="A46"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#receiver"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A60">
-    <owl:members rdf:nodeID="A33"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResponseMechanismElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#MajorResultCode">
     <cov:clauseNumber>XKMS_2_0_Paragraph_118</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
     <skos:definition xml:lang="en">A closed code for the principal outcome of a request.</skos:definition>
     <rdfs:label xml:lang="en">major result code</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A46"/>
+    <owl:equivalentClass rdf:nodeID="A16"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -1139,14 +1151,6 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#usageExchange">
     <rdfs:label xml:lang="en">Exchange</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyUsageValue"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A44">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#usageExchange"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A32">
-    <rdf:rest rdf:nodeID="A53"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RespondWithElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#BoundKeyInformation">
     <cov:clauseNumber>XKMS_2_0_Paragraph_171</cov:clauseNumber>
@@ -1167,13 +1171,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A61">
-    <owl:members rdf:nodeID="A49"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A52"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#LocateResultElement"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A56">
-    <rdf:rest rdf:nodeID="A57"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RevokeResultElement"/>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:nodeID="A39"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ReissueResultElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#hasMajorResult">
     <skos:definition xml:lang="en">Relates a result element to its one major result code.</skos:definition>
@@ -1182,9 +1186,5 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResultElement"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <rdf:rest rdf:nodeID="A48"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RevocationCodeElement"/>
   </rdf:Description>
 </rdf:RDF>
