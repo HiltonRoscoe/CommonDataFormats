@@ -11,10 +11,6 @@
     xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#IndentParameter"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#replacement">
     <cov:clauseNumber>11</cov:clauseNumber>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
@@ -42,17 +38,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#ItemSeparatorParameter"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#VersionParameter"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#AdaptiveOutputMethod"/>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#XmlOutputMethod"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#XmlOutputMethod">
     <cov:clauseNumber>5</cov:clauseNumber>
@@ -62,10 +50,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#OutputMethod"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#JsonOutputMethod"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#signals">
     <cov:clauseNumber>12</cov:clauseNumber>
@@ -84,9 +68,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SuppressIndentationParameter"/>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#MediaTypeParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#ByteOrderMarkParameter">
     <cov:clauseNumber>3</cov:clauseNumber>
@@ -97,9 +81,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#ImplementationDefinedOutputMethod"/>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#CdataSectionElementsParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#appliesCharacterMap">
     <cov:clauseNumber>11</cov:clauseNumber>
@@ -108,6 +92,14 @@
     <skos:definition xml:lang="en">Relates a serialization to one character substitution it applies.</skos:definition>
     <rdfs:label xml:lang="en">applies character map</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:members rdf:nodeID="A7"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#HtmlVersionParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#TextOutputMethod">
     <cov:clauseNumber>8</cov:clauseNumber>
@@ -118,10 +110,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#MediaTypeParameter"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#violatesConstraint">
     <cov:clauseNumber>12</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
@@ -130,6 +118,14 @@
     <rdfs:label xml:lang="en">violates constraint</rdfs:label>
     <rdfs:subPropertyOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#violates"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#AdaptiveOutputMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#UseCharacterMapsParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#SerializationError">
     <cov:clauseNumber>12</cov:clauseNumber>
@@ -140,9 +136,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
+  <rdf:Description rdf:nodeID="A14">
     <rdf:rest rdf:nodeID="A12"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#EscapeUriAttributesParameter"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#UndeclarePrefixesParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#EscapeUriAttributesParameter">
     <cov:clauseNumber>3</cov:clauseNumber>
@@ -166,10 +162,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A13"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#MethodParameter"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#StandaloneParameter">
     <cov:clauseNumber>3</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
@@ -179,20 +171,23 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SequenceNormalization"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#normalizedBy"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#NormalizedSerialization">
     <cov:clauseNumber>2</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Event, then EventType. A JSON or adaptive run is not this class. An output method is not this event.</rdfs:comment>
     <skos:definition xml:lang="en">A process that serializes a sequence after sequence normalization.</skos:definition>
     <rdfs:label xml:lang="en">normalized serialization</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A14"/>
+    <rdfs:subClassOf rdf:nodeID="A15"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#Serialization"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#NormalizationFormParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#IndentParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#ImplementationDefinedOutputMethod">
     <cov:clauseNumber>3</cov:clauseNumber>
@@ -212,14 +207,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A16"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#AllowDuplicateNamesParameter"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <rdf:rest rdf:nodeID="A18"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#CdataSectionElementsParameter"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#AllowDuplicateNamesParameter">
     <cov:clauseNumber>3</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
@@ -228,10 +215,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdf:rest rdf:nodeID="A20"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#OmitXmlDeclarationParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#OutputMethod">
     <cov:clauseNumber>3</cov:clauseNumber>
@@ -260,10 +243,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#UseCharacterMapsParameter"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#VersionParameter">
     <cov:clauseNumber>3</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
@@ -273,6 +252,14 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#DoctypeSystemParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#VersionParameter"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#NormalizationFormParameter">
     <cov:clauseNumber>3</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Quality, then SubKind. The Unicode normalization procedure is not an axiom of this setting.</rdfs:comment>
@@ -281,10 +268,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#TextOutputMethod"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#namespaceIri">
     <cov:clauseNumber>1.2</cov:clauseNumber>
@@ -304,9 +287,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:nodeID="A23"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#DoctypePublicParameter"/>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#AllowDuplicateNamesParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#IncludeContentTypeParameter">
     <cov:clauseNumber>3</cov:clauseNumber>
@@ -317,6 +300,11 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SequenceNormalization"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#normalizedBy"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#WellFormedOutput">
     <cov:clauseNumber>5</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The grammar of that version is not restated here.</rdfs:comment>
@@ -325,6 +313,14 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#TextOutputMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#ByteOrderMarkParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#EncodingParameter">
     <cov:clauseNumber>3</cov:clauseNumber>
@@ -343,6 +339,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#EscapeUriAttributesParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#CharacterMap">
     <cov:clauseNumber>11</cov:clauseNumber>
@@ -383,6 +383,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <owl:members rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#HostLanguage">
     <cov:clauseNumber>12</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then Role. The host states conformance for its own environment. It is not the serialization event.</rdfs:comment>
@@ -392,10 +396,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:nodeID="A25"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#XmlOutputMethod"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#ItemSeparatorParameter">
     <cov:clauseNumber>3</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
@@ -404,10 +404,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#JsonNodeOutputMethodParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#SerializationLanguage">
     <cov:clauseNumber>1</cov:clauseNumber>
@@ -427,14 +423,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <rdf:rest rdf:nodeID="A22"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#HtmlOutputMethod"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <owl:members rdf:nodeID="A15"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#resultTree">
     <cov:clauseNumber>2</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#DocumentNode"/>
@@ -443,6 +431,10 @@
     <rdfs:label xml:lang="en">result tree</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#DoctypePublicParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#sourceSequence">
     <cov:clauseNumber>2</cov:clauseNumber>
@@ -453,9 +445,9 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#StandaloneParameter"/>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#MethodParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#serialization">
     <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization/2026-12-05/serialization"/>
@@ -473,6 +465,10 @@
     <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#ImplementationDefinedOutputMethod"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#normalizedBy">
     <cov:clauseNumber>2</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SequenceNormalization"/>
@@ -482,12 +478,20 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <rdf:rest rdf:nodeID="A0"/>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A18"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#IncludeContentTypeParameter"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <rdf:rest rdf:nodeID="A11"/>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#XhtmlOutputMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#OmitXmlDeclarationParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A25"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#EncodingParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter">
@@ -500,9 +504,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#NormalizationFormParameter"/>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#JsonNodeOutputMethodParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#JsonOutputMethod"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#parameterValue">
     <cov:clauseNumber>3</cov:clauseNumber>
@@ -522,10 +530,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A21"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#UndeclarePrefixesParameter"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#DoctypePublicParameter">
     <cov:clauseNumber>3</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
@@ -535,9 +539,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:nodeID="A26"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#XhtmlOutputMethod"/>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#ItemSeparatorParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#Serializer">
     <cov:clauseNumber>12</cov:clauseNumber>
@@ -575,10 +579,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A17"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#ByteOrderMarkParameter"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#UndeclarePrefixesParameter">
     <cov:clauseNumber>3</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
@@ -589,8 +589,8 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A30">
-    <owl:members rdf:nodeID="A24"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SuppressIndentationParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#usesOutputMethod">
     <cov:clauseNumber>3</cov:clauseNumber>
@@ -619,10 +619,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <rdf:rest rdf:nodeID="A29"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#DoctypeSystemParameter"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#JsonOutputMethod">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#NormalizedSerialization"/>
     <cov:clauseNumber>9</cov:clauseNumber>
@@ -633,10 +629,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:nodeID="A28"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#HtmlVersionParameter"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#performs">
     <cov:clauseNumber>12</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#Serialization"/>
@@ -644,6 +636,10 @@
     <skos:definition xml:lang="en">Relates a serializer to a serialization it performs.</skos:definition>
     <rdfs:label xml:lang="en">performs</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#StandaloneParameter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#Serialization">
     <cov:clauseNumber>1</cov:clauseNumber>
@@ -656,5 +652,9 @@
     <rdfs:comment xml:lang="en">Event, then EventType. The input is an XDM sequence. The event is not that sequence and not a document node. The octet algorithm is not an axiom.</rdfs:comment>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#DocumentNode"/>
     <skos:definition xml:lang="en">A process that converts one XDM sequence into a serialized result.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#HtmlOutputMethod"/>
   </rdf:Description>
 </rdf:RDF>
