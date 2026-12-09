@@ -1,0 +1,58 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xmlns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#plainDoc">
+    <rdfs:label xml:lang="en">XML document outside this recommendation</rdfs:label>
+    <j.1:hasDocumentElement rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#plainEl"/>
+    <j.1:hasDocumentType rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#plainDocType"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#plainDocType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#plainElType">
+    <rdfs:label xml:lang="en">plain element type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#plainEl">
+    <rdfs:label xml:lang="en">root element of the plain document</rdfs:label>
+    <j.1:hasElementType rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#plainElType"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RootElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#plainElType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#plainDocType">
+    <rdfs:label xml:lang="en">plain document type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#DocumentType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#foundational-abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-05/foundational-abox"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-09/foundational-abox"/>
+    <rdfs:comment xml:lang="en">
+        An XML document that is not namespace-well-formed, and one namespace
+        constraint. Both punning facets of the document type and the element
+        type are asserted. The negative probe is this document: importing
+        XML does not make every XML document namespace-well-formed.
+    </rdfs:comment>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <dc:title xml:lang="en">gUFO-XMLNS foundational example</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#sampleNsc">
+    <rdfs:label xml:lang="en">sample namespace constraint</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceConstraint"/>
+  </rdf:Description>
+</rdf:RDF>

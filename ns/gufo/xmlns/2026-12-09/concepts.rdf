@@ -1,0 +1,205 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xmlns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName">
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The URI reference that identifies a namespace. The empty string is a legal URI reference and is not a namespace name. A relative reference may appear, and its use is deprecated.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#concepts">
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-05/concepts"/>
+    <rdfs:comment xml:lang="en">
+        Phase 2. Section 2: namespace, expanded name, local name, namespace
+        name, empty-string prohibition, deprecated relative references, and
+        character-string identity of namespace names. Reference choices are
+        the ones stated in foundational.ttl. An expanded name is not an
+        XML element type. No SGML import.
+    </rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <dc:title xml:lang="en">gUFO-XMLNS namespace concepts</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-09/concepts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#PercentEscapedNamespaceName">
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A namespace name whose characters include a percent-escape. Such names are discouraged. Comparison does not decode the escape, so the escaped and unescaped spellings are different names.</skos:definition>
+    <rdfs:label xml:lang="en">Percent-escaped namespace name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#AbsentNamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#hasLocalName">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#LocalName"/>
+    <skos:definition xml:lang="en">The local-name part of an expanded name.</skos:definition>
+    <rdfs:label xml:lang="en">has local name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:unionOf rdf:nodeID="A2"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#identifiedBy"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#lexicalForm">
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <skos:definition xml:lang="en">The character sequence of a name or a namespace name. Identity of namespace names is identity of this sequence.</skos:definition>
+    <rdfs:label xml:lang="en">lexical form</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#LocalName">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The local part of a name, whether or not the name is in a namespace.</skos:definition>
+    <rdfs:label xml:lang="en">Local name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#XMLNamespace">
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:comment xml:lang="en">Spec-specific abstract individual. Not an XML document and not an element type.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A vocabulary of element and attribute names identified by a URI reference.</skos:definition>
+    <rdfs:label xml:lang="en">XML namespace</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#RelativeNamespaceName">
+    <rdfs:comment xml:lang="en">Deprecation is not a prohibition. A relative name remains a namespace name.</rdfs:comment>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A namespace name that is a relative URI reference. The recommendation deprecates that use and does not forbid the string.</skos:definition>
+    <rdfs:label xml:lang="en">Relative namespace name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#EmptyString">
+    <cov:clauseNumber>6.2</cov:clauseNumber>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The empty character sequence. It is not a namespace name. As the value of a default-namespace declaration it removes the default namespace.</skos:definition>
+    <rdfs:label xml:lang="en">Empty string</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#AbsentNamespaceName"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#AbsentNamespaceName">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The state in which a name is not in a namespace, so the namespace-name part has no value. This is not the empty string.</skos:definition>
+    <rdfs:label xml:lang="en">Absent namespace name</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#identicalTo">
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+    <skos:definition xml:lang="en">Holds between namespace names exactly when their character sequences are the same. Comparison is case-sensitive and does not encode or decode percent-escapes.</skos:definition>
+    <rdfs:label xml:lang="en">identical namespace name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#ScopeNamespace">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Either a namespace name or the explicit absence of one.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace slot</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A1"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#noNamespaceName">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The single absent value used when a name is not in a namespace.</skos:definition>
+    <rdfs:label xml:lang="en">no namespace name</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#AbsentNamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#identifiedBy">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#XMLNamespace"/>
+    <skos:definition xml:lang="en">Relates a namespace to the one namespace name that identifies it.</skos:definition>
+    <rdfs:label xml:lang="en">identified by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#ScopeNamespace"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#hasNamespaceName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#LocalName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#hasLocalName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#nsXmlns">
+    <cov:clauseNumber>xmlReserved</cov:clauseNumber>
+    <skos:definition xml:lang="en">The namespace name to which the prefix xmlns is bound by definition.</skos:definition>
+    <rdfs:label xml:lang="en">xmlns namespace name</rdfs:label>
+    <j.0:lexicalForm>http://www.w3.org/2000/xmlns/</j.0:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#nsXml">
+    <cov:clauseNumber>xmlReserved</cov:clauseNumber>
+    <skos:definition xml:lang="en">The namespace name to which the prefix xml is bound by definition.</skos:definition>
+    <rdfs:label xml:lang="en">XML namespace name</rdfs:label>
+    <j.0:lexicalForm>http://www.w3.org/XML/1998/namespace</j.0:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#ExpandedName">
+    <skos:definition xml:lang="en">The pair of a namespace slot and a local name. It is the name applications compare. It is not an XML element type and not a qualified name.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ElementType"/>
+    <rdfs:comment xml:lang="en">Different identity from xml1:ElementType. DTD validation still uses the uninterpreted name.</rdfs:comment>
+    <rdfs:label xml:lang="en">Expanded name</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#hasNamespaceName">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#ScopeNamespace"/>
+    <skos:definition xml:lang="en">The namespace slot of an expanded name or of a qualified-name use.</skos:definition>
+    <rdfs:label xml:lang="en">has namespace name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>

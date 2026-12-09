@@ -1,0 +1,302 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xmlns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#kwRequired">
+    <rdfs:label xml:lang="en">REQUIRED</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#cites">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#ReferencedDocument"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Recommendation"/>
+    <skos:definition xml:lang="en">Relates this recommendation to a document it names.</skos:definition>
+    <rdfs:label xml:lang="en">cites</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdfs:comment xml:lang="en">Section, production, namespace-constraint, or errata id of Namespaces in XML 1.0 Third Edition.</rdfs:comment>
+    <rdfs:label xml:lang="en">clause number</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#OrphanedProduction">
+    <cov:clauseNumber>NT-5</cov:clauseNumber>
+    <cov:clauseNumber>F</cov:clauseNumber>
+    <skos:definition xml:lang="en">A production kept so that references to the undated specification still resolve. It is not used to decide which names are legal.</skos:definition>
+    <rdfs:label xml:lang="en">Orphaned production</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Production"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#Namespaces10ThirdEdition">
+    <cov:clauseNumber>1.0</cov:clauseNumber>
+    <skos:definition xml:lang="en">The W3C Recommendation of 8 December 2009. Its errata list records no correction, so the published edition is the in-force text.</skos:definition>
+    <rdfs:label xml:lang="en">Namespaces in XML 1.0 (Third Edition)</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#amends">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Recommendation"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Erratum"/>
+    <skos:definition xml:lang="en">Relates an erratum of this recommendation to the recommendation it corrects. It is not used for a citation of another standard.</skos:definition>
+    <rdfs:label xml:lang="en">amends</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#amends"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction">
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A production that conforming documents use.</skos:definition>
+    <rdfs:label xml:lang="en">Normative production</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Production"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#kwRequired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#kwShould">
+    <rdfs:label xml:lang="en">SHOULD</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#specQuote">
+    <rdfs:comment xml:lang="en">Development-only quote slot. Never used in committed files.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quote</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#kwMust"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#kwMustNot"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#Production">
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A grammar production of this recommendation. Where the nonterminal name matches an XML nonterminal, the language is a subset of the XML language.</skos:definition>
+    <rdfs:label xml:lang="en">Production</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#kwMay"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:complementOf rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#correctionCount">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#ErrataList"/>
+    <skos:definition xml:lang="en">How many corrections an errata list records.</skos:definition>
+    <rdfs:label xml:lang="en">correction count</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#ErrataList">
+    <rdfs:comment xml:lang="en">A publication in its own right, not a SubKind of markup:Erratum. The pinned list records no correction, and a list is not one erratum.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <skos:definition xml:lang="en">The published list of corrections to this edition. A list that records no correction does not amend the recommendation.</skos:definition>
+    <rdfs:label xml:lang="en">Errata list</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Erratum"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#SpecificationDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Erratum"/>
+    <cov:clauseNumber>ERRATA</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#ReferencedDocument">
+    <rdfs:comment xml:lang="en">The cited-publication role. Asserted superclass is the publication Kind. Not a Kind and not a SubKind.</rdfs:comment>
+    <cov:clauseNumber>A</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document named by this recommendation. Naming it does not import its classes.</skos:definition>
+    <rdfs:label xml:lang="en">Referenced document</rdfs:label>
+    <owl:equivalentClass rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceMechanism">
+    <rdfs:comment xml:lang="en">Spec-specific. Not a subclass of an XML document, element, or name. It is not a functional complex, a collection, or a quantity, so no finer gUFO class applies.</rdfs:comment>
+    <cov:clauseNumber>1.0</cov:clauseNumber>
+    <skos:definition xml:lang="en">The method that assigns an expanded name to an element or attribute so that names drawn from different vocabularies do not clash.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace mechanism</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeReference">
+    <rdfs:comment xml:lang="en">A role of the publication Kind. Not a subclass of the referenced-publication role, and not a Kind.</rdfs:comment>
+    <cov:clauseNumber>A</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document the recommendation requires readers to apply.</skos:definition>
+    <rdfs:label xml:lang="en">Normative reference</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NonNormativeReference">
+    <rdfs:comment xml:lang="en">A role of the publication Kind. Direct superclass is not another role.</rdfs:comment>
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document cited as history or background. It does not amend this edition.</skos:definition>
+    <rdfs:label xml:lang="en">Non-normative reference</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeReference"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#kwShouldNot"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#Recommendation">
+    <cov:clauseNumber>1.0</cov:clauseNumber>
+    <skos:definition xml:lang="en">The in-force W3C Recommendation that this ontology models.</skos:definition>
+    <rdfs:label xml:lang="en">Recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#SpecificationDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#kwMay">
+    <rdfs:label xml:lang="en">MAY</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#kwMustNot">
+    <rdfs:label xml:lang="en">MUST NOT</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:oneOf rdf:nodeID="A2"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#kwShouldNot">
+    <rdfs:label xml:lang="en">SHOULD NOT</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#narrows">
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GrammarSymbol"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Production"/>
+    <skos:definition xml:lang="en">Relates a production of this recommendation to the XML production whose language it subsets. The same nonterminal name matches a subset of the XML strings.</skos:definition>
+    <rdfs:label xml:lang="en">narrows</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#kwShould"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#SpecificationDocument">
+    <rdf:type rdf:nodeID="A5"/>
+    <rdfs:comment xml:lang="en">Not its own Kind, and not a subclass of xml1:SpecificationDocument. That class is the XML recommendation and its own errata.</rdfs:comment>
+    <cov:clauseNumber>1.0</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document that states this recommendation, its errata list, or a document it cites. gUFO has no UFO-C social categories, so the class specializes gufo:Object.</skos:definition>
+    <rdfs:label xml:lang="en">Specification document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#normative">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Production"/>
+    <skos:definition xml:lang="en">False for a production retained only so that old cross-references still resolve.</skos:definition>
+    <rdfs:label xml:lang="en">normative</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#">
+    <dc:title xml:lang="en">gUFO Namespaces in XML 1.0</dc:title>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdfs:comment xml:lang="en">
+        Phase 1 spine for Namespaces in XML 1.0 (Third Edition, 8 December 2009).
+
+        REFERENCE DECISIONS, fixed before the axioms below.
+        See docs/clause-map.md. This module imports gUFO, the markup middle
+        ontology, and the XML spine. It does not import
+        https://hiltonroscoe.com/ns/gufo/sgml#.
+
+        Narrowing, same kind (subclass, and every parent axiom still holds):
+        a namespace-well-formed document, element, attribute, name, tag,
+        declaration production, PI target, entity name, notation name,
+        and processor. Those classes are gufo:SubKind or abstract subclasses
+        of the XML class, written in the later modules. A Kind cannot
+        specialize another Kind, so the narrowed classes are SubKinds.
+
+        Different identity:
+        NamespaceConstraint is disjoint with xml1:WellFormednessConstraint.
+        A namespace constraint does not apply to every XML-well-formed
+        document, so it is not a well-formedness constraint.
+        ExpandedName is not an element type. The element keeps
+        xml1:hasElementType. The expanded name is a second object.
+        A reserved prefix other than xml and xmlns is not an xml1:FatalError.
+
+        Citation: the XML recommendation and the RFCs are referenced
+        documents. Importing the XML ontology is the construct relation,
+        not a substitute for that citation.
+
+        gUFO 1.0.0 has no UFO-C categories. The recommendation is a
+        SubKind of markup:Recommendation. Being cited is a role of
+        markup:NormativePublication. An errata list is a publication
+        and is not itself an erratum.
+
+        Definitions are original wording. Clause numbers and token names
+        are factual references. No verbatim recommendation text.
+    </rdfs:comment>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-05"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-09"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#kwMust">
+    <rdfs:label xml:lang="en">MUST</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceConstraint">
+    <rdfs:comment xml:lang="en">Different identity from xml1:WellFormednessConstraint. The XML class applies to every well-formed XML document. That axiom is false of a namespace constraint.</rdfs:comment>
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A rule that a document conforming to this recommendation must follow. It is not an XML well-formedness constraint: an XML-well-formed document may break it.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace constraint</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#WellFormednessConstraint"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#tokenName">
+    <rdfs:comment xml:lang="en">Grammar-symbol name, such as QName or NCName.</rdfs:comment>
+    <rdfs:label xml:lang="en">token name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#Erratum">
+    <cov:clauseNumber>ERRATA</cov:clauseNumber>
+    <skos:definition xml:lang="en">A correction of this recommendation. The pinned errata page lists none.</skos:definition>
+    <rdfs:label xml:lang="en">Erratum</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Recommendation"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Erratum"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#SpecificationDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#Rfc2119Keyword">
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The closed set of requirement words whose emphasized uses in this recommendation are read as in RFC 2119.</skos:definition>
+    <rdfs:label xml:lang="en">RFC 2119 keyword</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <owl:equivalentClass rdf:nodeID="A7"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

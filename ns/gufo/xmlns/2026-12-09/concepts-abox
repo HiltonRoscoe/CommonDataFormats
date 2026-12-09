@@ -1,0 +1,94 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xmlns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#booksNsCase">
+    <rdfs:label xml:lang="en">books spelling that differs by case</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#booksNs"/>
+    <j.0:lexicalForm>http://example.test/Books</j.0:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#booksNsAgain">
+    <rdfs:label xml:lang="en">same books spelling</rdfs:label>
+    <j.0:identicalTo rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#booksNs"/>
+    <j.0:lexicalForm>http://example.test/books</j.0:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#relativeNs">
+    <rdfs:label xml:lang="en">deprecated relative namespace name</rdfs:label>
+    <j.0:lexicalForm>books/schema</j.0:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#RelativeNamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#booksNsPlain">
+    <rdfs:label xml:lang="en">unescaped spelling</rdfs:label>
+    <j.0:lexicalForm>http://example.test/a/b</j.0:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#booksVocab">
+    <rdfs:label xml:lang="en">books namespace</rdfs:label>
+    <j.0:identifiedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#booksNs"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#XMLNamespace"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:targetIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#booksNsCase"/>
+    <owl:assertionProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#identicalTo"/>
+    <owl:sourceIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#booksNs"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NegativePropertyAssertion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#titleLocal">
+    <rdfs:label xml:lang="en">local name title</rdfs:label>
+    <j.0:lexicalForm>title</j.0:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#LocalName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#concepts-abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-05/concepts-abox"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-09/concepts-abox"/>
+    <rdfs:comment xml:lang="en">
+        Two spellings that differ only by case are different namespace names.
+        A second individual with the same characters is identical. The empty
+        string is not a namespace name. A relative reference still is one.
+    </rdfs:comment>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <dc:title xml:lang="en">gUFO-XMLNS concepts example</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#concepts"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#emptyDefaultValue">
+    <rdfs:label xml:lang="en">empty string</rdfs:label>
+    <j.0:lexicalForm></j.0:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#EmptyString"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#titleExpanded">
+    <rdfs:label xml:lang="en">expanded name of title</rdfs:label>
+    <j.0:hasLocalName rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#titleLocal"/>
+    <j.0:hasNamespaceName rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#booksNs"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#ExpandedName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#booksNsEscaped">
+    <rdfs:label xml:lang="en">percent-escaped spelling</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#booksNsPlain"/>
+    <j.0:lexicalForm>http://example.test/a%2Fb</j.0:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PercentEscapedNamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#booksNs">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#nsXml"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#relativeNs"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#nsXmlns"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#booksNsEscaped"/>
+    <rdfs:label xml:lang="en">books namespace name</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#emptyDefaultValue"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#booksNsCase"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+    <j.0:lexicalForm>http://example.test/books</j.0:lexicalForm>
+    <j.0:identicalTo rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#booksNsAgain"/>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#noNamespaceName"/>
+  </rdf:Description>
+</rdf:RDF>

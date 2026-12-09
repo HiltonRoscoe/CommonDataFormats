@@ -1,0 +1,171 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xmlns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#hasLocalPart">
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#LocalPart"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#QName"/>
+    <skos:definition xml:lang="en">The local part of a qualified name.</skos:definition>
+    <rdfs:label xml:lang="en">has local part</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_Prefix">
+    <cov:clauseNumber>NT-10</cov:clauseNumber>
+    <j.0:tokenName>Prefix</j.0:tokenName>
+    <skos:definition xml:lang="en">The prefix production, which is an NCName.</skos:definition>
+    <rdfs:label xml:lang="en">Prefix</rdfs:label>
+    <j.0:narrows rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GS_Name"/>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#UnprefixedName">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NCName"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <j.0:tokenName>UnprefixedName</j.0:tokenName>
+    <rdfs:label xml:lang="en">Unprefixed name</rdfs:label>
+    <cov:clauseNumber>NT-9</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#QName"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedName"/>
+    <skos:definition xml:lang="en">A qualified name with no prefix. Its character sequence is an NCName.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#names">
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#declarations"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <rdfs:comment xml:lang="en">
+        Phase 4. Section 4. A qualified name is a subclass of xml1:Name.
+        A prefixed name has one prefix and one local part, each an NCName,
+        and is disjoint with NCName because it contains one colon.
+        A name with two colons is an XML name and not a qualified name.
+        Reference choices are the ones stated in foundational.ttl.
+    </rdfs:comment>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-09/names"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-05/names"/>
+    <dc:title xml:lang="en">gUFO-XMLNS qualified names</dc:title>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#QName">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <j.0:tokenName>QName</j.0:tokenName>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#MultipleColonName"/>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:label xml:lang="en">Qualified name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Name"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>NT-7</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <skos:definition xml:lang="en">A name that is subject to namespace interpretation: either a prefixed name or an unprefixed name.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_UnprefixedName">
+    <cov:clauseNumber>NT-9</cov:clauseNumber>
+    <j.0:tokenName>UnprefixedName</j.0:tokenName>
+    <skos:definition xml:lang="en">A local part with no prefix.</skos:definition>
+    <rdfs:label xml:lang="en">UnprefixedName</rdfs:label>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_PrefixedName">
+    <cov:clauseNumber>NT-8</cov:clauseNumber>
+    <j.0:tokenName>PrefixedName</j.0:tokenName>
+    <skos:definition xml:lang="en">A prefix, a colon, and a local part.</skos:definition>
+    <rdfs:label xml:lang="en">PrefixedName</rdfs:label>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#usesPrefix">
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Prefix"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedName"/>
+    <skos:definition xml:lang="en">The prefix of a prefixed name.</skos:definition>
+    <rdfs:label xml:lang="en">uses prefix</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#usesPrefix"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_LocalPart">
+    <cov:clauseNumber>NT-11</cov:clauseNumber>
+    <j.0:tokenName>LocalPart</j.0:tokenName>
+    <skos:definition xml:lang="en">The local-part production, which is an NCName.</skos:definition>
+    <rdfs:label xml:lang="en">LocalPart</rdfs:label>
+    <j.0:narrows rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GS_Name"/>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Prefix"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#usesPrefix"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#LocalPart"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#hasLocalPart"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#LocalPart"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#hasLocalPart"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#MultipleColonName">
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XML name with two or more colons. A qualified name has at most one.</skos:definition>
+    <rdfs:label xml:lang="en">Multiple-colon name</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NCName"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#ColonContainingName"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#LocalPart">
+    <j.0:tokenName>LocalPart</j.0:tokenName>
+    <cov:clauseNumber>NT-11</cov:clauseNumber>
+    <skos:definition xml:lang="en">The NCName that follows the colon of a prefixed name, or the whole of an unprefixed name.</skos:definition>
+    <rdfs:label xml:lang="en">Local part</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#LocalName"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NCName"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_QName">
+    <cov:clauseNumber>NT-7</cov:clauseNumber>
+    <j.0:tokenName>QName</j.0:tokenName>
+    <skos:definition xml:lang="en">A prefixed name or an unprefixed name.</skos:definition>
+    <rdfs:label xml:lang="en">QName</rdfs:label>
+    <j.0:narrows rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GS_Name"/>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedName">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#QName"/>
+    <j.0:tokenName>PrefixedName</j.0:tokenName>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NCName"/>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <skos:definition xml:lang="en">A qualified name with one prefix, a colon, and a local part. The prefix is a placeholder for a namespace name.</skos:definition>
+    <cov:clauseNumber>NT-8</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Prefixed name</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

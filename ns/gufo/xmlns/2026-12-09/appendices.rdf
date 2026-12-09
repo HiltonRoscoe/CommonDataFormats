@@ -1,0 +1,68 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xmlns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#DeletedInternalStructure">
+    <cov:clauseNumber>C</cov:clauseNumber>
+    <skos:definition xml:lang="en">The appendix on the internal structure of namespaces. The third edition says that appendix has been deleted, so it contributes no classes.</skos:definition>
+    <rdfs:label xml:lang="en">Deleted internal structure</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_NCNameChar">
+    <cov:clauseNumber>NT-5</cov:clauseNumber>
+    <j.0:tokenName>NCNameChar</j.0:tokenName>
+    <skos:definition xml:lang="en">An orphaned production kept so that an undated cross-reference still resolves. It is not the normative definition of an NCName.</skos:definition>
+    <rdfs:label xml:lang="en">NCNameChar</rdfs:label>
+    <j.0:narrows rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GS_NameChar"/>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#OrphanedProduction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#appendices">
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <dc:title xml:lang="en">gUFO-XMLNS appendices</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#conformance"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-09/appendices"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdfs:comment xml:lang="en">
+        Phase 8. Appendices B through F. The historical errata lists and the
+        relative-URI ballot are citations in the appendix A-box. They do not
+        amend this edition. The internal-structure appendix was deleted. The
+        changes note records alignment with every XML 1.0 edition, including
+        the fifth. The acknowledgements name contributors and state no
+        construct. The two orphaned productions are not normative.
+        No module imports the SGML ontology. The element id of the
+        acknowledgements is not an SGML clause.
+    </rdfs:comment>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-05/appendices"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#OrphanedProduction">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#EditionInteroperabilityNote">
+    <cov:clauseNumber>D</cov:clauseNumber>
+    <skos:definition xml:lang="en">The non-normative note that the grammar was adjusted to work with every edition of XML 1.0, including the fifth. That is why the imported name production is the fifth-edition one.</skos:definition>
+    <rdfs:label xml:lang="en">Edition interoperability</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#XML10FifthEdition"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_NCNameStartChar">
+    <cov:clauseNumber>NT-6</cov:clauseNumber>
+    <j.0:tokenName>NCNameStartChar</j.0:tokenName>
+    <skos:definition xml:lang="en">An orphaned production for the first character of an NCName. The normative NCName production is Name minus colon.</skos:definition>
+    <rdfs:label xml:lang="en">NCNameStartChar</rdfs:label>
+    <j.0:narrows rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GS_NameStartChar"/>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#OrphanedProduction"/>
+  </rdf:Description>
+</rdf:RDF>

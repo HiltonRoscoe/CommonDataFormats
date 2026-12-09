@@ -1,0 +1,222 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xmlns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#UriSyntaxCheckingProcessor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#kindENUMERATION">
+    <rdf:type rdf:nodeID="A1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#refRfc2141">
+    <cov:clauseNumber>A</cov:clauseNumber>
+    <skos:definition xml:lang="en">The URN syntax cited among the normative references. A URN is one form a namespace name may take.</skos:definition>
+    <rdfs:label xml:lang="en">RFC 2141</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NameBasedAttributeKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#refRfc3629">
+    <cov:clauseNumber>A</cov:clauseNumber>
+    <skos:definition xml:lang="en">The UTF-8 specification cited among the normative references.</skos:definition>
+    <rdfs:label xml:lang="en">RFC 3629</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#Namespaces10ThirdEdition">
+    <j.0:cites rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#refRfc3629"/>
+    <j.0:cites rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#refRfc2141"/>
+    <j.0:cites rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#refRfc3986"/>
+    <j.0:cites rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#refRfc2119"/>
+    <j.0:cites rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#refXml10"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#kindID"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceWellFormednessViolation">
+    <rdfs:comment xml:lang="en">Different identity from xml1:FatalError. Stopping is the XML fatal-error axiom, and this recommendation does not state it.</rdfs:comment>
+    <cov:clauseNumber>8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A failure of a namespace constraint or of the qualified-name grammar. A conforming processor reports it. The recommendation does not say the processor must stop.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace-well-formedness violation</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#FatalError"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#refRfc3986">
+    <cov:clauseNumber>A</cov:clauseNumber>
+    <skos:definition xml:lang="en">The URI specification. Namespace names are URI references in that sense. A processor is not required to check the syntax.</skos:definition>
+    <rdfs:label xml:lang="en">RFC 3986</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#kindIDREFS"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#refRfc2119">
+    <cov:clauseNumber>A</cov:clauseNumber>
+    <skos:definition xml:lang="en">The keyword specification whose emphasized MUST, MUST NOT, REQUIRED, SHOULD, SHOULD NOT, and MAY are the requirement words of this recommendation.</skos:definition>
+    <rdfs:label xml:lang="en">RFC 2119</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#kindIDREF"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NameBasedAttributeKind">
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <skos:definition xml:lang="en">The declared attribute kinds whose values are Name tokens and therefore contain no colon in a namespace-valid document. NMTOKEN and enumeration are not in this set.</skos:definition>
+    <rdfs:label xml:lang="en">Name-based attribute kind</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <owl:equivalentClass rdf:nodeID="A7"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceValidatingProcessor">
+    <rdfs:comment xml:lang="en">Stays a SubKind of the namespace-aware processor. It does not specialize xml1:ValidatingProcessor, which is a role, because a rigid type cannot specialize a role.</rdfs:comment>
+    <cov:clauseNumber>8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A validating XML processor that reports namespace-validity violations as well as namespace-well-formedness violations.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace-validating processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceAwareProcessor"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#kindNMTOKEN">
+    <rdf:type rdf:nodeID="A2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#processorThatSkipsUriCheck">
+    <skos:definition xml:lang="en">A namespace-aware processor that does not check namespace names against URI syntax. The check is permitted and not required.</skos:definition>
+    <rdfs:label xml:lang="en">processor that does not check URI syntax</rdfs:label>
+    <rdf:type rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceAwareProcessor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#kindNOTATION"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NameBasedAttributeKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceWellFormedDocument">
+    <rdfs:comment xml:lang="en">Narrowing of xml1:Document. An XML document is not thereby namespace-well-formed.</rdfs:comment>
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XML 1.0 well-formed document whose element and attribute names are qualified names, whose other Name tokens are NCNames, and which satisfies the namespace constraints.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace-well-formed document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#refXml10">
+    <cov:clauseNumber>A</cov:clauseNumber>
+    <skos:definition xml:lang="en">The XML 1.0 recommendation cited, undated, by this recommendation. This ontology uses the Fifth Edition ontology because the grammar is aligned with that edition.</skos:definition>
+    <rdfs:label xml:lang="en">XML 1.0</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#XML10FifthEdition"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#UriSyntaxCheckingProcessor">
+    <cov:clauseNumber>8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A namespace-aware processor that also checks namespace names against URI syntax. That check is permitted and not required.</skos:definition>
+    <rdfs:label xml:lang="en">URI-syntax-checking processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceAwareProcessor"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#conformance">
+    <rdfs:comment xml:lang="en">
+        Phase 7. Sections 7 and 8, appendix A, and the errata list.
+        A namespace-well-formed document is an XML-well-formed document.
+        A namespace constraint is not an XML well-formedness constraint, and
+        a reserved-prefix use is not a fatal error. The processor is not
+        required to check that a namespace name matches URI syntax.
+        The XML citation points at the Fifth Edition ontology because
+        appendix D aligns the grammar with that edition. The recommendation
+        itself cites XML 1.0 without naming an edition.
+        A namespace-well-formed entity specializes xml1:Entity, whose
+        particular is an object. Reference choices are the ones stated
+        in foundational.ttl.
+    </rdfs:comment>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-05/conformance"/>
+    <dc:title xml:lang="en">gUFO-XMLNS conformance</dc:title>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#conformance"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-09/conformance"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#applying"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceWellFormedEntity">
+    <rdfs:comment xml:lang="en">The colon check targets this class only. It does not retarget every XML general entity.</rdfs:comment>
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <skos:definition xml:lang="en">A general entity of a namespace-well-formed document. Its name is an NCName, so the name contains no colon.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace-well-formed entity</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Entity"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GeneralEntity"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceAwareProcessor">
+    <rdfs:comment xml:lang="en">Narrowing of xml1:XMLProcessor. Not a subclass of the optional URI-syntax checker.</rdfs:comment>
+    <cov:clauseNumber>8</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XML processor that reports violations of namespace well-formedness. It is not required to check that namespace names are URI references.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace-aware processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#XMLProcessor"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#kindENTITY"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceNotation">
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <skos:definition xml:lang="en">A notation whose name, in a namespace-well-formed document, is an NCName.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace notation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Notation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespacePiTarget">
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <skos:definition xml:lang="en">A processing-instruction target in a namespace-well-formed document. It is an NCName. The XML ban on the target spelled xml still holds.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace PI target</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#PITarget"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#kindENTITIES"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#ThirdEditionErrataList">
+    <cov:clauseNumber>ERRATA</cov:clauseNumber>
+    <skos:definition xml:lang="en">The errata list of 3 August 2009. It records no correction, so it amends nothing.</skos:definition>
+    <rdfs:label xml:lang="en">Namespaces in XML 1.0 Third Edition errata</rdfs:label>
+    <j.0:correctionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</j.0:correctionCount>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#ErrataList"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:oneOf rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceValidDocument">
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <skos:definition xml:lang="en">A namespace-well-formed document that is also XML-valid, and in which every Name token other than an element or attribute name matches NCName.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace-valid document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceWellFormedDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

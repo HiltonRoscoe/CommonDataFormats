@@ -1,0 +1,358 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xmlns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_AttDef">
+    <cov:clauseNumber>NT-21</cov:clauseNumber>
+    <j.0:tokenName>AttDef</j.0:tokenName>
+    <skos:definition xml:lang="en">An attribute definition whose name is a qualified name.</skos:definition>
+    <rdfs:label xml:lang="en">AttDef</rdfs:label>
+    <j.0:narrows rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GS_AttDef"/>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_Attribute">
+    <cov:clauseNumber>NT-15</cov:clauseNumber>
+    <j.0:tokenName>Attribute</j.0:tokenName>
+    <skos:definition xml:lang="en">Either a namespace declaration or an ordinary attribute whose name is a qualified name.</skos:definition>
+    <rdfs:label xml:lang="en">Attribute</rdfs:label>
+    <j.0:narrows rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GS_Attribute"/>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#using">
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-09/using"/>
+    <dc:title xml:lang="en">gUFO-XMLNS using qualified names</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#names"/>
+    <rdfs:comment xml:lang="en">
+        Phase 5. Section 5. Element and attribute names in a namespace-well-formed
+        document are qualified names. The same-named tag and declaration
+        productions narrow the XML productions. A namespace-well-formed element
+        still has exactly one XML element type. The expanded name is a second
+        object. DTD validation reads the uninterpreted name. Content particles
+        and mixed content are not Kinds, so their narrowings are not SubKinds.
+        A tag narrowing is a functional complex, the particular of markup.
+        A declaration narrowing specializes xml1:MarkupDeclaration, the kind
+        that carries that particular. Reference choices are the ones stated
+        in foundational.ttl.
+    </rdfs:comment>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#logical"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-05/using"/>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_STag">
+    <cov:clauseNumber>NT-12</cov:clauseNumber>
+    <j.0:tokenName>STag</j.0:tokenName>
+    <skos:definition xml:lang="en">A start-tag whose name is a qualified name.</skos:definition>
+    <rdfs:label xml:lang="en">STag</rdfs:label>
+    <j.0:narrows rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GS_STag"/>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixDeclaredConstraint">
+    <cov:clauseNumber>6.1</cov:clauseNumber>
+    <cov:clauseNumber>nsc-NSDeclared</cov:clauseNumber>
+    <skos:definition xml:lang="en">A prefix other than xml or xmlns must be declared on the element where it is used or on an ancestor. The nearest such declaration supplies the binding. Which ancestor is nearest is a tree constraint.</skos:definition>
+    <rdfs:label xml:lang="en">Prefix declared</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#QName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#hasQualifiedName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#ElementQualifiedName">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A qualified name used as the name of an element.</skos:definition>
+    <rdfs:label xml:lang="en">Element qualified name</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#AttributeQualifiedName"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#QName"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceAttributeListDeclaration">
+    <cov:clauseNumber>NT-20</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute-list declaration whose element-type name is a qualified name. The DTD does not expand it.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace attribute-list declaration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#MarkupDeclaration"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#AttributeListDeclaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_AttlistDecl">
+    <cov:clauseNumber>NT-20</cov:clauseNumber>
+    <j.0:tokenName>AttlistDecl</j.0:tokenName>
+    <skos:definition xml:lang="en">An attribute-list declaration whose element-type name is a qualified name.</skos:definition>
+    <rdfs:label xml:lang="en">AttlistDecl</rdfs:label>
+    <j.0:narrows rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GS_AttlistDecl"/>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#UninterpretedNameConstraint">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">DTD validation is not namespace-aware. It constrains the qualified name as written. The same prefixes must be used in the DTD as in the instance. A fixed namespace attribute can constrain a namespace only indirectly.</skos:definition>
+    <rdfs:label xml:lang="en">Uninterpreted name constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceAttributeDefinition">
+    <cov:clauseNumber>NT-21</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute definition whose attribute name is a qualified name. The DTD matches that spelling.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace attribute definition</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#MarkupDeclaration"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#AttributeDefinition"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceStartTag">
+    <cov:clauseNumber>NT-12</cov:clauseNumber>
+    <skos:definition xml:lang="en">A start-tag whose element name is a qualified name. The production matches a subset of the XML start-tag.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace start-tag</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#StartTag"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_Mixed">
+    <cov:clauseNumber>NT-19</cov:clauseNumber>
+    <j.0:tokenName>Mixed</j.0:tokenName>
+    <skos:definition xml:lang="en">A mixed-content specification whose element-type names are qualified names.</skos:definition>
+    <rdfs:label xml:lang="en">Mixed</rdfs:label>
+    <j.0:narrows rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GS_Mixed"/>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_elementdecl">
+    <cov:clauseNumber>NT-17</cov:clauseNumber>
+    <j.0:tokenName>elementdecl</j.0:tokenName>
+    <skos:definition xml:lang="en">An element declaration whose name is a qualified name.</skos:definition>
+    <rdfs:label xml:lang="en">elementdecl</rdfs:label>
+    <j.0:narrows rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GS_elementdecl"/>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#ExpandedName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#hasExpandedName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceContentParticle">
+    <cov:clauseNumber>NT-18</cov:clauseNumber>
+    <skos:definition xml:lang="en">A content particle whose element-type name, when it has one, is a qualified name and is not given an expanded name.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace content particle</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ContentParticle"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_ETag">
+    <cov:clauseNumber>NT-13</cov:clauseNumber>
+    <j.0:tokenName>ETag</j.0:tokenName>
+    <skos:definition xml:lang="en">An end-tag whose name is a qualified name.</skos:definition>
+    <rdfs:label xml:lang="en">ETag</rdfs:label>
+    <j.0:narrows rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GS_ETag"/>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#attributeLexicalName">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Attribute"/>
+    <skos:definition xml:lang="en">The attribute name as written, including a prefix and a colon when the name has them.</skos:definition>
+    <rdfs:label xml:lang="en">attribute lexical name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#AttributeQualifiedName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#ElementQualifiedName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceWellFormedElement">
+    <rdfs:comment xml:lang="en">Narrowing of xml1:Element. The element type remains the DTD type. The expanded name does not replace it.</rdfs:comment>
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XML element whose name is a qualified name and which carries one expanded name in addition to its one element type.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace-well-formed element</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceEndTag">
+    <cov:clauseNumber>NT-13</cov:clauseNumber>
+    <skos:definition xml:lang="en">An end-tag whose element name is a qualified name.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace end-tag</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#EndTag"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#ExpandedName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#hasExpandedName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#hasQualifiedName">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#QName"/>
+    <skos:definition xml:lang="en">The qualified name used as an element name or as an ordinary attribute name.</skos:definition>
+    <rdfs:label xml:lang="en">has qualified name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#prefixXmlns"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#usesPrefix"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#prefixXmlns"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#usesPrefix"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_cp">
+    <cov:clauseNumber>NT-18</cov:clauseNumber>
+    <j.0:tokenName>cp</j.0:tokenName>
+    <skos:definition xml:lang="en">A content particle whose element-type name is a qualified name.</skos:definition>
+    <rdfs:label xml:lang="en">cp</rdfs:label>
+    <j.0:narrows rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GS_cp"/>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#AttributeQualifiedName">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A qualified name used as the name of an ordinary attribute. A namespace declaration uses the reserved attribute-name productions instead.</skos:definition>
+    <rdfs:label xml:lang="en">Attribute qualified name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#QName"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdfs:subClassOf rdf:nodeID="A10"/>
+    <owl:intersectionOf rdf:nodeID="A5"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceDocumentTypeDeclaration">
+    <cov:clauseNumber>NT-16</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document type declaration whose root name is a qualified name. The name is not interpreted as an expanded name.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace document type declaration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#MarkupDeclaration"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#DocumentTypeDeclaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#ElementQualifiedName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#AttributeQualifiedName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceMixedContent">
+    <cov:clauseNumber>NT-19</cov:clauseNumber>
+    <skos:definition xml:lang="en">A mixed-content specification whose element-type names are qualified names and are not expanded.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace mixed content</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#MixedContent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#AttributeQualifiedName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#hasQualifiedName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceEmptyElemTag">
+    <cov:clauseNumber>NT-14</cov:clauseNumber>
+    <skos:definition xml:lang="en">An empty-element tag whose element name is a qualified name.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace empty-element tag</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#EmptyElemTag"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <owl:intersectionOf rdf:nodeID="A11"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceElementDeclaration">
+    <cov:clauseNumber>NT-17</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element declaration whose name is a qualified name. DTD validation matches that uninterpreted name.</skos:definition>
+    <rdfs:label xml:lang="en">Namespace element declaration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#MarkupDeclaration"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ElementDeclaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_doctypedecl">
+    <cov:clauseNumber>NT-16</cov:clauseNumber>
+    <j.0:tokenName>doctypedecl</j.0:tokenName>
+    <skos:definition xml:lang="en">A document type declaration whose root name is a qualified name.</skos:definition>
+    <rdfs:label xml:lang="en">doctypedecl</rdfs:label>
+    <j.0:narrows rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GS_doctypedecl"/>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#hasExpandedName">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#ExpandedName"/>
+    <skos:definition xml:lang="en">The expanded name assigned to an element or an ordinary attribute.</skos:definition>
+    <rdfs:label xml:lang="en">has expanded name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#OrdinaryAttribute">
+    <rdfs:subClassOf rdf:nodeID="A12"/>
+    <rdfs:label xml:lang="en">Ordinary attribute</rdfs:label>
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Narrowing of xml1:Attribute, disjoint from the reserved declaration attributes.</rdfs:comment>
+    <skos:definition xml:lang="en">An XML attribute that is not a namespace declaration. Its name is a qualified name.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceDeclaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Attribute"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_EmptyElemTag">
+    <cov:clauseNumber>NT-14</cov:clauseNumber>
+    <j.0:tokenName>EmptyElemTag</j.0:tokenName>
+    <skos:definition xml:lang="en">An empty-element tag whose name is a qualified name.</skos:definition>
+    <rdfs:label xml:lang="en">EmptyElemTag</rdfs:label>
+    <j.0:narrows rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GS_EmptyElemTag"/>
+    <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
+  </rdf:Description>
+</rdf:RDF>

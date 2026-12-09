@@ -1,0 +1,49 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xmlns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#catalogTarget">
+    <rdfs:label xml:lang="en">catalog processing-instruction target</rdfs:label>
+    <j.0:lexicalForm>catalog</j.0:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespacePiTarget"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#isbnNotation">
+    <rdfs:label xml:lang="en">isbn notation</rdfs:label>
+    <j.0:lexicalForm>isbn</j.0:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceNotation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#conformance-abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-05/conformance-abox"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-09/conformance-abox"/>
+    <rdfs:comment xml:lang="en">
+        The book document is namespace-well-formed and has its one document
+        entity. A general entity and a notation name are NCNames. The plain
+        XML document from the foundational example is not reclassified.
+    </rdfs:comment>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <dc:title xml:lang="en">gUFO-XMLNS conformance example</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#conformance"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#chapterEntity">
+    <rdfs:label xml:lang="en">chapter entity</rdfs:label>
+    <j.1:hasEntityName>chapter</j.1:hasEntityName>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#GeneralEntity"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceWellFormedEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#bookDoc">
+    <j.1:hasDocumentEntity rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#bookEntity"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceWellFormedDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#bookEntity">
+    <rdfs:label xml:lang="en">book document entity</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#DocumentEntity"/>
+  </rdf:Description>
+</rdf:RDF>

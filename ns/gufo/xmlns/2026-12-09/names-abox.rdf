@@ -1,0 +1,62 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xmlns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#twoColon">
+    <rdfs:label xml:lang="en">XML name with two colons</rdfs:label>
+    <j.0:lexicalForm>a:b:c</j.0:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#MultipleColonName"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Name"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#names-abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-05/names-abox"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-09/names-abox"/>
+    <rdfs:comment xml:lang="en">
+        One unprefixed name, one prefixed name, and one XML name with two
+        colons. The two-colon name is the negative probe: it stays an XML
+        name and is not a qualified name or an NCName.
+    </rdfs:comment>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <dc:title xml:lang="en">gUFO-XMLNS qualified-name example</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#names"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#priceLocal">
+    <rdfs:label xml:lang="en">local part price</rdfs:label>
+    <j.0:lexicalForm>price</j.0:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#LocalName"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NCName"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#LocalPart"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#priceQ">
+    <rdfs:label xml:lang="en">unprefixed name price</rdfs:label>
+    <j.0:hasLocalPart rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#priceLocal"/>
+    <j.0:lexicalForm>price</j.0:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#LocalPart"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NCName"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#QName"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#UnprefixedName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#ediLocal">
+    <rdfs:label xml:lang="en">local part item</rdfs:label>
+    <j.0:lexicalForm>item</j.0:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#LocalName"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NCName"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#LocalPart"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#ediQ">
+    <rdfs:label xml:lang="en">prefixed name edi:item</rdfs:label>
+    <j.0:hasLocalPart rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#ediLocal"/>
+    <j.0:usesPrefix rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#prefixEdi"/>
+    <j.0:lexicalForm>edi:item</j.0:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#QName"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedName"/>
+  </rdf:Description>
+</rdf:RDF>
