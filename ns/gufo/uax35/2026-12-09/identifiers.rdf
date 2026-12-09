@@ -1,0 +1,384 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:uax35="https://hiltonroscoe.com/ns/gufo/uax35#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <owl:members rdf:nodeID="A1"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#hasExtension">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#LocaleExtension"/>
+    <skos:definition xml:lang="en">Relates a locale identifier to an extension. Order among extensions is a sequence and is not a cardinality axiom.</skos:definition>
+    <rdfs:label xml:lang="en">has extension</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#UnicodeCldrLocaleIdentifier">
+    <rdfs:comment xml:lang="en">Not disjoint with a Unicode BCP 47 locale identifier. An identifier such as en is both.</rdfs:comment>
+    <skos:definition xml:lang="en">A Unicode locale identifier whose language subtag is not und. The CLDR form uses root where BCP 47 uses und.</skos:definition>
+    <rdfs:label xml:lang="en">Unicode CLDR locale identifier</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#UnicodeLocaleIdentifier"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#LocaleDataLanguage">
+    <rdfs:comment xml:lang="en">Abstract individual. The host publication defines this language.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule-set of Unicode Technical Standard #35 for locale identifiers and LDML documents. The publication that states the rules is a different individual.</skos:definition>
+    <rdfs:label xml:lang="en">locale data language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#UnicodeLocaleExtension"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#PrivateUseExtension"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#hasExtension"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#LanguageSubtag"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#VariantSubtag">
+    <skos:definition xml:lang="en">A subtag in a variant position. Whether two variant subtags are the same string is a sequence constraint and is not a cardinality axiom.</skos:definition>
+    <rdfs:label xml:lang="en">variant subtag</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#SpecificationConformance">
+    <rdfs:comment xml:lang="en">UAX35-C1. The note in the conformance section replaces UAX35-C2, so C2 is not a second current constraint.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule that an implementation which claims conformance names the sections it follows, reads CLDR elements as those sections describe, states which CLDR data it uses, and states when it overrides that data.</skos:definition>
+    <rdfs:label xml:lang="en">specification conformance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#UndSubtag"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#UKey"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#hasKey"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#OtherExtension">
+    <skos:definition xml:lang="en">An extension whose singleton is neither u, t, nor x. Two such extensions with different singletons may both occur. That letter uniqueness is a sequence constraint and is not a cardinality axiom.</skos:definition>
+    <rdfs:label xml:lang="en">other extension</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#LocaleExtension"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:allValuesFrom rdf:nodeID="A10"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#hasLanguageSubtag"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#PrivateUseExtension"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:intersectionOf rdf:nodeID="A13"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:nodeID="A16"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#LocaleExtension">
+    <skos:definition xml:lang="en">An extension inside a Unicode locale identifier, distinguished by its singleton.</skos:definition>
+    <rdfs:label xml:lang="en">locale extension</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#TKey">
+    <skos:definition xml:lang="en">A key of the t extension. Its shape, a letter followed by a digit, is disjoint from a ukey. RFC 6497 is cited and not imported.</skos:definition>
+    <rdfs:label xml:lang="en">tkey</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#PrivateUseExtension">
+    <skos:definition xml:lang="en">The extension whose singleton is x.</skos:definition>
+    <rdfs:label xml:lang="en">private-use extension</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#LocaleExtension"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#UnicodeLocaleExtension"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#hasExtension"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#LanguageSubtag"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#hasLanguageSubtag"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#TransformedExtension"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <owl:intersectionOf rdf:nodeID="A6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#LanguageSubtag"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#hasLanguageSubtag"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#UnicodeLocaleExtension">
+    <skos:definition xml:lang="en">The extension whose singleton is u. Its keys are ukey subtags.</skos:definition>
+    <rdfs:label xml:lang="en">Unicode locale extension</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A9"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#LocaleExtension"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#UKey">
+    <skos:definition xml:lang="en">A key of the u extension. The production is narrower than the key syntax of RFC 6067. RFC 6067 is cited and not imported.</skos:definition>
+    <rdfs:label xml:lang="en">ukey</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#TKey"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <owl:unionOf rdf:nodeID="A14"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#TransformedExtension"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#hasExtension"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#ScriptSubtag">
+    <skos:definition xml:lang="en">A subtag in the script position. A Unicode language identifier may consist of a script subtag and no language subtag.</skos:definition>
+    <rdfs:label xml:lang="en">script subtag</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#TransformedExtension">
+    <skos:definition xml:lang="en">The extension whose singleton is t. Its keys are tkey subtags.</skos:definition>
+    <rdfs:label xml:lang="en">transformed extension</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A22"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#LocaleExtension"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#hasRegionSubtag">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#RegionSubtag"/>
+    <skos:definition xml:lang="en">Relates an identifier to a region subtag. The specification also calls this position a territory.</skos:definition>
+    <rdfs:label xml:lang="en">has region subtag</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#UnicodeLanguageIdentifier">
+    <skos:definition xml:lang="en">An identifier that is root, or that has a language subtag or a script subtag, with at most one script and at most one region. Variants may repeat as a sequence. Character length is a numeric pattern and is not a cardinality axiom.</skos:definition>
+    <rdfs:label xml:lang="en">Unicode language identifier</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A20"/>
+    <rdfs:subClassOf rdf:nodeID="A23"/>
+    <rdfs:subClassOf rdf:nodeID="A24"/>
+    <rdfs:subClassOf rdf:nodeID="A18"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#OtherExtension"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#hasKey">
+    <skos:definition xml:lang="en">Relates an extension to a key subtag of that extension.</skos:definition>
+    <rdfs:label xml:lang="en">has key</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#LocaleExtension"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#hasExtension"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#UnicodeLocaleIdentifier">
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:nodeID="A26"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="A21"/>
+    <skos:definition xml:lang="en">A locale, in this model: one Unicode language identifier plus extensions. A locale is this identifier, not a second class of data collections. At most one u extension, one t extension, and one x extension occur. Their order is not a cardinality axiom.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:label xml:lang="en">Unicode locale identifier</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A17"/>
+    <rdfs:comment xml:lang="en">what-is-a-locale. Not a subclass of a BCP 47 language tag.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:subClassOf rdf:nodeID="A25"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A28"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:someValuesFrom rdf:nodeID="A19"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#hasLanguageSubtag"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#UnicodeLanguageIdentifier"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#hasLanguageIdentifier"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#hasScriptSubtag">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#ScriptSubtag"/>
+    <skos:definition xml:lang="en">Relates an identifier to a script subtag.</skos:definition>
+    <rdfs:label xml:lang="en">has script subtag</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#UndSubtag">
+    <skos:definition xml:lang="en">The BCP 47 primary language subtag und. A Unicode CLDR locale identifier uses root in that position instead.</skos:definition>
+    <rdfs:label xml:lang="en">und subtag</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#RootSubtag"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#Bcp47LanguageSubtag"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#Bcp47LanguageSubtag"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#hasLanguageSubtag"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#hasLanguageSubtag">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#LanguageSubtag"/>
+    <skos:definition xml:lang="en">Relates an identifier to a language subtag that occupies the language position.</skos:definition>
+    <rdfs:label xml:lang="en">has language subtag</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A30"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#hasLanguageIdentifier">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#UnicodeLanguageIdentifier"/>
+    <skos:definition xml:lang="en">Relates a locale identifier to the one language identifier it contains.</skos:definition>
+    <rdfs:label xml:lang="en">has language identifier</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#identifiers">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35/2026-12-05/identifiers"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35/2026-12-09/identifiers"/>
+    <rdfs:comment xml:lang="en">
+        Phase 2. Locale-data language, the conformance claim, Unicode language
+        identifiers, Unicode locale identifiers, and the BCP 47 and CLDR
+        constraints on those identifiers. Extension order, duplicate variants,
+        and subtag character length are not axioms. They are named in
+        docs/clause-map.md.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Unicode Locale Data Markup Language identifiers</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#ScriptSubtag"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#hasScriptSubtag"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#hasVariantSubtag">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#VariantSubtag"/>
+    <skos:definition xml:lang="en">Relates an identifier to a variant subtag. More than one variant may occur. A repeated variant is a sequence constraint and is not a cardinality axiom.</skos:definition>
+    <rdfs:label xml:lang="en">has variant subtag</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#Bcp47LanguageSubtag"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#hasLanguageSubtag"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#UndSubtag"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#TKey"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#hasKey"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#ScriptSubtag"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#hasScriptSubtag"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#LanguageSubtag">
+    <rdfs:comment xml:lang="en">Not disjoint with a region subtag. The same two letters can occupy either position. The position, not the character length, chooses the class.</rdfs:comment>
+    <skos:definition xml:lang="en">A subtag in the language position, including the special subtag root.</skos:definition>
+    <rdfs:label xml:lang="en">language subtag</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#RootSubtag">
+    <skos:definition xml:lang="en">The language subtag root. It marks the base locale data, and it is not a BCP 47 language subtag.</skos:definition>
+    <rdfs:label xml:lang="en">root subtag</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#Bcp47LanguageSubtag"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#LanguageSubtag"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#LanguageSubtag"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#RegionSubtag">
+    <skos:definition xml:lang="en">A subtag in the region position. The specification also calls this position a territory.</skos:definition>
+    <rdfs:label xml:lang="en">region subtag</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#UnicodeBcp47LocaleIdentifier">
+    <rdfs:comment xml:lang="en">Not disjoint with a Unicode CLDR locale identifier.</rdfs:comment>
+    <skos:definition xml:lang="en">A Unicode locale identifier whose language subtag is a BCP 47 language subtag. root, a leading script with no language subtag, an extlang, a grandfathered tag, and an initial x are outside this class.</skos:definition>
+    <rdfs:label xml:lang="en">Unicode BCP 47 locale identifier</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A31"/>
+    <rdfs:subClassOf rdf:nodeID="A29"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#UnicodeLocaleIdentifier"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Bcp47LanguageSubtag">
+    <skos:definition xml:lang="en">A language subtag other than root. root is not a BCP 47 primary language subtag.</skos:definition>
+    <rdfs:label xml:lang="en">BCP 47 language subtag</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#LanguageSubtag"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#RegionSubtag"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#hasRegionSubtag"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+</rdf:RDF>

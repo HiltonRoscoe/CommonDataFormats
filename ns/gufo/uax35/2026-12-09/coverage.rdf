@@ -1,0 +1,133 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:uax35="https://hiltonroscoe.com/ns/gufo/uax35#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-ebnf">
+    <cov:nonAxiomatizationRationale>Bounded repetition, spaces inside brackets, and hex escapes are operators of the grammar notation. They are not classes of locale identifiers.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>ebnf</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-validity-data">
+    <cov:nonAxiomatizationRationale>Whether a subtag is known and stable is a lookup in common/validity. The REQUIRED token in this section is the DTD attribute default on id and idStatus. OWL 2 DL does not test a subtag against that file.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>validity-data</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-annex-c">
+    <cov:nonAxiomatizationRationale>LocaleId canonicalization loads alias rules from supplemental data, orders them, and rewrites a multimap of subtags until a fixed point. OWL 2 DL does not run that loop.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>annex-c-localeid-canonicalization</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-bcp-47-conformance">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#UnicodeBcp47LocaleIdentifier"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>bcp-47-conformance</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-unicode-language-identifier">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#UnicodeLanguageIdentifier"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>unicode-language-identifier</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-unicode-locale-identifier">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#UnicodeLocaleIdentifier"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>unicode-locale-identifier</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-what-is-a-locale">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#UnicodeLocaleIdentifier"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>what-is-a-locale</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-u-extension-data-files">
+    <cov:nonAxiomatizationRationale>Valid u-extension keys and types are the name attributes in common/bcp47. The REQUIRED token in this section is the DTD attribute default on key. OWL 2 DL does not enumerate that registry.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>u-extension-data-files</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-sample-special-elements">
+    <cov:nonAxiomatizationRationale>This section states that the listed elements are not part of the specification. They are examples owned by other organizations. This ontology declares no class for them.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sample-special-elements</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#coverage">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35/2026-12-05/coverage"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35/2026-12-09/coverage"/>
+    <rdfs:comment xml:lang="en">One registry entry per manifest leaf. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Unicode Locale Data Markup Language clause coverage</dc:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-canonical-unicode-locale-identifiers">
+    <cov:nonAxiomatizationRationale>Case, separator, and alphabetical subtag order are string functions. Alias removal is the Annex C walk over alias tables. OWL 2 DL does not compute that rewrite.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>canonical-unicode-locale-identifiers</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-element-alias">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#AliasElement"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>element-alias</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-likely-subtags">
+    <cov:nonAxiomatizationRationale>Add Likely Subtags reads likelySubtag pairs from supplemental data and rewrites a locale identifier. The REQUIRED token in this section is the DTD attribute default on from and to.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>likely-subtags</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-identity-elements">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#IdentityElement"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>identity-elements</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-conformance">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#SpecificationConformance"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>conformance</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-xml-format">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#StructureElement"/>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#LdmlDocument"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>$maghreb</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-element-special">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax35#SpecialElement"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>element-special</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-bcp-47-language-tag-conversion">
+    <cov:nonAxiomatizationRationale>Conversion between a BCP 47 language tag and a Unicode locale identifier is the Annex C rewrite, then separator and root substitution. It is a procedure over alias tables.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>bcp-47-language-tag-conversion</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-parent-locales">
+    <cov:nonAxiomatizationRationale>Parent lookup reads parentLocale rows in supplemental data, including the Part 6 heading that shares this extractor id. The REQUIRED token in this section is the DTD attribute default on parent. The chain is a procedure over that table.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>parent-locales</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax35#Coverage-language-matching">
+    <cov:nonAxiomatizationRationale>Language matching walks languageMatch rules, match variables, and paradigm locales from supplemental data. The REQUIRED token in this section is the DTD attribute default on languageMatches.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>language-matching</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+</rdf:RDF>
