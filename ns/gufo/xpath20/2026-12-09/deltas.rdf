@@ -13,6 +13,10 @@
     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
     xmlns:xsddt="https://hiltonroscoe.com/ns/gufo/xsddt#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <owl:members rdf:nodeID="A1"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#deltas">
     <rdfs:seeAlso rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Step"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
@@ -74,10 +78,6 @@
     <owl:versionInfo>2026-12-09</owl:versionInfo>
     <rdfs:seeAlso rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#CastExpression"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <owl:members rdf:nodeID="A1"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#analyzes">
     <rdfs:comment xml:lang="en">Not xpath31:analyzes. That property ranges over xpath31:Expression.</rdfs:comment>
     <cov:clauseNumber>2.2.3.1</cov:clauseNumber>
@@ -86,12 +86,6 @@
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#Expression"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#StaticAnalysis"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#XPathProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
@@ -107,12 +101,18 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#XPathProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#CompatibilityMode">
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. It inheres in xpath20:XPathProcessor. This owner axiom is false of xpath31:CompatibilityMode: the mode inheres in exactly one xpath31:XPathProcessor, and that processor evaluates XPath 3.1 expressions. Not a subclass.</rdfs:comment>
     <skos:definition xml:lang="en">An intrinsic mode of an XPath 2.0 processor. It is in effect when the processor applies the backward-compatibility rules.</skos:definition>
-    <rdfs:subClassOf rdf:nodeID="A3"/>
     <cov:clauseNumber>2.1.1</cov:clauseNumber>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#XPath20Language"/>
@@ -122,13 +122,13 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#StaticTypingFeature">
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdfs:label xml:lang="en">static typing feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A2"/>
     <cov:clauseNumber>F.1</cov:clauseNumber>
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#deltas"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. It inheres in xpath20:XPathProcessor. This owner axiom is false of xpath31:StaticTypingFeature: the feature inheres in exactly one xpath31:XPathProcessor, and that processor evaluates XPath 3.1 expressions. Not a subclass. It may be in effect together with compatibility mode.</rdfs:comment>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#XPath20Language"/>
     <skos:definition xml:lang="en">An optional intrinsic mode of an XPath 2.0 processor. It is in effect when the processor reports type errors during static analysis.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#evaluates">
@@ -150,16 +150,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#StaticAnalysis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#XPathProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#Item">
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#Sequence"/>
@@ -221,6 +211,12 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#XPathProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#SequenceType">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#deltas"/>
     <rdfs:comment xml:lang="en">Stereotype: gufo:Type. It categorizes xpath20:Sequence. Instances are sequence types and subclass that sequence. This owner axiom is false of xpath31:SequenceType: an item type is a kind test, item(), or an atomic type, while that class includes function tests, map tests, and array tests. Not a subclass. No local classifies property.</rdfs:comment>
@@ -268,5 +264,9 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#StaticAnalysis"/>
   </rdf:Description>
 </rdf:RDF>
