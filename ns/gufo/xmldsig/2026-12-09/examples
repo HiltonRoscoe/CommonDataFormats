@@ -1,0 +1,88 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmldsig#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+    xmlns:c14n="https://hiltonroscoe.com/ns/gufo/c14n#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleValidation">
+    <j.1:hasOutcome rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleOutcome"/>
+    <rdfs:label xml:lang="en">example core validation</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#CoreValidation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleSignature">
+    <j.1:hasSignatureValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleValue"/>
+    <rdfs:label xml:lang="en">example Signature element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#sha256">
+    <rdfs:comment xml:lang="en">Names SHA-256. The hash procedure is FIPS 180-3, cited and not implemented in OWL.</rdfs:comment>
+    <rdfs:label xml:lang="en">SHA-256 identifier</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#AlgorithmIdentifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleValue">
+    <j.1:inheresInSignature rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleSignature"/>
+    <j.1:hasEncodedValue rdf:datatype="http://www.w3.org/2001/XMLSchema#base64Binary">AQID</j.1:hasEncodedValue>
+    <rdfs:label xml:lang="en">example signature value</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleReferenceGeneration">
+    <rdfs:label xml:lang="en">example reference generation</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#ReferenceGeneration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleOutcome">
+    <rdfs:label xml:lang="en">example successful core validation</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SuccessfulCoreValidation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleReference">
+    <j.1:referenceUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://example.invalid/resource</j.1:referenceUri>
+    <rdfs:label xml:lang="en">example Reference element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#ReferenceElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#examples">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig/2026-12-09/examples"/>
+    <rdfs:comment xml:lang="en">One signature element, one signature value that is not the signing, one signing that applies the imported inclusive canonicalization event, and one successful validation outcome.</rdfs:comment>
+    <rdfs:label xml:lang="en">XML Signature 1.1 examples</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#signature"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#dsigNamespace">
+    <rdfs:comment xml:lang="en">The namespace URI http://www.w3.org/2000/09/xmldsig# used by this Recommendation.</rdfs:comment>
+    <rdfs:label xml:lang="en">dsig namespace</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureNamespace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleSigning">
+    <j.1:hasReferenceGeneration rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleReferenceGeneration"/>
+    <j.1:appliesCanonicalization rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleInclusive"/>
+    <rdfs:label xml:lang="en">example signing</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#Signing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#canonicalXml10">
+    <rdfs:comment xml:lang="en">Names Canonical XML 1.0 of 15 March 2001. That method is cited and is not c14n:InclusiveCanonicalization.</rdfs:comment>
+    <rdfs:label xml:lang="en">Canonical XML 1.0 identifier</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#AlgorithmIdentifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleApplication">
+    <j.1:performs rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleSigning"/>
+    <rdfs:label xml:lang="en">example signature application</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureApplication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleInclusive">
+    <rdfs:label xml:lang="en">example inclusive canonicalization</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#InclusiveCanonicalization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleDigest">
+    <j.1:inheresInReference rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#exampleReference"/>
+    <j.1:hasEncodedValue rdf:datatype="http://www.w3.org/2001/XMLSchema#base64Binary">AQID</j.1:hasEncodedValue>
+    <rdfs:label xml:lang="en">example digest value</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#DigestValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmldsig#dsig11Namespace">
+    <rdfs:comment xml:lang="en">The namespace URI http://www.w3.org/2009/xmldsig11# introduced by this Recommendation.</rdfs:comment>
+    <rdfs:label xml:lang="en">dsig11 namespace</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#SignatureNamespace"/>
+  </rdf:Description>
+</rdf:RDF>
