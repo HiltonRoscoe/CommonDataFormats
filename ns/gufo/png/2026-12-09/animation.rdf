@@ -1,0 +1,251 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:utf8="https://hiltonroscoe.com/ns/gufo/utf8#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:png="https://hiltonroscoe.com/ns/gufo/png#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:bcp47="https://hiltonroscoe.com/ns/gufo/bcp47#"
+    xmlns:cit="https://hiltonroscoe.com/ns/gufo/citation#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#FramePresentation">
+    <cov:clauseNumber>x4-9-4-canvas</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The decoder that runs the event is a separate object.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which a decoder shows one frame from the output buffer.</skos:definition>
+    <rdfs:label xml:lang="en">frame presentation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#delayTicks">
+    <cov:clauseNumber>x11-3-6-2-fctl-frame-control-chunk</cov:clauseNumber>
+    <skos:definition xml:lang="en">The numerator of a frame delay.</skos:definition>
+    <rdfs:label xml:lang="en">delay ticks</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#FrameDelay"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#Canvas">
+    <cov:clauseNumber>x4-9-4-canvas</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">The display region in which frames are placed. It is not the output buffer.</skos:definition>
+    <rdfs:label xml:lang="en">canvas</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/png#OutputBuffer"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#disposePrevious">
+    <rdfs:label xml:lang="en">dispose previous</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#DisposeOp"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#sequenceValue">
+    <cov:clauseNumber>x4-9-2-sequence-numbers</cov:clauseNumber>
+    <skos:definition xml:lang="en">The integer magnitude of a sequence number.</skos:definition>
+    <rdfs:label xml:lang="en">sequence value</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#SequenceNumber"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:oneOf rdf:nodeID="A1"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#SequenceNumber">
+    <cov:clauseNumber>x4-9-2-sequence-numbers</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">The ordering number carried by an animation chunk. The number orders chunks. OWL 2 DL does not place the chunks in a sequence position.</skos:definition>
+    <rdfs:label xml:lang="en">sequence number</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#animation">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/png/2026-12-05/animation"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/png/2026-12-09/animation"/>
+    <rdfs:comment xml:lang="en">Animation sequence, frames, and the sequence-number and delay qualities. This module does not import the spine. The gate unions it with the spine.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-PNG animation</dc:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasDisposeOp">
+    <cov:clauseNumber>x11-3-6-2-fctl-frame-control-chunk</cov:clauseNumber>
+    <skos:definition xml:lang="en">Links a frame to its one dispose operation.</skos:definition>
+    <rdfs:label xml:lang="en">has dispose operation</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/png#DisposeOp"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AnimationFrame"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#disposeNone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#BlendOp">
+    <cov:clauseNumber>x11-3-6-2-fctl-frame-control-chunk</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Closed enumeration.</rdfs:comment>
+    <skos:definition xml:lang="en">Whether a frame overwrites its output-buffer region or is composited over the current contents.</skos:definition>
+    <rdfs:label xml:lang="en">blend operation</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A3"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#AnimationFrame">
+    <cov:clauseNumber>x11-3-6-2-fctl-frame-control-chunk</cov:clauseNumber>
+    <cov:clauseNumber>x4-9-1-structure</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">One frame in an animation sequence, with its own control chunk and pixel data.</skos:definition>
+    <rdfs:label xml:lang="en">animation frame</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#disposePrevious"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#disposeNone">
+    <rdfs:label xml:lang="en">dispose none</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#DisposeOp"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#disposeBackground"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#blendSource">
+    <rdfs:label xml:lang="en">blend source</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#BlendOp"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#delayTimescale">
+    <cov:clauseNumber>x11-3-6-2-fctl-frame-control-chunk</cov:clauseNumber>
+    <skos:definition xml:lang="en">The denominator of a frame delay.</skos:definition>
+    <rdfs:label xml:lang="en">delay timescale</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#FrameDelay"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#disposeBackground"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasBlendOp">
+    <cov:clauseNumber>x11-3-6-2-fctl-frame-control-chunk</cov:clauseNumber>
+    <skos:definition xml:lang="en">Links a frame to its one blend operation.</skos:definition>
+    <rdfs:label xml:lang="en">has blend operation</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/png#BlendOp"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AnimationFrame"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#blendOver">
+    <rdfs:label xml:lang="en">blend over</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#BlendOp"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:distinctMembers rdf:nodeID="A8"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#OutputBuffer">
+    <cov:clauseNumber>x4-9-3-output-buffer</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">The buffer a decoder updates while it presents frames. It is not the canvas and not the datastream.</skos:definition>
+    <rdfs:label xml:lang="en">output buffer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#disposeBackground">
+    <rdfs:label xml:lang="en">dispose background</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#DisposeOp"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#disposePrevious"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#AnimationSequence">
+    <cov:clauseNumber>x4-9-1-structure</cov:clauseNumber>
+    <cov:clauseNumber>x4-9-apng-frame-based-animation</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through gufo:FixedCollection. Stereotype: gufo:Kind. Not a functional complex.</rdfs:comment>
+    <skos:definition xml:lang="en">The fixed collection of frames a datastream stores. Membership is fixed for that datastream. The datastream that stores the frames is a separate object.</skos:definition>
+    <rdfs:label xml:lang="en">animation sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FixedCollection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#blendSource"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#FrameDelay">
+    <cov:clauseNumber>x11-3-6-2-fctl-frame-control-chunk</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">How long a frame is shown, as a tick count and a timescale. The two numbers are magnitudes of this one quality.</skos:definition>
+    <rdfs:label xml:lang="en">frame delay</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#blendOver"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#disposeNone"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:oneOf rdf:nodeID="A9"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasFrame">
+    <cov:clauseNumber>x4-9-1-structure</cov:clauseNumber>
+    <skos:definition xml:lang="en">Links an animation sequence to a frame it contains. The property does not order the frames.</skos:definition>
+    <rdfs:label xml:lang="en">has frame</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AnimationFrame"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AnimationSequence"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:distinctMembers rdf:nodeID="A12"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#DisposeOp">
+    <cov:clauseNumber>x11-3-6-2-fctl-frame-control-chunk</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Closed enumeration.</rdfs:comment>
+    <skos:definition xml:lang="en">What a decoder does with the output buffer after a frame: leave it, clear it to the background, or restore the previous contents. Which code the first frame uses is not a cardinality.</skos:definition>
+    <rdfs:label xml:lang="en">dispose operation</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#blendSource"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#blendOver"/>
+  </rdf:Description>
+</rdf:RDF>

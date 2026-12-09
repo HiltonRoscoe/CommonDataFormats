@@ -1,0 +1,484 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:utf8="https://hiltonroscoe.com/ns/gufo/utf8#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:png="https://hiltonroscoe.com/ns/gufo/png#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:bcp47="https://hiltonroscoe.com/ns/gufo/bcp47#"
+    xmlns:cit="https://hiltonroscoe.com/ns/gufo/citation#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#chunks">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/png/2026-12-05/chunks"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/png/2026-12-09/chunks"/>
+    <rdfs:comment xml:lang="en">Chunk classes of the 24 June 2025 recommendation. Each class is a png:ChunkType and a direct subclass of png:Chunk. This module does not import the spine. The gate unions it with ontology/foundational.ttl.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-PNG chunk types</dc:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#BkgdChunk">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>x13-15-background-color</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <cov:clauseNumber>x11-3-4-1-bkgd-background-color</cov:clauseNumber>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is bKGD.</skos:definition>
+    <rdfs:label xml:lang="en">bKGD chunk</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#SpltChunk">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is sPLT.</skos:definition>
+    <rdfs:label xml:lang="en">sPLT chunk</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <cov:clauseNumber>x11-3-4-4-splt-suggested-palette</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#TimeChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#BkgdChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ActlChunk">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <rdfs:label xml:lang="en">acTL chunk</rdfs:label>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is acTL. The second byte is lowercase, which sets the private case bit. This recommendation defines that code.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <cov:clauseNumber>x11-3-6-1-actl-animation-control-chunk</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PrivateChunk"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ItxtChunk">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <rdfs:label xml:lang="en">iTXt chunk</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#SafeToCopyChunk"/>
+    <cov:clauseNumber>x11-3-3-4-itxt-international-textual-data</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is iTXt.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#IndexedDatastream">
+    <cov:clauseNumber>x11-2-2-plte-palette</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Datastream. Stereotype: gufo:SubKind. The sample datastream is truecolor and is not this class.</rdfs:comment>
+    <skos:definition xml:lang="en">A PNG datastream that carries an indexed image and a palette chunk. It may be a static datastream or an animated datastream.</skos:definition>
+    <rdfs:label xml:lang="en">indexed datastream</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Datastream"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#FctlChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#TrnsChunk">
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is tRNS.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <cov:clauseNumber>x11-3-1-1-trns-transparency</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:label xml:lang="en">tRNS chunk</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#HistChunk">
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is hIST.</skos:definition>
+    <cov:clauseNumber>x11-3-4-2-hist-image-histogram</cov:clauseNumber>
+    <rdfs:label xml:lang="en">hIST chunk</rdfs:label>
+    <cov:clauseNumber>x13-17-histogram-and-suggested-palette-usage</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PlteChunk"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/png#hasChunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#MdcvChunk">
+    <rdfs:label xml:lang="en">mDCV chunk</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <cov:clauseNumber>x11-3-2-7-mdcv-mastering-display-color-volume</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is mDCV.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#FdatChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChrmChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#TextChunk">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is tEXt.</skos:definition>
+    <cov:clauseNumber>x11-3-3-2-text-textual-data</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdfs:label xml:lang="en">tEXt chunk</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#SafeToCopyChunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#IhdrChunk">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <cov:clauseNumber>x11-2-1-ihdr-image-header</cov:clauseNumber>
+    <cov:clauseNumber>x13-6-pixel-dimensions</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#CriticalChunk"/>
+    <rdfs:label xml:lang="en">IHDR chunk</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is IHDR.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#IccpChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#CicpChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#IdatChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#IdatChunk">
+    <cov:clauseNumber>x11-2-3-idat-image-data</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdfs:label xml:lang="en">IDAT chunk</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is IDAT.</skos:definition>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#CriticalChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#SrgbChunk">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <cov:clauseNumber>srgb-standard-colour-space</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is sRGB.</skos:definition>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <rdfs:label xml:lang="en">sRGB chunk</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#PlteChunk">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is PLTE.</skos:definition>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#CriticalChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <cov:clauseNumber>x11-2-2-plte-palette</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <rdfs:label xml:lang="en">PLTE chunk</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#SbitChunk">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is sBIT.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:label xml:lang="en">sBIT chunk</rdfs:label>
+    <cov:clauseNumber>x11-3-2-4-sbit-significant-bits</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#IendChunk">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is IEND.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdfs:label xml:lang="en">IEND chunk</rdfs:label>
+    <cov:clauseNumber>x11-2-4-iend-image-trailer</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#CriticalChunk"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#FctlChunk">
+    <rdfs:label xml:lang="en">fcTL chunk</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PrivateChunk"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <cov:clauseNumber>x11-3-6-2-fctl-frame-control-chunk</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is fcTL. The second byte is lowercase, which sets the private case bit. This recommendation defines that code.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ZtxtChunk">
+    <cov:clauseNumber>x11-3-3-3-ztxt-compressed-textual-data</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is zTXt.</skos:definition>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#SafeToCopyChunk"/>
+    <rdfs:label xml:lang="en">zTXt chunk</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#SbitChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#TimeChunk">
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdfs:label xml:lang="en">tIME chunk</rdfs:label>
+    <cov:clauseNumber>x11-3-5-1-time-image-last-modification-time</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is tIME.</skos:definition>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ExifChunk">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#SafeToCopyChunk"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdfs:label xml:lang="en">eXIf chunk</rdfs:label>
+    <cov:clauseNumber>x11-3-4-5-1-exif-general-recommendations</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is eXIf.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:members rdf:nodeID="A18"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#TextChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ExifChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/png#IndexedImage"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/png#carriesImage"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#IccpChunk">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <cov:clauseNumber>x11-3-2-3-iccp-embedded-icc-profile</cov:clauseNumber>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is iCCP.</skos:definition>
+    <rdfs:label xml:lang="en">iCCP chunk</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PhysChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ZtxtChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#SpltChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#SrgbChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#GamaChunk">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is gAMA.</skos:definition>
+    <rdfs:label xml:lang="en">gAMA chunk</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <cov:clauseNumber>x11-3-2-2-gama-image-gamma</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#IhdrChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PlteChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#HistChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#MdcvChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#TrnsChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#FdatChunk">
+    <rdfs:label xml:lang="en">fdAT chunk</rdfs:label>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <cov:clauseNumber>x11-3-6-3-fdat-frame-data-chunk</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PrivateChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is fdAT. The second byte is lowercase, which sets the private case bit. This recommendation defines that code.</skos:definition>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ItxtChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#GamaChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ChrmChunk">
+    <cov:clauseNumber>x11-3-2-1-chrm-primary-chromaticities-and-white-point</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is cHRM.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdfs:label xml:lang="en">cHRM chunk</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#IendChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ClliChunk">
+    <cov:clauseNumber>x11-3-2-8-clli-content-light-level-information</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is cLLI.</skos:definition>
+    <rdfs:label xml:lang="en">cLLI chunk</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ClliChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ActlChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#CicpChunk">
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is cICP.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">cICP chunk</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <cov:clauseNumber>x11-3-2-6-cicp-coding-independent-code-points-for-video-signal-type-identification</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#PhysChunk">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkType"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunk"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#SafeToCopyChunk"/>
+    <rdfs:label xml:lang="en">pHYs chunk</rdfs:label>
+    <skos:definition xml:lang="en">A chunk whose four-byte type code is pHYs.</skos:definition>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. Direct subclass of png:Chunk, the base categorized by png:ChunkType.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>x11-3-4-3-phys-physical-pixel-dimensions</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+  </rdf:Description>
+</rdf:RDF>

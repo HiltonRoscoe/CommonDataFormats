@@ -1,0 +1,943 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:utf8="https://hiltonroscoe.com/ns/gufo/utf8#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:png="https://hiltonroscoe.com/ns/gufo/png#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#greyscale">
+    <rdfs:label xml:lang="en">greyscale</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ColorType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ImageWidth">
+    <cov:clauseNumber>x11-2-1-ihdr-image-header</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: quality, through png:PixelDimension. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The pixel dimension along a scanline.</skos:definition>
+    <rdfs:label xml:lang="en">image width</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ImageHeight"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PixelDimension"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#filterSub"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Editing"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/png#IhdrChunk"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/png#hasChunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Decoding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#AnimatedDatastream">
+    <cov:clauseNumber>x4-9-apng-frame-based-animation</cov:clauseNumber>
+    <cov:clauseNumber>x4-1-static-and-animated-images</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Datastream. Stereotype: gufo:SubKind. The animation type codes keep the private case bit.</rdfs:comment>
+    <skos:definition xml:lang="en">A PNG datastream that carries an animation-control chunk and a sequence of frames.</skos:definition>
+    <rdfs:label xml:lang="en">animated PNG datastream</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Datastream"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#greyscaleAlpha">
+    <rdfs:label xml:lang="en">greyscale with alpha</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ColorType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:distinctMembers rdf:nodeID="A7"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#SampleDepth"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#Encoder">
+    <cov:clauseNumber>3Defsandabbrevs</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">A program or device that writes a PNG datastream from a reference image. The writing is a separate event.</skos:definition>
+    <rdfs:label xml:lang="en">PNG encoder</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#indexedColor">
+    <rdfs:label xml:lang="en">indexed color</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ColorType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#Datastream">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:nodeID="A10"/>
+    <rdfs:subClassOf rdf:nodeID="A11"/>
+    <cov:clauseNumber>3Defsandabbrevs</cov:clauseNumber>
+    <rdfs:label xml:lang="en">PNG datastream</rdfs:label>
+    <skos:definition xml:lang="en">A byte sequence that begins with the PNG signature and then a sequence of chunks, including one header and one trailer.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>1Scope</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A12"/>
+    <cov:clauseNumber>x5-1-png-datastream</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A functional complex of a signature and chunks. Not an XML document.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#inheresIn">
+    <cov:clauseNumber>x4-5-png-image</cov:clauseNumber>
+    <skos:definition xml:lang="en">Links a PNG quality to the image, chunk, or frame that bears it.</skos:definition>
+    <rdfs:label xml:lang="en">inheres in</rdfs:label>
+    <rdfs:range rdf:nodeID="A13"/>
+    <rdfs:domain rdf:nodeID="A14"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/png#IendChunk"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/png#hasChunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#specQuote">
+    <rdfs:comment xml:lang="en">Local fidelity annotation. Committed files contain zero triples of this property.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quotation</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasChunk">
+    <cov:clauseNumber>x5-3-chunk-layout</cov:clauseNumber>
+    <skos:definition xml:lang="en">Links a datastream to a chunk it contains. The property does not order the chunks.</skos:definition>
+    <rdfs:label xml:lang="en">has chunk</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Datastream"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#AlphaCompaction">
+    <cov:clauseNumber>x4-4-4-alpha-compaction</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which an alpha channel is reduced to a transparency chunk when the image allows that reduction.</skos:definition>
+    <rdfs:label xml:lang="en">alpha compaction</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#networkByteOrder"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#filterSub">
+    <rdfs:label xml:lang="en">Sub filter</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#FilterType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk">
+    <cov:clauseNumber>x5-4-chunk-naming-conventions</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A chunk whose type code has the safe-to-copy case bit clear. An editor that does not understand it does not copy it across a change to critical data.</skos:definition>
+    <rdfs:label xml:lang="en">unsafe-to-copy chunk</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#Encoding">
+    <cov:clauseNumber>x4-6-encoding-the-png-image</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which an encoder writes a datastream from a reference image.</skos:definition>
+    <rdfs:label xml:lang="en">PNG encoding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#greyscaleAlpha"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AlphaSample"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#filterSub"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ImageHeight">
+    <cov:clauseNumber>x11-2-1-ihdr-image-header</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: quality, through png:PixelDimension. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The pixel dimension across scanlines.</skos:definition>
+    <rdfs:label xml:lang="en">image height</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PixelDimension"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#adam7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#FilterMethod">
+    <cov:clauseNumber>x9-1-filter-methods-and-filter-types</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The method that selects a filter type per scanline. Method 0 is the only method defined here.</skos:definition>
+    <rdfs:label xml:lang="en">filter method</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A22"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#sampleCount">
+    <cov:clauseNumber>x13-6-pixel-dimensions</cov:clauseNumber>
+    <skos:definition xml:lang="en">The integer magnitude of a pixel dimension.</skos:definition>
+    <rdfs:label xml:lang="en">sample count</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PixelDimension"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Encoding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#Editor">
+    <cov:clauseNumber>x14-2-behavior-of-png-editors</cov:clauseNumber>
+    <cov:clauseNumber>3Defsandabbrevs</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">A program or device that writes a new datastream from an existing one. The edit is a separate event.</skos:definition>
+    <rdfs:label xml:lang="en">PNG editor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#StaticDatastream">
+    <cov:clauseNumber>x4-1-static-and-animated-images</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Datastream. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A PNG datastream whose image is a single frame and whose pixel bytes are carried in image-data chunks.</skos:definition>
+    <rdfs:label xml:lang="en">static PNG datastream</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AnimatedDatastream"/>
+    <rdfs:subClassOf rdf:nodeID="A24"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Datastream"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#imageApng">
+    <rdfs:label xml:lang="en">image/apng</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#MediaType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <owl:oneOf rdf:nodeID="A26"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#filterPaeth"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#">
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/png/2026-12-09"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/png/2026-12-05"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <rdfs:comment xml:lang="en">
+        Spine of the PNG Third Edition recommendation of 24 June 2025.
+        Reference rows are the comment above this ontology header, copied
+        from docs/clause-map.md, and they precede the class axioms.
+        Definitions are original wording. png:specQuote is unused.
+    </rdfs:comment>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dc:title xml:lang="en">gUFO-PNG Third Edition spine</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#well-formedness"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#requirement-levels"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#filterUp">
+    <rdfs:label xml:lang="en">Up filter</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#FilterType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#InterlaceMethod">
+    <cov:clauseNumber>x8-1-interlace-methods</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">Either no interlacing, or the seven-pass Adam7 pattern. The pass arithmetic is not this class.</skos:definition>
+    <rdfs:label xml:lang="en">interlace method</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A28"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <owl:distinctMembers rdf:nodeID="A30"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasSignature">
+    <cov:clauseNumber>3PNGsignature</cov:clauseNumber>
+    <skos:definition xml:lang="en">Links a datastream to its one signature.</skos:definition>
+    <rdfs:label xml:lang="en">has signature</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Signature"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Datastream"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#PixelDimension">
+    <cov:clauseNumber>x13-6-pixel-dimensions</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">A sample count along one axis of a PNG image. The upper bound is a numeric limit, not a datatype facet.</skos:definition>
+    <rdfs:label xml:lang="en">pixel dimension</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#IndexedImage">
+    <cov:clauseNumber>x4-4-2-indexing</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:PngImage. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A PNG image whose samples are indices into a palette.</skos:definition>
+    <rdfs:label xml:lang="en">indexed PNG image</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A31"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PngImage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkChecksum"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#truecolorAlpha"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ActlChunk"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/png#hasChunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#Decoder">
+    <cov:clauseNumber>13Decoders.Errors</cov:clauseNumber>
+    <cov:clauseNumber>3Defsandabbrevs</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">A program or device that reads a PNG datastream and produces a delivered image. The reading is a separate event.</skos:definition>
+    <rdfs:label xml:lang="en">PNG decoder</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#carriesImage">
+    <cov:clauseNumber>x5-1-png-datastream</cov:clauseNumber>
+    <skos:definition xml:lang="en">Links a datastream to the PNG image whose samples it stores.</skos:definition>
+    <rdfs:label xml:lang="en">carries image</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PngImage"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Datastream"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A32"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PixelDimension"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasColorType">
+    <cov:clauseNumber>x6-1-color-types-and-values</cov:clauseNumber>
+    <skos:definition xml:lang="en">Links a PNG image to its one color type.</skos:definition>
+    <rdfs:label xml:lang="en">has color type</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ColorType"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PngImage"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#adaptiveFiltering">
+    <rdfs:label xml:lang="en">adaptive filter method 0</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#FilterMethod"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <owl:distinctMembers rdf:nodeID="A35"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#PngImage">
+    <cov:clauseNumber>x4-5-png-image</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/png#DeliveredImage"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="A36"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:label xml:lang="en">PNG image</rdfs:label>
+    <skos:definition xml:lang="en">The sample array after the reference image has been reduced to a PNG color type, sample depth, and optional alpha.</skos:definition>
+    <cov:clauseNumber>x4-4-reference-image-to-png-image-transformation</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A37">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#noInterlace"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/png#deflateCompression"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/png#hasCompressionMethod"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:nodeID="A38"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#SequenceNumber"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#bitDepth">
+    <cov:clauseNumber>x4-4-5-sample-depth-scaling</cov:clauseNumber>
+    <skos:definition xml:lang="en">The integer magnitude of a sample depth.</skos:definition>
+    <rdfs:label xml:lang="en">bit depth</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#SampleDepth"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/png#IdatChunk"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/png#hasChunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#performs">
+    <cov:clauseNumber>x4-6-encoding-the-png-image</cov:clauseNumber>
+    <skos:definition xml:lang="en">Links an encoder, decoder, or editor to an event it runs. The object is not the device.</skos:definition>
+    <rdfs:label xml:lang="en">performs</rdfs:label>
+    <rdfs:range rdf:nodeID="A39"/>
+    <rdfs:domain rdf:nodeID="A40"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <rdf:rest rdf:nodeID="A42"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#truecolor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#PrivateChunk">
+    <cov:clauseNumber>x5-7-3-defining-private-chunks</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind. The animation control codes are this case.</rdfs:comment>
+    <skos:definition xml:lang="en">A chunk whose type code has the private case bit set. A type code defined in this recommendation can still have that bit set.</skos:definition>
+    <rdfs:label xml:lang="en">private-bit chunk</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#PngSpecification">
+    <cov:clauseNumber>g-1-normative-references</cov:clauseNumber>
+    <cov:clauseNumber>Introduction</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through markup:Recommendation. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A W3C Recommendation that states the PNG datastream and the two image media types.</skos:definition>
+    <rdfs:label xml:lang="en">PNG specification</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#truecolor">
+    <rdfs:label xml:lang="en">truecolor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ColorType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <owl:oneOf rdf:nodeID="A44"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ReferenceImage">
+    <cov:clauseNumber>4Concepts.Sourceimage</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">The image an encoder takes as the source to be represented. It is not the sample array stored in the datastream.</skos:definition>
+    <rdfs:label xml:lang="en">reference image</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/png#DeliveredImage"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PngImage"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
+    <rdf:rest rdf:nodeID="A45"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#noInterlace"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <owl:oneOf rdf:nodeID="A37"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#AlphaSeparation">
+    <cov:clauseNumber>x4-4-1-alpha-separation</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which opacity is stored apart from color samples while a reference image becomes a PNG image.</skos:definition>
+    <rdfs:label xml:lang="en">alpha separation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A46">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#truecolorAlpha"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A47">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#filterPaeth"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#SampleDepth">
+    <cov:clauseNumber>x13-12-sample-depth-rescaling</cov:clauseNumber>
+    <cov:clauseNumber>x4-4-5-sample-depth-scaling</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind. Allowed depths are a numeric limit, not a datatype facet.</rdfs:comment>
+    <skos:definition xml:lang="en">The number of bits used for one sample in a PNG image.</skos:definition>
+    <rdfs:label xml:lang="en">sample depth</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#Signature">
+    <cov:clauseNumber>3PNGsignature</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">The fixed eight-byte prefix that marks a PNG datastream. It is not a chunk.</skos:definition>
+    <rdfs:label xml:lang="en">PNG signature</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A48">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#indexedColor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk">
+    <cov:clauseNumber>x11-3-ancillary-chunks</cov:clauseNumber>
+    <cov:clauseNumber>x4-7-additional-information</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A chunk whose type code marks it as additional to the critical image data.</skos:definition>
+    <rdfs:label xml:lang="en">ancillary chunk</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#networkByteOrder">
+    <rdfs:label xml:lang="en">network byte order</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ByteOrder"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A49">
+    <rdf:rest rdf:nodeID="A47"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#filterAverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A50">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#filterNone"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A41"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#greyscale"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#SafeToCopyChunk">
+    <cov:clauseNumber>x5-4-chunk-naming-conventions</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A chunk whose type code has the safe-to-copy case bit set, so an editor may copy it without understanding the data.</skos:definition>
+    <rdfs:label xml:lang="en">safe-to-copy chunk</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/png#UnsafeToCopyChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <owl:oneOf rdf:nodeID="A51"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A52">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Editor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A53"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#greyscale"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#PngLanguage">
+    <cov:clauseNumber>Introduction</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule-set for a PNG datastream: signature, chunks, sample layout, and the closed sets of color, filter, interlace, and compression codes. The recommendation that states the rules is a separate object.</skos:definition>
+    <rdfs:label xml:lang="en">PNG language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A49"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#filterUp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#AlphaSample">
+    <cov:clauseNumber>x13-16-alpha-channel-processing</cov:clauseNumber>
+    <cov:clauseNumber>x6-2-alpha-representation</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">A sample that records opacity separately from color. It inheres in a PNG image that uses an alpha layout.</skos:definition>
+    <rdfs:label xml:lang="en">alpha sample</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#checksumBits">
+    <cov:clauseNumber>x5-3-chunk-layout</cov:clauseNumber>
+    <skos:definition xml:lang="en">The integer magnitude of a chunk checksum.</skos:definition>
+    <rdfs:label xml:lang="en">checksum bits</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkChecksum"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A36">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ColorType"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/png#hasColorType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#filterAverage">
+    <rdfs:label xml:lang="en">Average filter</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#FilterType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#FrameDelay"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A53">
+    <rdf:rest rdf:nodeID="A48"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#truecolor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A42">
+    <rdf:rest rdf:nodeID="A54"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#indexedColor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A54">
+    <rdf:rest rdf:nodeID="A46"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#greyscaleAlpha"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ChunkType">
+    <cov:clauseNumber>x4-8-2-chunk-types</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Powertype. Stereotype: gufo:Type only. Not an endurant class. Instances are the punned chunk classes.</rdfs:comment>
+    <skos:definition xml:lang="en">A higher-order type whose instances are the chunk classes. Each instance is also a subclass of png:Chunk.</skos:definition>
+    <rdfs:label xml:lang="en">chunk type</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#noInterlace">
+    <rdfs:label xml:lang="en">no interlace</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#InterlaceMethod"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A55">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AnimationFrame"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#imagePng">
+    <rdfs:label xml:lang="en">image/png</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#MediaType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#truecolorAlpha">
+    <rdfs:label xml:lang="en">truecolor with alpha</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ColorType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ColorType">
+    <cov:clauseNumber>x6-1-color-types-and-values</cov:clauseNumber>
+    <cov:clauseNumber>x4-3-color-spaces</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Closed enumeration.</rdfs:comment>
+    <skos:definition xml:lang="en">One of the five sample layouts this recommendation defines. Codes outside that set are not color types.</skos:definition>
+    <rdfs:label xml:lang="en">color type</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A25"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A56">
+    <owl:oneOf rdf:nodeID="A57"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A58">
+    <owl:oneOf rdf:nodeID="A15"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasInterlaceMethod">
+    <cov:clauseNumber>x8-1-interlace-methods</cov:clauseNumber>
+    <skos:definition xml:lang="en">Links a PNG image to its one interlace method.</skos:definition>
+    <rdfs:label xml:lang="en">has interlace method</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/png#InterlaceMethod"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PngImage"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A59">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#imageApng"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A39">
+    <owl:unionOf rdf:nodeID="A23"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#PublicChunk">
+    <cov:clauseNumber>x5-4-chunk-naming-conventions</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A chunk whose type code has the public case bit clear. The bit is the case of the second byte, not a second publication.</skos:definition>
+    <rdfs:label xml:lang="en">public chunk</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PrivateChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#Editing">
+    <cov:clauseNumber>x14-2-behavior-of-png-editors</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which an editor writes a modified datastream.</skos:definition>
+    <rdfs:label xml:lang="en">PNG editing</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A60">
+    <rdf:rest rdf:nodeID="A61"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#imagePng"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A59"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#imagePng"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#Chunk">
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <cov:clauseNumber>x11-1-general</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. The base type categorized by png:ChunkType.</rdfs:comment>
+    <skos:definition xml:lang="en">A length, a four-byte type code, a data field, and a checksum, in that role inside a datastream.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:label xml:lang="en">chunk</rdfs:label>
+    <cov:clauseNumber>x4-8-1-chunks</cov:clauseNumber>
+    <cov:clauseNumber>x5-3-chunk-layout</cov:clauseNumber>
+    <cov:clauseNumber>x4-6-5-chunking</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ByteOrder">
+    <cov:clauseNumber>x7-1-integers-and-byte-order</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The order of bytes in a multi-byte integer. PNG integers use network byte order.</skos:definition>
+    <rdfs:label xml:lang="en">byte order</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A58"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A62">
+    <rdf:rest rdf:nodeID="A63"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Encoder"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <owl:unionOf rdf:nodeID="A8"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A61">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#imageApng"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Signature"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/png#hasSignature"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#MediaType">
+    <cov:clauseNumber>a-2-image-apng</cov:clauseNumber>
+    <cov:clauseNumber>A-Media-type</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not an RFC 7303 XML media type.</rdfs:comment>
+    <skos:definition xml:lang="en">One of the two media types this recommendation registers: the static image type and the animated image type.</skos:definition>
+    <rdfs:label xml:lang="en">PNG media type</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A64"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#Decoding">
+    <cov:clauseNumber>x13-png-decoders-and-viewers</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which a decoder reconstructs a delivered image from a datastream.</skos:definition>
+    <rdfs:label xml:lang="en">PNG decoding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#FilterType">
+    <cov:clauseNumber>x7-3-filtering</cov:clauseNumber>
+    <owl:equivalentClass rdf:nodeID="A56"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:label xml:lang="en">filter type</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>x4-6-3-filtering</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>x9-2-filter-types-for-filter-method-0</cov:clauseNumber>
+    <skos:definition xml:lang="en">One of the five predictors method 0 may apply to a scanline. The predictor arithmetic is not this class.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#filterPaeth">
+    <rdfs:label xml:lang="en">Paeth filter</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#FilterType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#DeliveredImage">
+    <cov:clauseNumber>x13-png-decoders-and-viewers</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">The image a decoder presents after reconstructing samples from the datastream. It is not the stored PNG image.</skos:definition>
+    <rdfs:label xml:lang="en">delivered image</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:unionOf rdf:nodeID="A65"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A65">
+    <rdf:rest rdf:nodeID="A66"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PngImage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#adam7">
+    <rdfs:label xml:lang="en">Adam7</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#InterlaceMethod"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#RgbMerging">
+    <cov:clauseNumber>x4-4-3-rgb-merging</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which separate color channels are packed into one truecolor sample layout.</skos:definition>
+    <rdfs:label xml:lang="en">RGB merging</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A44">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#deflateCompression"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A57">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#filterNone"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A63">
+    <rdf:rest rdf:nodeID="A52"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Decoder"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#filterNone">
+    <rdfs:label xml:lang="en">None filter</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#FilterType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasCompressionMethod">
+    <cov:clauseNumber>x10-1-compression-method-0</cov:clauseNumber>
+    <skos:definition xml:lang="en">Links a datastream to its one compression method.</skos:definition>
+    <rdfs:label xml:lang="en">has compression method</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/png#CompressionMethod"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Datastream"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A67">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#filterAverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ChunkChecksum">
+    <cov:clauseNumber>x5-3-chunk-layout</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">The checksum value carried in a chunk. The register update that computes it is a byte polynomial and is not this quality.</skos:definition>
+    <rdfs:label xml:lang="en">chunk checksum</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A40">
+    <owl:unionOf rdf:nodeID="A62"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#deflateCompression">
+    <rdfs:label xml:lang="en">deflate compression method 0</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#CompressionMethod"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A45">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#adam7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#CriticalChunk">
+    <cov:clauseNumber>x11-2-critical-chunks</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Chunk. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A chunk whose type code marks it as required for decoding the image. A decoder cannot skip it.</skos:definition>
+    <rdfs:label xml:lang="en">critical chunk</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AncillaryChunk"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A64">
+    <owl:oneOf rdf:nodeID="A60"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A51">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#adaptiveFiltering"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasFilterMethod">
+    <cov:clauseNumber>x9-1-filter-methods-and-filter-types</cov:clauseNumber>
+    <skos:definition xml:lang="en">Links a PNG image to its one filter method.</skos:definition>
+    <rdfs:label xml:lang="en">has filter method</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/png#FilterMethod"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PngImage"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A67"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#filterUp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#Scanline">
+    <cov:clauseNumber>x7-2-scanlines</cov:clauseNumber>
+    <cov:clauseNumber>x4-6-2-scanline-serialization</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Byte serialization of the row is recorded, not a second class.</rdfs:comment>
+    <skos:definition xml:lang="en">One row of samples of a PNG image, before or after filtering.</skos:definition>
+    <rdfs:label xml:lang="en">scanline</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A66">
+    <rdf:rest rdf:nodeID="A55"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Chunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A68">
+    <owl:distinctMembers rdf:nodeID="A50"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#alphaValue">
+    <cov:clauseNumber>x6-2-alpha-representation</cov:clauseNumber>
+    <skos:definition xml:lang="en">The integer magnitude of an alpha sample.</skos:definition>
+    <rdfs:label xml:lang="en">alpha value</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#AlphaSample"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/png#indexedColor"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/png#hasColorType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#CompressionMethod">
+    <cov:clauseNumber>x10-1-compression-method-0</cov:clauseNumber>
+    <cov:clauseNumber>x4-6-4-compression</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The deflate bitstream is RFC 1951 and is not re-axiomatized.</rdfs:comment>
+    <skos:definition xml:lang="en">The method that compresses the filtered scanline sequence. Only deflate, inside a zlib wrapper, is defined.</skos:definition>
+    <rdfs:label xml:lang="en">compression method</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A43"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

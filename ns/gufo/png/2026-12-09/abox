@@ -1,0 +1,136 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:utf8="https://hiltonroscoe.com/ns/gufo/utf8#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:png="https://hiltonroscoe.com/ns/gufo/png#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:bcp47="https://hiltonroscoe.com/ns/gufo/bcp47#"
+    xmlns:cit="https://hiltonroscoe.com/ns/gufo/citation#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#sampleImage">
+    <rdfs:label xml:lang="en">sample truecolor image</rdfs:label>
+    <png:hasFilterMethod rdf:resource="https://hiltonroscoe.com/ns/gufo/png#adaptiveFiltering"/>
+    <png:hasInterlaceMethod rdf:resource="https://hiltonroscoe.com/ns/gufo/png#noInterlace"/>
+    <png:hasColorType rdf:resource="https://hiltonroscoe.com/ns/gufo/png#truecolor"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PngImage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#carriesImage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasColorType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#sampleDepth8">
+    <rdfs:label xml:lang="en">sample depth 8</rdfs:label>
+    <png:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/png#sampleImage"/>
+    <png:bitDepth rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">8</png:bitDepth>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#SampleDepth"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#pngLanguage">
+    <rdfs:label xml:lang="en">PNG language of the Third Edition</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PngLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#bitDepth">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#mdcvPrecedesPaletteRule">
+    <rdfs:label xml:lang="en">mDCV precedes palette rule</rdfs:label>
+    <markup:hasRequirementLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#MdcvPrecedesPalette"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#inheresIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#sampleDatastream">
+    <rdfs:label xml:lang="en">sample static datastream</rdfs:label>
+    <png:carriesImage rdf:resource="https://hiltonroscoe.com/ns/gufo/png#sampleImage"/>
+    <png:hasChunk rdf:resource="https://hiltonroscoe.com/ns/gufo/png#sampleIend"/>
+    <png:hasChunk rdf:resource="https://hiltonroscoe.com/ns/gufo/png#sampleIdat"/>
+    <png:hasChunk rdf:resource="https://hiltonroscoe.com/ns/gufo/png#sampleIhdr"/>
+    <png:hasSignature rdf:resource="https://hiltonroscoe.com/ns/gufo/png#sampleSignature"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ConformantDatastream"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#StaticDatastream"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#performs">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasChunk">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#thirdEdition">
+    <rdfs:label xml:lang="en">PNG Third Edition</rdfs:label>
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/png#pngLanguage"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PngSpecification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/png/2026-12-05/abox"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/png/2026-12-09/abox"/>
+    <rdfs:comment xml:lang="en">One static truecolor datastream. It is not indexed, not animated, and it carries one signature, one header, one image-data chunk, and one trailer. Property declarations below repeat the spine so this file is OWL 2 DL when loaded on its own. They are the same properties.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-PNG examples</dc:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#sampleSignature">
+    <rdfs:label xml:lang="en">sample signature</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Signature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasInterlaceMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#publicChunkPublicationRule">
+    <rdfs:label xml:lang="en">public chunk publication rule</rdfs:label>
+    <markup:hasRequirementLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PublicChunkPublicationConstraint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#noZeroByteRule">
+    <rdfs:label xml:lang="en">no zero byte rule</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#NoZeroByteConstraint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#defines">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#sampleIend">
+    <rdfs:label xml:lang="en">sample IEND</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#IendChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasFilterMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#sampleEncoding">
+    <rdfs:label xml:lang="en">sample encoding</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Encoding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#sampleIhdr">
+    <rdfs:label xml:lang="en">sample IHDR</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#IhdrChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#sampleIdat">
+    <rdfs:label xml:lang="en">sample IDAT</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#IdatChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#sampleEncoder">
+    <rdfs:label xml:lang="en">sample encoder</rdfs:label>
+    <png:performs rdf:resource="https://hiltonroscoe.com/ns/gufo/png#sampleEncoding"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ConformantEncoder"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Encoder"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasSignature">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#cicpPrecedesPaletteRule">
+    <rdfs:label xml:lang="en">cICP precedes palette rule</rdfs:label>
+    <markup:hasRequirementLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/png#CicpPrecedesPalette"/>
+  </rdf:Description>
+</rdf:RDF>

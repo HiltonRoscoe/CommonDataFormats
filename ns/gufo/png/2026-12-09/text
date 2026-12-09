@@ -1,0 +1,119 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:utf8="https://hiltonroscoe.com/ns/gufo/utf8#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:png="https://hiltonroscoe.com/ns/gufo/png#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:bcp47="https://hiltonroscoe.com/ns/gufo/bcp47#"
+    xmlns:cit="https://hiltonroscoe.com/ns/gufo/citation#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasKeyword">
+    <cov:clauseNumber>x11-3-3-1-keywords-and-text-strings</cov:clauseNumber>
+    <skos:definition xml:lang="en">Links a text chunk to a keyword occurrence it carries.</skos:definition>
+    <rdfs:label xml:lang="en">has keyword</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/png#TextKeyword"/>
+    <rdfs:domain rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasLanguageTag">
+    <cov:clauseNumber>x11-3-3-4-itxt-international-textual-data</cov:clauseNumber>
+    <skos:definition xml:lang="en">Links an international text chunk to a language tag when one is present. Absence of the property is an unspecified language.</skos:definition>
+    <rdfs:label xml:lang="en">has language tag</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/png#LanguageTag"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ItxtChunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#NullFreeUtf8Text">
+    <cov:clauseNumber>x11-3-3-4-itxt-international-textual-data</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Narrows utf8:WellFormedUtf8Sequence. Does not declare another encoding form.</rdfs:comment>
+    <skos:definition xml:lang="en">A well-formed UTF-8 sequence that contains no zero octet. International text and a translated keyword are this kind of sequence.</skos:definition>
+    <rdfs:label xml:lang="en">null-free UTF-8 text</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#WellFormedUtf8Sequence"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#NoZeroByteConstraint">
+    <cov:clauseNumber>x11-3-3-4-itxt-international-textual-data</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The octet test is not a datatype facet.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule that international text and a translated keyword contain no zero octet. The recommendation states that exclusion in lowercase, so this rule has no BCP 14 level.</skos:definition>
+    <rdfs:label xml:lang="en">no zero byte</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ZtxtChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ItxtChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#LanguageTag">
+    <cov:clauseNumber>x11-3-3-4-itxt-international-textual-data</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Same idea as bcp47:LanguageTag, aligned in ontology/alignment.ttl, not a subclass. IANA registry membership is not a second class.</rdfs:comment>
+    <skos:definition xml:lang="en">A BCP 47 language tag carried by an international text chunk when the tag is present. An empty tag means the language is unspecified, which is the absence of png:hasLanguageTag.</skos:definition>
+    <rdfs:label xml:lang="en">language tag</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/png#NullFreeUtf8Text"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/png#TextChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasTranslatedKeyword">
+    <cov:clauseNumber>x11-3-3-4-itxt-international-textual-data</cov:clauseNumber>
+    <skos:definition xml:lang="en">Links an international text chunk to the translated keyword, which is null-free UTF-8.</skos:definition>
+    <rdfs:label xml:lang="en">has translated keyword</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/png#NullFreeUtf8Text"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ItxtChunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:unionOf rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#TextKeyword">
+    <cov:clauseNumber>x11-3-3-1-keywords-and-text-strings</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Length 1 to 79 is a numeric limit, not a datatype facet.</rdfs:comment>
+    <skos:definition xml:lang="en">A keyword occurrence in a text chunk. In a Latin-1 text chunk the octets are ISO/IEC 8859-1. The character set itself is the citation png:iso8859, not this class.</skos:definition>
+    <rdfs:label xml:lang="en">text keyword</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/png#LanguageTag"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#text">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/png/2026-12-05/text"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/png/2026-12-09/text"/>
+    <rdfs:comment xml:lang="en">Text keywords, language tags, and null-free UTF-8. The spine lists the same UTF-8 import so the gate closure includes it. This module does not import BCP 47.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-PNG text chunks</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#well-formedness"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#hasUtf8Text">
+    <cov:clauseNumber>x11-3-3-4-itxt-international-textual-data</cov:clauseNumber>
+    <skos:definition xml:lang="en">Links an international text chunk to its null-free UTF-8 text.</skos:definition>
+    <rdfs:label xml:lang="en">has UTF-8 text</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/png#NullFreeUtf8Text"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ItxtChunk"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,136 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:utf8="https://hiltonroscoe.com/ns/gufo/utf8#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:png="https://hiltonroscoe.com/ns/gufo/png#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:bcp47="https://hiltonroscoe.com/ns/gufo/bcp47#"
+    xmlns:cit="https://hiltonroscoe.com/ns/gufo/citation#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ConformantDecoder">
+    <cov:clauseNumber>x15-3-3-conformance-of-png-decoders</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Decoder. Stereotype: gufo:Role.</rdfs:comment>
+    <skos:definition xml:lang="en">A decoder in its role of meeting the decoder conformance conditions.</skos:definition>
+    <rdfs:label xml:lang="en">conformant decoder</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Decoder"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ConformantEditor">
+    <cov:clauseNumber>x15-3-4-conformance-of-png-editors</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Editor. Stereotype: gufo:Role.</rdfs:comment>
+    <skos:definition xml:lang="en">An editor in its role of meeting the editor conformance conditions.</skos:definition>
+    <rdfs:label xml:lang="en">conformant editor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Editor"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#conformance">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/png/2026-12-05/conformance"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/png/2026-12-09/conformance"/>
+    <rdfs:comment xml:lang="en">Roles, malformed datastreams, and the capitalized obligations. The spine lists the same requirement-level import.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-PNG conformance</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#requirement-levels"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ChunkOrderingConstraint">
+    <cov:clauseNumber>x14-3-2-ordering-of-ancillary-chunks</cov:clauseNumber>
+    <cov:clauseNumber>x14-3-1-ordering-of-critical-chunks</cov:clauseNumber>
+    <cov:clauseNumber>x5-6-chunk-ordering</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule that chunks of stated types stand in a stated order. OWL 2 DL has no sequence position, so the order is this rule rather than a position number.</skos:definition>
+    <rdfs:label xml:lang="en">chunk ordering constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PngConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#MdcvPrecedesPalette">
+    <cov:clauseNumber>x11-3-2-7-mdcv-mastering-display-color-volume</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The recommendation capitalizes MUST for this rule.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule that a mastering-display color volume chunk stands before the palette and the image data. OWL 2 DL cannot place that chunk at a sequence index.</skos:definition>
+    <rdfs:label xml:lang="en">mDCV precedes palette</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkOrderingConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ConformantDatastream">
+    <cov:clauseNumber>x15-3-1-conformance-of-png-datastreams</cov:clauseNumber>
+    <cov:clauseNumber>x15-1-conformance</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Datastream. Stereotype: gufo:Role.</rdfs:comment>
+    <skos:definition xml:lang="en">A PNG datastream in its role of meeting the datastream conformance conditions. The same datastream remains a datastream when that role is not under discussion.</skos:definition>
+    <rdfs:label xml:lang="en">conformant datastream</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Datastream"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#PublicChunkPublicationConstraint">
+    <cov:clauseNumber>x5-7-2-defining-public-chunks</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The recommendation capitalizes SHALL for this rule.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule that a proposed public chunk type is not used in public software or public datastreams until it has been defined as a public type.</skos:definition>
+    <rdfs:label xml:lang="en">public chunk publication constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PngConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ChunkNamingConstraint">
+    <cov:clauseNumber>x5-4-chunk-naming-conventions</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The case bits are the classes png:PublicChunk, png:PrivateChunk, png:SafeToCopyChunk, and png:UnsafeToCopyChunk.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule that a chunk type code is four bytes and that the case of those bytes marks the public, reserved, and safe-to-copy bits.</skos:definition>
+    <rdfs:label xml:lang="en">chunk naming constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#PngConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#ConformantEncoder">
+    <cov:clauseNumber>x15-3-2-conformance-of-png-encoders</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, through png:Encoder. Stereotype: gufo:Role.</rdfs:comment>
+    <skos:definition xml:lang="en">An encoder in its role of meeting the encoder conformance conditions.</skos:definition>
+    <rdfs:label xml:lang="en">conformant encoder</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Encoder"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#MalformedDatastream">
+    <cov:clauseNumber>13Decoders.Errors</cov:clauseNumber>
+    <cov:clauseNumber>x4-10-error-handling</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
+    <skos:definition xml:lang="en">A situation in which a byte sequence fails a PNG constraint. The byte sequence that fails is not itself this situation.</skos:definition>
+    <rdfs:label xml:lang="en">malformed datastream</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/png#Datastream"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#CicpPrecedesPalette">
+    <cov:clauseNumber>x11-3-2-6-cicp-coding-independent-code-points-for-video-signal-type-identification</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The recommendation capitalizes MUST for this rule.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule that a coding-independent code point chunk stands before the palette and the image data. OWL 2 DL cannot place that chunk at a sequence index.</skos:definition>
+    <rdfs:label xml:lang="en">cICP precedes palette</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/png#ChunkOrderingConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/png#PngConstraint">
+    <cov:clauseNumber>x15-1-conformance</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A rule of this recommendation. It is the same rule for every datastream. It does not itself obtain or fail.</skos:definition>
+    <rdfs:label xml:lang="en">PNG constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
