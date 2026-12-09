@@ -1,0 +1,1088 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:uax10="https://hiltonroscoe.com/ns/gufo/uax10#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#TrailingWeight">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A primary weight above the implicit weights, available to tailorings. The default table does not assign characters there.</rdfs:comment>
+    <cov:clauseNumber>10-1-4-trailing-weights</cov:clauseNumber>
+    <rdfs:label xml:lang="en">trailing weight</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationWeight"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#DeterministicComparison">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A comparison that distinguishes inputs the algorithm treats as equal, including canonically equivalent inputs. It is not the default string ordering.</rdfs:comment>
+    <cov:clauseNumber>deterministic-comparison</cov:clauseNumber>
+    <rdfs:label xml:lang="en">deterministic comparison</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CanonicalEquivalence"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightZero"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasTertiaryWeight"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#containsElement">
+    <rdfs:comment xml:lang="en">A collation element in the array.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementArray"/>
+    <rdfs:label xml:lang="en">contains element</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#CodePointOrder">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. Order by code point or code chart position. It is not the collation order.</rdfs:comment>
+    <cov:clauseNumber>1-1-1-collation-order-and-code-chart-order</cov:clauseNumber>
+    <rdfs:label xml:lang="en">code point order</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#StringOrdering"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#UnblockedNonStarter">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A non-starter that is not in a blocking context with a chosen earlier source.</rdfs:comment>
+    <rdfs:label xml:lang="en">unblocked non-starter</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#NonStarter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#SecondaryCollationElement">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A collation element whose level-1 weight is zero and whose level-2 weight is not.</rdfs:comment>
+    <rdfs:label xml:lang="en">secondary collation element</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CompletelyIgnorableCollationElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#NonIgnorableWeight">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A collation weight other than the zero weight.</rdfs:comment>
+    <rdfs:label xml:lang="en">non-ignorable weight</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#IgnorableWeight"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationWeight"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#SortKeyComparison">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: EventType. An event in which two sort keys are compared by binary order, and that order is the order of the original inputs.</rdfs:comment>
+    <cov:clauseNumber>7-4-compare-sort-keys</cov:clauseNumber>
+    <rdfs:label xml:lang="en">sort key comparison</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#StableSort"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#hasPrimaryWeight">
+    <rdfs:comment xml:lang="en">The level-1 weight of a collation element.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationWeight"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <rdfs:label xml:lang="en">has primary weight</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#SearchingAndMatching">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The extra requirements an implementation meets when it claims matching and searching as well as comparison.</rdfs:comment>
+    <cov:clauseNumber>11-searching-and-matching</cov:clauseNumber>
+    <rdfs:label xml:lang="en">searching and matching</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#PrimaryCollationElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#ExplicitWeightMapping">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A mapping written as a row of the table.</rdfs:comment>
+    <rdfs:label xml:lang="en">explicit weight mapping</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementMapping"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:oneOf rdf:nodeID="A7"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:unionOf rdf:nodeID="A9"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#LegacyCharacterSetComparison">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The additional rule that a comparison of legacy strings matches the comparison of those strings after they are transcoded to Unicode. It is not one of the five numbered requirements.</rdfs:comment>
+    <cov:clauseNumber>2-2-additional-conformance-requirements</cov:clauseNumber>
+    <rdfs:label xml:lang="en">legacy character-set comparison</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#QuaternaryCollationElement">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A collation element whose first three weights are zero and whose level-4 weight is not.</rdfs:comment>
+    <rdfs:label xml:lang="en">quaternary collation element</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A10"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:nodeID="A11"/>
+    <rdfs:subClassOf rdf:nodeID="A12"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#MinimumWeightAtLevel">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The least weight used at one level in one table.</rdfs:comment>
+    <cov:clauseNumber>6-6-default-values-in-ducet</cov:clauseNumber>
+    <rdfs:label xml:lang="en">minimum weight at a level</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationWeight"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#MappingSource"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasMappingSource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#CollationWeight">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A non-negative integer used to order sort keys. The integer is named by weightValue. This class is not a quality of a concrete object.</rdfs:comment>
+    <cov:clauseNumber>3-1-collation-weights-elements-and-levels</cov:clauseNumber>
+    <rdfs:label xml:lang="en">collation weight</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#criterionId">
+    <rdfs:comment xml:lang="en">The requirement token, such as UTS10-C1. A name of the rule, not a quality value.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ConformanceRequirement"/>
+    <rdfs:label xml:lang="en">criterion id</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#LevelLessThan">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The less-than relation of two collation elements at one level: either less at an earlier level, or equal at earlier levels and less at this level.</rdfs:comment>
+    <cov:clauseNumber>3-7-2-inequality</cov:clauseNumber>
+    <rdfs:label xml:lang="en">level less-than</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#LevelEquality"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#TertiaryCollationElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightZero"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasSecondaryWeight"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#collation">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10/2026-12-05/collation"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10/2026-12-09/collation"/>
+    <rdfs:comment xml:lang="en">Phase 2. Multi-level collation weights, the default table, the four algorithm steps, and the conformance clauses of UTS #10 Version 18.0.0.</rdfs:comment>
+    <rdfs:label xml:lang="en">Unicode Collation Algorithm</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementArray">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The sequence of collation elements produced for one input.</rdfs:comment>
+    <rdfs:label xml:lang="en">collation element array</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#hasTertiaryWeight">
+    <rdfs:comment xml:lang="en">The level-3 weight of a collation element.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationWeight"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <rdfs:label xml:lang="en">has tertiary weight</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#InputMatch">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. An association between a stretch of an input and one mapping whose source is that stretch.</rdfs:comment>
+    <cov:clauseNumber>3-5-input-matching</cov:clauseNumber>
+    <rdfs:label xml:lang="en">input match</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#GenericContractionOmission">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The default table omits language-specific digraph contractions. Those contractions belong in tailorings.</rdfs:comment>
+    <cov:clauseNumber>6-1-2-omission-of-generic-contractions</cov:clauseNumber>
+    <rdfs:label xml:lang="en">generic contraction omission</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#ManyToManyMapping">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A mapping from more than one source to more than one collation element.</rdfs:comment>
+    <cov:clauseNumber>3-3-4-many-to-many-mappings</cov:clauseNumber>
+    <rdfs:label xml:lang="en">many-to-many mapping</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A17"/>
+    <rdfs:subClassOf rdf:nodeID="A18"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementMapping"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementTable">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The set of mappings that assigns weights to the strings an implementation compares. Explicit rows and derived rows together cover the repertoire the implementation supports.</rdfs:comment>
+    <cov:clauseNumber>3-4-collation-element-tables</cov:clauseNumber>
+    <rdfs:label xml:lang="en">collation element table</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#IllFormedCodeUnitSequence">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. An input that is not a well-formed code unit sequence. The algorithm allows an implementation to treat it as the replacement character's mapping rather than as an error. That mapping is not given an ignorable primary weight.</rdfs:comment>
+    <cov:clauseNumber>10-1-1-handling-ill-formed-code-unit-sequences</cov:clauseNumber>
+    <rdfs:label xml:lang="en">ill-formed code unit sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationInput"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#MaximumWeightAtLevel">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The greatest weight used at one level in one table.</rdfs:comment>
+    <rdfs:label xml:lang="en">maximum weight at a level</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationWeight"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ManyToOneMapping"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#SimpleMapping">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A mapping from one source to one collation element.</rdfs:comment>
+    <cov:clauseNumber>3-3-1-simple-mappings</cov:clauseNumber>
+    <rdfs:label xml:lang="en">simple mapping</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A20"/>
+    <rdfs:subClassOf rdf:nodeID="A21"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementMapping"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#SecondaryCollationElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightZero"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasPrimaryWeight"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#ConformanceViolation">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: SituationType. A situation in which an implementation fails a conformance requirement.</rdfs:comment>
+    <rdfs:label xml:lang="en">conformance violation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ManyToOneMapping"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#supportsCollationLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <owl:oneOf rdf:nodeID="A26"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#Expansion">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A mapping from one source to more than one collation element.</rdfs:comment>
+    <cov:clauseNumber>3-3-2-expansions</cov:clauseNumber>
+    <rdfs:label xml:lang="en">expansion</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A27"/>
+    <rdfs:subClassOf rdf:nodeID="A28"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementMapping"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasOutputElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#IgnorableWeight">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The zero weight. Sort-key construction passes over it.</rdfs:comment>
+    <cov:clauseNumber>3-2-ignorables</cov:clauseNumber>
+    <rdfs:label xml:lang="en">ignorable weight</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A6"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationWeight"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#usesLevelSeparator">
+    <rdfs:comment xml:lang="en">The low weight placed between levels. The algorithm's own construction uses the zero weight. An implementation may use another value that stays below the minimum weight at that level.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationWeight"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#SortKey"/>
+    <rdfs:label xml:lang="en">uses level separator</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <owl:members rdf:nodeID="A4"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#shifted"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#CollationInput">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A string submitted to one comparison. The character repertoire stays with the cited Unicode Standard.</rdfs:comment>
+    <rdfs:label xml:lang="en">collation input</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#assembledFrom">
+    <rdfs:comment xml:lang="en">The collation element array a sort key was built from.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementArray"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#SortKey"/>
+    <rdfs:label xml:lang="en">assembled from</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#Preprocessing">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: EventType. An event in which an input is rewritten before the four steps, so that a later comparison sees the rewritten string.</rdfs:comment>
+    <cov:clauseNumber>8-4-preprocessing</cov:clauseNumber>
+    <rdfs:label xml:lang="en">preprocessing</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#SortKey">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. An array of non-negative integers built by taking weights out of a collation element array, with a level separator between levels. Binary comparison of sort keys is the string comparison. A sort key is not a collation element.</rdfs:comment>
+    <cov:clauseNumber>3-6-sort-keys</cov:clauseNumber>
+    <rdfs:label xml:lang="en">sort key</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#weightValue">
+    <rdfs:comment xml:lang="en">The integer a collation weight stands for. Not a subproperty of gufo:hasQualityValue.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationWeight"/>
+    <rdfs:label xml:lang="en">weight value</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#containsMapping">
+    <rdfs:comment xml:lang="en">A mapping listed in the table or derived for it.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementMapping"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementTable"/>
+    <rdfs:label xml:lang="en">contains mapping</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#SecondaryCollationElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <rdf:rest rdf:nodeID="A35"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#shiftTrimmed"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#TertiaryCollationElement">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A collation element whose level-1 and level-2 weights are zero and whose level-3 weight is not.</rdfs:comment>
+    <rdfs:label xml:lang="en">tertiary collation element</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A36"/>
+    <rdfs:subClassOf rdf:nodeID="A37"/>
+    <rdfs:subClassOf rdf:nodeID="A38"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#hasMappingSource">
+    <rdfs:comment xml:lang="en">A source the mapping consumes.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#MappingSource"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementMapping"/>
+    <rdfs:label xml:lang="en">has mapping source</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:nodeID="A39"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#TertiaryCollationElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#PortableComparison">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A string ordering that two implementations reproduce for the same version, the same table, and the same settings. A tailored table does not become portable by being a string ordering.</rdfs:comment>
+    <cov:clauseNumber>a-4-stable-and-portable-comparison</cov:clauseNumber>
+    <rdfs:label xml:lang="en">portable comparison</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#StringOrdering"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#TailoredCollationElementTable">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A table derived from a base table for a language or a custom order. The CLDR root collation is one of these, not the default table. Its rows are not copied.</rdfs:comment>
+    <rdfs:label xml:lang="en">tailored collation element table</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#DefaultUnicodeCollationElementTable"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementTable"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#Expansion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#CompletelyIgnorableCollationElement">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A collation element whose weights are zero at every level the table uses. The three levels an implementation must support are zero.</rdfs:comment>
+    <rdfs:label xml:lang="en">completely ignorable collation element</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A41"/>
+    <rdfs:subClassOf rdf:nodeID="A16"/>
+    <rdfs:subClassOf rdf:nodeID="A42"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#baseTable">
+    <rdfs:comment xml:lang="en">The table a tailoring starts from.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementTable"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#TailoredCollationElementTable"/>
+    <rdfs:label xml:lang="en">base table</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#ParametricTailoring">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A tailoring expressed as settings rather than as rewritten rows. A claim that used to be called C6 is a claim about the locale-data settings, which stay in the cited locale-data standard.</rdfs:comment>
+    <cov:clauseNumber>8-1-parametric-tailoring</cov:clauseNumber>
+    <rdfs:label xml:lang="en">parametric tailoring</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ParametricSetting"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#UnassignedCodePointWeight">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The derived mapping for a code point the table does not list, including unassigned code points.</rdfs:comment>
+    <cov:clauseNumber>10-1-2-unassigned-and-other-code-points</cov:clauseNumber>
+    <rdfs:label xml:lang="en">unassigned code point weight</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ImplicitWeightMapping"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#NonIgnorableWeight"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasSecondaryWeight"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A43"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#nonIgnorable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. An ordered list of collation weights, one position per level the table uses. It is a weight tuple, not a unit of text and not a sort key.</rdfs:comment>
+    <cov:clauseNumber>3-1-collation-weights-elements-and-levels</cov:clauseNumber>
+    <rdfs:label xml:lang="en">collation element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightZero"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#MappingSource"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasMappingSource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A44">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#NonIgnorableWeight"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasPrimaryWeight"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#HangulSyllableCollation">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The derived mapping of a Hangul syllable from its choseong, jungseong, and jongseong weights. The syllable arithmetic is not an OWL restriction.</rdfs:comment>
+    <cov:clauseNumber>10-1-6-hangul-collation</cov:clauseNumber>
+    <rdfs:label xml:lang="en">Hangul syllable collation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementMapping"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#DucatContraction">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A contraction the default table keeps so a canonically decomposable character and its decomposition share primary weights. Generic digraph contractions are left to tailorings.</rdfs:comment>
+    <cov:clauseNumber>6-1-contractions-in-ducet</cov:clauseNumber>
+    <rdfs:label xml:lang="en">DUCET contraction</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#Contraction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#StringNormalization">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: EventType. An event in which an input is replaced by the canonical decomposition form named in the cited normalization annex, before weights are looked up. An implementation may skip the step when the comparisons stay the same.</rdfs:comment>
+    <cov:clauseNumber>7-1-normalize-each-string</cov:clauseNumber>
+    <rdfs:label xml:lang="en">string normalization</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#SearchResult">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The span a search returns. The span is a stretch of the target, not a sort key.</rdfs:comment>
+    <cov:clauseNumber>11-2-1-returning-results</cov:clauseNumber>
+    <rdfs:label xml:lang="en">search result</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#CollationLevel">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A position of a weight in a collation element. The algorithm names four positions and allows further positions. The set is not closed.</rdfs:comment>
+    <cov:clauseNumber>3-1-collation-weights-elements-and-levels</cov:clauseNumber>
+    <rdfs:label xml:lang="en">collation level</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#hasOutputElement">
+    <rdfs:comment xml:lang="en">A collation element the mapping produces.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementMapping"/>
+    <rdfs:label xml:lang="en">has output element</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#MappingSource"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasMappingSource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#ContractionMatch">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. An input match whose stretch is a sequence.</rdfs:comment>
+    <rdfs:label xml:lang="en">contraction match</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#SingleCharacterMatch"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#InputMatch"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementMapping">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A mapping from one or more mapping sources to one or more collation elements. A table is a set of these mappings.</rdfs:comment>
+    <cov:clauseNumber>3-3-mappings</cov:clauseNumber>
+    <rdfs:label xml:lang="en">collation element mapping</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#arrayFor">
+    <rdfs:comment xml:lang="en">The input the array was built from.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationInput"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementArray"/>
+    <rdfs:label xml:lang="en">array for</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#LogicalOrderExceptionContraction">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A default-table contraction for a vowel with the logical-order-exception property followed by a consonant. The property itself stays with the cited character database.</rdfs:comment>
+    <cov:clauseNumber>6-1-1-rearrangement-and-contractions</cov:clauseNumber>
+    <rdfs:label xml:lang="en">logical-order-exception contraction</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#DucatContraction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#BackwardAtLevel">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A setting that scans one level of an element array in reverse inside each segment when the sort key is built. The practical case is level 2. Segments split by the reserved lowest primary weight stay in forward order. The default setting is not backward.</rdfs:comment>
+    <cov:clauseNumber>3-8-1-backward-accents</cov:clauseNumber>
+    <rdfs:label xml:lang="en">backward at a level</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ParametricSetting"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A42">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightZero"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasPrimaryWeight"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#ConformantImplementation">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: Kind. A program that compares strings for one collation element table. It supports at least three collation levels. The run of that program is an event, separate from this program.</rdfs:comment>
+    <cov:clauseNumber>2-conformance</cov:clauseNumber>
+    <rdfs:label xml:lang="en">conformant implementation</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A24"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#UnicodeCollationAlgorithm">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The rule-set that maps input strings, through a collation element table, to sort keys whose binary order is the string order. No owner axiom of markup:FormalLanguage is false of this class.</rdfs:comment>
+    <cov:clauseNumber>1-9-the-unicode-collation-algorithm</cov:clauseNumber>
+    <rdfs:label xml:lang="en">Unicode collation algorithm</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#QuaternaryCollationElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#SingleCharacterMatch">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. An input match whose stretch is one mapping source.</rdfs:comment>
+    <rdfs:label xml:lang="en">single-character match</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#InputMatch"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#StringOrdering">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The order of two inputs according to one table, including the case where they are equal at every level. Equality at every level is not bit identity.</rdfs:comment>
+    <cov:clauseNumber>3-7-4-notation-for-string-comparison</cov:clauseNumber>
+    <rdfs:label xml:lang="en">string ordering</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#SortKeyFormation">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: EventType. An event in which weights are taken level by level from a collation element array into a sort key, with a level separator between levels.</rdfs:comment>
+    <cov:clauseNumber>7-3-form-sort-keys</cov:clauseNumber>
+    <rdfs:label xml:lang="en">sort key formation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#RetiredVariableWeighting">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A variable-weighting option this version does not define. Shift-Trimmed was removed in 18.0.0. IgnoreSP was removed in an earlier version.</rdfs:comment>
+    <rdfs:label xml:lang="en">retired variable weighting</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#VariableWeighting"/>
+    <rdfs:subClassOf rdf:nodeID="A45"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#selectsVariableWeighting">
+    <rdfs:comment xml:lang="en">The variable-weighting option a setting selects.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#VariableWeighting"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ParametricSetting"/>
+    <rdfs:label xml:lang="en">selects variable weighting</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#ContiguousMatch">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A contraction match over adjacent sources.</rdfs:comment>
+    <rdfs:label xml:lang="en">contiguous match</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ContractionMatch"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#ConformanceRequirement">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. One numbered requirement of the algorithm, the same rule for every implementation that claims it. No owner axiom of markup:Constraint is false of this class.</rdfs:comment>
+    <cov:clauseNumber>2-1-basic-conformance-requirements</cov:clauseNumber>
+    <rdfs:label xml:lang="en">conformance requirement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#hasSecondaryWeight">
+    <rdfs:comment xml:lang="en">The level-2 weight of a collation element.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationWeight"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <rdfs:label xml:lang="en">has secondary weight</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#DucatVersionStability">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The default table is fixed inside one version of the algorithm and may change in a later version. A conformance claim names the version.</rdfs:comment>
+    <cov:clauseNumber>6-8-stability-of-ducet</cov:clauseNumber>
+    <rdfs:label xml:lang="en">DUCET version stability</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ManyToManyMapping"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A38">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightZero"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasPrimaryWeight"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightZero"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasPrimaryWeight"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#BitIdentity">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. Two inputs that are the same code unit for code unit. That relation is not the algorithm's equality.</rdfs:comment>
+    <rdfs:label xml:lang="en">bit identity</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#StringOrdering"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#ManyToOneMapping">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A mapping from more than one source to one collation element.</rdfs:comment>
+    <rdfs:label xml:lang="en">many-to-one mapping</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A29"/>
+    <rdfs:subClassOf rdf:nodeID="A13"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementMapping"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#PrimaryCollationElement">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A collation element whose level-1 weight is not zero.</rdfs:comment>
+    <cov:clauseNumber>3-2-ignorables</cov:clauseNumber>
+    <rdfs:label xml:lang="en">primary collation element</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A44"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A39">
+    <rdf:rest rdf:nodeID="A46"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#QuaternaryCollationElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A47">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#SimpleMapping"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#DiscontiguousMatch">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A contraction match that skips unblocked non-starters so canonically equivalent inputs still match.</rdfs:comment>
+    <rdfs:label xml:lang="en">discontiguous match</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ContiguousMatch"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ContractionMatch"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#ParametricSetting">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A choice an implementation applies while it builds sort keys, including variable weighting and backward accents. The default is forward at every level.</rdfs:comment>
+    <cov:clauseNumber>3-8-parametric-settings</cov:clauseNumber>
+    <rdfs:label xml:lang="en">parametric setting</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#conditionId">
+    <rdfs:comment xml:lang="en">The condition token, such as WF1.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#WellFormednessCondition"/>
+    <rdfs:label xml:lang="en">condition id</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#ImplicitWeight">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A primary weight derived from a code point's scalar value and a script base, for ideographs and other ranges the table does not list one by one. The arithmetic is not an OWL restriction. The base values live in the default table's data file.</rdfs:comment>
+    <cov:clauseNumber>10-1-3-implicit-weights</cov:clauseNumber>
+    <rdfs:label xml:lang="en">implicit weight</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationWeight"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#NonIgnorableWeight"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasQuaternaryWeight"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#LevelEquality">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. Equality of two collation elements at one level, which includes equality at every earlier level.</rdfs:comment>
+    <cov:clauseNumber>3-7-1-equality</cov:clauseNumber>
+    <rdfs:label xml:lang="en">level equality</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasOutputElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#DucatWeightBand">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. One band of the default table's primary order, from ignorable and variable weights up through regular, implicit, trailing, and reserved weights. Trailing and reserved primaries are not reordered.</rdfs:comment>
+    <cov:clauseNumber>6-3-overall-order-of-ducet</cov:clauseNumber>
+    <rdfs:label xml:lang="en">DUCET weight band</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A36">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#NonIgnorableWeight"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasTertiaryWeight"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#VariableWeightInterleaving">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. Primary weights of variable elements are not interleaved with other primary weights. A primary weight between two variable primaries is itself variable.</rdfs:comment>
+    <cov:clauseNumber>4-2-interleaving</cov:clauseNumber>
+    <rdfs:label xml:lang="en">variable-weight interleaving constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#Contraction">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A many-to-one mapping or a many-to-many mapping. The input sequence is weighed as one lookup.</rdfs:comment>
+    <cov:clauseNumber>3-3-3-contractions</cov:clauseNumber>
+    <rdfs:label xml:lang="en">contraction</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A8"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementMapping"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ManyToManyMapping"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#MappingSource">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The input side of one collation element mapping: one matched character or one character in a matched sequence. It is not a class of the Unicode character repertoire.</rdfs:comment>
+    <rdfs:label xml:lang="en">mapping source</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A48">
+    <owl:unionOf rdf:nodeID="A32"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#IgnorableCollationElement">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A collation element that is not a primary collation element. The zero level-1 weight is the cover.</rdfs:comment>
+    <cov:clauseNumber>3-2-ignorables</cov:clauseNumber>
+    <rdfs:label xml:lang="en">ignorable collation element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#PrimaryCollationElement"/>
+    <owl:equivalentClass rdf:nodeID="A48"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ignoreSp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#NonStarter">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A matched source whose canonical combining class, in the cited character database, is not zero.</rdfs:comment>
+    <rdfs:label xml:lang="en">non-starter</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#MappingSource"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#DeterministicSort">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: EventType. An event in which a sort uses a tie-break beyond the algorithm's equality so that the output order is unique.</rdfs:comment>
+    <cov:clauseNumber>a-2-deterministic-sort</cov:clauseNumber>
+    <rdfs:label xml:lang="en">deterministic sort</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#DefaultUnicodeCollationElementTable">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The default table shipped with one version of the algorithm. Code points it does not list receive derived weights. It is not a language-specific tailoring.</rdfs:comment>
+    <cov:clauseNumber>6-default-unicode-collation-element-table</cov:clauseNumber>
+    <rdfs:label xml:lang="en">default Unicode collation element table</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementTable"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#SortKeyMerge">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: EventType. An event in which separately computed sort keys are merged. It is not one of the four steps a conformance claim must reproduce.</rdfs:comment>
+    <cov:clauseNumber>1-6-merging-sort-keys</cov:clauseNumber>
+    <rdfs:label xml:lang="en">sort key merge</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A49">
+    <owl:members rdf:nodeID="A47"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#VariableCollationElement">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A primary collation element whose level-1 weight is low but not zero, in the band the table reserves for variable weighting. Not every primary element is variable. The lowest primary weight reserved for U+FFFE is not variable.</rdfs:comment>
+    <cov:clauseNumber>4-variable-weighting</cov:clauseNumber>
+    <rdfs:label xml:lang="en">variable collation element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#PrimaryCollationElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementArrayFormation">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: EventType. An event in which an input is walked to produce a collation element array, contractions before simple mappings, including discontiguous matches. The walk order is not an OWL control structure.</rdfs:comment>
+    <cov:clauseNumber>7-2-produce-collation-element-arrays</cov:clauseNumber>
+    <rdfs:label xml:lang="en">collation element array formation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#MappingSource"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasMappingSource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#CollationDataFile">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A data file that carries the default table or the conformance tests for one version. The line grammar is not an OWL axiom.</rdfs:comment>
+    <rdfs:label xml:lang="en">collation data file</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#CollationFolding">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: EventType. An event in which a string is reduced to the weight information a search uses, so that strings equal at the chosen strength fold together.</rdfs:comment>
+    <cov:clauseNumber>11-1-collation-folding</cov:clauseNumber>
+    <rdfs:label xml:lang="en">collation folding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasOutputElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#ImplicitWeightMapping">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A mapping derived by rule for a code point the table does not list.</rdfs:comment>
+    <rdfs:label xml:lang="en">implicit weight mapping</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ExplicitWeightMapping"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementMapping"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A45">
+    <owl:oneOf rdf:nodeID="A34"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#hasQuaternaryWeight">
+    <rdfs:comment xml:lang="en">The level-4 weight of a collation element, when the table uses a fourth level.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationWeight"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <rdfs:label xml:lang="en">has quaternary weight</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightZero"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasSecondaryWeight"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#supportsCollationLevel">
+    <rdfs:comment xml:lang="en">A level the implementation can use when it builds sort keys.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationLevel"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#ConformantImplementation"/>
+    <rdfs:label xml:lang="en">supports collation level</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#AsymmetricSearch">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A search in which the pattern and the target are not folded by the same rule, so a mark in the target can be ignored when the pattern has no mark.</rdfs:comment>
+    <cov:clauseNumber>11-2-asymmetric-search</cov:clauseNumber>
+    <rdfs:label xml:lang="en">asymmetric search</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#SearchingAndMatching"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A46">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CompletelyIgnorableCollationElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#StableSort">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: EventType. An event in which a sort preserves the original order of items whose keys compare equal. The algorithm's comparison does not by itself provide that preservation.</rdfs:comment>
+    <cov:clauseNumber>stable-sort</cov:clauseNumber>
+    <rdfs:label xml:lang="en">stable sort</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#CollationRun">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: EventType. An event in which two inputs are ordered by normalizing them, building collation element arrays, forming sort keys, and comparing those keys.</rdfs:comment>
+    <cov:clauseNumber>7-main-algorithm</cov:clauseNumber>
+    <rdfs:label xml:lang="en">collation run</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElement"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasOutputElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#ContractionBreaker">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A starter that maps to a completely ignorable element and is placed inside a sequence so the sequence is not a contraction match.</rdfs:comment>
+    <cov:clauseNumber>8-3-use-of-combining-grapheme-joiner</cov:clauseNumber>
+    <rdfs:label xml:lang="en">contraction breaker</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#MappingSource"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#WellFormednessCondition">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. One of the five conditions a well-formed table meets. No owner axiom of markup:Constraint is false of this class.</rdfs:comment>
+    <cov:clauseNumber>5-well-formedness-of-collation-element-tables</cov:clauseNumber>
+    <rdfs:label xml:lang="en">well-formedness condition</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A37">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightZero"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasSecondaryWeight"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#blanked"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#BlockingContext">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A source standing between two others and stopping a discontiguous match, because its combining class is zero or is at least the class of the later source.</rdfs:comment>
+    <rdfs:label xml:lang="en">blocking context</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#TertiaryWeight">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A level-3 weight. Case and compatibility distinctions that share primary and secondary weights are carried here.</rdfs:comment>
+    <cov:clauseNumber>10-2-tertiary-weight-table</cov:clauseNumber>
+    <rdfs:label xml:lang="en">tertiary weight</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationWeight"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#WellFormedCollationElementTable">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A table whose elements share one level count, whose rows do not assign two elements to the same source, and which meets the five well-formedness conditions. The cross-row numeric inequalities are the condition individuals, not arithmetic axioms.</rdfs:comment>
+    <rdfs:label xml:lang="en">well-formed collation element table</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationElementTable"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#CanonicalEquivalence">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A string ordering in which canonically equivalent inputs compare equal. The normalization form itself stays with the cited normalization annex. No owner axiom of string ordering is false of this class: equality at every level still is not bit identity.</rdfs:comment>
+    <cov:clauseNumber>1-2-canonical-equivalence</cov:clauseNumber>
+    <rdfs:label xml:lang="en">canonical equivalence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#StringOrdering"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#hasDataFile">
+    <rdfs:comment xml:lang="en">A file that publishes the default table for that version.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationDataFile"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#DefaultUnicodeCollationElementTable"/>
+    <rdfs:label xml:lang="en">has data file</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#Tailoring">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: EventType. An event in which a base collation element table is changed into a tailored table. Parametric choices and added contractions are both tailorings.</rdfs:comment>
+    <cov:clauseNumber>8-tailoring</cov:clauseNumber>
+    <rdfs:label xml:lang="en">tailoring</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#ReservedWeight">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A primary weight the algorithm keeps for special elements, including the lowest primary weight, which is not variable, and the high weights used for the replacement and noncharacter sentinels.</rdfs:comment>
+    <cov:clauseNumber>10-1-5-reserved-weights</cov:clauseNumber>
+    <rdfs:label xml:lang="en">reserved weight</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#CollationWeight"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax10#VariableWeighting">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. One of the three current options for variable collation elements: non-ignorable, blanked, or shifted. Shift-Trimmed is not a current option.</rdfs:comment>
+    <cov:clauseNumber>4-variable-weighting</cov:clauseNumber>
+    <rdfs:label xml:lang="en">variable weighting</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A25"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#weightZero"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax10#hasTertiaryWeight"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+</rdf:RDF>
