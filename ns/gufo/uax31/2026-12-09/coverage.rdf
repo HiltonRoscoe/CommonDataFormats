@@ -1,0 +1,156 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:uax31="https://hiltonroscoe.com/ns/gufo/uax31#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-4-2-1-user-defined-operators">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3c"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>4-2-1-user-defined-operators</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#coverage">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31/2026-12-05/coverage"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31/2026-12-09/coverage"/>
+    <rdfs:comment xml:lang="en">One registry entry per manifest leaf. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Unicode Identifiers and Syntax clause coverage</dc:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-5-1-1-modifications-for-characters-that-behave-like-combining-marks">
+    <cov:nonAxiomatizationRationale>Characters that behave like combining marks under NFKC are a derived set in the character database for Unicode 18.0.0. The walk that builds XID_Start from ID_Start reads that set. OWL 2 DL does not state the walk.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>5-1-1-modifications-for-characters-that-behave-like-combining-marks</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-4-1-1-bidirectional-ordering">
+    <cov:nonAxiomatizationRationale>Bidirectional ordering of identifiers is the algorithm of UAX #9, which this ontology cites and does not import. Re-axiomatizing that algorithm would put UAX #9 classes in this namespace.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>4-1-1-bidirectional-ordering</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-2-default-identifiers">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#IdentifierSyntax"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>2-default-identifiers</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-7-2-emoji-profile">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#emojiProfile"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>7-2-emoji-profile</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-7-1-mathematical-compatibility-notation-profile">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#mathematicalCompatibility"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>7-1-mathematical-compatibility-notation-profile</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-4-2-syntax">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3b"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>4-2-syntax</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-5-normalization-and-case">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#ConformanceRequirement"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>5-normalization-and-case</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-5-1-3-identifier-closure-under-normalization">
+    <cov:nonAxiomatizationRationale>Identifier closure under normalization walks decomposition mappings so that a normalized identifier stays inside the identifier characters. UAX #15 is cited and not imported, and the mappings are the character database. OWL 2 DL does not state that walk.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>5-1-3-identifier-closure-under-normalization</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-4-whitespace-and-syntax">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>4-whitespace-and-syntax</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-4-1-3-contexts-for-ignorable-format-controls">
+    <cov:nonAxiomatizationRationale>The contexts are sequences of ignorable format controls around identifiers. OWL 2 DL does not state those sequences, and the controls are code points in the character database.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>4-1-3-contexts-for-ignorable-format-controls</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-7-3-default-ignorable-exclusion-profile">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#defaultIgnorableExclusion"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>7-3-default-ignorable-exclusion-profile</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-4-1-whitespace">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r3a"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>4-1-whitespace</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-5-1-2-modifications-for-irregularly-decomposing-characters">
+    <cov:nonAxiomatizationRationale>Irregular decomposition is a property of particular characters in the Unicode 18.0.0 decomposition mappings specified by UAX #44. OWL 2 DL does not state those mappings.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>5-1-2-modifications-for-irregularly-decomposing-characters</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-1-1-stability">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#PermittedCategoryChange"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>1-1-stability</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-4-3-pattern-syntax">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#ImmutableLexicalProperty"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>4-3-pattern-syntax</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-6-hashtag-identifiers">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#HashtagMarker"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>6-hashtag-identifiers</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-3-immutable-identifiers">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#r2"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>3-immutable-identifiers</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-1-4-conformance">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#ConformanceRequirement"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>1-4-conformance</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-2-4-specific-character-adjustments">
+    <cov:nonAxiomatizationRationale>The recommended scripts, the excluded scripts, the limited-use scripts, and the optional start, medial, and continue characters are code-point tables for Unicode 18.0.0. Membership is defined by the character database specified in UAX #44. OWL 2 DL does not state that table.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>2-4-specific-character-adjustments</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-7-standard-profiles">
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax31#StandardProfile"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>7-standard-profiles</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-5-2-1-edge-cases-for-folding">
+    <cov:nonAxiomatizationRationale>Case-fold edge cases are rows of the Unicode 18.0.0 case-fold data. The case-insensitive requirements are encoded. The rows themselves are not a closed enumeration independent of that data.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>5-2-1-edge-cases-for-folding</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax31#Coverage-4-1-2-required-spaces">
+    <cov:nonAxiomatizationRationale>A required space is an order between lexical elements. OWL 2 DL does not state that order, and the boundary characters are the pattern white-space set in the character database.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>4-1-2-required-spaces</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+</rdf:RDF>
