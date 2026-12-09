@@ -1,0 +1,742 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:infoset="https://hiltonroscoe.com/ns/gufo/infoset#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:soap="https://hiltonroscoe.com/ns/gufo/soap#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#RelayAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#ReceiverCode">
+    <skos:definition xml:lang="en">The code used when the receiver failed for a reason that is not attributed to the sender.</skos:definition>
+    <rdfs:label xml:lang="en">Receiver</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#StandardFaultCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#hasRole">
+    <skos:definition xml:lang="en">Relates a SOAP node to a role it assumes.</skos:definition>
+    <rdfs:label xml:lang="en">has role</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapRole"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapNode"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#SupportedEnvelope">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5-4-7-2-soap-supportedenvelope-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element information item that names one envelope version a node supports.</skos:definition>
+    <rdfs:label xml:lang="en">supported envelope</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#MustUnderstandAttribute">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The per-block check order is not a second class.</rdfs:comment>
+    <cov:clauseNumber>5-2-3-soap-mustunderstand-attribute</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute information item that marks a header block as mandatory for its targeted role.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP mustUnderstand attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#FaultRoleElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#MessageExchangePattern">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#MessageExchange"/>
+    <rdfs:comment xml:lang="en">Types, then gufo:Type. It categorizes soap:MessageExchange. Each instance subclasses soap:MessageExchange.</rdfs:comment>
+    <cov:clauseNumber>3-2-soap-message-exchange-patterns-meps</cov:clauseNumber>
+    <skos:definition xml:lang="en">A higher-order type whose instances classify message exchanges. The pattern is not itself an exchange.</skos:definition>
+    <rdfs:label xml:lang="en">message exchange pattern</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#MessageExchange"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#FaultText"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#UriValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The owner axiom that is false of this class: uri:URI matches the generic URI syntax. A relative value does not match that syntax. Not a subclass of uri:URI. ontology/alignment.ttl states markup:alignsWith. This module does not import https://hiltonroscoe.com/ns/gufo/uri#.</rdfs:comment>
+    <cov:clauseNumber>6-use-of-uris-in-soap</cov:clauseNumber>
+    <skos:definition xml:lang="en">A formatted string SOAP uses as an identifier. In the envelope and encoding namespaces it may be relative or absolute.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP URI value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SupportedEnvelope"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#ProtocolBinding">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The binding is not the transmission event.</rdfs:comment>
+    <cov:clauseNumber>4-2-binding-framework</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set for carrying a SOAP message in one underlying protocol.</skos:definition>
+    <rdfs:label xml:lang="en">protocol binding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#Envelope">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="A6"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ProcessingInstructionInformationItem"/>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom of an element information item is false of this class. It is not the markup element.</rdfs:comment>
+    <rdfs:label xml:lang="en">SOAP envelope</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#CommentInformationItem"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <cov:clauseNumber>1-5-2-data-encapsulation-concepts</cov:clauseNumber>
+    <skos:definition xml:lang="en">The element information item that is the document element of a SOAP message, with at most one header and exactly one body.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#UpgradeHeaderBlock">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Also an instance of soap:HeaderBlockType, and a subclass of soap:HeaderBlock.</rdfs:comment>
+    <cov:clauseNumber>5-4-7-1-soap-upgrade-header-block</cov:clauseNumber>
+    <skos:definition xml:lang="en">A header block that lists the envelope versions a node supports after a version mismatch.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP upgrade header block</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#HeaderBlock"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#HeaderBlockType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#MustUnderstandAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#performedBy">
+    <skos:definition xml:lang="en">Relates a processing run to the node that performs it.</skos:definition>
+    <rdfs:label xml:lang="en">performed by</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapNode"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#MessageProcessing"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#nextRole">
+    <rdfs:label xml:lang="en">http://www.w3.org/2003/05/soap-envelope/role/next</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#FaultSubcode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#RelayedInformationSet">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom of an information set is false of this class. The selection steps are not a second class.</rdfs:comment>
+    <cov:clauseNumber>2-7-2-1-relayed-infoset</cov:clauseNumber>
+    <skos:definition xml:lang="en">The information set an intermediary forwards, after the blocks it must remove have been dropped.</skos:definition>
+    <rdfs:label xml:lang="en">relayed information set</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationSet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#HeaderBlock"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#FaultRoleElement">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5-4-4-soap-role-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">The element information item that names the role in which the faulting node was acting.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP fault role element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#targetsRole">
+    <skos:definition xml:lang="en">Relates a header block to the role it is aimed at.</skos:definition>
+    <rdfs:label xml:lang="en">targets role</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapRole"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#HeaderBlock"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#lexicalBoolean">
+    <skos:definition xml:lang="en">The boolean carried by a mustUnderstand or relay attribute information item.</skos:definition>
+    <rdfs:label xml:lang="en">lexical boolean</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:nodeID="A14"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#ReceiverCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#ultimateReceiverRole">
+    <rdfs:label xml:lang="en">http://www.w3.org/2003/05/soap-envelope/role/ultimateReceiver</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#hasHeader">
+    <skos:definition xml:lang="en">Relates an envelope to its header element information item.</skos:definition>
+    <rdfs:label xml:lang="en">has header</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#Header"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#Envelope"/>
+    <rdfs:subPropertyOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#SoapConstraint">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>1-2-conformance</cov:clauseNumber>
+    <skos:definition xml:lang="en">A rule a SOAP node or a SOAP message is held to. The rule is the same for every subject.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#MessageProcessing">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The node is not this event.</rdfs:comment>
+    <cov:clauseNumber>2-6-processing-soap-messages</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which one SOAP node processes one received message.</skos:definition>
+    <rdfs:label xml:lang="en">message processing</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#FaultNodeElement">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The element is not the node.</rdfs:comment>
+    <cov:clauseNumber>5-4-3-soap-node-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">The element information item that names the node which generated a fault.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP fault node element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#Header"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#hasHeader"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#SoapReceiver">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Role.</rdfs:comment>
+    <cov:clauseNumber>1-5-3-message-sender-and-receiver-concepts</cov:clauseNumber>
+    <skos:definition xml:lang="en">A SOAP node in its role of accepting a message.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP receiver</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#FaultCodeElement">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The code value is not this element.</rdfs:comment>
+    <cov:clauseNumber>5-4-6-soap-fault-codes</cov:clauseNumber>
+    <skos:definition xml:lang="en">The element information item that holds the fault code and its nested subcodes.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP fault code element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#Envelope"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <owl:unionOf rdf:nodeID="A18"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#hasBody">
+    <skos:definition xml:lang="en">Relates an envelope to its body element information item.</skos:definition>
+    <rdfs:label xml:lang="en">has body</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#Body"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#Envelope"/>
+    <rdfs:subPropertyOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#RelayAttribute">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5-2-4-soap-relay-attribute</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute information item that says whether a header block is forwarded when the receiver does not process it.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP relay attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#ActiveIntermediary">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Role.</rdfs:comment>
+    <cov:clauseNumber>2-7-3-soap-active-intermediaries</cov:clauseNumber>
+    <skos:definition xml:lang="en">An intermediary that does more than the forwarding relay, under a feature it implements.</skos:definition>
+    <rdfs:label xml:lang="en">active intermediary</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapIntermediary"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#DataEncodingUnknown"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#MustUnderstandCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#Relaying">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The header rewrite is not stated as a class.</rdfs:comment>
+    <cov:clauseNumber>2-7-1-relaying-soap-header-blocks</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which an intermediary forwards a message toward the next node.</skos:definition>
+    <rdfs:label xml:lang="en">relaying</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#hasHeaderBlock">
+    <skos:definition xml:lang="en">Relates a header to one header block.</skos:definition>
+    <rdfs:label xml:lang="en">has header block</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#HeaderBlock"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#Header"/>
+    <rdfs:subPropertyOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#ForwardingIntermediary">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Role. The relay itself is soap:Relaying.</rdfs:comment>
+    <cov:clauseNumber>2-7-3-soap-active-intermediaries</cov:clauseNumber>
+    <skos:definition xml:lang="en">An intermediary whose relay keeps the message infoset except for the blocks it is required to remove.</skos:definition>
+    <rdfs:label xml:lang="en">forwarding intermediary</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapIntermediary"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#Header"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#hasBodyChild">
+    <skos:definition xml:lang="en">Relates a body to one body child.</skos:definition>
+    <rdfs:label xml:lang="en">has body child</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#BodyChild"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#Body"/>
+    <rdfs:subPropertyOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#Header">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>1-5-2-data-encapsulation-concepts</cov:clauseNumber>
+    <skos:definition xml:lang="en">The optional element information item that carries header blocks.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP header</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#FaultDetail">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5-4-5-1-soap-detail-entry</cov:clauseNumber>
+    <skos:definition xml:lang="en">The element information item that carries application detail entries for a fault.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP fault detail</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#FaultValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#BodyChild">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5-3-1-soap-body-child-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element information item carried as a child of the body.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP body child</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#Body"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#hasBody"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#FaultReason">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5-4-2-1-soap-text-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">The element information item that carries human-readable texts for a fault.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP fault reason</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#SenderCode">
+    <skos:definition xml:lang="en">The code used when the message was incorrectly formed or lacked required information.</skos:definition>
+    <rdfs:label xml:lang="en">Sender</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#StandardFaultCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#FaultText">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5-4-2-1-soap-text-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">One language-specific text element inside a fault reason.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP fault text</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#Fault">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#ProcessingFailure"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The element is not the processing failure.</rdfs:comment>
+    <cov:clauseNumber>1-5-2-data-encapsulation-concepts</cov:clauseNumber>
+    <skos:definition xml:lang="en">A body child that carries the code, reason, and optional node, role, and detail of a failure.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP fault</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#BodyChild"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#FaultSubcode">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5-4-1-2-soap-subcode-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">The element information item that nests a more specific code under a fault code.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP fault subcode</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#UltimateReceiver">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Role.</rdfs:comment>
+    <cov:clauseNumber>2-2-soap-roles-and-soap-nodes</cov:clauseNumber>
+    <skos:definition xml:lang="en">The receiver named as the last node on a message path.</skos:definition>
+    <rdfs:label xml:lang="en">ultimate receiver</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapReceiver"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#noneRole">
+    <rdfs:label xml:lang="en">http://www.w3.org/2003/05/soap-envelope/role/none</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#HeaderBlock">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A header-block type classifies these items and is not one of them.</rdfs:comment>
+    <cov:clauseNumber>5-2-1-soap-header-block</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element information item carried in the header and aimed at a role.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP header block</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#VersionMismatch">
+    <skos:definition xml:lang="en">The code used when the envelope namespace is not the one this node handles.</skos:definition>
+    <rdfs:label xml:lang="en">VersionMismatch</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#StandardFaultCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#encodingNamespaceName">
+    <rdfs:label xml:lang="en">http://www.w3.org/2003/05/soap-encoding</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#UriValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#FaultCodeElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#FaultDetail"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#SoapSender">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Role.</rdfs:comment>
+    <cov:clauseNumber>1-5-3-message-sender-and-receiver-concepts</cov:clauseNumber>
+    <skos:definition xml:lang="en">A SOAP node in its role of transmitting a message.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP sender</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#VersionMismatch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#specifiesHeaderBlock">
+    <skos:definition xml:lang="en">Relates a module to a header block type it defines.</skos:definition>
+    <rdfs:label xml:lang="en">specifies header block</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#HeaderBlockType"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapModule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#DataEncodingUnknown">
+    <skos:definition xml:lang="en">The code used when an encoding identifier in scope is not supported.</skos:definition>
+    <rdfs:label xml:lang="en">DataEncodingUnknown</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#StandardFaultCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#hasCodeValue">
+    <skos:definition xml:lang="en">Relates a fault value element to the fault code it carries.</skos:definition>
+    <rdfs:label xml:lang="en">has code value</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#FaultCode"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#FaultValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#EncodingStyleAttribute">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The list grammar is not a second class.</rdfs:comment>
+    <cov:clauseNumber>5-1-1-soap-encodingstyle-attribute</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute information item that lists the encoding identifiers in scope for an element.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP encodingStyle attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#HeaderBlockType">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#HeaderBlock"/>
+    <rdfs:comment xml:lang="en">Types, then gufo:Type. It categorizes soap:HeaderBlock. Each instance subclasses soap:HeaderBlock. There is no local classifies property.</rdfs:comment>
+    <cov:clauseNumber>3-3-soap-modules</cov:clauseNumber>
+    <skos:definition xml:lang="en">A higher-order type whose instances classify header blocks. The type is not a header block.</skos:definition>
+    <rdfs:label xml:lang="en">header block type</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#HeaderBlock"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#FaultCode">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5-4-6-soap-fault-codes</cov:clauseNumber>
+    <skos:definition xml:lang="en">A qualified name used as the value of a fault. It is not the element that spells it.</skos:definition>
+    <rdfs:label xml:lang="en">fault code</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#FaultCodeElement"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#SoapLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The recommendation is an object. This class is the rule-set.</rdfs:comment>
+    <cov:clauseNumber>1-2-conformance</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set for a SOAP message, its processing, and the features a binding supplies.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#RoleAttribute">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5-2-2-soap-role-attribute</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute information item that carries the role a header block targets.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP role attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#FaultNodeElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#Body">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2-5-structure-and-interpretation-of-soap-bodies</cov:clauseNumber>
+    <skos:definition xml:lang="en">The element information item that carries the body children of a message.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP body</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#NotUnderstoodHeaderBlock">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Also an instance of soap:HeaderBlockType, and a subclass of soap:HeaderBlock.</rdfs:comment>
+    <cov:clauseNumber>5-4-8-1-soap-notunderstood-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">A header block that names a mandatory block the receiver did not understand.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP NotUnderstood header block</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#HeaderBlock"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#HeaderBlockType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#Fault"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#InitialSender">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Role.</rdfs:comment>
+    <cov:clauseNumber>1-5-3-message-sender-and-receiver-concepts</cov:clauseNumber>
+    <skos:definition xml:lang="en">The sender that originates a message path.</skos:definition>
+    <rdfs:label xml:lang="en">initial sender</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapSender"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#ProcessingFailure">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The fault element is not this situation.</rdfs:comment>
+    <cov:clauseNumber>2-6-processing-soap-messages</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which a SOAP node cannot continue under a SOAP constraint.</skos:definition>
+    <rdfs:label xml:lang="en">processing failure</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#StandardFaultCode">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5-4-6-soap-fault-codes</cov:clauseNumber>
+    <skos:definition xml:lang="en">One of the five fault codes this recommendation defines for the envelope namespace.</skos:definition>
+    <rdfs:label xml:lang="en">standard fault code</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A27"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#FaultCode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#SoapIntermediary">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Role.</rdfs:comment>
+    <cov:clauseNumber>1-5-3-message-sender-and-receiver-concepts</cov:clauseNumber>
+    <skos:definition xml:lang="en">A node that is both a receiver and a sender along one message path.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP intermediary</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapReceiver"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapSender"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#messaging">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/soap/2026-12-09/messaging"/>
+    <rdfs:comment xml:lang="en">
+        Part 1 constructs. Particular, then stereotype, on every class.
+        SoapLanguage, SoapConstraint, UriValue, SoapRole, the element and
+        attribute information items, HeaderBlockType's base, SoapFeature,
+        SoapModule, ProtocolBinding, RelayedInformationSet, StandardFaultCode:
+        abstract individual, then gufo:AbstractIndividualType, except
+        HeaderBlockType and MessageExchangePattern, which are gufo:Type only.
+        SoapNode and its roles: object, then gufo:Kind or gufo:Role.
+        MessageProcessing, Relaying, MessageExchange: event, then gufo:EventType.
+        ProcessingFailure: situation, then gufo:SituationType.
+        No owner axiom of an element information item is false of Envelope,
+        Header, Body, HeaderBlock, or Fault.
+    </rdfs:comment>
+    <rdfs:label xml:lang="en">SOAP messaging</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <owl:members rdf:nodeID="A16"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#RelayAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#SoapNode">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#UriValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">A processor that sends, receives, or relays a SOAP message under this recommendation.</skos:definition>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. No finer gUFO class applies: a node is not a functional complex, a collection, or a quantity.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#MessageProcessing"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#MessageExchange"/>
+    <rdfs:label xml:lang="en">SOAP node</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <cov:clauseNumber>2-1-soap-nodes</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#namesRole">
+    <skos:definition xml:lang="en">Relates a role attribute to the role value it carries.</skos:definition>
+    <rdfs:label xml:lang="en">names role</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapRole"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#RoleAttribute"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#SoapFeature">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A feature is not the exchange that uses it.</rdfs:comment>
+    <cov:clauseNumber>1-5-1-protocol-concepts</cov:clauseNumber>
+    <skos:definition xml:lang="en">A named extension contract, identified by a URI value, that a binding or a module can supply.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP feature</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#EncodingStyleAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <owl:members rdf:nodeID="A30"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#MessageExchange">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType.</rdfs:comment>
+    <cov:clauseNumber>3-2-soap-message-exchange-patterns-meps</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which SOAP nodes exchange one message under a message exchange pattern.</skos:definition>
+    <rdfs:label xml:lang="en">message exchange</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#RoleAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#SoapModule">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A module is not a header block. Header block types are soap:HeaderBlockType.</rdfs:comment>
+    <cov:clauseNumber>3-3-soap-modules</cov:clauseNumber>
+    <skos:definition xml:lang="en">A specification of the syntax and semantics of one or more header blocks.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP module</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#DetailEntry"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#QNameAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#MustUnderstandCode">
+    <skos:definition xml:lang="en">The code used when a mandatory header block was not understood.</skos:definition>
+    <rdfs:label xml:lang="en">MustUnderstand</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#StandardFaultCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#FaultValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5-4-1-1-soap-value-element-with-code-parent</cov:clauseNumber>
+    <skos:definition xml:lang="en">The element information item whose value is one fault code.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP fault value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#MustUnderstandAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#Body"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#SoapRole">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The role is not the node.</rdfs:comment>
+    <cov:clauseNumber>2-2-soap-roles-and-soap-nodes</cov:clauseNumber>
+    <skos:definition xml:lang="en">A URI value that names a function a SOAP node can assume for a message.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP role</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#UriValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#FaultReason"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <owl:oneOf rdf:nodeID="A26"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SenderCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#DetailEntry">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5-4-5-1-soap-detail-entry</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element information item carried in the fault detail.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP detail entry</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#QNameAttribute">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5-4-7-3-soap-qname-attribute</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute information item that carries a qualified name on an upgrade or NotUnderstood block.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP qname attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#envelopeNamespaceName">
+    <rdfs:label xml:lang="en">http://www.w3.org/2003/05/soap-envelope</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#UriValue"/>
+  </rdf:Description>
+</rdf:RDF>

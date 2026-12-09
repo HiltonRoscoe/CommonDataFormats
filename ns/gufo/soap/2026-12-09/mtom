@@ -1,0 +1,51 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:soap="https://hiltonroscoe.com/ns/gufo/soap#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#HttpOptimizationFeature">
+    <rdfs:comment xml:lang="en">An individual of soap:SoapFeature. The send and receive tables are not this individual.</rdfs:comment>
+    <cov:clauseNumber>4-2-http-soap-transmission-optimization-feature-name</cov:clauseNumber>
+    <skos:definition xml:lang="en">The feature that supplies the abstract optimization feature over the SOAP HTTP binding.</skos:definition>
+    <rdfs:label xml:lang="en">HTTP SOAP transmission optimization feature</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#OptimizationFeature">
+    <rdfs:comment xml:lang="en">An individual of soap:SoapFeature. Not an XOP package. https://hiltonroscoe.com/ns/gufo/xop# is not imported.</rdfs:comment>
+    <cov:clauseNumber>2-2-abstract-soap-transmission-optimization-feature-name</cov:clauseNumber>
+    <skos:definition xml:lang="en">The feature that selects a more compact transmission of a SOAP message when a binding can supply one.</skos:definition>
+    <rdfs:label xml:lang="en">abstract SOAP transmission optimization feature</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#OptimizedTransmission">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The package format belongs to XOP, which is not declared here.</rdfs:comment>
+    <cov:clauseNumber>2-3-4-binding-optimizations-at-intermediaries</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a binding sends or receives a SOAP message under the optimization feature.</skos:definition>
+    <rdfs:label xml:lang="en">optimized transmission</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#mtom">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/soap/2026-12-09/mtom"/>
+    <rdfs:comment xml:lang="en">
+        MTOM. OptimizationFeature and HttpOptimizationFeature are SOAP features.
+        OptimizedTransmission is an event. The XOP package is not a class here.
+    </rdfs:comment>
+    <rdfs:label xml:lang="en">SOAP MTOM</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>
