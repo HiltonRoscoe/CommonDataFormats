@@ -28,8 +28,8 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#NoFaults"/>
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#MessageTriggersFault"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#OperationSafety">
     <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind. The value uses wsdl:hasSafetyValue.</rdfs:comment>
@@ -37,7 +37,7 @@
     <skos:definition xml:lang="en">A boolean quality of an interface operation that says invoking it does not obligate the service to change state.</skos:definition>
     <rdfs:label xml:lang="en">operation safety</rdfs:label>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#InterfaceOperation"/>
-    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -47,7 +47,7 @@
     <cov:clauseNumber>MEPTermination-2006</cov:clauseNumber>
     <skos:definition xml:lang="en">The closed set of rules for how a fault interacts with a message: the fault replaces the message, the message triggers a fault, or no fault is propagated.</skos:definition>
     <rdfs:label xml:lang="en">fault propagation rule</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A2"/>
+    <owl:equivalentClass rdf:nodeID="A3"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -57,7 +57,7 @@
     <cov:clauseNumber>6-10-2-relationship-to-wsdl-component-model</cov:clauseNumber>
     <skos:definition xml:lang="en">A boolean quality of an HTTP binding that says the binding uses cookies.</skos:definition>
     <rdfs:label xml:lang="en">HTTP cookie use</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -75,6 +75,10 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#MessageExchangePattern"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:oneOf rdf:nodeID="A6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#hasHttpHeader">
     <cov:clauseNumber>6-6-2-relationship-to-wsdl-component-model</cov:clauseNumber>
     <skos:definition xml:lang="en">Relates an HTTP binding component to a header declaration.</skos:definition>
@@ -82,10 +86,6 @@
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#HttpHeaderDeclaration"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Component"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:oneOf rdf:nodeID="A5"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#MessageTriggersFault">
     <rdfs:label xml:lang="en">message triggers fault</rdfs:label>
@@ -110,6 +110,12 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#HttpMethod"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#InterfaceOperation"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#soapUnderlyingProtocol">
     <cov:clauseNumber>5-5-1-description</cov:clauseNumber>
     <skos:definition xml:lang="en">The IRI of the transport under a SOAP binding.</skos:definition>
@@ -126,9 +132,11 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Component"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#HttpGet"/>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#HttpBinding"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#soapVersion">
     <cov:clauseNumber>5-4-1-description</cov:clauseNumber>
@@ -137,10 +145,6 @@
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#SoapBinding"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#HttpPost"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#IriStyle">
     <cov:clauseNumber>IRIStyle-2056</cov:clauseNumber>
@@ -153,7 +157,7 @@
     <cov:clauseNumber>6-4-1-http-method-selection</cov:clauseNumber>
     <skos:definition xml:lang="en">The closed set of HTTP methods the WSDL HTTP binding names: GET, POST, PUT, and DELETE.</skos:definition>
     <rdfs:label xml:lang="en">HTTP method</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A4"/>
+    <owl:equivalentClass rdf:nodeID="A5"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -175,6 +179,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#FaultReplacesMessage"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#usesCookies">
     <cov:clauseNumber>6-10-2-relationship-to-wsdl-component-model</cov:clauseNumber>
     <skos:definition xml:lang="en">The boolean value of an HTTP cookie-use quality.</skos:definition>
@@ -184,11 +192,9 @@
     <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#InterfaceOperation"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#HttpPost"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#httpLocation">
     <rdfs:comment xml:lang="en">The template is a string. Constructing the request IRI is a character-level procedure and is recorded.</rdfs:comment>
@@ -228,6 +234,14 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#HttpMethod"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#NoFaults"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#HttpPut"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#HttpBinding">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of wsdl:BindingType. No owner axiom of wsdl:Binding is false of this class.</rdfs:comment>
     <cov:clauseNumber>instance_data</cov:clauseNumber>
@@ -262,19 +276,9 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#components"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#HttpBinding"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:oneOf rdf:nodeID="A8"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#HttpPut"/>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#HttpDelete"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#hasSafetyValue">
     <cov:clauseNumber>OperationSafety-2027</cov:clauseNumber>
@@ -300,10 +304,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#MessageTriggersFault"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#RobustInOnly">
     <wsdl:patternIri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/ns/wsdl/robust-in-only</wsdl:patternIri>
@@ -357,14 +357,18 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#SoapBinding"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#InterfaceMessageReference"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:oneOf rdf:nodeID="A7"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#FaultReplacesMessage">
     <rdfs:label xml:lang="en">fault replaces message</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#FaultPropagationRule"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#HttpDelete"/>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#HttpGet"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#httpMethod">
     <cov:clauseNumber>6-4-1-http-method-selection</cov:clauseNumber>
@@ -382,10 +386,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#FaultReplacesMessage"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#soapAction">
     <cov:clauseNumber>SOAPAction-2075</cov:clauseNumber>

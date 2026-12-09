@@ -36,10 +36,6 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#WsdlLocationHint"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#OutDirection"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#MessageExchange">
     <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The exchange is not the description and not the processor.</rdfs:comment>
     <cov:clauseNumber>1-2-the-meaning-of-a-service-description</cov:clauseNumber>
@@ -84,6 +80,10 @@
     <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#NoneContent"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#BindingMessageReference">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
     <cov:clauseNumber>2-10-1-the-binding-message-reference-component</cov:clauseNumber>
@@ -101,14 +101,10 @@
     <skos:definition xml:lang="en">A relation that pulls components of another description in the same target namespace into this description.</skos:definition>
     <rdfs:label xml:lang="en">include</rdfs:label>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Component"/>
-    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#NoneContent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#importedNamespace">
     <cov:clauseNumber>Import-1083</cov:clauseNumber>
@@ -129,12 +125,6 @@
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#OperationStyle"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#InterfaceOperation"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Description"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#locationIri">
     <cov:clauseNumber>4-1-1-location-attribute-information-item-with-include-owner-element</cov:clauseNumber>
@@ -202,25 +192,31 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#Endpoint">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Binding"/>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The endpoint is not its address. The address is iri:IRI. No second IRI class is declared.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Service"/>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
     <skos:definition xml:lang="en">A network address at which a service offers the operations of one binding.</skos:definition>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Component"/>
-    <rdfs:subClassOf rdf:nodeID="A5"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="en">endpoint</rdfs:label>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
     <cov:clauseNumber>2-13-1-the-endpoint-component</cov:clauseNumber>
-    <rdfs:subClassOf rdf:nodeID="A6"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#AnyContent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#OtherContent">
     <rdfs:label xml:lang="en">other content</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#MessageContentModel"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:oneOf rdf:nodeID="A6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Description"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#hasFaultReference">
     <cov:clauseNumber>2-6-1-the-interface-fault-reference-component</cov:clauseNumber>
@@ -240,19 +236,15 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#Import">
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
-    <rdfs:subClassOf rdf:nodeID="A4"/>
     <rdfs:comment xml:lang="en">Particular: relator. Stereotype: gufo:Kind. It mediates two descriptions. It is not an XML Schema import.</rdfs:comment>
     <cov:clauseNumber>Import-1083</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdfs:label xml:lang="en">import</rdfs:label>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Component"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Include"/>
     <skos:definition xml:lang="en">A relation that makes components of a description in another namespace visible to this description.</skos:definition>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <owl:oneOf rdf:nodeID="A9"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#bindingTypeIri">
     <rdfs:comment xml:lang="en">The value is iri:IRI. No second IRI class is declared.</rdfs:comment>
@@ -270,6 +262,10 @@
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#InterfaceFault"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#InterfaceFaultReference"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#OtherContent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#hasBinding">
     <cov:clauseNumber>2-1-1-the-description-component</cov:clauseNumber>
@@ -295,22 +291,10 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Component"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Extension"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#OutDirection">
     <rdfs:label xml:lang="en">out</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Direction"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#endpointAddress"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#Component">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#MessageExchange"/>
@@ -349,6 +333,24 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#ElementContent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#OutDirection"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:oneOf rdf:nodeID="A11"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Description"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#bindingInterface">
     <cov:clauseNumber>2-7-2-2-interface-attribute-information-item-with-binding-owner-element</cov:clauseNumber>
     <skos:definition xml:lang="en">Relates a binding to the interface it concretizes.</skos:definition>
@@ -361,6 +363,12 @@
     <rdfs:label xml:lang="en">in</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Direction"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#endpointAddress"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#NoneContent">
     <rdfs:label xml:lang="en">no content</rdfs:label>
@@ -380,16 +388,20 @@
     <cov:clauseNumber>2-12-1-the-service-component</cov:clauseNumber>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Interface"/>
+    <rdfs:subClassOf rdf:nodeID="A12"/>
     <rdfs:label xml:lang="en">service</rdfs:label>
     <skos:definition xml:lang="en">A deployed implementation of one interface, offered at one or more endpoints.</skos:definition>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Component"/>
-    <rdfs:subClassOf rdf:nodeID="A11"/>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The service is not the interface.</rdfs:comment>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Description"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#InDirection"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#hasMessageReference">
     <cov:clauseNumber>2-5-1-the-interface-message-reference-component</cov:clauseNumber>
@@ -441,12 +453,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Interface"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#implementsInterface"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#WsdlLocationHint">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The pair is not a link relator. Both values are IRIs.</rdfs:comment>
     <cov:clauseNumber>Location-1092</cov:clauseNumber>
@@ -488,10 +494,6 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#MessageContentModel"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#InDirection"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#ApplicationWsdlXml">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. RFC 3023 is cited for the application/xml rules. No media-type class of that RFC is declared here.</rdfs:comment>
     <cov:clauseNumber>a-1-registration</cov:clauseNumber>
@@ -505,6 +507,12 @@
     <rdfs:label xml:lang="en">any content</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#MessageContentModel"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Extension"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#WsdlViolation">
     <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
@@ -527,12 +535,6 @@
     <cov:clauseNumber>2-11-1-the-binding-fault-reference-component</cov:clauseNumber>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#InterfaceFaultReference"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Binding"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#endpointBinding"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#hintNamespace">
     <cov:clauseNumber>Location-1092</cov:clauseNumber>
     <skos:definition xml:lang="en">The namespace IRI of a location hint.</skos:definition>
@@ -551,13 +553,9 @@
     <skos:definition xml:lang="en">A boolean quality of an extension that says a processor must understand the extension.</skos:definition>
     <rdfs:label xml:lang="en">required marker</rdfs:label>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Component"/>
-    <rdfs:subClassOf rdf:nodeID="A10"/>
+    <rdfs:subClassOf rdf:nodeID="A13"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <owl:oneOf rdf:nodeID="A7"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#InterfaceFault">
@@ -583,14 +581,10 @@
     <cov:clauseNumber>2-9-1-the-binding-operation-component</cov:clauseNumber>
     <rdfs:label xml:lang="en">binding operation</rdfs:label>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#ElementContent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Description"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Interface"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#implementsInterface"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#Extension">
@@ -629,10 +623,6 @@
     <skos:definition xml:lang="en">A reference from an operation to an interface fault, with a message label and a direction.</skos:definition>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A13"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#OtherContent"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#InterfaceOperation">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#InterfaceFault"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Description"/>
@@ -650,7 +640,7 @@
     <cov:clauseNumber>2-3-1-the-interface-fault-component</cov:clauseNumber>
     <skos:definition xml:lang="en">The closed set of content rules for a message or fault placeholder: any, none, other, or element.</skos:definition>
     <rdfs:label xml:lang="en">message content model</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A12"/>
+    <owl:equivalentClass rdf:nodeID="A5"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -671,6 +661,16 @@
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#BindingFault"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Binding"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#AnyContent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#Binding"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/wsdl#endpointBinding"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/wsdl#refersToElementDeclaration">
     <rdfs:comment xml:lang="en">No range in this namespace. XML Schema Part 1 Second Edition, 28 October 2004, is not the 5 April 2012 structures recommendation. https://hiltonroscoe.com/ns/gufo/xsdstr# is not imported.</rdfs:comment>
@@ -716,7 +716,7 @@
     <cov:clauseNumber>2-5-1-the-interface-message-reference-component</cov:clauseNumber>
     <skos:definition xml:lang="en">The closed set of message directions: in and out.</skos:definition>
     <rdfs:label xml:lang="en">direction</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A8"/>
+    <owl:equivalentClass rdf:nodeID="A10"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
