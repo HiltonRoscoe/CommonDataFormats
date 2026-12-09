@@ -1,0 +1,72 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlns11#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#sampleExpandedName">
+    <j.1:hasLocalName rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#sampleLocalName"/>
+    <j.1:hasNamespaceName rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#sampleNamespaceName"/>
+    <rdfs:label xml:lang="en">sample expanded name</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#ExpandedName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#secondEdition">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#namespaces11Language"/>
+    <rdfs:label xml:lang="en">Namespaces in XML 1.1 (Second Edition), 16 August 2006</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#Namespaces11Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#sampleUndeclaration">
+    <rdfs:label xml:lang="en">sample prefix undeclaration</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#PrefixUndeclaration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#sampleNamespaceName">
+    <rdfs:label xml:lang="en">sample namespace name outside the URI repertoire</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NonUriIriNamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#sampleElement">
+    <j.1:hasExpandedName rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#sampleExpandedName"/>
+    <rdfs:label xml:lang="en">sample namespace-well-formed element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceWellFormedElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#sampleNamespace">
+    <j.1:identifiedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#sampleNamespaceName"/>
+    <rdfs:label xml:lang="en">sample namespace</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#XMLNamespace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#sampleBinding">
+    <j.1:hasDeclaredNamespaceName rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#sampleNamespaceName"/>
+    <rdfs:label xml:lang="en">sample prefixed namespace binding</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#PrefixedNamespaceBinding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#names-abox">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11/2026-12-09/names-abox"/>
+    <rdfs:comment xml:lang="en">One recommendation, one namespace name that is an IRI and not a URI, one expanded name, one element, one document, and one prefix undeclaration. No XML 1.1 class is redeclared here.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Namespaces in XML 1.1 name examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#names"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#sampleEmptyString">
+    <rdfs:label xml:lang="en">sample empty string</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#EmptyString"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#sampleLocalName">
+    <rdfs:label xml:lang="en">sample local name</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#LocalName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#namespaces11Language">
+    <rdfs:label xml:lang="en">Namespaces in XML 1.1 language</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#Namespaces11Language"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#sampleDocument">
+    <j.1:usesNamespaceName rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#sampleNamespaceName"/>
+    <rdfs:label xml:lang="en">sample namespace-well-formed document</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceWellFormedDocument"/>
+  </rdf:Description>
+</rdf:RDF>
