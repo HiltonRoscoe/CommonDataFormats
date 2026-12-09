@@ -1,0 +1,66 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlbase#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#specQuote">
+    <rdfs:comment xml:lang="en">Local fidelity annotation. Committed files contain zero triples of this property.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quotation</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase/2026-12-08"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase/2026-12-09"/>
+    <rdfs:comment xml:lang="en">
+        Phase 1 spine for XML Base (Second Edition), 28 January 2009.
+        gUFO and markup are imported. No other ontology is imported.
+        No domain class is declared. Classes are in ontology/base-uri.ttl.
+        Do not add a gufo:Kind of gufo:Object to give the spine a class.
+        Publication, formal language, constraint, violation, amends, and alignsWith
+        stay in https://hiltonroscoe.com/ns/gufo/markup#.
+        xmlbase:specQuote is declared for local fidelity checks and must stay unused.
+        Clause numbers use https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber, declared below.
+
+        Reference rows, fixed before any domain axiom. Queue edges are not imports.
+
+        XML 1.0. Appendix A cites "Extensible Markup Language (XML) 1.0" at the
+        undated latest-version IRI https://www.w3.org/TR/xml/. It does not name
+        26 November 2008. gUFO-XML models XML 1.0 Fifth Edition, 26 November 2008.
+        T2. Citation in ontology/citations.ttl. Not an import. Not a subclass.
+        "Latest version" does not make the edition strings match.
+
+        Namespaces in XML 1.0. Appendix A cites "Namespaces in XML 1.0" at the
+        undated latest-version IRI https://www.w3.org/TR/xml-names/. It does not
+        name 8 December 2009. This recommendation is dated 28 January 2009, before
+        that third edition. gUFO-XMLNS models Namespaces in XML 1.0 Third Edition,
+        8 December 2009. T2. Citation. Not an import. Not a subclass.
+        xml:base remains available to a processor that is not namespace-aware,
+        so a namespace-well-formed element is not the parent class.
+
+        RFC 3986 (January 2005). Appendix A cites "RFC 3986: Uniform Resource
+        Identifier (URI): Generic Syntax", Internet Engineering Task Force, 2005.
+        https://hiltonroscoe.com/ns/gufo/uri# models that same RFC, STD 66,
+        January 2005. T5, same construct for the value. The value is the URI
+        individual https://hiltonroscoe.com/ns/gufo/uri#sampleUri.
+        ontology/base-uri-abox.ttl imports that ontology and states the value
+        on xmlbase:hasBaseUriValue. This spine does not import that IRI.
+        This ontology does not declare a URI class and does not subclass
+        https://hiltonroscoe.com/ns/gufo/uri#URI. xmlbase:BaseUri stays a quality.
+
+        LEIRI. The bibliographic entry is the undated W3C Note. Citation only.
+        RFC 2119. Citation of the requirement-keyword specification. No class.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-XML Base spine</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>

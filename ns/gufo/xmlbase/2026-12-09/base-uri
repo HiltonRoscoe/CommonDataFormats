@@ -1,0 +1,157 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlbase#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlBaseAttribute">
+    <rdfs:label xml:lang="en">xml:base attribute</rdfs:label>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#ExternalEntity"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The attribute is the syntax token. The base URI is the quality. They are disjoint. The cited Namespaces edition is not the third edition of 8 December 2009, so this class is not a subclass of a Namespaces class. A processor that is not namespace-aware can still carry the attribute.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#BaseUri"/>
+    <skos:definition xml:lang="en">The xml:base attribute, an intrinsic mode of an element. It indicates a base URI quality and is not that quality.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#indicatesBaseUri">
+    <rdfs:comment xml:lang="en">Not a subproperty of inherence. The attribute and the quality each inhere in an endurant. This property relates the two.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an xml:base attribute to the base URI quality it indicates. The attribute is not the quality.</skos:definition>
+    <rdfs:label xml:lang="en">indicates base URI</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#BaseUri"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlBaseAttribute"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#hasBaseUriValue">
+    <rdfs:comment xml:lang="en">Subproperty of gufo:hasReifiedQualityValue. The value individual https://hiltonroscoe.com/ns/gufo/uri#sampleUri, and the range https://hiltonroscoe.com/ns/gufo/uri#URI, are stated in ontology/base-uri-abox.ttl. This module does not declare a URI class.</rdfs:comment>
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a base URI quality to the URI individual that is its value.</skos:definition>
+    <rdfs:label xml:lang="en">has base URI value</rdfs:label>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#BaseUri"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasReifiedQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#base-uri">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase/2026-12-08/base-uri"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase/2026-12-09/base-uri"/>
+    <rdfs:comment xml:lang="en">
+        Phase 2. Particular, then stereotype, for every class in this module.
+        XmlBaseLanguage: abstract individual, then gufo:AbstractIndividualType.
+        XmlDocument, XmlElement, ExternalEntity: object, then gufo:Kind,
+        under gufo:FunctionalComplex.
+        XmlBaseAttribute: intrinsic mode, then gufo:Kind, under gufo:IntrinsicMode.
+        BaseUri: quality, then gufo:Kind, under gufo:Quality.
+        BaseUriCalculation: abstract individual, then gufo:AbstractIndividualType.
+        The attribute is not the quality. The quality is not an element.
+        A gloss here does not describe a process. Resolution stays recorded.
+    </rdfs:comment>
+    <rdfs:label xml:lang="en">XML Base constructs</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlDocument">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A functional complex. The cited XML edition is the undated latest XML 1.0, not the Fifth Edition of 26 November 2008, so this class is not a subclass of the XML document class. ontology/alignment.ttl states markup:alignsWith.</rdfs:comment>
+    <cov:clauseNumber>4.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document entity to which this recommendation assigns a base URI.</skos:definition>
+    <rdfs:label xml:lang="en">XML document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A functional complex. Not a subclass of the XML element class, for the same edition reason as the document. The alignment module states markup:alignsWith.</rdfs:comment>
+    <cov:clauseNumber>4.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element to which this recommendation assigns a base URI. The element is not the document entity that contains it.</skos:definition>
+    <rdfs:label xml:lang="en">XML element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlDocument"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:unionOf rdf:nodeID="A1"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:nodeID="A3"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#BaseUri">
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind. The value is the URI individual https://hiltonroscoe.com/ns/gufo/uri#sampleUri. ontology/base-uri-abox.ttl imports https://hiltonroscoe.com/ns/gufo/uri# and states that value. This module does not import that IRI, does not declare a URI class, and does not subclass https://hiltonroscoe.com/ns/gufo/uri#URI. The ancestor walk that determines which quality is in scope is outside OWL 2 DL and is recorded on clauses 4.1, 4.3, and 4.4.</rdfs:comment>
+    <cov:clauseNumber>4.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A base URI quality that inheres in one document entity, one element, or one external entity.</skos:definition>
+    <rdfs:label xml:lang="en">base URI</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#ExternalEntity">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A functional complex. Section 4.2 names this bearer beside the document entity and the element. Finer positions, such as one attribute or one character, are not bearers.</rdfs:comment>
+    <cov:clauseNumber>4.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An external entity, in the XML sense, to which this recommendation assigns a base URI. It is not the document entity and not an element.</skos:definition>
+    <rdfs:label xml:lang="en">external entity</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlDocument"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#BaseUriCalculation">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The calculation steps that walk ancestors are recorded. They are not a cardinality on this class.</rdfs:comment>
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule an application meets when the base URIs it calculates follow this recommendation.</skos:definition>
+    <rdfs:label xml:lang="en">base URI calculation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlBaseLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The recommendation that states the rules is an object. This class is the rule-set.</rdfs:comment>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set that assigns a base URI to a document entity, an external entity, or an element, and that recognizes the xml:base attribute.</skos:definition>
+    <rdfs:label xml:lang="en">XML Base language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#ExternalEntity"/>
+  </rdf:Description>
+</rdf:RDF>
