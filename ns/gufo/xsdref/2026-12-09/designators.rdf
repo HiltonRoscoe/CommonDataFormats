@@ -12,6 +12,19 @@
     xmlns:xsdref="https://hiltonroscoe.com/ns/gufo/xsdref#"
     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#baseTypeAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#facetAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#prefixName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#localName">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#QNameNameTest"/>
@@ -30,27 +43,22 @@
     <xsdref:arcLabel>attribute uses</xsdref:arcLabel>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#DefaultArc"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#obligationExtensionAccessors"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasObligation"/>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#predicateIndex"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#WildcardNameTest">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#QNameNameTest"/>
-    <rdfs:subClassOf rdf:nodeID="A1"/>
     <rdfs:label xml:lang="en">wildcard name test</rdfs:label>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <skos:definition xml:lang="en">The name test that matches any name. Canonical syntax forbids it.</skos:definition>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#NameTest"/>
+    <rdfs:subClassOf rdf:nodeID="A6"/>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#AnonymousNameTest"/>
     <cov:clauseNumber>prod-21</cov:clauseNumber>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:allValuesFrom rdf:nodeID="A3"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasNameTest"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#hasRelativeDesignator">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#RelativeSchemaComponentDesignator"/>
@@ -65,31 +73,32 @@
     <xsdref:axisLocalName>alternative</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:allValuesFrom rdf:nodeID="A8"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#prefixName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#CanonicalStep">
+    <rdfs:subClassOf rdf:nodeID="A9"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#NamedStep"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <skos:definition xml:lang="en">A step in canonical syntax. Its axis is a canonical axis. Its name test is a QName, with prefix p if a prefix is written, or the anonymous token. It is not a wildcard and not an abbreviated step.</skos:definition>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#AbbreviatedStep"/>
-    <rdfs:subClassOf rdf:nodeID="A2"/>
     <cov:clauseNumber>prod-13</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A10"/>
     <rdfs:label xml:lang="en">canonical step</rdfs:label>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The last-step restriction on particle and attributeUse is not an OWL function.</rdfs:comment>
-    <rdfs:subClassOf rdf:nodeID="A4"/>
     <cov:clauseNumber>4.6.1</cov:clauseNumber>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#facetAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#simpleTypeDefinitionKind"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasKind"/>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentPath"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#equates"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#alternativeAxis"/>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#elementDeclarationKind"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#accessorName">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
@@ -106,19 +115,24 @@
     <rdfs:label xml:lang="en">hasStep</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#RelativeSchemaComponentDesignator"/>
+  <rdf:Description rdf:nodeID="A14">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasPredicate"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentPath"/>
     <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasRelativeDesignator"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasSchemeData"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#obligationTargetSchema">
     <rdfs:label xml:lang="en">how the target schema is identified</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#PathHostObligation"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:nodeID="A12"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#anyAttributeAxis"/>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#typeAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#axisLocalName">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
@@ -127,15 +141,20 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#CanonicalSchemaComponentPath"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasCanonicalPath"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#accessorComponentScope">
     <rdfs:label xml:lang="en">component-scope accessor</rdfs:label>
     <xsdref:accessorName>component-scope</xsdref:accessorName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#Accessor"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#obligationTargetSchema"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasObligation"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#facetAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#xscdScheme">
     <rdfs:label xml:lang="en">xscd scheme</rdfs:label>
@@ -148,21 +167,17 @@
     <xsdref:arcLabel>element declarations</xsdref:arcLabel>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#DefaultArc"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#anyAxis"/>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#anyAttributeAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A16"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#identityConstraintAxis"/>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#typeAxis"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A17">
-    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:rest rdf:nodeID="A25"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#attributeGroupAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdf:rest rdf:nodeID="A20"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#annotationAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#ExtensionAccessor">
     <cov:clauseNumber>prod-22</cov:clauseNumber>
@@ -174,11 +189,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <owl:hasValue>http://www.w3.org/2009/xmlschema-ref</owl:hasValue>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#kindNamespace"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#ComponentAxisSeparator">
     <cov:clauseNumber>prod-12</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
@@ -188,13 +198,33 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:nodeID="A23"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#modelGroupKind"/>
+  <rdf:Description rdf:nodeID="A26">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#XscdPointerPart"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasPointerPart"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasPredicate"/>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#attributeDeclarationKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#axisNamespace"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#localName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#memberTypeAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:allValuesFrom rdf:nodeID="A31"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasNameTest"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#CandidateRecommendationPublication">
@@ -210,10 +240,6 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:nodeID="A26"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#scopeAxis"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#notationAxis">
     <rdfs:label xml:lang="en">notation axis</rdfs:label>
     <xsdref:axisLocalName>notation</xsdref:axisLocalName>
@@ -225,20 +251,14 @@
     <xsdref:kindLocalName>simple-type-definition</xsdref:kindLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#ComponentKindName"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#obligationInitialSource"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasObligation"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#accessorAnnotations">
     <rdfs:label xml:lang="en">annotations accessor</rdfs:label>
     <xsdref:accessorName>annotations</xsdref:accessorName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#Accessor"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentPath"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasSchemeData"/>
+  <rdf:Description rdf:nodeID="A32">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#xscdScheme"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#supportsScheme"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#ImplicitAxis">
@@ -247,28 +267,26 @@
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with xsdref:Axis.</rdfs:comment>
     <skos:definition xml:lang="en">The elided-component axis. It has no step syntax, so it is not an axis a step can carry.</skos:definition>
     <rdfs:label xml:lang="en">implicit axis</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A29"/>
+    <rdfs:subClassOf rdf:nodeID="A33"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first>p</rdf:first>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#AbsoluteSchemaComponentDesignator">
     <skos:definition xml:lang="en">An absolute designator formed from one schema designator, a fragment separator, and one relative designator. A character outside the US-ASCII repertoire may occur, so this class is not a URI.</skos:definition>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <cov:clauseNumber>prod-2</cov:clauseNumber>
-    <rdfs:subClassOf rdf:nodeID="A30"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentDesignator"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:nodeID="A10"/>
     <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A35"/>
+    <rdfs:subClassOf rdf:nodeID="A36"/>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of uri:URI. This owner axiom of uri:URI is false of this class: a URI is limited to the US-ASCII repertoire. Not a subclass of iri:IRI. iri:IRI matches the IRI grammar, which requires a scheme, and this production admits a relative reference. Alignment with iri:IRI is ontology/alignment.ttl. Not the schema designator and not the relative designator.</rdfs:comment>
     <rdfs:label xml:lang="en">absolute schema component designator</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A31">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#DesignatedComponent"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#selects"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#NamedStep">
     <cov:clauseNumber>prod-20</cov:clauseNumber>
@@ -276,7 +294,7 @@
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
     <skos:definition xml:lang="en">A step that carries one name test.</skos:definition>
     <rdfs:label xml:lang="en">named step</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A32"/>
+    <rdfs:subClassOf rdf:nodeID="A37"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#Step"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -291,7 +309,7 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#XscdScheme">
-    <rdfs:subClassOf rdf:nodeID="A33"/>
+    <rdfs:subClassOf rdf:nodeID="A38"/>
     <cov:clauseNumber>5.2</cov:clauseNumber>
     <rdfs:label xml:lang="en">xscd() scheme</rdfs:label>
     <skos:definition xml:lang="en">The pointer scheme whose local name is xscd. Its data is a schema component path. No owner axiom of xptr:Scheme is false of this class. The reservation of unqualified names for W3C Recommendations is a sentence of the Framework, not an OWL restriction on xptr:Scheme.</skos:definition>
@@ -299,10 +317,10 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#ElementScheme"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:subClassOf rdf:nodeID="A39"/>
     <cov:clauseNumber>prod-7</cov:clauseNumber>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Scheme"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlnsScheme"/>
-    <rdfs:subClassOf rdf:nodeID="A34"/>
     <cov:clauseNumber>3.1</cov:clauseNumber>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#hasSchemaDesignator">
@@ -313,19 +331,9 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A35">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#axisNamespace"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A36">
-    <rdf:rest rdf:nodeID="A37"/>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:nodeID="A41"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#notationAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A38">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#obligationCanonicalOnly"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasObligation"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#supportsScheme">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#Scheme"/>
@@ -343,38 +351,29 @@
     <rdfs:label xml:lang="en">whether only complete paths are permitted</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#PathHostObligation"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A39">
-    <rdf:rest rdf:nodeID="A40"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#AnonymousNameTest"/>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A42"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#complexTypeDefinitionKind"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:unionOf rdf:nodeID="A39"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A43">
+    <rdf:rest rdf:nodeID="A44"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#schemaAttributeAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A41">
-    <rdf:rest rdf:nodeID="A22"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#modelGroupDefinitionKind"/>
+  <rdf:Description rdf:nodeID="A45">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#currentComponentAxis"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasAxis"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#scopeAxis">
     <rdfs:label xml:lang="en">scope axis</rdfs:label>
     <xsdref:axisLocalName>scope</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A30">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaDesignator"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasSchemaDesignator"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#complexTypeDefinitionKind">
     <rdfs:label xml:lang="en">complex-type-definition</rdfs:label>
     <xsdref:kindNamespace>http://www.w3.org/2009/xmlschema-ref</xsdref:kindNamespace>
     <xsdref:kindLocalName>complex-type-definition</xsdref:kindLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#ComponentKindName"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A40">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#CanonicalQNameNameTest"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#selects">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#DesignatedComponent"/>
@@ -398,13 +397,21 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A42">
-    <rdf:rest rdf:nodeID="A43"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#itemTypeAxis"/>
+  <rdf:Description rdf:nodeID="A35">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaDesignator"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasSchemaDesignator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A44">
-    <rdf:rest rdf:nodeID="A36"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#alternativeAxis"/>
+  <rdf:Description rdf:nodeID="A46">
+    <rdf:rest rdf:nodeID="A47"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#anyAttributeAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A48">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentDesignator"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#equates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#DefaultArc">
     <cov:clauseNumber>4.1</cov:clauseNumber>
@@ -415,40 +422,24 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A45">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#XscdPointerPart"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A46">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#componentAxis"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#Step">
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A step is not an axis. The elided-component axis has no step syntax, so it is not a step.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="A49"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdfs:label xml:lang="en">step</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <cov:clauseNumber>prod-10</cov:clauseNumber>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <cov:clauseNumber>prod-13</cov:clauseNumber>
-    <rdfs:subClassOf rdf:nodeID="A47"/>
     <skos:definition xml:lang="en">One axis, an optional name test, and an optional positional predicate in a schema component path.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A14"/>
     <cov:clauseNumber>4.3</cov:clauseNumber>
-    <rdfs:subClassOf rdf:nodeID="A24"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A48">
-    <rdf:rest rdf:nodeID="A49"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#notationDeclarationKind"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A50">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#CanonicalSchemaComponentPath"/>
+  <rdf:Description rdf:nodeID="A36">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#RelativeSchemaComponentDesignator"/>
     <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasCanonicalPath"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasRelativeDesignator"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A51">
-    <owl:oneOf rdf:nodeID="A52"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#typeAlternativeKind">
     <rdfs:label xml:lang="en">type-alternative</rdfs:label>
@@ -461,7 +452,7 @@
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The integer is the index. The ordering of the reached components is not an OWL function.</rdfs:comment>
     <skos:definition xml:lang="en">A positive integer in square brackets that picks one component among those a step reaches.</skos:definition>
     <rdfs:label xml:lang="en">positional predicate</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A53"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -477,36 +468,49 @@
     <xsdref:kindLocalName>notation-declaration</xsdref:kindLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#ComponentKindName"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A44">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#schemaElementAxis"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#PathInterpretation">
     <cov:clauseNumber>5.2</cov:clauseNumber>
     <cov:clauseNumber>4.3</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Event, then EventType. The processor is the object that is not this event.</rdfs:comment>
     <skos:definition xml:lang="en">An event in which a processor identifies the schema component designated by one designator.</skos:definition>
     <rdfs:label xml:lang="en">path interpretation</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A54"/>
+    <rdfs:subClassOf rdf:nodeID="A50"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A51">
+    <rdf:rest rdf:nodeID="A52"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#contextAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A53">
+    <rdf:rest rdf:nodeID="A54"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#schemaAttributeAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A55">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasNameTest"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#DesignatorEquality">
     <cov:clauseNumber>3.3</cov:clauseNumber>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="A48"/>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. xsdref:equates relates it to the two designators.</rdfs:comment>
     <skos:definition xml:lang="en">The fact that two schema component designators have the same canonical form. A relator mediates endurants, and a designator is an abstract individual, so this fact is not a relator.</skos:definition>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
-    <rdfs:subClassOf rdf:nodeID="A55"/>
     <rdfs:label xml:lang="en">designator equality</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
-    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#PathEquality"/>
     <rdfs:subClassOf rdf:nodeID="A56"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#PathEquality"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A57">
-    <rdf:rest rdf:nodeID="A45"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlnsPointerPart"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A34">
-    <owl:hasValue>xscd</owl:hasValue>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#localPart"/>
+  <rdf:Description rdf:nodeID="A33">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#axisNamespace"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#Axis">
@@ -520,26 +524,23 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A52">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#currentComponentAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A58">
-    <rdf:rest rdf:nodeID="A59"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#substitutionGroupAxis"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#obligationInitialSource">
     <rdfs:label xml:lang="en">how the initial source component is determined</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#PathHostObligation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A57">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#typeAxis"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasAxis"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#arcTypeDefinition">
     <rdfs:label xml:lang="en">type definition</rdfs:label>
     <xsdref:arcLabel>type definition</xsdref:arcLabel>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#DefaultArc"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A49">
-    <rdf:rest rdf:nodeID="A60"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#annotationKind"/>
+  <rdf:Description rdf:nodeID="A58">
+    <rdf:rest rdf:nodeID="A59"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#groupAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#AbsoluteSchemaComponentDesignatorBeyondUsAscii">
     <cov:clauseNumber>prod-2</cov:clauseNumber>
@@ -569,35 +570,25 @@
     <xsdref:kindLocalName>facet</xsdref:kindLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#ComponentKindName"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A61">
-    <rdf:rest rdf:nodeID="A62"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#primitiveTypeAxis"/>
+  <rdf:Description rdf:nodeID="A60">
+    <rdf:rest rdf:nodeID="A61"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#alternativeAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A63">
-    <owl:allValuesFrom rdf:nodeID="A64"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#prefixName"/>
+  <rdf:Description rdf:nodeID="A62">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasRelativeDesignator"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A65"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#notationAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A66">
-    <rdf:rest rdf:nodeID="A67"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#typeAxis"/>
+  <rdf:Description rdf:nodeID="A63">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#ComponentKindName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#accessorComponentKind">
     <rdfs:label xml:lang="en">component-kind accessor</rdfs:label>
     <xsdref:accessorName>component-kind</xsdref:accessorName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#Accessor"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A43">
-    <rdf:rest rdf:nodeID="A68"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#memberTypeAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A69">
-    <rdf:rest rdf:nodeID="A70"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#keyAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#hasPredicate">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#PositionalPredicate"/>
@@ -616,29 +607,23 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A71">
-    <rdf:rest rdf:nodeID="A72"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#identityConstraintAxis"/>
+  <rdf:Description rdf:nodeID="A64">
+    <rdf:rest rdf:nodeID="A65"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#particleKind"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A73">
-    <rdf:rest rdf:nodeID="A46"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#particleAxis"/>
+  <rdf:Description rdf:nodeID="A42">
+    <rdf:rest rdf:nodeID="A66"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#attributeUseKind"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A74">
-    <rdf:rest rdf:nodeID="A75"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#schemaElementAxis"/>
+  <rdf:Description rdf:nodeID="A67">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentPath"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#equates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#groupAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:nodeID="A76"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#anyAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A77">
-    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#localName"/>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#CanonicalAxis"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasAxis"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#arcTerm">
@@ -646,25 +631,24 @@
     <xsdref:arcLabel>term</xsdref:arcLabel>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#DefaultArc"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A78">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#typeAxis"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasAxis"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A68">
+    <rdf:rest rdf:nodeID="A69"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#identityConstraintAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A75">
-    <rdf:rest rdf:nodeID="A17"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#typeAxis"/>
+  <rdf:Description rdf:nodeID="A70">
+    <rdf:rest rdf:nodeID="A71"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#itemTypeAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A64">
-    <owl:oneOf rdf:nodeID="A79"/>
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+  <rdf:Description rdf:nodeID="A72">
+    <rdf:rest rdf:nodeID="A73"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#currentComponentAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#AbbrevAttributeStep">
     <cov:clauseNumber>prod-15</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a canonical step.</rdfs:comment>
     <skos:definition xml:lang="en">The abbreviated step whose axis is schemaAttribute.</skos:definition>
     <rdfs:label xml:lang="en">abbrevAttributeStep</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A80"/>
+    <rdfs:subClassOf rdf:nodeID="A74"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#NamedStep"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#AbbreviatedStep"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
@@ -673,10 +657,10 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#XscdPointerPart">
     <cov:clauseNumber>3.1</cov:clauseNumber>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#PointerPart"/>
+    <rdfs:subClassOf rdf:nodeID="A75"/>
     <cov:clauseNumber>prod-7</cov:clauseNumber>
     <rdfs:label xml:lang="en">xscd() pointer part</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A28"/>
-    <rdfs:subClassOf rdf:nodeID="A81"/>
+    <rdfs:subClassOf rdf:nodeID="A15"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlnsPointerPart"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -689,26 +673,31 @@
     <xptr:localPart>xscd</xptr:localPart>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#UnqualifiedSchemeName"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A32">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#NameTest"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasNameTest"/>
+  <rdf:Description rdf:nodeID="A76">
+    <owl:hasValue>http://www.w3.org/2009/xmlschema-ref</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#kindNamespace"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A82">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#ComponentKindName"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasKind"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A77">
+    <owl:oneOf rdf:nodeID="A72"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A78">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#componentAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A66">
+    <rdf:rest rdf:nodeID="A79"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#attributeGroupDefinitionKind"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#attributeGroupAxis">
     <rdfs:label xml:lang="en">attributeGroup axis</rdfs:label>
     <xsdref:axisLocalName>attributeGroup</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A83">
-    <rdf:rest rdf:nodeID="A84"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#complexTypeDefinitionKind"/>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A58"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#attributeGroupAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#attributeUseKind">
     <rdfs:label xml:lang="en">attribute-use</rdfs:label>
@@ -716,24 +705,45 @@
     <xsdref:kindLocalName>attribute-use</xsdref:kindLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#ComponentKindName"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A85">
-    <rdf:rest rdf:nodeID="A86"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#wildcardKind"/>
+  <rdf:Description rdf:nodeID="A80">
+    <rdf:rest rdf:nodeID="A81"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#schemaKind"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A87">
-    <rdf:rest rdf:nodeID="A71"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#groupAxis"/>
+  <rdf:Description rdf:nodeID="A82">
+    <rdf:rest rdf:nodeID="A83"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#AnonymousNameTest"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A84">
+    <rdf:rest rdf:nodeID="A78"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#particleAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A85">
+    <rdf:rest rdf:nodeID="A64"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#modelGroupKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A86">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#obligationExtensionAccessors"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasObligation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#accessorComponentVariety">
     <rdfs:label xml:lang="en">component-variety accessor</rdfs:label>
     <xsdref:accessorName>component-variety</xsdref:accessorName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#Accessor"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#anyAxis"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#wildcardKind">
     <rdfs:label xml:lang="en">wildcard</rdfs:label>
     <xsdref:kindNamespace>http://www.w3.org/2009/xmlschema-ref</xsdref:kindNamespace>
     <xsdref:kindLocalName>wildcard</xsdref:kindLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#ComponentKindName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#itemTypeAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#Accessor">
     <cov:clauseNumber>4.5</cov:clauseNumber>
@@ -744,22 +754,27 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A87">
+    <owl:unionOf rdf:nodeID="A88"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#doubleSlashSeparator">
     <rdfs:label xml:lang="en">component-axis separator</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#ComponentAxisSeparator"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#CanonicalAxis"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasAxis"/>
+  <rdf:Description rdf:nodeID="A89">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#obligationCanonicalOnly"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasObligation"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A88">
-    <rdf:rest rdf:nodeID="A89"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#simpleTypeDefinitionKind"/>
+  <rdf:Description rdf:nodeID="A90">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#localName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A37">
-    <rdf:rest rdf:nodeID="A90"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#modelAxis"/>
+  <rdf:Description rdf:nodeID="A73">
+    <rdf:rest rdf:nodeID="A43"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#annotationAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#annotationAxis">
     <rdfs:label xml:lang="en">annotation axis</rdfs:label>
@@ -780,51 +795,38 @@
     <xsdref:kindLocalName>element-declaration</xsdref:kindLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#ComponentKindName"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A91">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#particleAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A53">
-    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#predicateIndex"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A92">
-    <rdf:rest rdf:nodeID="A93"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#annotationAxis"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#arcParticles">
     <rdfs:label xml:lang="en">particles</rdfs:label>
     <xsdref:arcLabel>particles</xsdref:arcLabel>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#DefaultArc"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A67">
-    <rdf:rest rdf:nodeID="A87"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#attributeGroupAxis"/>
+  <rdf:Description rdf:nodeID="A83">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#CanonicalQNameNameTest"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A91">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#particleAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A92">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#XscdPointerPart"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#ElementPointerPart">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#XscdPointerPart"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlnsPointerPart"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A93">
-    <rdf:rest rdf:nodeID="A74"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#schemaAttributeAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#substitutionGroupAxis">
     <rdfs:label xml:lang="en">substitutionGroup axis</rdfs:label>
     <xsdref:axisLocalName>substitutionGroup</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A84">
-    <rdf:rest rdf:nodeID="A94"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#attributeUseKind"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#DesignatedSimpleTypeDefinition">
     <cov:clauseNumber>4.5.1</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of xsddt:SimpleTypeDefinition. The cited edition is the Working Draft of 20 June 2008 and the modeled edition is the Recommendation of 5 April 2012. Alignment is ontology/alignment.ttl.</rdfs:comment>
     <skos:definition xml:lang="en">A schema component a path designates whose kind name is simple-type-definition. It is the simple type definition.</skos:definition>
     <rdfs:label xml:lang="en">designated simple type definition</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A7"/>
+    <rdfs:subClassOf rdf:nodeID="A93"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#DesignatedComponent"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -841,6 +843,11 @@
     <rdfs:label xml:lang="en">hasObligation</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A94">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#obligationExtensionAxes"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasObligation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#particleAxis">
     <rdfs:label xml:lang="en">particle axis</rdfs:label>
     <xsdref:axisLocalName>particle</xsdref:axisLocalName>
@@ -856,15 +863,11 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#assertionAxis"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#RelativeSchemaComponentDesignator">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#AbsoluteSchemaComponentDesignator"/>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType, under xptr:SchemeBasedPointer. xptr:XmlnsPointerPart is reused and not redeclared. The relative designator is not a URI.</rdfs:comment>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:nodeID="A96"/>
+    <rdfs:subClassOf rdf:nodeID="A26"/>
     <cov:clauseNumber>4.3.2</cov:clauseNumber>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <cov:clauseNumber>3.1</cov:clauseNumber>
@@ -872,24 +875,16 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaDesignator"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#URI"/>
     <cov:clauseNumber>3</cov:clauseNumber>
-    <rdfs:subClassOf rdf:nodeID="A97"/>
     <cov:clauseNumber>prod-5</cov:clauseNumber>
     <skos:definition xml:lang="en">An XPointer scheme-based pointer whose scheme data is a schema component path, with zero or more xmlns() parts before the xscd() part. No owner axiom of xptr:SchemeBasedPointer is false of this class.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A96"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#SchemeBasedPointer"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentDesignator"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A98"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#scopeAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A99">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#obligationCompleteOnly"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasObligation"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A100">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#prefixName"/>
+  <rdf:Description rdf:nodeID="A49">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#Axis"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasAxis"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#equates">
@@ -897,18 +892,9 @@
     <rdfs:label xml:lang="en">equates</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A101">
-    <rdf:rest rdf:nodeID="A91"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#attributeUseAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A102">
-    <owl:oneOf rdf:nodeID="A92"/>
+  <rdf:Description rdf:nodeID="A31">
+    <owl:unionOf rdf:nodeID="A82"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A97">
-    <owl:allValuesFrom rdf:nodeID="A103"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasPointerPart"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#memberTypeAxis">
     <rdfs:label xml:lang="en">memberType axis</rdfs:label>
@@ -926,35 +912,18 @@
     <xsdref:axisLocalName>type</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A79">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first>p</rdf:first>
+  <rdf:Description rdf:nodeID="A41">
+    <rdf:rest rdf:nodeID="A46"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#modelAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A104">
-    <rdf:rest rdf:nodeID="A83"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#elementDeclarationKind"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A94">
-    <rdf:rest rdf:nodeID="A41"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#attributeGroupDefinitionKind"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A105">
-    <rdf:rest rdf:nodeID="A106"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#itemTypeAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A107"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#schemaAttributeAxis"/>
+  <rdf:Description rdf:nodeID="A59">
+    <rdf:rest rdf:nodeID="A97"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#identityConstraintAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#arcParticle">
     <rdfs:label xml:lang="en">particle</rdfs:label>
     <xsdref:arcLabel>particle</xsdref:arcLabel>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#DefaultArc"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A95">
-    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#CanonicalStep"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasStep"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#particleKind">
     <rdfs:label xml:lang="en">particle</rdfs:label>
@@ -967,30 +936,21 @@
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a canonical step.</rdfs:comment>
     <skos:definition xml:lang="en">The abbreviated step whose axis is schemaElement.</skos:definition>
     <rdfs:label xml:lang="en">abbrevElementStep</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A108"/>
+    <rdfs:subClassOf rdf:nodeID="A98"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#NamedStep"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#AbbreviatedStep"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A55">
-    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentDesignator"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#equates"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A99">
+    <rdf:rest rdf:nodeID="A91"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#attributeUseAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#annotationKind">
     <rdfs:label xml:lang="en">annotation</rdfs:label>
     <xsdref:kindNamespace>http://www.w3.org/2009/xmlschema-ref</xsdref:kindNamespace>
     <xsdref:kindLocalName>annotation</xsdref:kindLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#ComponentKindName"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A106">
-    <rdf:rest rdf:nodeID="A61"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#memberTypeAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A109">
-    <rdf:rest rdf:nodeID="A110"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#typeAlternativeKind"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#axisNamespace">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
@@ -999,23 +959,15 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A111">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#obligationExtensionAxes"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasObligation"/>
+  <rdf:Description rdf:nodeID="A39">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#UnqualifiedSchemeName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasSchemeName"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A90">
-    <rdf:rest rdf:nodeID="A14"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#anyAttributeAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A112">
+  <rdf:Description rdf:nodeID="A100">
     <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasNameTest"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A80">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#schemaAttributeAxis"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasAxis"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#selects"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#RootSchemaPath">
@@ -1023,14 +975,15 @@
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. It has no step individual. The schema component it selects is the component whose kind name is schema.</rdfs:comment>
     <skos:definition xml:lang="en">The canonical path consisting of the single step separator that selects the schema component.</skos:definition>
     <rdfs:label xml:lang="en">root schema path</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A113"/>
+    <rdfs:subClassOf rdf:nodeID="A101"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#CanonicalSchemaComponentPath"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A114">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#localName"/>
+  <rdf:Description rdf:nodeID="A75">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#XscdScheme"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasScheme"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#arcFacets">
@@ -1043,29 +996,27 @@
     <xsdref:axisLocalName>context</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A102">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#alternativeAxis"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#assertionAxis">
     <rdfs:label xml:lang="en">assertion axis</rdfs:label>
     <xsdref:axisLocalName>assertion</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A62">
-    <rdf:rest rdf:nodeID="A101"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#keyAxis"/>
+  <rdf:Description rdf:nodeID="A61">
+    <rdf:rest rdf:nodeID="A103"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#notationAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#accessorComponentName">
     <rdfs:label xml:lang="en">component-name accessor</rdfs:label>
     <xsdref:accessorName>component-name</xsdref:accessorName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#Accessor"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A115">
+  <rdf:Description rdf:nodeID="A101">
     <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasRelativeDesignator"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A54">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentDesignator"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#interprets"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasStep"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentDesignator">
@@ -1078,46 +1029,57 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A104">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#Step"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#itemTypeAxis">
     <rdfs:label xml:lang="en">itemType axis</rdfs:label>
     <xsdref:axisLocalName>itemType</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#AnonymousNameTest">
-    <rdfs:subClassOf rdf:nodeID="A114"/>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
     <skos:definition xml:lang="en">The name test written as the token 0, for a component that has no expanded name.</skos:definition>
-    <rdfs:subClassOf rdf:nodeID="A100"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#QNameNameTest"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
     <rdfs:label xml:lang="en">anonymous name test</rdfs:label>
     <cov:clauseNumber>4.6.1</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A90"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#NameTest"/>
     <cov:clauseNumber>prod-20</cov:clauseNumber>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A105">
+    <rdf:rest rdf:nodeID="A106"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#primitiveTypeAxis"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentPath">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentDesignator"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:subClassOf rdf:nodeID="A104"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#SchemeData"/>
-    <rdfs:subClassOf rdf:nodeID="A31"/>
-    <rdfs:subClassOf rdf:nodeID="A116"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#ElementSchemeData"/>
     <rdfs:label xml:lang="en">schema component path</rdfs:label>
     <cov:clauseNumber>prod-10</cov:clauseNumber>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlnsSchemeData"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A107"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <cov:clauseNumber>prod-8</cov:clauseNumber>
     <skos:definition xml:lang="en">A complete path of steps from a source component to one designated component. The walk through the component graph is not an OWL function, and that graph is not imported.</skos:definition>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType, under xptr:SchemeData. A path is not a designator and not element() or xmlns() scheme data.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A47">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#Axis"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasAxis"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A108">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#facetKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A109">
+    <rdf:rest rdf:nodeID="A110"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#notationDeclarationKind"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#hasCanonicalPath">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#CanonicalSchemaComponentPath"/>
@@ -1127,6 +1089,11 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A111">
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#localName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#hasAxis">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#Axis"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#Step"/>
@@ -1135,24 +1102,20 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A59">
-    <rdf:rest rdf:nodeID="A105"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#baseTypeAxis"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#HostPathSpecification">
     <rdfs:label xml:lang="en">host path specification</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A111"/>
     <cov:clauseNumber>5.1</cov:clauseNumber>
-    <rdfs:subClassOf rdf:nodeID="A117"/>
-    <rdfs:subClassOf rdf:nodeID="A13"/>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType, under markup:Constraint.</rdfs:comment>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:nodeID="A38"/>
-    <rdfs:subClassOf rdf:nodeID="A27"/>
+    <rdfs:subClassOf rdf:nodeID="A112"/>
+    <rdfs:subClassOf rdf:nodeID="A89"/>
+    <rdfs:subClassOf rdf:nodeID="A113"/>
+    <rdfs:subClassOf rdf:nodeID="A94"/>
+    <rdfs:subClassOf rdf:nodeID="A86"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
-    <rdfs:subClassOf rdf:nodeID="A0"/>
-    <rdfs:subClassOf rdf:nodeID="A99"/>
+    <rdfs:subClassOf rdf:nodeID="A114"/>
+    <rdfs:subClassOf rdf:nodeID="A115"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <skos:definition xml:lang="en">The rule a host specification meets by stating the seven path obligations.</skos:definition>
   </rdf:Description>
@@ -1161,20 +1124,6 @@
     <xsdref:accessorName>component-children</xsdref:accessorName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#Accessor"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A117">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#obligationNamespaceBinding"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasObligation"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A118">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#selects"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A119">
-    <owl:oneOf rdf:nodeID="A120"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#interprets">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentDesignator"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#PathInterpretation"/>
@@ -1182,6 +1131,10 @@
     <rdfs:label xml:lang="en">interprets</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A116">
+    <owl:oneOf rdf:nodeID="A27"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#hasExtensionAccessor">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#ExtensionAccessor"/>
@@ -1195,10 +1148,14 @@
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
     <skos:definition xml:lang="en">A QName name test whose prefix, if it has one, is p.</skos:definition>
     <rdfs:label xml:lang="en">canonical QName name test</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A63"/>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#QNameNameTest"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A117">
+    <rdf:rest rdf:nodeID="A53"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#annotationAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#anyAttributeAxis">
     <rdfs:label xml:lang="en">anyAttribute axis</rdfs:label>
@@ -1211,18 +1168,14 @@
     <xsdref:kindLocalName>model-group-definition</xsdref:kindLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#ComponentKindName"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A98">
-    <rdf:rest rdf:nodeID="A121"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#contextAxis"/>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A118"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#primitiveTypeAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A108">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#schemaElementAxis"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasAxis"/>
+  <rdf:Description rdf:nodeID="A95">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#CanonicalStep"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasStep"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A110">
-    <rdf:rest rdf:nodeID="A48"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#assertionKind"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#slashSeparator">
     <rdfs:label xml:lang="en">step separator</rdfs:label>
@@ -1233,13 +1186,18 @@
     <xsdref:axisLocalName>elided-component</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#ImplicitAxis"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A38">
+    <owl:hasValue>xscd</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#localPart"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#PathEquality">
     <cov:clauseNumber>4.7</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
     <skos:definition xml:lang="en">The fact that two paths have the same number of steps and equal steps in order. The correspondence of positions is not an OWL function. Path equality is not component identity. A path is not an endurant, so this fact is not a relator.</skos:definition>
     <rdfs:label xml:lang="en">path equality</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A122"/>
-    <rdfs:subClassOf rdf:nodeID="A123"/>
+    <rdfs:subClassOf rdf:nodeID="A11"/>
+    <rdfs:subClassOf rdf:nodeID="A67"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -1253,19 +1211,19 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <cov:clauseNumber>3</cov:clauseNumber>
     <rdfs:label xml:lang="en">schema designator</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A115"/>
     <cov:clauseNumber>2.1</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of uri:URI. This owner axiom of uri:URI is false of this class: a URI is limited to the US-ASCII repertoire. Not a subclass of iri:IRI. iri:IRI matches the IRI grammar, which requires a scheme, and this production admits a relative reference. Alignment with iri:IRI is ontology/alignment.ttl. This module does not declare a second URI class. A schema designator has no relative designator.</rdfs:comment>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#AbsoluteSchemaComponentDesignator"/>
     <cov:clauseNumber>prod-4</cov:clauseNumber>
     <cov:clauseNumber>prod-3</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A62"/>
     <skos:definition xml:lang="en">An identifier of one schema, with no fragment. Production 4 is an IRI reference. A character outside the US-ASCII repertoire may occur, so this class is not a URI.</skos:definition>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A107">
-    <rdf:rest rdf:nodeID="A66"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#schemaElementAxis"/>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:oneOf rdf:nodeID="A34"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#modelGroupKind">
     <rdfs:label xml:lang="en">model-group</rdfs:label>
@@ -1284,10 +1242,18 @@
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
     <skos:definition xml:lang="en">A name test with one local name and an optional prefix.</skos:definition>
     <rdfs:label xml:lang="en">QName name test</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A77"/>
+    <rdfs:subClassOf rdf:nodeID="A111"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#NameTest"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A69">
+    <rdf:rest rdf:nodeID="A102"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#assertionAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A106">
+    <rdf:rest rdf:nodeID="A119"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#keyAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#DesignatorConformance">
     <cov:clauseNumber>5.2</cov:clauseNumber>
@@ -1299,9 +1265,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A103">
-    <owl:unionOf rdf:nodeID="A57"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A56">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentDesignator"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#equates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#identityConstraintDefinitionKind">
     <rdfs:label xml:lang="en">identity-constraint-definition</rdfs:label>
@@ -1309,24 +1276,24 @@
     <xsdref:kindLocalName>identity-constraint-definition</xsdref:kindLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#ComponentKindName"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A89">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#facetKind"/>
+  <rdf:Description rdf:nodeID="A115">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#obligationNamespaceBinding"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasObligation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#arcSimpleTypeDefinition">
     <rdfs:label xml:lang="en">simple type definition</rdfs:label>
     <xsdref:arcLabel>simple type definition</xsdref:arcLabel>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#DefaultArc"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A122">
-    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentPath"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#equates"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#primitiveTypeAxis">
     <rdfs:label xml:lang="en">primitiveType axis</rdfs:label>
     <xsdref:axisLocalName>primitiveType</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A88">
+    <rdf:rest rdf:nodeID="A92"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#XmlnsPointerPart"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#obligationExtensionAxes">
     <rdfs:label xml:lang="en">which extension axes are defined</rdfs:label>
@@ -1337,31 +1304,24 @@
     <xsdref:arcLabel>attribute declaration</xsdref:arcLabel>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#DefaultArc"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A76">
-    <rdf:rest rdf:nodeID="A25"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#facetAxis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A86">
-    <rdf:rest rdf:nodeID="A109"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#identityConstraintDefinitionKind"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A70">
-    <rdf:rest rdf:nodeID="A73"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#attributeUseAxis"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#accessorAssertions">
     <rdfs:label xml:lang="en">assertions accessor</rdfs:label>
     <xsdref:accessorName>assertions</xsdref:accessorName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#Accessor"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A72">
-    <rdf:rest rdf:nodeID="A44"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#assertionAxis"/>
+  <rdf:Description rdf:nodeID="A96">
+    <owl:allValuesFrom rdf:nodeID="A87"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasPointerPart"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#modelAxis">
     <rdfs:label xml:lang="en">model axis</rdfs:label>
     <xsdref:axisLocalName>model</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A68"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#groupAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
@@ -1371,18 +1331,15 @@
     <xsdref:axisLocalName>schemaAttribute</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <rdf:rest rdf:nodeID="A85"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#particleKind"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#identityConstraintAxis">
     <rdfs:label xml:lang="en">identityConstraint axis</rdfs:label>
     <xsdref:axisLocalName>identityConstraint</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A121">
-    <rdf:rest rdf:nodeID="A124"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#substitutionGroupAxis"/>
+  <rdf:Description rdf:nodeID="A112">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#obligationTargetSchema"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasObligation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#componentAxis">
     <rdfs:label xml:lang="en">component axis</rdfs:label>
@@ -1397,10 +1354,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <rdf:rest rdf:nodeID="A58"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#contextAxis"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#obligationExtensionAccessors">
     <rdfs:label xml:lang="en">which extension accessors are defined</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#PathHostObligation"/>
@@ -1411,7 +1364,7 @@
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with a complete path. It designates nothing on its own.</rdfs:comment>
     <skos:definition xml:lang="en">A path whose source component is supplied by the host rather than by the path itself. It is not a complete path.</skos:definition>
     <rdfs:label xml:lang="en">incomplete schema component path</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A118"/>
+    <rdfs:subClassOf rdf:nodeID="A100"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -1421,36 +1374,32 @@
     <xsdref:axisLocalName>key</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A33">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#UnqualifiedSchemeName"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasSchemeName"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A120">
+    <rdf:rest rdf:nodeID="A121"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#substitutionGroupAxis"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A113">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasStep"/>
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#obligationCompleteOnly"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasObligation"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A81">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#XscdScheme"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasScheme"/>
+  <rdf:Description rdf:nodeID="A114">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#obligationInitialSource"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasObligation"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A60">
-    <rdf:rest rdf:nodeID="A88"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#schemaKind"/>
+  <rdf:Description rdf:nodeID="A110">
+    <rdf:rest rdf:nodeID="A80"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#annotationKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A122">
+    <rdf:rest rdf:nodeID="A109"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#assertionKind"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#accessorComponentLinked">
     <rdfs:label xml:lang="en">component-linked accessor</rdfs:label>
     <xsdref:accessorName>component-linked</xsdref:accessorName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#Accessor"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A125">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#xscdScheme"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#supportsScheme"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#attributeGroupDefinitionKind">
     <rdfs:label xml:lang="en">attribute-group-definition</rdfs:label>
@@ -1458,10 +1407,9 @@
     <xsdref:kindLocalName>attribute-group-definition</xsdref:kindLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#ComponentKindName"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A126">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#currentComponentAxis"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasAxis"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A103">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#modelAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#XscdProcessor">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#PathInterpretation"/>
@@ -1469,10 +1417,19 @@
     <rdfs:comment xml:lang="en">Object, then Kind. No finer gUFO class applies: a processor is not a functional complex, a collection, or a quantity.</rdfs:comment>
     <skos:definition xml:lang="en">A processor that supports the xscd() scheme. Identifying a component is a run of the processor, not the processor.</skos:definition>
     <rdfs:label xml:lang="en">xscd processor</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A125"/>
+    <rdfs:subClassOf rdf:nodeID="A32"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A98">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#schemaElementAxis"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasAxis"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A123">
+    <rdf:rest rdf:nodeID="A124"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#identityConstraintDefinitionKind"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#baseTypeAxis">
     <rdfs:label xml:lang="en">baseType axis</rdfs:label>
@@ -1484,9 +1441,9 @@
     <xsdref:axisLocalName>facet</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A68">
-    <rdf:rest rdf:nodeID="A69"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#primitiveTypeAxis"/>
+  <rdf:Description rdf:nodeID="A125">
+    <rdf:rest rdf:nodeID="A120"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#contextAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
@@ -1495,6 +1452,14 @@
     <rdfs:label xml:lang="en">currentComponent axis</rdfs:label>
     <xsdref:axisLocalName>currentComponent</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A65">
+    <rdf:rest rdf:nodeID="A123"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#wildcardKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A71">
+    <rdf:rest rdf:nodeID="A105"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#memberTypeAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#designators">
     <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
@@ -1509,17 +1474,13 @@
     <cov:clauseNumber>prod-18</cov:clauseNumber>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#NamedStep"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
-    <rdfs:subClassOf rdf:nodeID="A126"/>
+    <rdfs:subClassOf rdf:nodeID="A55"/>
+    <rdfs:subClassOf rdf:nodeID="A45"/>
     <rdfs:label xml:lang="en">abbreviated current-component step</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A112"/>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a named step.</rdfs:comment>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#AbbreviatedStep"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <skos:definition xml:lang="en">The abbreviated step whose axis is currentComponent and which has no name test.</skos:definition>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A120">
-    <rdf:rest rdf:nodeID="A104"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#attributeDeclarationKind"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#AbbreviatedStep">
     <cov:clauseNumber>prod-14</cov:clauseNumber>
@@ -1530,9 +1491,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A116">
-    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#Step"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasStep"/>
+  <rdf:Description rdf:nodeID="A107">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#DesignatedComponent"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#selects"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#CanonicalAxis">
@@ -1540,33 +1502,46 @@
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
     <skos:definition xml:lang="en">A built-in axis that canonical syntax allows. currentComponent and component are excluded. particle and attributeUse stay in this list because their last-step-only rule is not an OWL function.</skos:definition>
     <rdfs:label xml:lang="en">canonical axis</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A102"/>
+    <owl:equivalentClass rdf:nodeID="A126"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A54">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#schemaElementAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis">
     <cov:clauseNumber>4.4</cov:clauseNumber>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The closed list is the equivalent oneOf.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="A77"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#Axis"/>
     <cov:clauseNumber>B</cov:clauseNumber>
     <skos:definition xml:lang="en">One of the twenty-six axes defined by this Candidate Recommendation. Its name is in no namespace.</skos:definition>
-    <owl:equivalentClass rdf:nodeID="A51"/>
+    <rdfs:subClassOf rdf:nodeID="A28"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:nodeID="A35"/>
     <rdfs:label xml:lang="en">built-in axis</rdfs:label>
     <cov:clauseNumber>4.2.1</cov:clauseNumber>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#localName"/>
+  <rdf:Description rdf:nodeID="A126">
+    <owl:oneOf rdf:nodeID="A117"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A81">
+    <rdf:rest rdf:nodeID="A108"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#simpleTypeDefinitionKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A50">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentDesignator"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#interprets"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A123">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentPath"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#equates"/>
+  <rdf:Description rdf:nodeID="A37">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#NameTest"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasNameTest"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#arcModelGroup">
@@ -1582,13 +1557,17 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#AbsoluteSchemaComponentDesignator"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#URI"/>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType, under uri:URI. The URI repertoire axiom holds of this canonical form, so the subclass of uri:URI is stated on this class and is not inherited from the absolute designator. The imported IRI ontology already states uri:URI rdfs:subClassOf iri:IRI. This class does not restate that superclass. No IRI class is declared.</rdfs:comment>
-    <rdfs:subClassOf rdf:nodeID="A50"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A18"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <cov:clauseNumber>3.2</cov:clauseNumber>
     <rdfs:label xml:lang="en">canonical schema component designator</rdfs:label>
     <skos:definition xml:lang="en">An absolute designator that section 3.2 maps to a URI, and whose path uses canonical syntax. The character mapping that produces it is not an OWL function.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A97">
+    <rdf:rest rdf:nodeID="A60"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#assertionAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#kindLocalName">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
@@ -1609,34 +1588,45 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A79">
+    <rdf:rest rdf:nodeID="A85"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#modelGroupDefinitionKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A74">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#schemaAttributeAxis"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasAxis"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#AbbrevTypeStep">
     <cov:clauseNumber>prod-17</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a canonical step.</rdfs:comment>
     <skos:definition xml:lang="en">The abbreviated step whose axis is type.</skos:definition>
     <rdfs:label xml:lang="en">abbrevTypeStep</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A78"/>
+    <rdfs:subClassOf rdf:nodeID="A57"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#NamedStep"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#AbbreviatedStep"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A56">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaComponentDesignator"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#equates"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A119">
+    <rdf:rest rdf:nodeID="A84"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#attributeUseAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#DesignatedComponent">
     <owl:disjointWith rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdfs:subClassOf rdf:nodeID="A63"/>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a gufo:Type. Not a subclass of xsdstr:SchemaComponent. This owner axiom is false of an element declaration a path designates: xsdstr:SchemaComponent is an abstract individual, and xsdstr:ElementDeclaration is a gufo:Type, and a type is not an individual. A simple type a path designates is xsdref:DesignatedSimpleTypeDefinition. Alignment is ontology/alignment.ttl.</rdfs:comment>
     <skos:definition xml:lang="en">A schema component a path designates. Element declarations, simple type definitions, particles, and the schema itself are the same kind of designatum here. The kind is a name, not a schema-component class.</skos:definition>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
-    <rdfs:subClassOf rdf:nodeID="A82"/>
     <cov:clauseNumber>4.5.1</cov:clauseNumber>
     <cov:clauseNumber>1</cov:clauseNumber>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdfs:label xml:lang="en">designated component</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A47">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#anyAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#schemaKind">
     <rdfs:label xml:lang="en">schema</rdfs:label>
@@ -1648,6 +1638,10 @@
     <rdfs:label xml:lang="en">any axis</rdfs:label>
     <xsdref:axisLocalName>any</xsdref:axisLocalName>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#BuiltInAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A125"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#scopeAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#hasNameTest">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#NameTest"/>
@@ -1678,31 +1672,38 @@
     <cov:clauseNumber>abstract</cov:clauseNumber>
     <cov:clauseNumber>1</cov:clauseNumber>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A96">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#XscdPointerPart"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#hasPointerPart"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A124">
+    <rdf:rest rdf:nodeID="A122"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#typeAlternativeKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A52">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#substitutionGroupAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A121">
+    <rdf:rest rdf:nodeID="A70"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#baseTypeAxis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#ComponentKindName">
+    <rdfs:subClassOf rdf:nodeID="A76"/>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The closed list is the equivalent oneOf. facet covers both constraining facets and fundamental facets.</rdfs:comment>
     <skos:definition xml:lang="en">An expanded name in the namespace http://www.w3.org/2009/xmlschema-ref that names the kind of a designated component. The name is not the schema component and not a datatype.</skos:definition>
     <cov:clauseNumber>4.2.1</cov:clauseNumber>
     <cov:clauseNumber>4.5.1</cov:clauseNumber>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:nodeID="A21"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdfs:label xml:lang="en">component-kind name</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A119"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <owl:equivalentClass rdf:nodeID="A116"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A65">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#modelAxis"/>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A51"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#scopeAxis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A124">
-    <rdf:rest rdf:nodeID="A42"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#baseTypeAxis"/>
+  <rdf:Description rdf:nodeID="A93">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#simpleTypeDefinitionKind"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#hasKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#prefixName">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
@@ -1712,11 +1713,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#axisNamespace"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#predicateIndex">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#PositionalPredicate"/>
@@ -1724,5 +1720,9 @@
     <rdfs:label xml:lang="en">predicateIndex</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A118">
+    <rdf:rest rdf:nodeID="A99"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#keyAxis"/>
   </rdf:Description>
 </rdf:RDF>

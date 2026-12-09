@@ -16,25 +16,32 @@
     <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#DesignatedComponent"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#DesignatedComponent">
-    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaComponent"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaDesignator">
-    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A1">
+    <rdfs:comment xml:lang="en">Section 4.5.1 designates the simple type definition. The cited edition is the Working Draft of 20 June 2008. The modeled edition is the Recommendation of 5 April 2012. The datatypes ontology is not imported. xsddt:SimpleTypeDefinition is not a superclass.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleTypeDefinition"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#DesignatedSimpleTypeDefinition"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
     <rdfs:comment xml:lang="en">This owner axiom of uri:URI is false of this class: a URI is limited to the US-ASCII repertoire. iri:IriBeyondUsAscii is disjoint with uri:URI for that reason. The schema designator it contains is the IRI reference of production 4, and the absolute form may contain a character outside that repertoire. The alignment target is iri:IRI. Not a subclass of uri:URI. iri:IRI matches the IRI grammar, which requires a scheme, and this production admits a relative reference.</rdfs:comment>
     <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
     <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#AbsoluteSchemaComponentDesignator"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdfs:comment xml:lang="en">Section 4.5.1 designates the simple type definition. The cited edition is the Working Draft of 20 June 2008. The modeled edition is the Recommendation of 5 April 2012. The datatypes ontology is not imported. xsddt:SimpleTypeDefinition is not a superclass.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#SimpleTypeDefinition"/>
+  <rdf:Description rdf:nodeID="A3">
+    <rdfs:comment xml:lang="en">This owner axiom of uri:URI is false of this class: a URI is limited to the US-ASCII repertoire. iri:IriBeyondUsAscii is disjoint with uri:URI for that reason. Production 4 is an IRI reference, so the alignment target is iri:IRI. Not a subclass of uri:URI. iri:IRI matches the IRI grammar, which requires a scheme, and this production admits a relative reference.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#DesignatedSimpleTypeDefinition"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaDesignator"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#DesignatedComponent">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#SchemaComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaDesignator">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#alignment">
     <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
@@ -44,13 +51,6 @@
     <dc:title xml:lang="en">XSD component designator alignment</dc:title>
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdfs:comment xml:lang="en">This owner axiom of uri:URI is false of this class: a URI is limited to the US-ASCII repertoire. iri:IriBeyondUsAscii is disjoint with uri:URI for that reason. Production 4 is an IRI reference, so the alignment target is iri:IRI. Not a subclass of uri:URI. iri:IRI matches the IRI grammar, which requires a scheme, and this production admits a relative reference.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdref#SchemaDesignator"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xsdref#AbsoluteSchemaComponentDesignator">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
