@@ -14,16 +14,16 @@
     <rdfs:comment xml:lang="en">Higher-order type. Not an abstract-individual type and not a concrete-individual type. Not a subclass of a configuration. A history marker and an initial marker are not states.</rdfs:comment>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Configuration"/>
+    <rdf:type rdf:nodeID="A0"/>
     <skos:definition xml:lang="en">A powertype of configurations. A specific state is an instance of this class and a subclass of Configuration, and that class is not itself a configuration.</skos:definition>
     <rdfs:label xml:lang="en">state</rdfs:label>
     <cov:clauseNumber>3.3</cov:clauseNumber>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#QueuedEvent"/>
     <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Configuration"/>
-    <rdf:type rdf:nodeID="A0"/>
+    <rdf:type rdf:nodeID="A1"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Transition"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Interpretation"/>
-    <rdf:type rdf:nodeID="A1"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#ExecutableContent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#EcmaScriptDataModel">
@@ -46,7 +46,11 @@
   </rdf:Description>
   <rdf:Description rdf:nodeID="A2">
     <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Send"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Log"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:oneOf rdf:nodeID="A5"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#DocumentConformance">
     <rdfs:comment xml:lang="en">A situation. This ontology does not declare a document class. The definition is not the run.</rdfs:comment>
@@ -72,10 +76,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Script"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#ScxmlLanguage">
     <rdfs:comment xml:lang="en">Abstract individual. The overview introduces the language. The constructs are the later classes.</rdfs:comment>
     <cov:clauseNumber>2</cov:clauseNumber>
@@ -85,14 +85,15 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Log"/>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Invoke"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#StateMachine">
+    <rdf:type rdf:nodeID="A8"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#ExecutableContent"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Transition"/>
-    <rdf:type rdf:nodeID="A7"/>
+    <rdf:type rdf:nodeID="A9"/>
     <rdfs:comment xml:lang="en">Higher-order type. Not an abstract-individual type and not a concrete-individual type. Not a subclass of the run. Not a document class. xml1:Element is a functional complex with exactly one element type; this class is not that functional complex.</rdfs:comment>
     <cov:clauseNumber>3.2</cov:clauseNumber>
     <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Interpretation"/>
@@ -100,7 +101,6 @@
     <rdfs:label xml:lang="en">state machine</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
-    <rdf:type rdf:nodeID="A8"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Interpretation"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#Expression">
@@ -111,6 +111,10 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#If"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#ExtensionConstraint">
     <rdfs:comment xml:lang="en">The rule is not itself an instruction.</rdfs:comment>
@@ -126,6 +130,10 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#applicationScxmlXml">
     <rdfs:label xml:lang="en">application/scxml+xml</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#ScxmlMediaType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Assign"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#OnExit">
     <cov:clauseNumber>3.9</cov:clauseNumber>
@@ -155,6 +163,10 @@
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Raise"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#ErrorEvent">
     <rdfs:comment xml:lang="en">A queued event. Not an instruction and not the transition.</rdfs:comment>
     <cov:clauseNumber>3.12</cov:clauseNumber>
@@ -179,10 +191,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#ExecutableContent"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Raise"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#Finalize">
     <cov:clauseNumber>6.5</cov:clauseNumber>
@@ -210,6 +218,14 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Transition"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#shallowHistory"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Finalize"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#Script">
     <rdfs:comment xml:lang="en">The block is an instruction. It is not the transition.</rdfs:comment>
     <cov:clauseNumber>5.8</cov:clauseNumber>
@@ -219,13 +235,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:nodeID="A12"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#ElseIf"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <owl:complementOf rdf:resource="http://purl.org/nemo/gufo#ConcreteIndividualType"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Cancel"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#Configuration">
     <rdfs:comment xml:lang="en">A situation. Not a state, and not the run.</rdfs:comment>
@@ -249,6 +261,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#OtherExecutableContent"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#Else">
     <cov:clauseNumber>4.5</cov:clauseNumber>
     <skos:definition xml:lang="en">An instruction branch taken when every earlier condition failed.</skos:definition>
@@ -266,17 +282,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:complementOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#shallowHistory">
     <rdfs:label xml:lang="en">shallow</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#HistoryType"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <owl:oneOf rdf:nodeID="A14"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Foreach"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#Foreach">
     <rdfs:comment xml:lang="en">The walk order is a control sequence. This class is the instruction, not that sequence and not the transition.</rdfs:comment>
@@ -304,9 +316,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <owl:complementOf rdf:resource="http://purl.org/nemo/gufo#ConcreteIndividualType"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#deepHistory"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#Transition">
     <skos:definition xml:lang="en">An event in which a processor leaves a source configuration and enters a target configuration.</skos:definition>
@@ -328,11 +340,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#State"/>
-    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#hasActiveState"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Foreach"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#BasicHttpEventIoProcessor">
     <rdfs:comment xml:lang="en">A kind of I/O processor. Not the send instruction and not the run.</rdfs:comment>
@@ -362,9 +372,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
+  <rdf:Description rdf:nodeID="A13">
     <rdf:rest rdf:nodeID="A18"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#OnEntry"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Script"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#Interpretation">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#ExecutableContent"/>
@@ -377,22 +387,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <skos:definition xml:lang="en">An event in which a processor follows one machine from an initial configuration until the machine stops.</skos:definition>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#deepHistory"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A20"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#OtherExecutableContent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <owl:complementOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:complementOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#MachineNamespace">
     <rdfs:comment xml:lang="en">The SCXML name is absolute. No owner axiom is false of an absolute name. The cited namespaces edition is not the modeled edition, so this class is not a subclass of the namespace-name class.</rdfs:comment>
@@ -427,6 +421,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <owl:members rdf:nodeID="A20"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#IdConstraint">
     <cov:clauseNumber>3.14</cov:clauseNumber>
     <skos:definition xml:lang="en">A rule that identifier values in one machine are distinct.</skos:definition>
@@ -441,7 +439,7 @@
     <cov:clauseNumber>3.11</cov:clauseNumber>
     <skos:definition xml:lang="en">A configuration that contains at least one atomic state, exactly one child of the machine, the ancestors of every active state, exactly one child of each active compound state, and every child of each active parallel state.</skos:definition>
     <rdfs:label xml:lang="en">legal configuration</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A16"/>
+    <rdfs:subClassOf rdf:nodeID="A21"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Configuration"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -463,13 +461,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Else"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Assign"/>
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#OnEntry"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#ProcessorConformance">
     <cov:clauseNumber>A.2</cov:clauseNumber>
@@ -490,9 +484,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <owl:members rdf:nodeID="A17"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:complementOf rdf:resource="http://purl.org/nemo/gufo#ConcreteIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#DataModel">
     <rdfs:comment xml:lang="en">The recommendation names a datamodel token xpath and does not define that model. A separate note defines an XPath data model for this language. This class does not import that note.</rdfs:comment>
@@ -541,26 +535,26 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#shallowHistory"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#OnExit"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#scxmlNamespace">
     <rdfs:comment xml:lang="en">The namespace name this recommendation assigns to its elements.</rdfs:comment>
     <rdfs:label xml:lang="en">http://www.w3.org/2005/07/scxml</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#MachineNamespace"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:complementOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#HistoryType">
     <cov:clauseNumber>3.10</cov:clauseNumber>
     <skos:definition xml:lang="en">The depth a history marker records: the whole descendant configuration, or only the child state.</skos:definition>
     <rdfs:label xml:lang="en">history type</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A13"/>
+    <owl:equivalentClass rdf:nodeID="A4"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:complementOf rdf:resource="http://purl.org/nemo/gufo#ConcreteIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#hasActiveState">
@@ -571,6 +565,10 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Configuration"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Send"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#Log">
     <cov:clauseNumber>4.7</cov:clauseNumber>
     <skos:definition xml:lang="en">An instruction that records a diagnostic message.</skos:definition>
@@ -578,6 +576,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#ExecutableContent"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#ElseIf"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#Param">
     <cov:clauseNumber>5.7</cov:clauseNumber>
@@ -587,14 +589,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#If"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:nodeID="A23"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Invoke"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#QueuedEvent">
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
@@ -608,6 +602,10 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#ExecutableContent"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#OnExit"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#OnEntry">
     <cov:clauseNumber>3.8</cov:clauseNumber>
     <skos:definition xml:lang="en">An instruction container carried out when a state is entered.</skos:definition>
@@ -616,10 +614,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A22"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Cancel"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#NullDataModel">
     <cov:clauseNumber>B.1</cov:clauseNumber>
     <skos:definition xml:lang="en">The data model in which the data is absent, the only conditional form is the In test, and there is no location language, value language, or scripting language.</skos:definition>
@@ -627,6 +621,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#DataModel"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Else"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#ScxmlMediaType">
     <rdfs:comment xml:lang="en">The name is a media type. It is not a document class.</rdfs:comment>
@@ -645,9 +643,11 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#Finalize"/>
+  <rdf:Description rdf:nodeID="A21">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#State"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/scxml#hasActiveState"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/scxml#machine">
     <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
