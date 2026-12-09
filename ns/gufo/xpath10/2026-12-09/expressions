@@ -9,10 +9,6 @@
     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Literal"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Number">
     <xpath:tokenName>Number</xpath:tokenName>
     <cov:clauseNumber>NT-30</cov:clauseNumber>
@@ -45,10 +41,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NumberValue"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#OrExpr">
     <xpath:tokenName>OrExpr</xpath:tokenName>
     <cov:clauseNumber>NT-21</cov:clauseNumber>
@@ -68,7 +60,7 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
+  <rdf:Description rdf:nodeID="A0">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Number"/>
   </rdf:Description>
@@ -80,6 +72,10 @@
     <rdfs:label xml:lang="en">Variable reference</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#PrimaryExpr"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:unionOf rdf:nodeID="A2"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#resultPositive">
@@ -114,6 +110,10 @@
         IEEE 754 tables stay recorded. The longest-match lexer stays recorded.
     </rdfs:comment>
     <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-05/expressions"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Literal"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#MultiplicativeExpr">
     <xpath:tokenName>MultiplicativeExpr</xpath:tokenName>
@@ -179,12 +179,16 @@
     <cov:clauseNumber>ERR-20000929-3.7</cov:clauseNumber>
     <skos:definition xml:lang="en">Whitespace that may be placed before or after an expression token and not inside one. It follows the S production of the cited XML recommendation under the host's lexical regime. The errata page's replacement sentence is garbled; this is that rule.</skos:definition>
     <cov:clauseNumber>NT-39</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
     <xpath:tokenName>ExprWhitespace</xpath:tokenName>
-    <rdfs:subClassOf rdf:nodeID="A3"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expression"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="en">Expression whitespace</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NumberValue"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#PrimaryExpr">
     <xpath:tokenName>PrimaryExpr</xpath:tokenName>
@@ -292,6 +296,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:unionOf rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Expr">
     <xpath:tokenName>Expr</xpath:tokenName>
     <cov:clauseNumber>NT-14</cov:clauseNumber>
@@ -321,6 +329,11 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#occursInsideToken"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#occursInsideToken">
     <cov:clauseNumber>ERR-20000929-3.7</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExprToken"/>
@@ -345,13 +358,9 @@
     <rdfs:label xml:lang="en">same sign</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A2"/>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A5"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#StringValue"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:unionOf rdf:nodeID="A0"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#AndExpr">
     <xpath:tokenName>AndExpr</xpath:tokenName>
@@ -387,10 +396,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <owl:unionOf rdf:nodeID="A4"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#UnaryExpr">
     <xpath:tokenName>UnaryExpr</xpath:tokenName>
     <cov:clauseNumber>ERR-20000929-3.5</cov:clauseNumber>
@@ -408,16 +413,11 @@
     <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#occursInsideToken"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#denotes">
     <cov:clauseNumber>3.6</cov:clauseNumber>
     <cov:clauseNumber>3.5</cov:clauseNumber>
-    <rdfs:range rdf:nodeID="A6"/>
-    <rdfs:domain rdf:nodeID="A5"/>
+    <rdfs:range rdf:nodeID="A1"/>
+    <rdfs:domain rdf:nodeID="A6"/>
     <skos:definition xml:lang="en">Relates a literal or number token to the value it stands for.</skos:definition>
     <rdfs:label xml:lang="en">denotes</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>

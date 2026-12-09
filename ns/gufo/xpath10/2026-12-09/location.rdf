@@ -9,17 +9,17 @@
     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisDescendant"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#AxisDirection">
     <cov:clauseNumber>2.4</cov:clauseNumber>
     <rdfs:label xml:lang="en">Axis direction</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A0"/>
+    <owl:equivalentClass rdf:nodeID="A2"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ntText"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#expandsTo">
     <cov:clauseNumber>ERR-20000929-2.5</cov:clauseNumber>
@@ -31,6 +31,10 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#ntPi">
     <rdfs:label xml:lang="en">processing-instruction</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NodeTypeName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisPreceding"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#principalAttribute">
     <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#principalNamespace"/>
@@ -58,9 +62,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#principalElement"/>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisChild"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#includesRoot">
     <cov:clauseNumber>ERR-20000929-2.2</cov:clauseNumber>
@@ -71,25 +75,13 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#forward"/>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ntText"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#principalNamespace">
     <rdfs:label xml:lang="en">namespace principal kind</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#PrincipalKind"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#AbbreviatedStep"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisDescendantOrSelf"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisAttribute"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#axisFollowing">
     <xpath:includesRoot rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</xpath:includesRoot>
@@ -103,7 +95,7 @@
     <cov:clauseNumber>2.1</cov:clauseNumber>
     <skos:definition xml:lang="en">An axis, a node test, and zero or more predicates, or one of the abbreviated step forms.</skos:definition>
     <rdfs:label xml:lang="en">Step</rdfs:label>
-    <owl:disjointUnionOf rdf:nodeID="A12"/>
+    <owl:disjointUnionOf rdf:nodeID="A8"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expression"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -132,13 +124,9 @@
     <rdfs:label xml:lang="en">comment</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NodeTypeName"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisAncestorOrSelf"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisPrecedingSibling"/>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ntNode"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#NodeTest">
     <xpath:tokenName>NodeTest</xpath:tokenName>
@@ -150,9 +138,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <owl:oneOf rdf:nodeID="A17"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisSelf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#AbbreviatedStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20000929_2_5">
     <cov:clauseNumber>ERR-20000929-2.5</cov:clauseNumber>
@@ -160,10 +152,6 @@
     <rdfs:label xml:lang="en">Erratum 29 September 2000, section 2.5</rdfs:label>
     <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:nodeID="A13"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisAncestor"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#FullStep">
     <cov:clauseNumber>2.1</cov:clauseNumber>
@@ -173,11 +161,23 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisAncestorOrSelf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisParent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisFollowing"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#PrincipalKind">
     <cov:clauseNumber>2.3</cov:clauseNumber>
     <skos:definition xml:lang="en">The node kind a name test on an axis matches: element, except attribute on the attribute axis and namespace on the namespace axis.</skos:definition>
     <rdfs:label xml:lang="en">Principal node kind</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A19"/>
+    <owl:equivalentClass rdf:nodeID="A17"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -188,9 +188,9 @@
     <xpath:principalNodeKind rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#principalNamespace"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Axis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A14"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisPreceding"/>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisDescendantOrSelf"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#axisPrecedingSibling">
     <xpath:includesRoot rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</xpath:includesRoot>
@@ -210,19 +210,19 @@
     <xpath:principalNodeKind rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#principalElement"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Axis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <rdf:rest rdf:nodeID="A22"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisFollowingSibling"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#axisFollowingSibling">
     <xpath:includesRoot rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</xpath:includesRoot>
     <xpath:direction rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#forward"/>
     <xpath:principalNodeKind rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#principalElement"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Axis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:nodeID="A23"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisNamespace"/>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#principalAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ntComment"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#forward">
     <rdfs:label xml:lang="en">forward</rdfs:label>
@@ -255,6 +255,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:oneOf rdf:nodeID="A21"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#NameTest">
     <xpath:tokenName>NameTest</xpath:tokenName>
     <cov:clauseNumber>NT-37</cov:clauseNumber>
@@ -277,17 +281,21 @@
     <xpath:principalNodeKind rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#principalElement"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Axis"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <owl:oneOf rdf:nodeID="A5"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#forward"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#NodeTypeName">
     <cov:clauseNumber>NT-38</cov:clauseNumber>
     <rdfs:label xml:lang="en">Node type keyword</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A16"/>
+    <owl:equivalentClass rdf:nodeID="A23"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisAncestor"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#reverse">
     <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#forward"/>
@@ -315,23 +323,11 @@
     <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dc:title xml:lang="en">gUFO-XPath 1.0 location paths</dc:title>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisDescendant"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#axisParent">
     <xpath:includesRoot rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</xpath:includesRoot>
     <xpath:direction rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#reverse"/>
     <xpath:principalNodeKind rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#principalElement"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Axis"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ntComment"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ntNode"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#axisPreceding">
     <xpath:includesRoot rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</xpath:includesRoot>
@@ -349,10 +345,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NodeTest"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FullStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#LocationPath">
     <xpath:tokenName>LocationPath</xpath:tokenName>
@@ -384,6 +376,10 @@
     <rdfs:label xml:lang="en">text</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NodeTypeName"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#reverse"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#RelativeLocationPath">
     <xpath:tokenName>RelativeLocationPath</xpath:tokenName>
     <cov:clauseNumber>NT-3</cov:clauseNumber>
@@ -394,15 +390,27 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisNamespace"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:oneOf rdf:nodeID="A26"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#principalElement"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#principalElement">
     <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#principalNamespace"/>
     <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#principalAttribute"/>
     <rdfs:label xml:lang="en">element principal kind</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#PrincipalKind"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A21"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisFollowing"/>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisFollowingSibling"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#axisAttribute">
     <xpath:includesRoot rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</xpath:includesRoot>
@@ -416,6 +424,10 @@
     <xpath:principalNodeKind rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#principalElement"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Axis"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisAttribute"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#AbbreviatedAbsoluteLocationPath">
     <xpath:tokenName>AbbreviatedAbsoluteLocationPath</xpath:tokenName>
     <cov:clauseNumber>NT-10</cov:clauseNumber>
@@ -426,13 +438,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A25"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ntPi"/>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisPrecedingSibling"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#principalNamespace"/>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FullStep"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#axisAncestor">
     <xpath:includesRoot rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</xpath:includesRoot>
@@ -450,33 +462,21 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <owl:oneOf rdf:nodeID="A18"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A26"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#principalAttribute"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A19">
-    <owl:oneOf rdf:nodeID="A3"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#reverse"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#principalNamespace"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisSelf"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:nodeID="A24"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisChild"/>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ntPi"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A23">
-    <rdf:rest rdf:nodeID="A20"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#axisParent"/>
+    <owl:oneOf rdf:nodeID="A20"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <owl:oneOf rdf:nodeID="A24"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Axis">
     <xpath:tokenName>AxisName</xpath:tokenName>

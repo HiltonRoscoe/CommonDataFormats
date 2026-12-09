@@ -11,8 +11,10 @@
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
   <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ElementNode"/>
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeParent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum">
     <rdfs:comment xml:lang="en">SubKind of markup:Erratum. Not its own Kind.</rdfs:comment>
@@ -22,6 +24,16 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Erratum"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#hasExpandedName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#RootNode"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#stringValue">
     <cov:clauseNumber>5.0</cov:clauseNumber>
@@ -34,38 +46,55 @@
     <cov:clauseNumber>5.5</cov:clauseNumber>
     <skos:definition xml:lang="en">A node whose expanded-name has a null namespace URI and whose local part is the target. The string-value is the instruction data, excluding the target.</skos:definition>
     <rdfs:label xml:lang="en">Processing-instruction node</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A2"/>
-    <rdfs:subClassOf rdf:nodeID="A3"/>
     <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:nodeID="A6"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode"/>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ElementNode"/>
     <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeParent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#regimeXml10"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeParent"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#SourceDocument">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Node"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:unionOf rdf:nodeID="A14"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#RootNode">
     <cov:clauseNumber>5.1</cov:clauseNumber>
     <skos:definition xml:lang="en">The first node of the tree. It is not the document element and not the source document. Its string-value concatenates every descendant text node. It has no expanded-name.</skos:definition>
     <rdfs:label xml:lang="en">Root node</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A6"/>
     <rdfs:subClassOf rdf:nodeID="A7"/>
-    <rdfs:subClassOf rdf:nodeID="A8"/>
+    <rdfs:subClassOf rdf:nodeID="A15"/>
+    <rdfs:subClassOf rdf:nodeID="A16"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeParent"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#RelativeNamespaceName">
     <cov:clauseNumber>ERR-20000929-5</cov:clauseNumber>
@@ -87,23 +116,27 @@
     <cov:clauseNumber>5.3</cov:clauseNumber>
     <skos:definition xml:lang="en">The measurable string-value of one attribute node or namespace node. One quality class covers both qualifier kinds.</skos:definition>
     <rdfs:label xml:lang="en">Qualifier string-value</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A10"/>
-    <rdfs:subClassOf rdf:nodeID="A11"/>
+    <rdfs:subClassOf rdf:nodeID="A17"/>
+    <rdfs:subClassOf rdf:nodeID="A18"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#NamespaceNode">
+    <rdfs:subClassOf rdf:nodeID="A19"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <cov:clauseNumber>5.4</cov:clauseNumber>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
-    <rdfs:subClassOf rdf:nodeID="A12"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#AttributeNode"/>
     <skos:definition xml:lang="en">A per-element node for one in-scope prefix, or for the default namespace when one is in scope. The xml prefix is always in scope. The expanded-name's namespace URI is null and its local part is the prefix, empty for the default namespace. The string-value is the bound namespace name. Elements do not share these nodes.</skos:definition>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#QualifierNode"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpressionNamespaceBinding"/>
     <rdfs:label xml:lang="en">Namespace node</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A13"/>
+    <rdfs:subClassOf rdf:nodeID="A8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#RootNode"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#inScopeLanguage">
     <cov:clauseNumber>4.3</cov:clauseNumber>
@@ -118,44 +151,26 @@
     <rdfs:label xml:lang="en">in force</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
+  <rdf:Description rdf:nodeID="A4">
     <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
     <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#hasExpandedName"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NamespaceNode"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A15">
     <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeChild"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeChild"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A17"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#RootNode"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#hasExpandedName"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#hasExpandedName"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#AttributeNode"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#hasExpandedName"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
+  <rdf:Description rdf:nodeID="A6">
     <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeChild"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
@@ -165,11 +180,19 @@
     <cov:clauseNumber>5.2.0</cov:clauseNumber>
     <skos:definition xml:lang="en">A node for an element. It has one expanded-name, a tree parent, and its own namespace nodes, including one for the xml prefix. Its string-value concatenates descendant text nodes in document order.</skos:definition>
     <rdfs:label xml:lang="en">Element node</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A18"/>
-    <rdfs:subClassOf rdf:nodeID="A9"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#regimeXml11"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TextNode"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#hasQualifierString">
     <cov:clauseNumber>5.3</cov:clauseNumber>
@@ -180,47 +203,35 @@
     <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdf:Description rdf:nodeID="A25">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode"/>
     <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#hasQualifierString"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#hasExpandedName"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeParent"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode">
     <cov:clauseNumber>5.0</cov:clauseNumber>
     <skos:definition xml:lang="en">A node that participates in the child axis: the root, an element, text, a comment, or a processing instruction.</skos:definition>
     <rdfs:label xml:lang="en">Tree node</rdfs:label>
-    <owl:disjointUnionOf rdf:nodeID="A20"/>
+    <owl:disjointUnionOf rdf:nodeID="A2"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Node"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ElementNode"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#treeChild">
     <cov:clauseNumber>5.1</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode"/>
-    <rdfs:domain rdf:nodeID="A21"/>
+    <rdfs:domain rdf:nodeID="A13"/>
     <skos:definition xml:lang="en">A child in the element-and-text tree. Attribute nodes and namespace nodes are not children.</skos:definition>
     <rdfs:label xml:lang="en">tree child</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:nodeID="A23"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#CommentNode"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <owl:oneOf rdf:nodeID="A25"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A26">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeParent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20051102_1">
     <cov:clauseNumber>ERR-20051102-1</cov:clauseNumber>
@@ -247,6 +258,11 @@
     <rdfs:subPropertyOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#amends"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#hasExpandedName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#lexicalRegime">
     <cov:clauseNumber>ERR-20051102-1</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#LexicalRegime"/>
@@ -255,36 +271,21 @@
     <rdfs:label xml:lang="en">lexical regime</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#RootNode"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeParent"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#TextNode">
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <skos:definition xml:lang="en">A maximal run of character data. Adjacent text is one node. CDATA markers are not kept. A text node has at least one character, has no expanded-name, and is not produced for whitespace outside the document element.</skos:definition>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExteriorCharacterData"/>
-    <rdfs:subClassOf rdf:nodeID="A19"/>
-    <rdfs:subClassOf rdf:nodeID="A5"/>
     <rdfs:label xml:lang="en">Text node</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A9"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <cov:clauseNumber>5.7</cov:clauseNumber>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode"/>
-    <rdfs:subClassOf rdf:nodeID="A27"/>
+    <rdfs:subClassOf rdf:nodeID="A26"/>
+    <rdfs:subClassOf rdf:nodeID="A28"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#regimeXml10">
     <rdfs:label xml:lang="en">XML 1.0 and Namespaces 1.0 regime</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#LexicalRegime"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeParent"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#uniqueId">
     <cov:clauseNumber>5.2.1</cov:clauseNumber>
@@ -293,6 +294,12 @@
     <skos:definition xml:lang="en">The normalized value of the element's ID attribute, when the document type declares one. An element has at most one.</skos:definition>
     <rdfs:label xml:lang="en">unique ID</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#QualifierNode"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#isStringValueOf"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20000929_5_7">
     <cov:clauseNumber>ERR-20000929-5.7</cov:clauseNumber>
@@ -308,26 +315,20 @@
     <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ElementNode"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#CommentNode">
     <cov:clauseNumber>5.6</cov:clauseNumber>
     <skos:definition xml:lang="en">A node whose string-value is the comment's character data. It has no expanded-name.</skos:definition>
     <rdfs:label xml:lang="en">Comment node</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A28"/>
+    <rdfs:subClassOf rdf:nodeID="A25"/>
+    <rdfs:subClassOf rdf:nodeID="A27"/>
     <rdfs:subClassOf rdf:nodeID="A29"/>
-    <rdfs:subClassOf rdf:nodeID="A15"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#hasExpandedName"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeParent"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#PrefixUndeclaration">
     <cov:clauseNumber>ERR-20051102-5.4</cov:clauseNumber>
@@ -337,51 +338,46 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ElementNode"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#AttributeNode">
     <cov:clauseNumber>5.3</cov:clauseNumber>
     <skos:definition xml:lang="en">A node for an attribute. Namespace declarations are not attribute nodes. The string-value is the normalized value. The expanded-name uses a null namespace URI when the attribute is unprefixed.</skos:definition>
     <rdfs:label xml:lang="en">Attribute node</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A26"/>
-    <rdfs:subClassOf rdf:nodeID="A14"/>
+    <rdfs:subClassOf rdf:nodeID="A12"/>
+    <rdfs:subClassOf rdf:nodeID="A30"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#QualifierNode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <owl:unionOf rdf:nodeID="A16"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+  <rdf:Description rdf:nodeID="A30">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#hasExpandedName"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeParent"/>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#hasQualifierString"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A30">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#regimeXml11"/>
+  <rdf:Description rdf:nodeID="A28">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#hasExpandedName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#LexicalRegime">
     <cov:clauseNumber>ERR-20051102-3.7</cov:clauseNumber>
     <cov:clauseNumber>ERR-20051102-1</cov:clauseNumber>
     <skos:definition xml:lang="en">The host's choice of XML 1.0 plus Namespaces 1.0, or XML 1.1 plus Namespaces 1.1, for the lexical rules. URI references are the baseline. IRIs are optional.</skos:definition>
     <rdfs:label xml:lang="en">Lexical regime</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A24"/>
+    <owl:equivalentClass rdf:nodeID="A31"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A22"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TextNode"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A31">
-    <rdf:rest rdf:nodeID="A32"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#AttributeNode"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#qualifierOwner">
     <cov:clauseNumber>5.3</cov:clauseNumber>
@@ -397,22 +393,12 @@
     <rdfs:label xml:lang="en">XML 1.1 and Namespaces 1.1 regime</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#LexicalRegime"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeParent"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#hasExpandedName">
     <cov:clauseNumber>5.2.0</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Node"/>
     <rdfs:label xml:lang="en">has expanded-name</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ProcessingInstructionNode"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#documentOrder">
     <cov:clauseNumber>5.0</cov:clauseNumber>
@@ -421,15 +407,16 @@
     <rdfs:label xml:lang="en">document order</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A32">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NamespaceNode"/>
+  <rdf:Description rdf:nodeID="A29">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#QualifierNode">
     <cov:clauseNumber>5.3</cov:clauseNumber>
     <skos:definition xml:lang="en">An attribute node or a namespace node. It inheres in one element and is not a child of that element.</skos:definition>
     <rdfs:label xml:lang="en">Qualifier node</rdfs:label>
-    <owl:disjointUnionOf rdf:nodeID="A31"/>
+    <owl:disjointUnionOf rdf:nodeID="A22"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Node"/>
@@ -443,12 +430,6 @@
     <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ElementNode"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeChild"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#isStringValueOf">
     <cov:clauseNumber>5.3</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#QualifierNode"/>
@@ -458,15 +439,9 @@
     <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#QualifierNode"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#isStringValueOf"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:nodeID="A30"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#regimeXml10"/>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ProcessingInstructionNode"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#admittedUnder">
     <cov:clauseNumber>ERR-20051102-5.4</cov:clauseNumber>
@@ -476,6 +451,11 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeParent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#ExteriorCharacterData">
     <cov:clauseNumber>ERR-20000929-5.7</cov:clauseNumber>
     <skos:definition xml:lang="en">Whitespace outside the document element. It does not produce a text node.</skos:definition>
@@ -484,12 +464,22 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A32"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#CommentNode"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#treeParent">
     <cov:clauseNumber>5.1</cov:clauseNumber>
     <skos:definition xml:lang="en">The inverse of tree child. The root node has no tree parent. The document element does.</skos:definition>
     <rdfs:label xml:lang="en">tree parent</rdfs:label>
     <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeChild"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#treeParent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#data-model">
     <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-09/data-model"/>
@@ -515,5 +505,15 @@
         admitted only under the XML Names 1.1 lexical regime (erratum of
         2 November 2005).
     </rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <owl:oneOf rdf:nodeID="A10"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#hasExpandedName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
 </rdf:RDF>
