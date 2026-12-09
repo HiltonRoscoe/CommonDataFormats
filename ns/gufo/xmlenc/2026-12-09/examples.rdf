@@ -1,0 +1,87 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmldsig#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.2="https://hiltonroscoe.com/ns/gufo/xmlenc#"
+    xmlns:c14n="https://hiltonroscoe.com/ns/gufo/c14n#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#contentPlaintext">
+    <rdfs:comment xml:lang="en">Classifies plaintext that was element content. The classification is not a document.</rdfs:comment>
+    <rdfs:label xml:lang="en">content plaintext classification</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#PlaintextClassification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#exampleCiphertext">
+    <j.2:inheresInEncryptedData rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#exampleEncryptedData"/>
+    <j.2:hasCiphertextValue rdf:datatype="http://www.w3.org/2001/XMLSchema#base64Binary">AQID</j.2:hasCiphertextValue>
+    <rdfs:label xml:lang="en">example ciphertext value</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CiphertextValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#exampleInclusive">
+    <rdfs:label xml:lang="en">example inclusive canonicalization</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#InclusiveCanonicalization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#examples">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc/2026-12-05/examples"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc/2026-12-09/examples"/>
+    <rdfs:comment xml:lang="en">One encrypted-data element, one ciphertext quality that is not the encryption, one encryption that applies the imported inclusive canonicalization event, and one plaintext classification that is not the element.</rdfs:comment>
+    <rdfs:label xml:lang="en">XML Encryption 1.1 examples</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#encryption"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#exampleApplication">
+    <j.2:performs rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#exampleEncryption"/>
+    <rdfs:label xml:lang="en">example encryption application</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionApplication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#xenc11Namespace">
+    <rdfs:comment xml:lang="en">The namespace URI http://www.w3.org/2009/xmlenc11# introduced by this Recommendation.</rdfs:comment>
+    <rdfs:label xml:lang="en">xenc11 namespace</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionNamespace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#exampleKeyInfo">
+    <rdfs:comment xml:lang="en">An individual of the imported signature class. That class is not redeclared.</rdfs:comment>
+    <rdfs:label xml:lang="en">example key information</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#KeyInfoElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#exampleEncryption">
+    <j.2:appliesCanonicalization rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#exampleInclusive"/>
+    <j.2:producesCiphertext rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#exampleCiphertext"/>
+    <rdfs:label xml:lang="en">example encryption</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#Encryption"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#xencNamespace">
+    <rdfs:comment xml:lang="en">The namespace URI http://www.w3.org/2001/04/xmlenc# used by this Recommendation.</rdfs:comment>
+    <rdfs:label xml:lang="en">xenc namespace</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionNamespace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#exampleTransforms">
+    <rdfs:comment xml:lang="en">An individual of the imported signature class. That class is not redeclared.</rdfs:comment>
+    <rdfs:label xml:lang="en">example transforms</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#TransformsElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#exampleEncryptedData">
+    <j.2:hasPlaintextClassification rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#elementPlaintext"/>
+    <j.2:hasCiphertext rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#exampleCiphertext"/>
+    <rdfs:label xml:lang="en">example EncryptedData element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedDataElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#exampleCipherReference">
+    <j.2:usesTransforms rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#exampleTransforms"/>
+    <rdfs:label xml:lang="en">example CipherReference element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherReferenceElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#exampleKey">
+    <j.2:carriedInKeyInfo rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#exampleKeyInfo"/>
+    <rdfs:label xml:lang="en">example EncryptedKey element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedKeyElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#elementPlaintext">
+    <rdfs:comment xml:lang="en">Classifies plaintext that was an XML element. The classification is not that element and not a document.</rdfs:comment>
+    <rdfs:label xml:lang="en">element plaintext classification</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#PlaintextClassification"/>
+  </rdf:Description>
+</rdf:RDF>
