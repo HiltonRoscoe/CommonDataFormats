@@ -1,0 +1,51 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xpath31="https://hiltonroscoe.com/ns/gufo/xpath31#"
+    xmlns:xpath="https://hiltonroscoe.com/ns/gufo/xpath10#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xquery31="https://hiltonroscoe.com/ns/gufo/xquery#"
+    xmlns:j.2="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery#alignment">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery/2026-12-05/alignment"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery/2026-12-09/alignment"/>
+    <rdfs:comment xml:lang="en">XQueryX is these links to the element that spells a query or a function declaration. No import of XML and no subclass. The non-normative E.2 entry cites XPath 1.0, 16 November 1999, and the editions match. xquery31:QueryBody aligns with xpath:Expression and is not a subclass of it. The spine does not import the XPath 1.0 ontology because two owner axioms are false of xquery31:QueryBody, whose value is one sequence. xpath:Expression, skos:definition: evaluating an expression yields a node-set, a boolean, a number, or a string. xpath:NodeSet, skos:definition: an unordered collection of nodes with no duplicates. It is not an ordered sequence. It is owl:disjointWith xpath:OrderedSequence. An XQuery expression yields one XDM sequence.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO XQuery 3.1 alignment</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery#FunctionDeclaration">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery#QueryBody">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery#XQuery31Language">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#XPath31Language"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery#Query">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery#QueryRun">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Evaluation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery#DirectElementConstructor">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery#FlworExpression">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#LetExpression"/>
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#ForExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery#QueryAnalysis">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticAnalysis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xquery#NamespaceDeclaration">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixBinding"/>
+  </rdf:Description>
+</rdf:RDF>
