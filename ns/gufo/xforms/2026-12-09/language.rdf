@@ -1,0 +1,2230 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xmlbase#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:j.1="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xforms="https://hiltonroscoe.com/ns/gufo/xforms#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xpath="https://hiltonroscoe.com/ns/gufo/xpath10#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SetvalueAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action that sets the value of a bound node.</skos:definition>
+    <rdfs:label xml:lang="en">setvalue</rdfs:label>
+    <cov:clauseNumber>10-2-the-setvalue-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#RebuildEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that requests a rebuild of the instance tree.</skos:definition>
+    <rdfs:label xml:lang="en">rebuild</rdfs:label>
+    <cov:clauseNumber>4-3-1-the-xforms-rebuild-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Help"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#EmptyContentValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Also an instance of the XForms datatype, and a direct subclass of the atomic value.</rdfs:comment>
+    <skos:definition xml:lang="en">A value of an XForms datatype that allows empty content.</skos:definition>
+    <rdfs:label xml:lang="en">empty-content value</rdfs:label>
+    <cov:clauseNumber>5-2-1-additional-xforms-datatypes-to-allow-empty-content</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAtomicValue"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsDatatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#RequiredProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#OutputErrorEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#XFormsConstraint">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A rule stated by a model item property or a binding. The rule is the same rule for every subject.</skos:definition>
+    <rdfs:label xml:lang="en">XForms constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#calculatedBy">
+    <skos:definition xml:lang="en">Relates a calculate quality to the XPath expression that computes it.</skos:definition>
+    <rdfs:label xml:lang="en">calculated by</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expression"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CalculateProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SubmitSerializeEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#FocusEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that sets focus.</skos:definition>
+    <rdfs:label xml:lang="en">focus</rdfs:label>
+    <cov:clauseNumber>4-3-7-the-xforms-focus-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#InsertEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that nodes were inserted.</skos:definition>
+    <rdfs:label xml:lang="en">insert event</rdfs:label>
+    <cov:clauseNumber>4-4-1-the-xforms-insert-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#language">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms/2026-12-05/language"/>
+    <j.1:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms/2026-12-09/language"/>
+    <rdfs:comment xml:lang="en">Phase 2 classes for XForms 1.1. The spine holds the edition and the reference rows.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-XForms 1.1 language</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#MethodElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The method element of a submission, which gives the method token.</skos:definition>
+    <rdfs:label xml:lang="en">method element</rdfs:label>
+    <cov:clauseNumber>11-7-1-the-method-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#HostDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Identity is xmlbase:XmlDocument. Aligned with xml1:Document. Not a subclass of that class, and not a subclass of xpath:SourceDocument.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#InstanceData"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <cov:clauseNumber>pollsubmit</cov:clauseNumber>
+    <rdfs:label xml:lang="en">host document</rdfs:label>
+    <skos:definition xml:lang="en">The document entity that contains one or more XForms models. It is not the instance data.</skos:definition>
+    <cov:clauseNumber>12-1-conforming-xforms-documents</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlDocument"/>
+    <cov:clauseNumber>2-4-multiple-forms-per-document</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#XFormsDatatype">
+    <rdfs:comment xml:lang="en">Higher-order type. It categorizes the XForms atomic value. Schema built-ins of the 2004 edition are not declared here.</rdfs:comment>
+    <skos:definition xml:lang="en">A datatype defined by this recommendation, as distinct from a schema built-in datatype.</skos:definition>
+    <rdfs:label xml:lang="en">XForms datatype</rdfs:label>
+    <cov:clauseNumber>5-2-xforms-datatypes</cov:clauseNumber>
+    <cov:clauseNumber>5-datatypes</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAtomicValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Help">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A help element for a control.</skos:definition>
+    <rdfs:label xml:lang="en">help</rdfs:label>
+    <cov:clauseNumber>8-2-2-the-help-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#UiSupport"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ModelDestructEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Input">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A core form control for free-form entry of a value.</skos:definition>
+    <rdfs:label xml:lang="en">input</rdfs:label>
+    <cov:clauseNumber>def-non-relevant-form-control-conditions</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CoreFormControl"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#DomActivateEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#CalculateProperty">
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The calculate quality of a bound node. Its expression is an XPath expression.</skos:definition>
+    <rdfs:label xml:lang="en">calculate property</rdfs:label>
+    <cov:clauseNumber>6-1-5-the-calculate-property</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ModelItemProperty"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Upload">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A core form control for selecting a file.</skos:definition>
+    <rdfs:label xml:lang="en">upload</rdfs:label>
+    <cov:clauseNumber>8-1-6-the-upload-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CoreFormControl"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#PutSubmission">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Instance of the submission method, and a direct subclass of submission.</rdfs:comment>
+    <skos:definition xml:lang="en">A submission whose method token is put.</skos:definition>
+    <rdfs:label xml:lang="en">put submission</rdfs:label>
+    <cov:clauseNumber>11-9-3-the-put-submission-method</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Submission"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SubmissionMethod"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Secret"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#OptionalEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that a node is optional.</skos:definition>
+    <rdfs:label xml:lang="en">optional</rdfs:label>
+    <cov:clauseNumber>4-4-9-the-xforms-optional-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ModelConstructEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that model construction has started.</skos:definition>
+    <rdfs:label xml:lang="en">model-construct</rdfs:label>
+    <cov:clauseNumber>4-2-1-the-xforms-model-construct-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ListItemsValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Also an instance of the XForms datatype, and a direct subclass of the atomic value.</rdfs:comment>
+    <skos:definition xml:lang="en">A value of the listItems datatype.</skos:definition>
+    <rdfs:label xml:lang="en">listItems value</rdfs:label>
+    <cov:clauseNumber>5-2-3-xforms-listitems</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAtomicValue"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsDatatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#XFormsLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The recommendation defines an instance of this class.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule-set of XForms 1.1: its elements, attributes, datatypes, and functions.</skos:definition>
+    <rdfs:label xml:lang="en">XForms language</rdfs:label>
+    <cov:clauseNumber>3-1-namespace-for-xforms</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#RequiredEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#UploadMediatype">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A mediatype element of an upload control.</skos:definition>
+    <rdfs:label xml:lang="en">upload mediatype</rdfs:label>
+    <cov:clauseNumber>8-1-6-2-the-mediatype-element-for-upload</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#UiSupport"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#RefreshEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ReadonlyEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that a node is readonly.</skos:definition>
+    <rdfs:label xml:lang="en">readonly event</rdfs:label>
+    <cov:clauseNumber>4-4-6-the-xforms-readonly-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnBooleanFromString">
+    <skos:definition xml:lang="en">The XForms function boolean-from-string.</skos:definition>
+    <rdfs:label xml:lang="en">boolean-from-string</rdfs:label>
+    <cov:clauseNumber>7-6-1-the-boolean-from-string-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action element that a processor can carry out. The element is not the carrying-out.</skos:definition>
+    <rdfs:label xml:lang="en">XForms action</rdfs:label>
+    <cov:clauseNumber>10-xforms-actions</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Label">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A label element for a control.</skos:definition>
+    <rdfs:label xml:lang="en">label</rdfs:label>
+    <cov:clauseNumber>8-2-1-the-label-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#UiSupport"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#DeleteEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#GetSubmission"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#InRangeEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Itemset">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An itemset element that builds selection items from a node-set.</skos:definition>
+    <rdfs:label xml:lang="en">itemset</rdfs:label>
+    <cov:clauseNumber>9-3-6-the-itemset-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SelectionMarkup"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SelectEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnIsCardNumber">
+    <skos:definition xml:lang="en">The XForms function is-card-number.</skos:definition>
+    <rdfs:label xml:lang="en">is-card-number</rdfs:label>
+    <cov:clauseNumber>7-6-2-the-is-card-number-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnIf">
+    <skos:definition xml:lang="en">The XForms function if.</skos:definition>
+    <rdfs:label xml:lang="en">if</rdfs:label>
+    <cov:clauseNumber>7-8-1-the-if-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#PostSubmission">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Instance of the submission method, and a direct subclass of submission.</rdfs:comment>
+    <skos:definition xml:lang="en">A submission whose method token is post.</skos:definition>
+    <rdfs:label xml:lang="en">post submission</rdfs:label>
+    <cov:clauseNumber>11-9-2-the-post-multipart-post-form-data-post-and-urlencoded-post-submission-methods</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Submission"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SubmissionMethod"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ToggleAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action that selects a case of a switch.</skos:definition>
+    <rdfs:label xml:lang="en">toggle</rdfs:label>
+    <cov:clauseNumber>10-6-the-toggle-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#contextInstance">
+    <skos:definition xml:lang="en">Relates an XForms evaluation context to the instance in scope.</skos:definition>
+    <rdfs:label xml:lang="en">context instance</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#InstanceData"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsEvaluationContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SubmitDoneEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that a submission completed.</skos:definition>
+    <rdfs:label xml:lang="en">submit-done</rdfs:label>
+    <cov:clauseNumber>11-4-the-xforms-submit-done-event</cov:clauseNumber>
+    <cov:clauseNumber>4-4-19-the-xforms-submit-done-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#NodeSetBinding">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An attribute that binds an element to a node-set.</skos:definition>
+    <rdfs:label xml:lang="en">node-set binding</rdfs:label>
+    <cov:clauseNumber>model-ref</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CommonAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#RecalculateEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#RecalculateEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that requests recalculation.</skos:definition>
+    <rdfs:label xml:lang="en">recalculate</rdfs:label>
+    <cov:clauseNumber>4-3-2-the-xforms-recalculate-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#TypeProperty">
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The type quality of a bound node.</skos:definition>
+    <rdfs:label xml:lang="en">type property</rdfs:label>
+    <cov:clauseNumber>6-1-1-the-type-property</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ModelItemProperty"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnMonths">
+    <skos:definition xml:lang="en">The XForms function months.</skos:definition>
+    <rdfs:label xml:lang="en">months</rdfs:label>
+    <cov:clauseNumber>7-9-10-the-months-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ModelItemProperty">
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind. xforms:lexicalValue is a subproperty of gufo:hasQualityValue.</rdfs:comment>
+    <skos:definition xml:lang="en">A quality of a bound node: type, readonly, required, relevant, calculate, constraint, or p3ptype.</skos:definition>
+    <rdfs:label xml:lang="en">model item property</rdfs:label>
+    <cov:clauseNumber>6-1-model-item-property-definitions</cov:clauseNumber>
+    <cov:clauseNumber>6-model-item-properties</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A28"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#RebuildAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action element that requests a rebuild.</skos:definition>
+    <rdfs:label xml:lang="en">rebuild action</rdfs:label>
+    <cov:clauseNumber>10-9-the-rebuild-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ValueChangedEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that a control value changed.</skos:definition>
+    <rdfs:label xml:lang="en">value-changed</rdfs:label>
+    <cov:clauseNumber>4-4-3-the-xforms-value-changed-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Header">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A header element on a submission.</skos:definition>
+    <rdfs:label xml:lang="en">header</rdfs:label>
+    <cov:clauseNumber>11-8-the-header-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnLocalDate">
+    <skos:definition xml:lang="en">The XForms function local-date.</skos:definition>
+    <rdfs:label xml:lang="en">local-date</rdfs:label>
+    <cov:clauseNumber>7-9-1-the-local-date-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#DisabledEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnId">
+    <skos:definition xml:lang="en">The XForms function id.</skos:definition>
+    <rdfs:label xml:lang="en">id</rdfs:label>
+    <cov:clauseNumber>i2</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#XFormsModel">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Identity is xmlbase:XmlElement. Aligned with xml1:Element. Not a subclass of that Fifth Edition class.</rdfs:comment>
+    <skos:definition xml:lang="en">The model element: the unit that holds instances, binds, and submissions.</skos:definition>
+    <rdfs:label xml:lang="en">model</rdfs:label>
+    <cov:clauseNumber>3-3-1-the-model-element</cov:clauseNumber>
+    <cov:clauseNumber>3-3-the-xforms-core-module</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#DomFocusOutEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">The DOMFocusOut notification.</skos:definition>
+    <rdfs:label xml:lang="en">DOMFocusOut</rdfs:label>
+    <cov:clauseNumber>4-4-14-the-domfocusout-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SingleNodeBinding">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An attribute that binds an element to one node.</skos:definition>
+    <rdfs:label xml:lang="en">single-node binding</rdfs:label>
+    <cov:clauseNumber>3-2-3-single-node-binding-attributes</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CommonAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#InRangeEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that a value is in range.</skos:definition>
+    <rdfs:label xml:lang="en">in-range</rdfs:label>
+    <cov:clauseNumber>4-4-16-the-xforms-in-range-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#VersionViolation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#VersionExceptionEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification of a version failure.</skos:definition>
+    <rdfs:label xml:lang="en">version-exception</rdfs:label>
+    <cov:clauseNumber>4-5-3-the-xforms-version-exception-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnSeconds">
+    <skos:definition xml:lang="en">The XForms function seconds.</skos:definition>
+    <rdfs:label xml:lang="en">seconds</rdfs:label>
+    <cov:clauseNumber>7-9-9-the-seconds-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#containsModel">
+    <skos:definition xml:lang="en">Relates a host document to a model it contains.</skos:definition>
+    <rdfs:label xml:lang="en">contains model</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsModel"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#HostDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#HeaderValue">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The value element of a submission header.</skos:definition>
+    <rdfs:label xml:lang="en">header value</rdfs:label>
+    <cov:clauseNumber>11-8-2-the-value-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#DayTimeDurationValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Also an instance of the XForms datatype, and a direct subclass of the atomic value.</rdfs:comment>
+    <skos:definition xml:lang="en">A value of the dayTimeDuration datatype.</skos:definition>
+    <rdfs:label xml:lang="en">dayTimeDuration value</rdfs:label>
+    <cov:clauseNumber>5-2-4-xforms-daytimeduration</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAtomicValue"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsDatatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#MessageAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action that presents a message.</skos:definition>
+    <rdfs:label xml:lang="en">message</rdfs:label>
+    <cov:clauseNumber>10-16-the-message-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#P3PProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnCurrent">
+    <skos:definition xml:lang="en">The XForms function current.</skos:definition>
+    <rdfs:label xml:lang="en">current</rdfs:label>
+    <cov:clauseNumber>orderform</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <rdf:rest rdf:nodeID="A35"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SubmitDoneEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Item">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An item element in a selection control.</skos:definition>
+    <rdfs:label xml:lang="en">item</rdfs:label>
+    <cov:clauseNumber>8-3-2-the-item-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SelectionMarkup"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ConformanceLevel">
+    <rdfs:comment xml:lang="en">Higher-order type. It categorizes the processor. Its instances are the two processor classes, and each of those classes specializes the processor.</rdfs:comment>
+    <skos:definition xml:lang="en">A level of processor behavior. This recommendation defines the model level and the full level.</skos:definition>
+    <rdfs:label xml:lang="en">conformance level</rdfs:label>
+    <cov:clauseNumber>12-4-conformance-levels</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsProcessor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnAvg">
+    <skos:definition xml:lang="en">The XForms function avg.</skos:definition>
+    <rdfs:label xml:lang="en">avg</rdfs:label>
+    <cov:clauseNumber>7-7-1-the-avg-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#RepeatIndex">
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:SubKind. The index function reads this quality. The repeat-processing steps are not a class.</rdfs:comment>
+    <skos:definition xml:lang="en">The index quality of a repeat. It inheres in that repeat.</skos:definition>
+    <rdfs:label xml:lang="en">repeat index</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A36"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ModelItemProperty"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunctionLibrary">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#FunctionLibrary"/>
+    <rdfs:label xml:lang="en">XForms function library</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>7-7-number-functions</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Subclass of xpath:FunctionLibrary, whose definition already allows a host to add functions.</rdfs:comment>
+    <cov:clauseNumber>fn</cov:clauseNumber>
+    <cov:clauseNumber>7-11-object-functions</cov:clauseNumber>
+    <cov:clauseNumber>7-9-date-and-time-functions</cov:clauseNumber>
+    <cov:clauseNumber>7-10-node-set-functions</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>7-8-string-functions</cov:clauseNumber>
+    <cov:clauseNumber>7-6-boolean-functions</cov:clauseNumber>
+    <skos:definition xml:lang="en">The function library of an XForms processor. It includes the XForms functions. A host may add functions.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A37">
+    <owl:members rdf:nodeID="A38"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Select1">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A core form control for selecting one item.</skos:definition>
+    <rdfs:label xml:lang="en">select1</rdfs:label>
+    <cov:clauseNumber>8-1-11-the-select1-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CoreFormControl"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ContainerFormControl">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A group, a switch, or a repeat.</skos:definition>
+    <rdfs:label xml:lang="en">container form control</rdfs:label>
+    <cov:clauseNumber>9-container-form-controls</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#FormControl"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ToggleCase">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. A child element of an action, not the action itself.</rdfs:comment>
+    <skos:definition xml:lang="en">The case child of a toggle action. It names the case to select. It is not the case element of a switch.</skos:definition>
+    <rdfs:label xml:lang="en">toggle case</rdfs:label>
+    <cov:clauseNumber>10-6-1-the-case-element-child-of-the-toggle-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#XFormsProcessor">
+    <rdfs:label xml:lang="en">XForms processor</rdfs:label>
+    <skos:definition xml:lang="en">Software that implements XForms at the model level or the full level.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsGenerator"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <owl:disjointUnionOf rdf:nodeID="A39"/>
+    <cov:clauseNumber>12-3-base-technologies-for-xforms-processors</cov:clauseNumber>
+    <cov:clauseNumber>12-conformance</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Software, not a functional complex of parts, not a collection, and not a quantity. No finer gUFO class applies.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#LinkViolation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnCompare">
+    <skos:definition xml:lang="en">The XForms function compare.</skos:definition>
+    <rdfs:label xml:lang="en">compare</rdfs:label>
+    <cov:clauseNumber>7-7-8-the-compare-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <rdf:rest rdf:nodeID="A42"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CalculateProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ValidEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that a value is valid.</skos:definition>
+    <rdfs:label xml:lang="en">valid</rdfs:label>
+    <cov:clauseNumber>4-4-4-the-xforms-valid-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SetfocusAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action that moves focus to a control.</skos:definition>
+    <rdfs:label xml:lang="en">setfocus</rdfs:label>
+    <cov:clauseNumber>10-7-the-setfocus-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A43"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#PostSubmission"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SubmitErrorEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A44">
+    <rdf:rest rdf:nodeID="A45"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SelectControl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Range">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A core form control for a value chosen inside a range.</skos:definition>
+    <rdfs:label xml:lang="en">range</rdfs:label>
+    <cov:clauseNumber>8-1-7-the-range-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CoreFormControl"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A46">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SubmitViolation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#VersionViolation">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The matching notification is a separate event class.</rdfs:comment>
+    <skos:definition xml:lang="en">A situation in which a version constraint fails of a subject.</skos:definition>
+    <rdfs:label xml:lang="en">version violation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#XFormsEvaluationContext">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The parent does not say its component list is exhaustive, so the model and the instance are additional components. No parent axiom is false.</rdfs:comment>
+    <skos:definition xml:lang="en">An XPath evaluation context plus the XForms model and the instance in scope.</skos:definition>
+    <rdfs:label xml:lang="en">XForms evaluation context</rdfs:label>
+    <cov:clauseNumber>7-2-evaluation-context</cov:clauseNumber>
+    <cov:clauseNumber>7-xpath-expressions-in-xforms</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#EvaluationContext"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#HelpEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that requests help.</skos:definition>
+    <rdfs:label xml:lang="en">help event</rdfs:label>
+    <cov:clauseNumber>4-3-8-the-xforms-help-and-xforms-hint-events</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Secret">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A core form control for entry that a processor conceals.</skos:definition>
+    <rdfs:label xml:lang="en">secret</rdfs:label>
+    <cov:clauseNumber>8-1-3-the-secret-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CoreFormControl"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:nodeID="A46"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#OutputViolation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#lexicalValue">
+    <skos:definition xml:lang="en">The lexical form of a model item property, including a repeat index.</skos:definition>
+    <rdfs:label xml:lang="en">lexical value</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ModelItemProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A47">
+    <rdf:rest rdf:nodeID="A48"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NextEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#InstanceData">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Both owner Kinds apply: the XPath source document, and the XML Base document entity. Neither owner's OWL axioms are false of instance data. Aligned with xml1:Document. Not a subclass of that Fifth Edition class.</rdfs:comment>
+    <skos:definition xml:lang="en">The XML document a form's instance tree is built from. It is not the host document and not an XPath node.</skos:definition>
+    <rdfs:label xml:lang="en">instance data</rdfs:label>
+    <cov:clauseNumber>submit</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlDocument"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#SourceDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#CardNumberValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Also an instance of the XForms datatype, and a direct subclass of the atomic value.</rdfs:comment>
+    <skos:definition xml:lang="en">A value of the card-number datatype.</skos:definition>
+    <rdfs:label xml:lang="en">card-number value</rdfs:label>
+    <cov:clauseNumber>5-2-7-xforms-card-number</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAtomicValue"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsDatatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Output">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A core form control that displays a value.</skos:definition>
+    <rdfs:label xml:lang="en">output</rdfs:label>
+    <cov:clauseNumber>8-1-5-the-output-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CoreFormControl"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#NextEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that moves to the next control.</skos:definition>
+    <rdfs:label xml:lang="en">next</rdfs:label>
+    <cov:clauseNumber>4-3-6-the-xforms-next-and-xforms-previous-events</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Trigger">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A core form control that a user activates.</skos:definition>
+    <rdfs:label xml:lang="en">trigger</rdfs:label>
+    <cov:clauseNumber>8-1-8-the-trigger-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CoreFormControl"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#P3PProperty">
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The P3P type quality of a bound node.</skos:definition>
+    <rdfs:label xml:lang="en">p3ptype property</rdfs:label>
+    <cov:clauseNumber>d-1-using-p3p-with-xforms</cov:clauseNumber>
+    <cov:clauseNumber>d-privacy-considerations</cov:clauseNumber>
+    <cov:clauseNumber>6-1-7-the-p3ptype-property</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ModelItemProperty"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A49">
+    <owl:members rdf:nodeID="A50"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A51">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Label"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SelectControl">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A core form control for selecting several items.</skos:definition>
+    <rdfs:label xml:lang="en">select</rdfs:label>
+    <cov:clauseNumber>8-1-10-the-select-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CoreFormControl"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A52">
+    <rdf:rest rdf:nodeID="A53"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#VersionExceptionEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#MustUnderstand">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The mark that says a processor must understand a foreign element.</skos:definition>
+    <rdfs:label xml:lang="en">mustUnderstand mark</rdfs:label>
+    <cov:clauseNumber>email-input</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CommonAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SetindexAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action that sets the index of a repeat.</skos:definition>
+    <rdfs:label xml:lang="en">setindex</rdfs:label>
+    <cov:clauseNumber>D3</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ModelDestructEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that the model is being destroyed.</skos:definition>
+    <rdfs:label xml:lang="en">model-destruct</rdfs:label>
+    <cov:clauseNumber>4-2-4-the-xforms-model-destruct-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A54">
+    <owl:members rdf:nodeID="A51"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A55">
+    <rdf:rest rdf:nodeID="A34"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ScrollLastEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#DomFocusInEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">The DOMFocusIn notification.</skos:definition>
+    <rdfs:label xml:lang="en">DOMFocusIn</rdfs:label>
+    <cov:clauseNumber>4-4-13-the-domfocusin-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#DeleteEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that nodes were deleted.</skos:definition>
+    <rdfs:label xml:lang="en">delete event</rdfs:label>
+    <cov:clauseNumber>4-4-2-the-xforms-delete-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#IteratedAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action whose carrying-out repeats while a condition holds.</skos:definition>
+    <rdfs:label xml:lang="en">iterated action</rdfs:label>
+    <cov:clauseNumber>PurchaseOrderRepeat</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#RecalculateAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action element that requests a recalculation.</skos:definition>
+    <rdfs:label xml:lang="en">recalculate action</rdfs:label>
+    <cov:clauseNumber>10-10-the-recalculate-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A56">
+    <rdf:rest rdf:nodeID="A57"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#TypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The named functions are individuals. A host may add further individuals. This class is not a second expression class.</rdfs:comment>
+    <skos:definition xml:lang="en">A function in the XForms function library, or a function a host adds to that library.</skos:definition>
+    <rdfs:label xml:lang="en">XForms function</rdfs:label>
+    <cov:clauseNumber>7-12-extension-functions</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ModelConstructDoneEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that model construction has finished.</skos:definition>
+    <rdfs:label xml:lang="en">model-construct-done</rdfs:label>
+    <cov:clauseNumber>4-2-2-the-xforms-model-construct-done-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SubmitSerializeEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that a submission is serializing its data.</skos:definition>
+    <rdfs:label xml:lang="en">submit-serialize</rdfs:label>
+    <cov:clauseNumber>11-3-the-xforms-submit-serialize-event</cov:clauseNumber>
+    <cov:clauseNumber>4-3-10-the-xforms-submit-serialize-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#constrainedBy">
+    <skos:definition xml:lang="en">Relates a constraint quality to the XPath expression that checks it.</skos:definition>
+    <rdfs:label xml:lang="en">constrained by</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expression"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ConstraintProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A58">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Alert"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ReadyEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that the processor is ready for interaction.</skos:definition>
+    <rdfs:label xml:lang="en">ready</rdfs:label>
+    <cov:clauseNumber>4-2-3-the-xforms-ready-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#InstanceElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Identity is xmlbase:XmlElement.</rdfs:comment>
+    <skos:definition xml:lang="en">The instance element, which holds or links to instance data. The element is not the instance data.</skos:definition>
+    <rdfs:label xml:lang="en">instance element</rdfs:label>
+    <cov:clauseNumber>m2</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A59">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#FullConformance"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Input"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#InsertEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#FilenameElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A filename element of an upload control.</skos:definition>
+    <rdfs:label xml:lang="en">filename</rdfs:label>
+    <cov:clauseNumber>8-1-6-1-the-filename-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#UiSupport"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#statesBind">
+    <skos:definition xml:lang="en">Relates a bind element to the relator that element states.</skos:definition>
+    <rdfs:label xml:lang="en">states bind</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Bind"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#BindElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SelectionValue">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A value element of a selection item.</skos:definition>
+    <rdfs:label xml:lang="en">selection value</rdfs:label>
+    <cov:clauseNumber>8-3-3-the-value-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SelectionMarkup"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnChoose">
+    <skos:definition xml:lang="en">The XForms function choose.</skos:definition>
+    <rdfs:label xml:lang="en">choose</rdfs:label>
+    <cov:clauseNumber>7-11-1-the-choose-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A60">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ReadwriteEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnCountNonEmpty">
+    <skos:definition xml:lang="en">The XForms function count-non-empty.</skos:definition>
+    <rdfs:label xml:lang="en">count-non-empty</rdfs:label>
+    <cov:clauseNumber>7-7-4-the-count-non-empty-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A61">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAtomicValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The datatype classes specialize this class and are instances of the datatype type.</rdfs:comment>
+    <skos:definition xml:lang="en">An atomic value classified by an XForms datatype.</skos:definition>
+    <rdfs:label xml:lang="en">XForms atomic value</rdfs:label>
+    <cov:clauseNumber>6-2-1-atomic-datatype</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#HeaderName">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The name element of a submission header.</skos:definition>
+    <rdfs:label xml:lang="en">header name</rdfs:label>
+    <cov:clauseNumber>loadConcepts</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A62">
+    <rdf:rest rdf:nodeID="A63"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#FocusEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#RefreshEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that requests a refresh of the controls.</skos:definition>
+    <rdfs:label xml:lang="en">refresh</rdfs:label>
+    <cov:clauseNumber>def-validity</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#RelevantProperty">
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The relevant quality of a bound node.</skos:definition>
+    <rdfs:label xml:lang="en">relevant property</rdfs:label>
+    <cov:clauseNumber>6-1-4-the-relevant-property</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ModelItemProperty"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ExtensionAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action from a module other than the XForms action module.</skos:definition>
+    <rdfs:label xml:lang="en">extension action</rdfs:label>
+    <cov:clauseNumber>10-19-actions-from-other-modules</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnDaysFromDate">
+    <skos:definition xml:lang="en">The XForms function days-from-date.</skos:definition>
+    <rdfs:label xml:lang="en">days-from-date</rdfs:label>
+    <cov:clauseNumber>7-9-4-the-days-from-date-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <rdf:rest rdf:nodeID="A64"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#MultipartPostSubmission"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#MultipartPostSubmission">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Instance of the submission method, and a direct subclass of submission.</rdfs:comment>
+    <skos:definition xml:lang="en">A submission whose method token is multipart-post.</skos:definition>
+    <rdfs:label xml:lang="en">multipart-post submission</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Submission"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SubmissionMethod"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#contextModel">
+    <skos:definition xml:lang="en">Relates an XForms evaluation context to the model in scope.</skos:definition>
+    <rdfs:label xml:lang="en">context model</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsModel"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsEvaluationContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnDigest">
+    <skos:definition xml:lang="en">The XForms function digest.</skos:definition>
+    <rdfs:label xml:lang="en">digest</rdfs:label>
+    <cov:clauseNumber>7-8-3-the-digest-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#FormControl">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#BindElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <cov:clauseNumber>elems-inline</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Case"/>
+    <cov:clauseNumber>8-core-form-controls</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Identity is xmlbase:XmlElement. Aligned with xml1:Element. Not an XPath node.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#InstanceElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ExtensionElement"/>
+    <skos:definition xml:lang="en">A form control element. Core controls and container controls are the two subkinds.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#UiSupport"/>
+    <cov:clauseNumber>8-1-the-xforms-core-form-controls-module</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">form control</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Node"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Submission"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsModel"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SelectionMarkup"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Header"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#RequiredEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that a node is required.</skos:definition>
+    <rdfs:label xml:lang="en">required event</rdfs:label>
+    <cov:clauseNumber>4-4-8-the-xforms-required-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A65">
+    <rdf:rest rdf:nodeID="A66"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ModelConstructEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#RequiredProperty">
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The required quality of a bound node.</skos:definition>
+    <rdfs:label xml:lang="en">required property</rdfs:label>
+    <cov:clauseNumber>6-1-3-the-required-property</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ModelItemProperty"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#InsertAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action that inserts nodes into instance data.</skos:definition>
+    <rdfs:label xml:lang="en">insert</rdfs:label>
+    <cov:clauseNumber>put-here</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A53">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#LinkExceptionEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#MipAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An attribute that states a model item property on a bind or a control.</skos:definition>
+    <rdfs:label xml:lang="en">model item property attribute</rdfs:label>
+    <cov:clauseNumber>model-nodeset</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CommonAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#DomActivateEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">The DOMActivate notification used by a trigger.</skos:definition>
+    <rdfs:label xml:lang="en">DOMActivate</rdfs:label>
+    <cov:clauseNumber>4-4-12-the-domactivate-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A67"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ValueChangedEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A42">
+    <rdf:rest rdf:nodeID="A32"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ConstraintProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A64">
+    <rdf:rest rdf:nodeID="A68"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#FormDataPostSubmission"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Textarea">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A core form control for multiline entry.</skos:definition>
+    <rdfs:label xml:lang="en">textarea</rdfs:label>
+    <cov:clauseNumber>8-1-4-the-textarea-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CoreFormControl"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnRandom">
+    <skos:definition xml:lang="en">The XForms function random.</skos:definition>
+    <rdfs:label xml:lang="en">random</rdfs:label>
+    <cov:clauseNumber>7-7-7-the-random-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ReadonlyProperty">
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The readonly quality of a bound node.</skos:definition>
+    <rdfs:label xml:lang="en">readonly property</rdfs:label>
+    <cov:clauseNumber>6-1-2-the-readonly-property</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ModelItemProperty"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Repeat">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A container form control that repeats a homogeneous set of rows.</skos:definition>
+    <rdfs:label xml:lang="en">repeat</rdfs:label>
+    <cov:clauseNumber>9-3-1-the-repeat-element</cov:clauseNumber>
+    <cov:clauseNumber>9-3-the-xforms-repeat-module</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ContainerFormControl"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#BindingExpression">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>7-4-2-expressions-in-actions-and-submissions</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>7-4-3-ui-expressions</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XPath 1.0 expression used as a model binding, a computed expression, a UI binding, or an expression in an action or a submission.</skos:definition>
+    <rdfs:label xml:lang="en">binding expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Expression"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No axiom of xpath:Expression is false of it: evaluation still yields a node-set, a boolean, a number, or a string.</rdfs:comment>
+    <cov:clauseNumber>7-4-1-model-binding-expressions-and-computed-expressions</cov:clauseNumber>
+    <cov:clauseNumber>defn-dynamic-dependency</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#InvalidEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that a value is invalid.</skos:definition>
+    <rdfs:label xml:lang="en">invalid</rdfs:label>
+    <cov:clauseNumber>4-4-5-the-xforms-invalid-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <owl:onClass rdf:resource="http://purl.org/nemo/gufo#Endurant"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A39">
+    <rdf:rest rdf:nodeID="A59"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ModelConformance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#DisabledEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that a control is disabled.</skos:definition>
+    <rdfs:label xml:lang="en">disabled</rdfs:label>
+    <cov:clauseNumber>4-4-11-the-xforms-disabled-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnSecondsToDateTime">
+    <skos:definition xml:lang="en">The XForms function seconds-to-dateTime.</skos:definition>
+    <rdfs:label xml:lang="en">seconds-to-dateTime</rdfs:label>
+    <cov:clauseNumber>7-9-7-the-seconds-to-datetime-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Bind">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#BindElement"/>
+    <rdfs:comment xml:lang="en">Particular: relator. Stereotype: gufo:Kind. It mediates endurants. The nodeset is an abstract individual, related by xforms:selectsNodeset, and is not a mediated endurant.</rdfs:comment>
+    <skos:definition xml:lang="en">A relationship that a bind element states between instance data and the nodes and controls it connects.</skos:definition>
+    <rdfs:label xml:lang="en">bind</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#DeselectEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#UrlencodedPostSubmission">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Instance of the submission method, and a direct subclass of submission.</rdfs:comment>
+    <skos:definition xml:lang="en">A submission whose method token is urlencoded-post.</skos:definition>
+    <rdfs:label xml:lang="en">urlencoded-post submission</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Submission"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SubmissionMethod"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#CommonAttribute">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ModelItemProperty"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. It inheres in one XML Base element.</rdfs:comment>
+    <skos:definition xml:lang="en">An attribute from the XForms common attribute collection, borne by one element.</skos:definition>
+    <rdfs:label xml:lang="en">common attribute</rdfs:label>
+    <cov:clauseNumber>3-2-1-common-attributes</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A61"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SubmissionRun">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Submission"/>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. Disjoint from the submission element. The submit notification is a separate class in the notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">The carrying-out of one submission configuration.</skos:definition>
+    <rdfs:label xml:lang="en">submission activity</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Choices">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A choices element that groups selection items.</skos:definition>
+    <rdfs:label xml:lang="en">choices</rdfs:label>
+    <cov:clauseNumber>8-3-1-the-choices-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SelectionMarkup"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A69"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Textarea"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ListItemValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Also an instance of the XForms datatype, and a direct subclass of the atomic value.</rdfs:comment>
+    <skos:definition xml:lang="en">A value of the listItem datatype.</skos:definition>
+    <rdfs:label xml:lang="en">listItem value</rdfs:label>
+    <cov:clauseNumber>5-2-2-xforms-listitem</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAtomicValue"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsDatatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnMax">
+    <skos:definition xml:lang="en">The XForms function max.</skos:definition>
+    <rdfs:label xml:lang="en">max</rdfs:label>
+    <cov:clauseNumber>7-7-3-the-max-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#FormDataPostSubmission">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Instance of the submission method, and a direct subclass of submission.</rdfs:comment>
+    <skos:definition xml:lang="en">A submission whose method token is form-data-post.</skos:definition>
+    <rdfs:label xml:lang="en">form-data-post submission</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Submission"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SubmissionMethod"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A70">
+    <rdf:rest rdf:nodeID="A52"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ComputeExceptionEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ActionExecution">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. Disjoint from the action element. A sequence of executions is not a further class.</rdfs:comment>
+    <skos:definition xml:lang="en">The carrying-out of one action element.</skos:definition>
+    <rdfs:label xml:lang="en">action execution</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnContext">
+    <skos:definition xml:lang="en">The XForms function context.</skos:definition>
+    <rdfs:label xml:lang="en">context</rdfs:label>
+    <cov:clauseNumber>7-10-4-the-context-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ExtensionElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An extension element that carries foreign markup.</skos:definition>
+    <rdfs:label xml:lang="en">extension element</rdfs:label>
+    <cov:clauseNumber>3-4-1-the-extension-element</cov:clauseNumber>
+    <cov:clauseNumber>3-4-the-xforms-extension-module</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A67">
+    <rdf:rest rdf:nodeID="A71"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ValidEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A71">
+    <rdf:rest rdf:nodeID="A72"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#InvalidEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent">
+    <cov:clauseNumber>4-4-notification-events</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The set of names is closed. Ordering among notifications is not a class.</rdfs:comment>
+    <skos:definition xml:lang="en">A notification whose name is one of the names this recommendation defines, including the DOM events it uses.</skos:definition>
+    <cov:clauseNumber>4-3-interaction-events</cov:clauseNumber>
+    <cov:clauseNumber>4-1-events-overview</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <cov:clauseNumber>4-5-error-indications</cov:clauseNumber>
+    <cov:clauseNumber>4-2-initialization-events</cov:clauseNumber>
+    <owl:disjointUnionOf rdf:nodeID="A65"/>
+    <rdfs:label xml:lang="en">notification event</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#RepeatIndex"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#BindElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The element is not the relator.</rdfs:comment>
+    <skos:definition xml:lang="en">The bind element, which states a bind relator.</skos:definition>
+    <rdfs:label xml:lang="en">bind element</rdfs:label>
+    <cov:clauseNumber>3-3-4-the-bind-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Submission">
+    <cov:clauseNumber>3-3-3-the-submission-element</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The configuration is not the submission activity.</rdfs:comment>
+    <rdfs:label xml:lang="en">submission</rdfs:label>
+    <cov:clauseNumber>11-1-the-submission-element</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <cov:clauseNumber>11-9-submission-options</cov:clauseNumber>
+    <skos:definition xml:lang="en">The submission element: the configuration of a resource, a method, and headers.</skos:definition>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>11-the-xforms-submission-module</cov:clauseNumber>
+    <owl:disjointUnionOf rdf:nodeID="A20"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnProperty">
+    <skos:definition xml:lang="en">The XForms function property.</skos:definition>
+    <rdfs:label xml:lang="en">property</rdfs:label>
+    <cov:clauseNumber>7-8-2-the-property-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#containsInstance">
+    <skos:definition xml:lang="en">Relates a host document to instance data it contains.</skos:definition>
+    <rdfs:label xml:lang="en">contains instance</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#InstanceData"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#HostDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A58"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Hint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SubmissionMethod">
+    <rdfs:comment xml:lang="en">Higher-order type. It categorizes the submission. Each instance is one method class.</rdfs:comment>
+    <skos:definition xml:lang="en">A method token on a submission: get, post, put, delete, or one of the encoded post variants.</skos:definition>
+    <rdfs:label xml:lang="en">submission method</rdfs:label>
+    <cov:clauseNumber>11-7-the-submission-method</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Submission"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnIndex">
+    <skos:definition xml:lang="en">The XForms function index.</skos:definition>
+    <rdfs:label xml:lang="en">index</rdfs:label>
+    <cov:clauseNumber>7-7-5-the-index-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A47"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ResetEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#LinkingAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An attribute from the linking attribute collection.</skos:definition>
+    <rdfs:label xml:lang="en">linking attribute</rdfs:label>
+    <cov:clauseNumber>3-2-2-linking-attributes</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CommonAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SubmitViolation">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The matching notification is a separate event class.</rdfs:comment>
+    <skos:definition xml:lang="en">A situation in which a submission constraint fails of a subject.</skos:definition>
+    <rdfs:label xml:lang="en">submit violation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ConstraintProperty">
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The constraint quality of a bound node. Its expression is an XPath expression.</skos:definition>
+    <rdfs:label xml:lang="en">constraint property</rdfs:label>
+    <cov:clauseNumber>6-1-6-the-constraint-property</cov:clauseNumber>
+    <cov:clauseNumber>2-3-constraining-values</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ModelItemProperty"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnSecondsFromDateTime">
+    <skos:definition xml:lang="en">The XForms function seconds-from-dateTime.</skos:definition>
+    <rdfs:label xml:lang="en">seconds-from-dateTime</rdfs:label>
+    <cov:clauseNumber>7-9-6-the-seconds-from-datetime-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#providesFunction">
+    <skos:definition xml:lang="en">Relates a function library to a function it provides. The list is not closed: a host may add functions.</skos:definition>
+    <rdfs:label xml:lang="en">provides function</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunctionLibrary"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A73">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#EnabledEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#YearMonthDurationValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Also an instance of the XForms datatype, and a direct subclass of the atomic value.</rdfs:comment>
+    <skos:definition xml:lang="en">A value of the yearMonthDuration datatype.</skos:definition>
+    <rdfs:label xml:lang="en">yearMonthDuration value</rdfs:label>
+    <cov:clauseNumber>5-2-5-xforms-yearmonthduration</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAtomicValue"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsDatatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#CoreFormControl">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ContainerFormControl"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A form control from the core module, as distinct from a container control.</skos:definition>
+    <rdfs:label xml:lang="en">core form control</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#FormControl"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A74">
+    <rdf:rest rdf:nodeID="A75"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Switch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnLocalDateTime">
+    <skos:definition xml:lang="en">The XForms function local-dateTime.</skos:definition>
+    <rdfs:label xml:lang="en">local-dateTime</rdfs:label>
+    <cov:clauseNumber>7-9-2-the-local-datetime-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#xformsFunctionLibrary">
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnDigest"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunctionLibrary"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnMax"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnContext"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnProperty"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnInstance"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnDaysToDate"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnBooleanFromString"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnLocalDateTime"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnMonths"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnCompare"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnSecondsFromDateTime"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnPower"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnNow"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnAdjustDateTimeToTimezone"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnEvent"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnRandom"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnDaysFromDate"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnMin"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnAvg"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnCountNonEmpty"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnLocalDate"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnCurrent"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnSecondsToDateTime"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnIf"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnIndex"/>
+    <rdfs:label xml:lang="en">XForms function library</rdfs:label>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnHmac"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnIsCardNumber"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnSeconds"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnChoose"/>
+    <xforms:providesFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#fnId"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A50">
+    <rdf:rest rdf:nodeID="A74"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Group"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#XFormsGenerator">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A generator is not a processor. No finer gUFO class applies.</rdfs:comment>
+    <skos:definition xml:lang="en">Software that produces a conforming XForms document.</skos:definition>
+    <rdfs:label xml:lang="en">XForms generator</rdfs:label>
+    <cov:clauseNumber>12-2-conforming-xforms-generators</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A69">
+    <rdf:rest rdf:nodeID="A76"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Output"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A57">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ReadonlyProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#EnabledEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that a control is enabled.</skos:definition>
+    <rdfs:label xml:lang="en">enabled</rdfs:label>
+    <cov:clauseNumber>4-4-10-the-xforms-enabled-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A77">
+    <rdf:rest rdf:nodeID="A78"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#PutSubmission"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnEvent">
+    <skos:definition xml:lang="en">The XForms function event.</skos:definition>
+    <rdfs:label xml:lang="en">event</rdfs:label>
+    <cov:clauseNumber>7-11-2-the-event-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A36">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Repeat"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#RevalidateEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#EmailValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Also an instance of the XForms datatype, and a direct subclass of the atomic value.</rdfs:comment>
+    <skos:definition xml:lang="en">A value of the email datatype.</skos:definition>
+    <rdfs:label xml:lang="en">email value</rdfs:label>
+    <cov:clauseNumber>5-2-6-xforms-email</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAtomicValue"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsDatatype"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A41"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#RelevantProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnHmac">
+    <skos:definition xml:lang="en">The XForms function hmac.</skos:definition>
+    <rdfs:label xml:lang="en">hmac</rdfs:label>
+    <cov:clauseNumber>7-8-4-the-hmac-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SelectionMarkup">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">Markup that describes the choices of a select or select1 control.</skos:definition>
+    <rdfs:label xml:lang="en">selection markup</rdfs:label>
+    <cov:clauseNumber>8-3-common-markup-for-selection-controls</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ReadwriteEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that a node is read-write.</skos:definition>
+    <rdfs:label xml:lang="en">readwrite</rdfs:label>
+    <cov:clauseNumber>4-4-7-the-xforms-readwrite-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ModelConformance">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Instance of the conformance level, and a direct subclass of the processor.</rdfs:comment>
+    <skos:definition xml:lang="en">A processor that implements the model level and not the full level.</skos:definition>
+    <rdfs:label xml:lang="en">model conformance</rdfs:label>
+    <cov:clauseNumber>12-4-1-xforms-model</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsProcessor"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ConformanceLevel"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ResetAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action element that requests a reset.</skos:definition>
+    <rdfs:label xml:lang="en">reset action</rdfs:label>
+    <cov:clauseNumber>10-13-the-reset-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A68">
+    <rdf:rest rdf:nodeID="A77"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#UrlencodedPostSubmission"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#DeleteSubmission">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Instance of the submission method, and a direct subclass of submission.</rdfs:comment>
+    <skos:definition xml:lang="en">A submission whose method token is delete.</skos:definition>
+    <rdfs:label xml:lang="en">delete submission</rdfs:label>
+    <cov:clauseNumber>11-9-4-the-delete-submission-method</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Submission"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SubmissionMethod"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnAdjustDateTimeToTimezone">
+    <skos:definition xml:lang="en">The XForms function adjust-dateTime-to-timezone.</skos:definition>
+    <rdfs:label xml:lang="en">adjust-dateTime-to-timezone</rdfs:label>
+    <cov:clauseNumber>7-9-8-the-adjust-datetime-to-timezone-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SelectEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that an item was selected.</skos:definition>
+    <rdfs:label xml:lang="en">select event</rdfs:label>
+    <cov:clauseNumber>4-4-15-the-xforms-select-and-xforms-deselect-events</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#DeselectEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that an item was deselected.</skos:definition>
+    <rdfs:label xml:lang="en">deselect</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#LinkViolation">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The matching notification is a separate event class.</rdfs:comment>
+    <skos:definition xml:lang="en">A situation in which a link constraint fails of a subject.</skos:definition>
+    <rdfs:label xml:lang="en">link violation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#PreviousEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that moves to the previous control.</skos:definition>
+    <rdfs:label xml:lang="en">previous</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SubmitEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that starts a submission.</skos:definition>
+    <rdfs:label xml:lang="en">submit event</rdfs:label>
+    <cov:clauseNumber>11-2-the-xforms-submit-event</cov:clauseNumber>
+    <cov:clauseNumber>4-3-9-the-xforms-submit-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#DispatchAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action that dispatches an event.</skos:definition>
+    <rdfs:label xml:lang="en">dispatch</rdfs:label>
+    <cov:clauseNumber>10-8-the-dispatch-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A79">
+    <rdf:rest rdf:nodeID="A80"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#HintEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A72">
+    <rdf:rest rdf:nodeID="A60"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ReadonlyEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#DispatchName">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. A child element of an action, not the action itself.</rdfs:comment>
+    <skos:definition xml:lang="en">The name child of a dispatch action.</skos:definition>
+    <rdfs:label xml:lang="en">dispatch name</rdfs:label>
+    <cov:clauseNumber>10-8-1-the-name-child-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#RebuildEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#LoadResource">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. A child element of an action, not the action itself.</rdfs:comment>
+    <skos:definition xml:lang="en">The resource child of a load action.</skos:definition>
+    <rdfs:label xml:lang="en">load resource</rdfs:label>
+    <cov:clauseNumber>10-14-1-the-resource-element-child-of-load</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A73"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#OptionalEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ComputeViolation">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The matching notification is a separate event class.</rdfs:comment>
+    <skos:definition xml:lang="en">A situation in which a computation constraint fails of a subject.</skos:definition>
+    <rdfs:label xml:lang="en">compute violation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SetfocusControl">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. A child element of an action, not the action itself.</rdfs:comment>
+    <skos:definition xml:lang="en">The control child of a setfocus action. It names the control to focus.</skos:definition>
+    <rdfs:label xml:lang="en">setfocus control</rdfs:label>
+    <cov:clauseNumber>10-7-1-the-control-element-child-of-the-setfocus-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#UiSupport">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A label, help, hint, or alert element attached to a control.</skos:definition>
+    <rdfs:label xml:lang="en">UI support element</rdfs:label>
+    <cov:clauseNumber>8-2-common-support-elements</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A81"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#OutOfRangeEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A78">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#DeleteSubmission"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#LinkExceptionEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification of a link failure.</skos:definition>
+    <rdfs:label xml:lang="en">link-exception</rdfs:label>
+    <cov:clauseNumber>4-5-4-the-xforms-link-exception-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ComputeExceptionEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification of a computation failure.</skos:definition>
+    <rdfs:label xml:lang="en">compute-exception</rdfs:label>
+    <cov:clauseNumber>4-5-2-the-xforms-compute-exception-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#BindingViolation">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The matching notification is a separate event class.</rdfs:comment>
+    <skos:definition xml:lang="en">A situation in which a binding constraint fails of a subject.</skos:definition>
+    <rdfs:label xml:lang="en">binding violation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#OutputViolation">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The matching notification is a separate event class.</rdfs:comment>
+    <skos:definition xml:lang="en">A situation in which an output constraint fails of a subject.</skos:definition>
+    <rdfs:label xml:lang="en">output violation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Hint">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A hint element for a control.</skos:definition>
+    <rdfs:label xml:lang="en">hint</rdfs:label>
+    <cov:clauseNumber>8-2-3-the-hint-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#UiSupport"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#OutputErrorEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification of an output failure.</skos:definition>
+    <rdfs:label xml:lang="en">output-error</rdfs:label>
+    <cov:clauseNumber>4-5-5-the-xforms-output-error-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SubmitErrorEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that a submission failed.</skos:definition>
+    <rdfs:label xml:lang="en">submit-error</rdfs:label>
+    <cov:clauseNumber>chargeForRecord</cov:clauseNumber>
+    <cov:clauseNumber>4-5-6-the-xforms-submit-error-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A82">
+    <rdf:rest rdf:nodeID="A83"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Range"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A76">
+    <rdf:rest rdf:nodeID="A82"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Upload"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#OutOfRangeEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that a value is out of range.</skos:definition>
+    <rdfs:label xml:lang="en">out-of-range</rdfs:label>
+    <cov:clauseNumber>4-4-17-the-xforms-out-of-range-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Copy">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A copy element that copies a node into a selection item.</skos:definition>
+    <rdfs:label xml:lang="en">copy</rdfs:label>
+    <cov:clauseNumber>flavors</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SelectionMarkup"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Case">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ToggleCase"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A case element inside a switch. It is not itself a form control.</skos:definition>
+    <rdfs:label xml:lang="en">case</rdfs:label>
+    <cov:clauseNumber>editButton</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Alert">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An alert element for a control.</skos:definition>
+    <rdfs:label xml:lang="en">alert</rdfs:label>
+    <cov:clauseNumber>8-2-4-the-alert-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#UiSupport"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnInstance">
+    <skos:definition xml:lang="en">The XForms function instance.</skos:definition>
+    <rdfs:label xml:lang="en">instance</rdfs:label>
+    <cov:clauseNumber>7-10-1-the-instance-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A84">
+    <rdf:rest rdf:nodeID="A44"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SubmitControl"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A66">
+    <rdf:rest rdf:nodeID="A85"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ModelConstructDoneEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnDaysToDate">
+    <skos:definition xml:lang="en">The XForms function days-to-date.</skos:definition>
+    <rdfs:label xml:lang="en">days-to-date</rdfs:label>
+    <cov:clauseNumber>7-9-5-the-days-to-date-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ScrollFirstEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification to scroll to the first row of a repeat.</skos:definition>
+    <rdfs:label xml:lang="en">scroll-first</rdfs:label>
+    <cov:clauseNumber>4-4-18-the-xforms-scroll-first-and-xforms-scroll-last-events</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A86">
+    <owl:members rdf:nodeID="A87"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#OutputMediatype">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A mediatype element of an output control.</skos:definition>
+    <rdfs:label xml:lang="en">output mediatype</rdfs:label>
+    <cov:clauseNumber>ui-output-mediatype-attr</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#UiSupport"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A88"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#DomFocusInEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A89">
+    <owl:members rdf:nodeID="A56"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#RevalidateEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that requests revalidation.</skos:definition>
+    <rdfs:label xml:lang="en">revalidate</rdfs:label>
+    <cov:clauseNumber>4-3-3-the-xforms-revalidate-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#selectsNodeset">
+    <skos:definition xml:lang="en">Relates a bind to the node-set it selects. The node-set is not a mediated endurant.</skos:definition>
+    <rdfs:label xml:lang="en">selects node-set</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NodeSet"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Bind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A83">
+    <rdf:rest rdf:nodeID="A84"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Trigger"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A90">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ComputeViolation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A85">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ReadyEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SubmitControl">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A core form control that starts a submission. It is not the submission element.</skos:definition>
+    <rdfs:label xml:lang="en">submit control</rdfs:label>
+    <cov:clauseNumber>8-1-9-the-submit-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#CoreFormControl"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#RefreshAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action element that requests a refresh.</skos:definition>
+    <rdfs:label xml:lang="en">refresh action</rdfs:label>
+    <cov:clauseNumber>10-12-the-refresh-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnPower">
+    <skos:definition xml:lang="en">The XForms function power.</skos:definition>
+    <rdfs:label xml:lang="en">power</rdfs:label>
+    <cov:clauseNumber>7-7-6-the-power-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#FullConformance">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Instance of the conformance level, and a direct subclass of the processor.</rdfs:comment>
+    <skos:definition xml:lang="en">A processor that implements the full level.</skos:definition>
+    <rdfs:label xml:lang="en">full conformance</rdfs:label>
+    <cov:clauseNumber>conform-model-processor</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsProcessor"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ConformanceLevel"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#HintEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that requests a hint.</skos:definition>
+    <rdfs:label xml:lang="en">hint event</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#DispatchDelay">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. A child element of an action, not the action itself.</rdfs:comment>
+    <skos:definition xml:lang="en">The delay child of a dispatch action.</skos:definition>
+    <rdfs:label xml:lang="en">dispatch delay</rdfs:label>
+    <cov:clauseNumber>10-8-3-the-delay-child-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#DeleteAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action that deletes nodes from instance data.</skos:definition>
+    <rdfs:label xml:lang="en">delete action</rdfs:label>
+    <cov:clauseNumber>I2</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Switch">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A container form control that shows one case.</skos:definition>
+    <rdfs:label xml:lang="en">switch</rdfs:label>
+    <cov:clauseNumber>9-2-1-the-switch-element</cov:clauseNumber>
+    <cov:clauseNumber>9-2-the-xforms-switch-module</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ContainerFormControl"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
+    <rdf:rest rdf:nodeID="A70"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#BindingExceptionEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A63">
+    <rdf:rest rdf:nodeID="A79"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#HelpEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A80">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SubmitEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#BindingExceptionEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification of a binding failure.</skos:definition>
+    <rdfs:label xml:lang="en">binding-exception</rdfs:label>
+    <cov:clauseNumber>4-5-1-the-xforms-binding-exception-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnNow">
+    <skos:definition xml:lang="en">The XForms function now.</skos:definition>
+    <rdfs:label xml:lang="en">now</rdfs:label>
+    <cov:clauseNumber>7-9-3-the-now-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A75">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Repeat"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#GroupingAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action element that groups other actions.</skos:definition>
+    <rdfs:label xml:lang="en">action</rdfs:label>
+    <cov:clauseNumber>action-deferred-update-behavior</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A81">
+    <rdf:rest rdf:nodeID="A55"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ScrollFirstEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#DispatchTarget">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. A child element of an action, not the action itself.</rdfs:comment>
+    <skos:definition xml:lang="en">The targetid child of a dispatch action.</skos:definition>
+    <rdfs:label xml:lang="en">dispatch target</rdfs:label>
+    <cov:clauseNumber>10-8-2-the-targetid-child-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A88">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#DomFocusOutEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ResetEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification that requests a reset of instance data.</skos:definition>
+    <rdfs:label xml:lang="en">reset</rdfs:label>
+    <cov:clauseNumber>4-3-5-the-xforms-reset-event</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#fnMin">
+    <skos:definition xml:lang="en">The XForms function min.</skos:definition>
+    <rdfs:label xml:lang="en">min</rdfs:label>
+    <cov:clauseNumber>7-7-2-the-min-function</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A87">
+    <rdf:rest rdf:nodeID="A90"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#BindingViolation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ConditionalAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action whose carrying-out is gated by a condition.</skos:definition>
+    <rdfs:label xml:lang="en">conditional action</rdfs:label>
+    <cov:clauseNumber>10-17-conditional-execution-of-xforms-actions</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#GetSubmission">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Instance of the submission method, and a direct subclass of submission.</rdfs:comment>
+    <skos:definition xml:lang="en">A submission whose method token is get.</skos:definition>
+    <rdfs:label xml:lang="en">get submission</rdfs:label>
+    <cov:clauseNumber>11-9-1-the-get-submission-method</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Submission"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SubmissionMethod"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A45">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Select1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SendAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action that sends a submission.</skos:definition>
+    <rdfs:label xml:lang="en">send</rdfs:label>
+    <cov:clauseNumber>10-15-the-send-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#Group">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A container form control that groups other controls.</skos:definition>
+    <rdfs:label xml:lang="en">group</rdfs:label>
+    <cov:clauseNumber>9-1-1-the-group-element</cov:clauseNumber>
+    <cov:clauseNumber>def-container-form-control</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ContainerFormControl"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#ScrollLastEvent">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. One name in the closed notification set.</rdfs:comment>
+    <skos:definition xml:lang="en">Notification to scroll to the last row of a repeat.</skos:definition>
+    <rdfs:label xml:lang="en">scroll-last</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#NotificationEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#SubmissionResource">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The resource element of a submission, which gives the URI the submission uses.</skos:definition>
+    <rdfs:label xml:lang="en">submission resource</rdfs:label>
+    <cov:clauseNumber>11-6-1-the-resource-element</cov:clauseNumber>
+    <cov:clauseNumber>11-6-the-submission-resource</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#LoadAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action that loads a resource.</skos:definition>
+    <rdfs:label xml:lang="en">load</rdfs:label>
+    <cov:clauseNumber>10-14-the-load-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#RevalidateAction">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">An action element that requests a revalidation.</skos:definition>
+    <rdfs:label xml:lang="en">revalidate action</rdfs:label>
+    <cov:clauseNumber>10-11-the-revalidate-element</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsAction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A48">
+    <rdf:rest rdf:nodeID="A62"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#PreviousEvent"/>
+  </rdf:Description>
+</rdf:RDF>

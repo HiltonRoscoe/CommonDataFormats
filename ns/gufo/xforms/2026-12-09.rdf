@@ -1,0 +1,125 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xforms="https://hiltonroscoe.com/ns/gufo/xforms#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#specQuote">
+    <rdfs:comment xml:lang="en">Local fidelity annotation. Committed files contain zero triples of this property.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quotation</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#">
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#base-uri"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms/2026-12-09"/>
+    <rdfs:comment xml:lang="en">
+Reference rows, fixed before any class axiom. Queue edges are not imports.
+Definitions below are original wording. xforms:specQuote is unused.
+
+Edition. XForms 1.1, W3C Recommendation 20 October 2009.
+Pinned file references/REC-xforms-20091020.html, the single-file Overview.html
+at https://www.w3.org/TR/2009/REC-xforms-20091020/Overview.html.
+The errata document of 20 October 2009 has an empty correction list.
+xforms:errata is a markup:Erratum that amends the recommendation.
+That empty list changes no axiom. The errata page is not a second pin.
+
+T5. XPath 1.0. Cited "XML Path Language (XPath) Version 1.0, 16 November 1999"
+(https://www.w3.org/TR/1999/REC-xpath-19991116). Modeled
+"XPath 1.0, W3C Recommendation 16 November 1999" at
+https://hiltonroscoe.com/ns/gufo/xpath10#. Same document and the same date.
+No OWL axiom of xpath:Expression, xpath:Node, xpath:NodeSet,
+xpath:EvaluationContext, xpath:FunctionLibrary, or xpath:SourceDocument
+is false of the XForms construct. This spine imports that ontology only,
+not its data-model module and not https://hiltonroscoe.com/ns/gufo/xdm#.
+BindingExpression subclasses xpath:Expression.
+XFormsEvaluationContext subclasses xpath:EvaluationContext.
+XFormsFunctionLibrary subclasses xpath:FunctionLibrary.
+InstanceData subclasses xpath:SourceDocument.
+
+T5. XML Base (Second Edition). Cited and modeled
+"XML Base (Second Edition), 28 January 2009"
+(https://www.w3.org/TR/2009/REC-xmlbase-20090128/).
+This spine imports https://hiltonroscoe.com/ns/gufo/xmlbase#base-uri.
+It does not import https://hiltonroscoe.com/ns/gufo/uri#.
+HostDocument and InstanceData subclass xmlbase:XmlDocument.
+No axiom of that Kind is false of either document entity:
+it is a functional complex, and it is not an element or an external entity.
+An XForms syntax element subclasses xmlbase:XmlElement.
+No axiom of that Kind is false of such an element: it is a functional
+complex, it is disjoint from the document entity, and XML Base assigns
+it a base URI. Bind is a relator. BindElement is the element that states it.
+The relator is not a subclass of xmlbase:XmlElement.
+
+T2. XML 1.0. Cited "Extensible Markup Language (XML) 1.0 (Fourth Edition),
+16 August 2006". Modeled "XML 1.0 (Fifth Edition, 26 November 2008)" at
+https://hiltonroscoe.com/ns/gufo/xml#. Not an import. Not a subclass.
+HostDocument and InstanceData align with xml1:Document.
+Syntax elements align with xml1:Element.
+
+T2. Namespaces in XML. Cited "Namespaces in XML (Second Edition),
+16 August 2006". Modeled "Namespaces in XML 1.0 (Third Edition,
+8 December 2009)" at https://hiltonroscoe.com/ns/gufo/xmlns#.
+Not an import. Not a subclass. This ontology does not declare an expanded name.
+xpath:ExpandedName remains the imported class.
+
+T2. XSLT. Cited "XSL Transformations (XSLT) Version 1.0, 16 November 1999".
+Modeled "XSL Transformations (XSLT) Version 3.0, W3C Recommendation 8 June 2017"
+at https://hiltonroscoe.com/ns/gufo/xslt30#. Citation only.
+
+T2. XML Schema. Cited "XML Schema Part 1: Structures Second Edition,
+28 October 2004" and "XML Schema Part 2: Datatypes Second Edition,
+28 October 2004". Modeled XSD 1.1 of 5 April 2012 at
+https://hiltonroscoe.com/ns/gufo/xsdstr# and
+https://hiltonroscoe.com/ns/gufo/xsddt#. Citation only.
+This ontology does not declare schema built-in types.
+The XForms datatypes are local classes.
+
+T2. RFC 2396 (August 1998) versus RFC 3986 at
+https://hiltonroscoe.com/ns/gufo/uri#. Citation only.
+No second URI class. A base URI value stays the XML Base quality.
+
+T2. RFC 3023 versus RFC 7303 at https://hiltonroscoe.com/ns/gufo/xmlmedia#.
+Citation only. Submission methods are an XForms enumeration.
+
+T4. Exclusive XML Canonicalization Version 1.0, 18 July 2002, is named as a
+submission option. https://hiltonroscoe.com/ns/gufo/c14n# models a different
+canonicalization bundle. No import. No canonicalization class.
+
+T4. No same construct, or no ontology on main: SOAP 1.1 (NOTE 8 May 2000),
+SOAP 1.2 Part 1 (27 April 2007), HMAC (RFC 2104), MD5 (RFC 1321),
+SHA-2 (FIPS 180-2, August 2002), the Luhn check, RFC 2119, RFC 2387,
+RFC 2388, RFC 2616, RFC 2822, XML Events (14 October 2003),
+XHTML 1.0 (1 August 2002), XForms 1.0 (14 March 2006).
+Citation only. XForms 1.0 is not amended by this ontology.
+The erratum amends the 2009 recommendation.
+
+Wave-10 siblings are not on main. Citation only. No import.
+XHTML Modularization 1.1 (8 October 2008): gufo-xhtml-mod.
+Unicode Collation Algorithm: gufo-uax10.
+DOM Level 2 Events (13 November 2000) is not the edition under gufo-dom.
+
+Processing order, event sequences, id-reference walks, and the
+recalculation algorithm are not classes and not further event types.
+Notification names are one disjoint union of event classes.
+ActionExecution is one event, disjoint from the action element.
+SubmissionRun is one event, disjoint from the submission element.
+This ontology does not add an Event-B machine.
+</rdfs:comment>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms/2026-12-05"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#"/>
+    <dc:title xml:lang="en">gUFO-XForms 1.1 spine</dc:title>
+  </rdf:Description>
+</rdf:RDF>

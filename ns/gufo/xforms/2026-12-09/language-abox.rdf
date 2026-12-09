@@ -1,0 +1,90 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xforms="https://hiltonroscoe.com/ns/gufo/xforms#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#sampleSetvalue">
+    <rdfs:label xml:lang="en">sample setvalue</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SetvalueAction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#sampleBind">
+    <rdfs:label xml:lang="en">sample bind</rdfs:label>
+    <gufo:mediates rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#sampleInput"/>
+    <gufo:mediates rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#sampleInstance"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Bind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#sampleDocument">
+    <rdfs:label xml:lang="en">sample host document</rdfs:label>
+    <xforms:containsInstance rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#sampleInstance"/>
+    <xforms:containsModel rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#sampleModel"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#HostDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#sampleSubmitRun">
+    <rdfs:label xml:lang="en">sample submission activity</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#SubmissionRun"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#sampleExecution">
+    <rdfs:label xml:lang="en">sample action execution</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ActionExecution"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#sampleBindElement">
+    <rdfs:label xml:lang="en">sample bind element</rdfs:label>
+    <xforms:statesBind rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#sampleBind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#BindElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#sampleSubmission">
+    <rdfs:label xml:lang="en">sample post submission</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#PostSubmission"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#language-abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms/2026-12-05/language-abox"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms/2026-12-09/language-abox"/>
+    <rdfs:comment xml:lang="en">Examples for the language module. The errata individual amends the recommendation. The 20 October 2009 errata list is empty and changes no axiom.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-XForms 1.1 examples</dc:title>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#sampleInput">
+    <rdfs:label xml:lang="en">sample input</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#Input"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#recommendation">
+    <rdfs:comment xml:lang="en">W3C Recommendation 20 October 2009. Defines the XForms language.</rdfs:comment>
+    <rdfs:label xml:lang="en">XForms 1.1</rdfs:label>
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#xformsLanguage"/>
+    <cov:clauseNumber>w3c-recommendation-20-october-2009</cov:clauseNumber>
+    <cov:clauseNumber>xforms-1-1</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#xformsLanguage">
+    <rdfs:label xml:lang="en">XForms 1.1 language</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#sampleInstance">
+    <rdfs:label xml:lang="en">sample instance</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#InstanceData"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#sampleModel">
+    <rdfs:label xml:lang="en">sample model</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#XFormsModel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#errata">
+    <rdfs:comment xml:lang="en">The errata document of 20 October 2009. Its correction list is empty, so it changes no axiom.</rdfs:comment>
+    <rdfs:label xml:lang="en">XForms 1.1 errata</rdfs:label>
+    <markup:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#recommendation"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Erratum"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xforms#sampleProcessor">
+    <rdfs:label xml:lang="en">sample model processor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xforms#ModelConformance"/>
+  </rdf:Description>
+</rdf:RDF>
