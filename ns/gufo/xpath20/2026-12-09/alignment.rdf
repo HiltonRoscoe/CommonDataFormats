@@ -1,0 +1,131 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:xdm="https://hiltonroscoe.com/ns/gufo/xdm#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xpath20="https://hiltonroscoe.com/ns/gufo/xpath20#"
+    xmlns:xpath31="https://hiltonroscoe.com/ns/gufo/xpath31#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdfs:comment>Clause 2.1.1. This owner axiom is false of xpath31:CompatibilityMode: the mode inheres in exactly one xpath31:XPathProcessor, and that processor evaluates XPath 3.1 expressions.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#CompatibilityMode"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#CompatibilityMode"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdfs:comment>Clause 1. This owner axiom is false of xpath31:XPath31Language: the class is the language of the recommendation of 21 March 2017, and a different edition is a different language.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#XPath31Language"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#XPath20Language"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdfs:comment>Clause 2. This owner axiom is false of xdm:Item: an item is an atomic value or a node. xdm:Item is a node, a function item, or an atomic value.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Item"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#Item"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdfs:comment>Section F.1. This owner axiom is false of xpath31:StaticTypingFeature: the feature inheres in exactly one xpath31:XPathProcessor, and that processor evaluates XPath 3.1 expressions.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticTypingFeature"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#StaticTypingFeature"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#Expression">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#CompatibilityMode">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#CompatibilityMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdfs:comment>Section F. This owner axiom is false of xpath31:XPathProcessor: the processor evaluates XPath 3.1 expressions.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#XPathProcessor"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#XPathProcessor"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#StaticTypingFeature">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticTypingFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#alignment">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20/2026-12-05/alignment"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20/2026-12-09/alignment"/>
+    <rdfs:comment xml:lang="en">Links each delta class to the XPath 3.1 or XDM class of the same idea. No import and no subclass. The comment on each axiom names the 2.0 axiom that is false.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO XPath 2.0 alignment</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdfs:comment>Clause 2.2.3.2. This owner axiom is false of xpath31:Evaluation: xpath31:evaluates ranges over xpath31:Expression. A 2.0 evaluation evaluates a 2.0 expression, not an XPath 3.1 expression.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Evaluation"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#Evaluation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdfs:comment>Clause 1. This owner axiom is false of xpath31:HostLanguage: the host embeds XPath 3.1. This edition's host embeds XPath 2.0.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#HostLanguage"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#HostLanguage"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdfs:comment>Clause 2.2.3.1. This owner axiom is false of xpath31:StaticAnalysis: analysis is of one XPath 2.0 expression. xpath31:analyzes ranges over xpath31:Expression.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticAnalysis"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#StaticAnalysis"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdfs:comment>Clause 2.5.3. This owner axiom is false of xpath31:SequenceType: an item type is a kind test, item(), or an atomic type. The 3.1 class includes function tests, map tests, and array tests.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceType"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#SequenceType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#XPath20Language">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#XPath31Language"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdfs:comment>Clause 2. This owner axiom is false of xdm:Sequence: the XDM comment says a sequence may hold a function item. A Second Edition sequence's members are nodes and atomic values.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#Sequence"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#Item">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Item"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#StaticAnalysis">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticAnalysis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdfs:comment>Clauses 2 and 3. This owner axiom is false of xpath31:Expression: the value is a sequence of clause 2 items. The 3.1 class allows function items, maps, and arrays in the value.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath20#Expression"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#Evaluation">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Evaluation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#SequenceType">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#XPathProcessor">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#XPathProcessor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#Sequence">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath20#HostLanguage">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#HostLanguage"/>
+  </rdf:Description>
+</rdf:RDF>
