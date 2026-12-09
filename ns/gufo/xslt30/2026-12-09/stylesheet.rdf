@@ -14,7 +14,7 @@
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
   <rdf:Description rdf:nodeID="A0">
     <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ValueOf"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#SourceDocumentInstruction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#TypeError">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -26,10 +26,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#NamespaceInstruction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#NumberInstruction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
@@ -40,6 +36,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#IfInstruction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#hasBody">
     <rdfs:comment xml:lang="en">The body is a sequence of sibling nodes. It is not the template element.</rdfs:comment>
     <cov:clauseNumber>6.1</cov:clauseNumber>
@@ -49,6 +49,10 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Template"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#DynamicError"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#XsltStaticContext">
     <cov:clauseNumber>5.3.1</cov:clauseNumber>
@@ -62,6 +66,16 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltDynamicContext"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#BackwardsCompatibility"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Merge"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetModule">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetAnalysis"/>
     <cov:clauseNumber>3.6</cov:clauseNumber>
@@ -74,13 +88,9 @@
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ElementNode"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#AnalyzeString"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <owl:members rdf:nodeID="A7"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Fallback"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#PerformSort">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -91,12 +101,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#currentTemplate">
     <rdfs:comment xml:lang="en">The rule is an additional dynamic component.</rdfs:comment>
@@ -139,14 +143,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#OnCompletion"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ApplyTemplates"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#BreakInstruction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
@@ -177,10 +173,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetAnalysis"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#CommentInstruction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
@@ -210,6 +202,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicContext"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StaticError"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Fallback">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -256,10 +252,10 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor accepts XPath 3.1 and XDM 3.1.</skos:definition>
     <rdfs:label xml:lang="en">XPath 3.1 feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A10"/>
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
     <cov:clauseNumber>27.7</cov:clauseNumber>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
-    <rdfs:subClassOf rdf:nodeID="A13"/>
     <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The mode inheres in the processor. Basic conformance does not require the mode. The mode is not the language.</rdfs:comment>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Xslt30Language"/>
   </rdf:Description>
@@ -321,7 +317,7 @@
     <skos:definition xml:lang="en">Relates a transformation or an analysis to the processor that performs it.</skos:definition>
     <rdfs:label xml:lang="en">performed by</rdfs:label>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltProcessor"/>
-    <rdfs:domain rdf:nodeID="A14"/>
+    <rdfs:domain rdf:nodeID="A11"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#StaticVariable">
@@ -333,6 +329,14 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#GlobalVariable"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#AnalyzeString"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#AttributeInstruction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#ProcessingInstruction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -377,15 +381,7 @@
   </rdf:Description>
   <rdf:Description rdf:nodeID="A15">
     <rdf:rest rdf:nodeID="A16"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#NumberInstruction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <rdf:rest rdf:nodeID="A12"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#TextInstruction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet">
     <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
@@ -401,10 +397,6 @@
     <dc:title xml:lang="en">gUFO XSLT 3.0 stylesheet</dc:title>
     <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdf:rest rdf:nodeID="A20"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ApplyImports"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#TextValueTemplate">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The text node is xdm:TextNode. This class is the template, not that node.</rdfs:comment>
@@ -414,6 +406,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ValueTemplate"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ResultDocument"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#OnNonEmpty">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -445,16 +441,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <rdf:rest rdf:nodeID="A22"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#AssertInstruction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Fork">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
@@ -485,9 +471,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <rdf:rest rdf:nodeID="A18"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#AttributeInstruction"/>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Choose"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ValueOf"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#MapInstruction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -499,10 +489,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:nodeID="A25"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#WherePopulated"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#bindsSequence">
     <rdfs:comment xml:lang="en">The value is an XDM sequence. The variable is not that sequence.</rdfs:comment>
     <cov:clauseNumber>9.3</cov:clauseNumber>
@@ -513,9 +499,13 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <owl:unionOf rdf:nodeID="A17"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#PerformSort"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ForEachGroup"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#evaluatesTo">
     <rdfs:comment xml:lang="en">The result is a different sequence from the sequence of sibling nodes that is the constructor.</rdfs:comment>
@@ -535,6 +525,10 @@
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#DocumentNode"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <owl:unionOf rdf:nodeID="A9"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#IfInstruction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -567,13 +561,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A26"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Merge"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A26">
     <rdf:rest rdf:nodeID="A27"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#SourceDocumentInstruction"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#CommentInstruction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#TryInstruction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -585,6 +575,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ProcessingInstruction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#KeyDeclaration">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The indexed items are XDM items. The key function stays with the function library.</rdfs:comment>
@@ -594,6 +588,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Declaration"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#AssertInstruction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#ForEach">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -615,6 +613,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#CallTemplate"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Merge">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
@@ -624,10 +626,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <rdf:rest rdf:nodeID="A29"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StaticError"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetModule"/>
@@ -644,13 +642,13 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A30">
-    <rdf:rest rdf:nodeID="A31"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Choose"/>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#WherePopulated"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A30"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#IfInstruction"/>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A34"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#MapInstruction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#AttributeInstruction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -667,12 +665,12 @@
     <cov:clauseNumber>2.14</cov:clauseNumber>
     <skos:definition xml:lang="en">Relates a static or dynamic error to the construct whose evaluation failed.</skos:definition>
     <rdfs:label xml:lang="en">raised for</rdfs:label>
-    <rdfs:domain rdf:nodeID="A32"/>
+    <rdfs:domain rdf:nodeID="A25"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A31">
-    <rdf:rest rdf:nodeID="A24"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#TryInstruction"/>
+  <rdf:Description rdf:nodeID="A35">
+    <rdf:rest rdf:nodeID="A36"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Copy"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#hasMatch">
     <rdfs:comment xml:lang="en">The pattern is not the rule.</rdfs:comment>
@@ -733,14 +731,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:nodeID="A33"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#OnEmpty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A34">
-    <rdf:rest rdf:nodeID="A35"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ResultDocument"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#GlobalVariable">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Variable"/>
@@ -753,9 +743,9 @@
     <skos:definition xml:lang="en">A variable declared as a top-level element of a stylesheet module.</skos:definition>
     <rdfs:label xml:lang="en">global variable</rdfs:label>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A36">
+  <rdf:Description rdf:nodeID="A34">
     <rdf:rest rdf:nodeID="A37"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ForEachGroup"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#EvaluateInstruction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#OnEmpty">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -777,9 +767,17 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
+  <rdf:Description rdf:nodeID="A18">
     <rdf:rest rdf:nodeID="A38"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#MapInstruction"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#SequenceInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A39">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#NextMatch"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A41"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Iterate"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Accumulator">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -831,9 +829,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A39"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#CommentInstruction"/>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ForEach"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Import">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -846,9 +844,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A40">
-    <rdf:rest rdf:nodeID="A41"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Copy"/>
+  <rdf:Description rdf:nodeID="A37">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#MessageInstruction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#AttributeSet">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -911,6 +909,10 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#NamespaceInstruction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Copy">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
@@ -921,25 +923,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#CallTemplate"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#PerformSort"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A33">
-    <rdf:rest rdf:nodeID="A42"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#OnNonEmpty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A38">
-    <rdf:rest rdf:nodeID="A43"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#EvaluateInstruction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A44">
-    <rdf:rest rdf:nodeID="A36"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ForEach"/>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A32"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#TryInstruction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetAnalysis">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -950,6 +936,10 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetAnalysis"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#SelectionPattern">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -981,10 +971,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A42">
-    <rdf:rest rdf:nodeID="A40"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Fork"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#NamespaceInstruction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
@@ -1005,9 +991,11 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A43">
-    <rdf:rest rdf:nodeID="A21"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#MessageInstruction"/>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Xslt30Language">
     <rdfs:label xml:lang="en">XSLT 3.0</rdfs:label>
@@ -1042,6 +1030,26 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A36">
+    <rdf:rest rdf:nodeID="A42"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#CopyOf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#OnCompletion"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A44">
+    <owl:members rdf:nodeID="A45"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <rdf:rest rdf:nodeID="A43"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#BreakInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#NumberInstruction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Mode">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The mode is not a template rule. The unnamed mode is one individual of this class, not a second class.</rdfs:comment>
@@ -1051,10 +1059,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A35">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#SequenceInstruction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#importPrecedence">
     <rdfs:comment xml:lang="en">The module is an abstract node, so the integer is not a quality inhering in an endurant.</rdfs:comment>
@@ -1066,6 +1070,10 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A39"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ApplyImports"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#ExtensionInstruction">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Which extension instructions exist is implementation-defined. Fallback content is a separate instruction.</rdfs:comment>
@@ -1076,9 +1084,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A39">
-    <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ProcessingInstruction"/>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#LocalVariable"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
@@ -1101,6 +1109,10 @@
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Package"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Stylesheet"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#DocumentInstruction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#WherePopulated">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -1132,14 +1144,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ElementNode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A37">
-    <rdf:rest rdf:nodeID="A45"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Iterate"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A34"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#DocumentInstruction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction">
     <cov:clauseNumber>2.4</cov:clauseNumber>
@@ -1174,6 +1178,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetModule"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A45">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ApplyTemplates"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#ApplyTemplates">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -1215,14 +1223,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:nodeID="A46"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Fallback"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A32">
-    <owl:unionOf rdf:nodeID="A28"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#LiteralResultElement">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
@@ -1254,9 +1254,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#DynamicError"/>
+  <rdf:Description rdf:nodeID="A46">
+    <rdf:rest rdf:nodeID="A47"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#OnNonEmpty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#AttributeValueTemplate">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -1267,6 +1267,10 @@
     <rdfs:label xml:lang="en">attribute value template</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ValueTemplate"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:unionOf rdf:nodeID="A15"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#AnalyzeString">
@@ -1288,10 +1292,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Declaration"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A44"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#NextMatch"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#PredicatePattern">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -1332,9 +1332,9 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Include"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A45">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#BreakInstruction"/>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:nodeID="A46"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#OnEmpty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Template">
     <rdfs:label xml:lang="en">template</rdfs:label>
@@ -1347,10 +1347,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <skos:definition xml:lang="en">A declaration that pairs an optional name and an optional match pattern with a sequence constructor.</skos:definition>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The template is the XSLT construct. It aligns with the element that spells it. It is not a subclass of that XML element, because the stylesheet edition is implementation-defined.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A47">
-    <rdf:rest rdf:nodeID="A23"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ElementInstruction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Stylesheet">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -1373,6 +1369,10 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A42">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ElementInstruction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#DynamicError">
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
     <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. A dynamic error is a violation. It aligns with an XPath dynamic error and is not a subclass of it, because an instruction can fail without an expression failing.</rdfs:comment>
@@ -1384,6 +1384,7 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#BackwardsCompatibility">
+    <rdfs:subClassOf rdf:nodeID="A6"/>
     <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The mode inheres in the processor. It is not a language. XSLT 1.0 and XSLT 2.0 are citations, not superclasses.</rdfs:comment>
     <cov:clauseNumber>3.9</cov:clauseNumber>
     <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
@@ -1392,7 +1393,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Xslt30Language"/>
     <rdfs:label xml:lang="en">backwards-compatible behavior</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A8"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltStaticContext"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
@@ -1406,12 +1406,12 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A41">
-    <rdf:rest rdf:nodeID="A47"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#CopyOf"/>
+  <rdf:Description rdf:nodeID="A47">
+    <rdf:rest rdf:nodeID="A35"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Fork"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A46">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#LocalVariable"/>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#TextInstruction"/>
   </rdf:Description>
 </rdf:RDF>
