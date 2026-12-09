@@ -13,6 +13,14 @@
     xmlns:j.3="https://hiltonroscoe.com/ns/gufo/xml#"
     xmlns:c14n="https://hiltonroscoe.com/ns/gufo/c14n#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherValueElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionMethodElement"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedTypeElement">
     <cov:clauseNumber>sec-EncryptedType</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then SubKind. The element is not the encryption event and not the ciphertext quality.</rdfs:comment>
@@ -73,6 +81,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionPropertiesElement"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionPropertiesElement">
     <cov:clauseNumber>sec-EncryptionProperties</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then SubKind.</rdfs:comment>
@@ -94,10 +106,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <cov:clauseNumber>w3c-recommendation-11-april-2013</cov:clauseNumber>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionMethodElement"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#DerivedKeyElement">
     <cov:clauseNumber>sec-DerivedKey</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then SubKind. ConcatKDF and PBKDF2 are citations.</rdfs:comment>
@@ -107,13 +115,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#AgreementMethodElement"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
+  <rdf:Description rdf:nodeID="A6">
     <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherValueElement"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#ReferenceListElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#producesCiphertext">
     <cov:clauseNumber>sec-Processing-Encryption</cov:clauseNumber>
@@ -123,16 +127,8 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#Encryption"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherReferenceElement"/>
-  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#DerivedKeyElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherValueElement">
     <cov:clauseNumber>sec-CipherData</cov:clauseNumber>
@@ -158,6 +154,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedTypeElement"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#PlaintextClassification"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedDataElement"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#AgreementMethodElement">
     <cov:clauseNumber>sec-Alg-KeyAgreement</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Object, then SubKind. The agreement algorithms are citations.</rdfs:comment>
@@ -167,9 +167,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <owl:members rdf:nodeID="A8"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherDataElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedKeyElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#CiphertextValue">
     <skos:definition xml:lang="en">The quality that carries the encrypted octets. It is the result of encryption, and it is not itself the encryption.</skos:definition>
@@ -183,10 +187,6 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#Encryption"/>
     <rdfs:comment xml:lang="en">Quality, then Kind. The literal is xmlenc:hasCiphertextValue, a subproperty of gufo:hasQualityValue. The quality is not an event and not the element that spells it.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#ReferenceListElement"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#encryptedDataElementDeclaration">
     <cov:clauseNumber>sec-xsdSchema</cov:clauseNumber>
     <cov:clauseNumber>sec-Schema</cov:clauseNumber>
@@ -198,10 +198,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedKeyElement"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#keySize">
     <cov:clauseNumber>sec-Alg-KeyAgreement</cov:clauseNumber>
     <rdfs:comment xml:lang="en">A literal on the method element. It is not a quality of the ciphertext and not an implementation of a cipher.</rdfs:comment>
@@ -211,10 +207,6 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionMethodElement"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherDataElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#appliesCanonicalization">
     <cov:clauseNumber>sec-Inclusive-Canonicalization</cov:clauseNumber>
@@ -235,8 +227,8 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionPropertiesElement"/>
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#DerivedKeyElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#hasCiphertext">
     <cov:clauseNumber>sec-EncryptedData</cov:clauseNumber>
@@ -245,6 +237,14 @@
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CiphertextValue"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedDataElement"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#AgreementMethodElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherReferenceElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#usesTransforms">
     <cov:clauseNumber>sec-CipherReference</cov:clauseNumber>
@@ -326,10 +326,6 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionApplication"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedDataElement"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#PlaintextClassification">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedDataElement"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
@@ -341,6 +337,10 @@
     <skos:definition xml:lang="en">A type that classifies the plaintext named by a Type attribute, such as an element, element content, or an octet stream. It is not that plaintext and not the encrypted-data element.</skos:definition>
     <rdfs:label xml:lang="en">plaintext classification</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:members rdf:nodeID="A7"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Decryption">
     <cov:clauseNumber>sec-Processing-Decryption</cov:clauseNumber>
