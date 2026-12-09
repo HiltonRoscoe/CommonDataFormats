@@ -8,14 +8,6 @@
     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
     xmlns:gufo="http://purl.org/nemo/gufo#" > 
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#AnimateColorElement"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:members rdf:nodeID="A2"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
@@ -30,10 +22,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#AnimateMotionElement"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#AnimationRun">
     <cov:clauseNumber>12.4</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The change is not the element. The effect function is recorded on leaf 12.4-function.</rdfs:comment>
@@ -44,10 +32,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#AnimateElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#hasElementType">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -84,6 +68,14 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#AnimateElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#AnimateMotionElement"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#AnimationElement">
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#ElementType"/>
     <cov:clauseNumber>12.7</cov:clauseNumber>
@@ -97,16 +89,20 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilElement"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#AnimationRun"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SetElement"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#sampleAnimation">
     <rdfs:label xml:lang="en">sample animation</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#AnimationRun"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:members rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SetElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#sampleAnimate">
     <rdfs:label xml:lang="en">sample animate element</rdfs:label>
@@ -119,6 +115,10 @@
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilElement"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#AnimationElement"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#AnimateColorElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#AnimateColorElement">
     <cov:clauseNumber>12.7</cov:clauseNumber>

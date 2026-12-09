@@ -30,15 +30,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#LanguageProfile"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#CharacterRules"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#hasCharacterRules"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#xml10CharacterRules">
     <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#xml11CharacterRules"/>
     <rdfs:label xml:lang="en">XML 1.0 character rules</rdfs:label>
@@ -56,6 +47,11 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#CharacterRules"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#hasCharacterRules"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#hasRoot">
     <rdfs:label xml:lang="en">has root</rdfs:label>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilElement"/>
@@ -63,10 +59,13 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#hasBaseUriValue"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilTextProfile"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:members rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#sampleSmil">
     <rdfs:label xml:lang="en">sample smil element</rdfs:label>
@@ -92,10 +91,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#UnifiedMobileProfile"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#sampleXmlId">
     <rdfs:label xml:lang="en">sample xml:id</rdfs:label>
     <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#sampleSmil"/>
@@ -111,11 +106,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilTextElement"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#hasRoot"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#UnifiedMobileProfile"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
@@ -127,16 +120,12 @@
     <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilTextProfile"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#xml11CharacterRules">
     <rdfs:label xml:lang="en">XML 1.1 character rules</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#CharacterRules"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#LanguageProfile">
-    <rdfs:subClassOf rdf:nodeID="A7"/>
+    <rdfs:subClassOf rdf:nodeID="A6"/>
     <cov:clauseNumber>17.4</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: object, through smil:SmilDocument. Stereotype: gufo:SubKind.</rdfs:comment>
     <skos:definition xml:lang="en">The host-language profile whose root is a smil element.</skos:definition>
@@ -146,14 +135,8 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilRoot"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#hasRoot"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#SmilTextProfile">
-    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
     <cov:clauseNumber>21.4</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: object, through smil:SmilDocument. Stereotype: gufo:SubKind. Section 21.4 says this profile is not a SMIL host-language conformant profile.</rdfs:comment>
     <skos:definition xml:lang="en">The profile whose root is a smilText element. It is not a host-language profile.</skos:definition>
@@ -162,10 +145,6 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#Profile"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#DaisyProfile"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#CharacterRules">
     <cov:clauseNumber>16.4</cov:clauseNumber>
@@ -186,10 +165,6 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#Profile"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <owl:members rdf:nodeID="A0"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#BodyElement">
     <cov:clauseNumber>3.3</cov:clauseNumber>
@@ -222,7 +197,7 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:rest rdf:nodeID="A1"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#TinyProfile"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#ElementType">
@@ -242,6 +217,10 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#DaisyProfile"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#DocumentConformance">
     <cov:clauseNumber>16.4</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
@@ -251,6 +230,11 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#hasBaseUriValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#HostLanguageConformance">
     <cov:clauseNumber>16.4</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The smilText profile is not in this situation.</rdfs:comment>
@@ -259,6 +243,12 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#DocumentConformance"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilTextElement"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#hasRoot"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#structure">
     <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/smil/2026-12-05/structure"/>
@@ -277,8 +267,18 @@
     <smil:hasRoot rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#sampleSmil"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#LanguageProfile"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#SmilRoot"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#hasRoot"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#LanguageProfile"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#BaseUri">
-    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:subClassOf rdf:nodeID="A9"/>
     <cov:clauseNumber>9.4</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind. XML Base, 27 June 2001, is a citation. This class is not a subclass of the base-URI quality in the Second Edition ontology.</rdfs:comment>
     <skos:definition xml:lang="en">The quality of a SMIL element that is the URI used to resolve its relative references.</skos:definition>
@@ -294,7 +294,7 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/smil#BaseUri"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/smil#SmilDocument">
-    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
     <cov:clauseNumber>16.4</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Not a subclass of an XML document class.</rdfs:comment>
     <skos:definition xml:lang="en">A functional complex whose parts are SMIL elements and whose profile states which modules it uses.</skos:definition>
