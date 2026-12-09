@@ -22,15 +22,15 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt10#Xslt10Stylesheet">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Stylesheet"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdfs:comment>This owner axiom is false: the xslt30:Fallback comment says the result is an XDM sequence or an XDM node. That sequence is xdm:Sequence. xdm:Item is a node, a function item, or an atomic value, and xdm:Sequence may hold a function item. Section 18.2.3 returns a sequence-constructor result or an empty sequence, and section 9 limits that value to nodes and atomic values. Not a subclass of xslt30:Fallback, xslt30:Instruction, or xdm:ElementNode.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Fallback"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt10#Xslt20Fallback"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt10#Xslt10Language">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Xslt30Language"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <rdfs:comment>This owner axiom is false: xslt30:bindsSequence ranges over xdm:Sequence, and the xslt30:Variable comment says the bound value is an XDM sequence. xdm:Item is a node, a function item, or an atomic value, and xdm:Sequence may hold a function item. Section 9 binds a sequence of nodes and atomic values under the XDM Second Edition of 14 December 2010. That range is false of this binding. Not a subclass of xslt30:Variable, xdm:ElementNode, or xdm:Sequence.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Variable"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt10#Xslt20Variable"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt10#Xslt10Transformation">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation"/>
@@ -41,18 +41,18 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt10#Xslt20AttributeValueTemplate">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#AttributeValueTemplate"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdfs:comment>This owner axiom is false: xslt30:bindsSequence ranges over xdm:Sequence, and the xslt30:Variable comment says the bound value is an XDM sequence. xdm:Item is a node, a function item, or an atomic value, and xdm:Sequence may hold a function item. Section 9 binds a sequence of nodes and atomic values under the XDM Second Edition of 14 December 2010. That range is false of this binding. Not a subclass of xslt30:Variable, xdm:ElementNode, or xdm:Sequence.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Variable"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt10#Xslt20Variable"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt10#Xslt20Transformation">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt10#Xslt20Stylesheet">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Stylesheet"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdfs:comment>This owner axiom is false: the xslt30:Fallback comment says the result is an XDM sequence or an XDM node. That sequence is xdm:Sequence. xdm:Item is a node, a function item, or an atomic value, and xdm:Sequence may hold a function item. Section 18.2.3 returns a sequence-constructor result or an empty sequence, and section 9 limits that value to nodes and atomic values. Not a subclass of xslt30:Fallback, xslt30:Instruction, or xdm:ElementNode.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Fallback"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt10#Xslt20Fallback"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt10#alignment">
     <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt10/2026-12-05/alignment"/>
