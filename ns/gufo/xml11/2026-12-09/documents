@@ -58,12 +58,6 @@
     <rdfs:label xml:lang="en">has element type</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#RootElement"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#hasDocumentElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#hasDocumentElement">
     <cov:clauseNumber>2.1</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#RootElement"/>
@@ -90,11 +84,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#xml11CharacterRules"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#hasCharacterRules"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#NameCharacter">
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The Fourth Edition difference is why the document is not a subclass. The Fifth Edition name productions are not a false axiom.</rdfs:comment>
     <cov:clauseNumber>2.3</cov:clauseNumber>
@@ -103,12 +92,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#Character"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#ElementType"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#hasElementType"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
@@ -134,7 +117,7 @@
     <cov:clauseNumber>2.1</cov:clauseNumber>
     <skos:definition xml:lang="en">A node of the logical tree, delimited by a start-tag and an end-tag or by an empty-element tag, and classified by exactly one element type. Tags are not omitted.</skos:definition>
     <rdfs:label xml:lang="en">element</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -177,6 +160,12 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#RootElement"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#hasDocumentElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#Xml11CharacterRules">
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with the Fifth Edition character rules.</rdfs:comment>
     <cov:clauseNumber>2.2</cov:clauseNumber>
@@ -187,16 +176,27 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#ElementType"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#hasElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#xml11CharacterRules"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#hasCharacterRules"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#Document">
     <skos:definition xml:lang="en">A textual object that matches the document production, meets every well-formedness constraint of XML 1.1, and whose referenced parsed entities are well-formed. It has one root element. It obeys the XML 1.1 character rules, including NEL as a character and as a line ending.</skos:definition>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="en">document</rdfs:label>
     <cov:clauseNumber>2.1</cov:clauseNumber>
-    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
-    <rdfs:subClassOf rdf:nodeID="A1"/>
     <rdfs:comment xml:lang="en">Object, then Kind, under functional complex. Not a subclass of https://hiltonroscoe.com/ns/gufo/xml#Document. The cited Fourth Edition name list differs. NEL and the control-character rules differ from Fifth Edition Char. Alignment is not subclass.</rdfs:comment>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml11#Character">
