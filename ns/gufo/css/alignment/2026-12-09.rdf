@@ -1,0 +1,40 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:uri="https://hiltonroscoe.com/ns/gufo/uri#"
+    xmlns:css="https://hiltonroscoe.com/ns/gufo/css#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css/alignment">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/css/alignment/2026-12-05"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/css/alignment/2026-12-09"/>
+    <rdfs:comment xml:lang="en">
+        Alignment only. The gate does not load this file. It does not import
+        https://hiltonroscoe.com/ns/gufo/xml# or https://hiltonroscoe.com/ns/gufo/uri#.
+        It does not declare markup:alignsWith. The triples are not subclass
+        axioms.
+
+        css:StyledElement aligns with xml1:Element. This owner axiom is false
+        of the CSS class: an xml1:Element is delimited by tags that are not
+        omitted. A CSS styled element may be an HTML 4.01 element.
+
+        css:UriValue aligns with uri:URI. This owner axiom is false of the
+        CSS class: a uri:URI matches the URI production, which requires a
+        scheme. A CSS URI value may be a relative reference.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-CSS Core Modules alignment</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#StyledElement">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#UriValue">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#URI"/>
+  </rdf:Description>
+</rdf:RDF>

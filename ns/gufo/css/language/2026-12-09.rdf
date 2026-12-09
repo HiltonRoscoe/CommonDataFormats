@@ -1,0 +1,403 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:css="https://hiltonroscoe.com/ns/gufo/css#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#ConformanceConstraint">
+    <rdfs:comment xml:lang="en">A conformance constraint is a rule a user agent satisfies or fails. The rule is an abstract individual.</rdfs:comment>
+    <rdfs:label xml:lang="en">conformance constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#FontDescription">
+    <rdfs:comment xml:lang="en">A font description is the used font quality of a styled element. The css-fonts editor draft is recorded and is not this class.</rdfs:comment>
+    <rdfs:label xml:lang="en">font description</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#UsedValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#hasReifiedUsedValue">
+    <rdfs:label xml:lang="en">has reified used value</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/css#PropertyValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/css#UsedValue"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasReifiedQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#Origin">
+    <rdfs:comment xml:lang="en">An origin is the author, the user, or the user agent, as a cascade source.</rdfs:comment>
+    <rdfs:label xml:lang="en">origin</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#AuralStyle">
+    <rdfs:comment xml:lang="en">An aural style is the used quality of the CSS 2.1 aural properties. The Speech Level 1 draft is recorded and is not this class.</rdfs:comment>
+    <rdfs:label xml:lang="en">aural style</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#UsedValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#StyledElement">
+    <rdfs:comment xml:lang="en">A styled element is a functional complex that a style sheet presents. It may be an HTML 4.01 element. It is not a subclass of xml1:Element.</rdfs:comment>
+    <rdfs:label xml:lang="en">styled element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#RuleSet">
+    <rdfs:comment xml:lang="en">A rule set is a statement that pairs a selector with a block of declarations.</rdfs:comment>
+    <rdfs:label xml:lang="en">rule set</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/css#AtRule"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#Statement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#UriValue">
+    <rdfs:comment xml:lang="en">A URI value is a CSS property value that may be a relative reference. It is not a uri:URI. The alignment module relates the two. This class does not import the URI ontology.</rdfs:comment>
+    <rdfs:label xml:lang="en">URI value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#PropertyValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#Direction">
+    <rdfs:comment xml:lang="en">A direction is the CSS 2.1 direction value, left to right or right to left.</rdfs:comment>
+    <rdfs:label xml:lang="en">direction</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/css#WritingMode"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#PropertyValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#GrammarProduction">
+    <rdfs:comment xml:lang="en">A grammar production is one named rule of the CSS grammar. The character-level match is outside OWL 2 DL.</rdfs:comment>
+    <rdfs:label xml:lang="en">grammar production</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#DisplayProperty">
+    <rdfs:comment xml:lang="en">The display property. The Display Level 3 draft is recorded and is not a second property class.</rdfs:comment>
+    <rdfs:label xml:lang="en">display</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#PropertyValue"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/css#Property"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#Declaration">
+    <rdfs:comment xml:lang="en">A declaration is a functional complex that pairs a property with a declared value. It is not a statement.</rdfs:comment>
+    <rdfs:label xml:lang="en">declaration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#HtmlElementForm">
+    <rdfs:comment xml:lang="en">An HTML element form is a styled element that HTML 4.01 allows to omit a tag.</rdfs:comment>
+    <rdfs:label xml:lang="en">HTML element form</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/css#XmlTagPreservingElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#StyledElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#FontSizeProperty">
+    <rdfs:comment xml:lang="en">The font-size property, as an instance of css:Property and a subclass of its values.</rdfs:comment>
+    <rdfs:label xml:lang="en">font-size</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#PropertyValue"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/css#Property"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#Importance">
+    <rdfs:comment xml:lang="en">An importance is either normal or important.</rdfs:comment>
+    <rdfs:label xml:lang="en">importance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#PositionProperty">
+    <rdfs:comment xml:lang="en">The position property. The Position Level 3 draft is recorded and is not a second property class.</rdfs:comment>
+    <rdfs:label xml:lang="en">position</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#PropertyValue"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/css#Property"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#GeneratedContent">
+    <rdfs:comment xml:lang="en">Generated content is a box produced for an element from a content property rather than from the element tree.</rdfs:comment>
+    <rdfs:label xml:lang="en">generated content</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#Box"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#SimpleSelector">
+    <rdfs:comment xml:lang="en">A simple selector is a selector that is one type selector, universal selector, attribute selector, class selector, ID selector, or pseudo-class.</rdfs:comment>
+    <rdfs:label xml:lang="en">simple selector</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#Selector"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#StackingContext">
+    <rdfs:comment xml:lang="en">A stacking context is a situation in which boxes are painted in one fixed order.</rdfs:comment>
+    <rdfs:label xml:lang="en">stacking context</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#AtRule">
+    <rdfs:comment xml:lang="en">An at-rule is a statement introduced by an at-keyword.</rdfs:comment>
+    <rdfs:label xml:lang="en">at-rule</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#Statement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#inheresIn">
+    <rdfs:label xml:lang="en">inheres in</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/css#StyledElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/css#UsedValue"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#ConformanceViolation">
+    <rdfs:comment xml:lang="en">A conformance violation is a situation in which a user agent fails a CSS conformance constraint.</rdfs:comment>
+    <rdfs:label xml:lang="en">conformance violation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#MediaType">
+    <rdfs:comment xml:lang="en">A media type is one of the CSS 2.1 target-media names. It is not a media query.</rdfs:comment>
+    <rdfs:label xml:lang="en">media type</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/css#MediaQuery"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#CssRecommendation">
+    <rdfs:comment xml:lang="en">A W3C Recommendation that states a style sheet language in this bundle. A subkind of markup:Recommendation, not a second kind of publication.</rdfs:comment>
+    <rdfs:label xml:lang="en">CSS recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#Box">
+    <rdfs:comment xml:lang="en">A box is a functional complex generated for a styled element, a page, or a table.</rdfs:comment>
+    <rdfs:label xml:lang="en">box</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#PageBox">
+    <rdfs:comment xml:lang="en">A page box is a box generated for a page.</rdfs:comment>
+    <rdfs:label xml:lang="en">page box</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#Box"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#PropertyValue">
+    <rdfs:comment xml:lang="en">A property value is an abstract individual in a CSS value space. It is not the quality that inheres in an element.</rdfs:comment>
+    <rdfs:label xml:lang="en">property value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#QualityValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#TableBox">
+    <rdfs:comment xml:lang="en">A table box is a box generated for a table.</rdfs:comment>
+    <rdfs:label xml:lang="en">table box</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#Box"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#UserAgent">
+    <rdfs:comment xml:lang="en">A user agent is a functional complex that reads a style sheet and presents styled elements.</rdfs:comment>
+    <rdfs:label xml:lang="en">user agent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#Selector">
+    <rdfs:comment xml:lang="en">A selector is a functional complex matched against styled elements. It is the CSS 2.1 selector, not a class of the unmerged selectors ontology.</rdfs:comment>
+    <rdfs:label xml:lang="en">selector</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#WritingMode">
+    <rdfs:comment xml:lang="en">A writing mode is a value from CSS Writing Modes Level 3. It is not a CSS 2.1 direction. The Level 4 draft is recorded.</rdfs:comment>
+    <rdfs:label xml:lang="en">writing mode</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#PropertyValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#CascadeRun">
+    <rdfs:comment xml:lang="en">An event in which the cascade assigns the used value of a property for a styled element. The Cascade Level 4 draft is recorded and is not a second event class.</rdfs:comment>
+    <rdfs:label xml:lang="en">cascade run</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/css#UserAgent"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#TextStyle">
+    <rdfs:comment xml:lang="en">A text style is the used quality of the CSS 2.1 text properties. The Text Level 4 draft is recorded and is not this class.</rdfs:comment>
+    <rdfs:label xml:lang="en">text style</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#UsedValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#MediaQuery">
+    <rdfs:comment xml:lang="en">A media query is a condition on media features from the Media Queries Recommendation of 19 June 2012. It is not a CSS 2.1 media type.</rdfs:comment>
+    <rdfs:label xml:lang="en">media query</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#WidthProperty">
+    <rdfs:comment xml:lang="en">The width property, as an instance of css:Property and a subclass of its values.</rdfs:comment>
+    <rdfs:label xml:lang="en">width</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#PropertyValue"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/css#Property"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#XmlTagPreservingElement">
+    <rdfs:comment xml:lang="en">A tag-preserving element is a styled element whose start and end tags are both present. It is not declared as xml1:Element.</rdfs:comment>
+    <rdfs:label xml:lang="en">tag-preserving element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#StyledElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#RelativeReference">
+    <rdfs:comment xml:lang="en">A relative reference is a URI value with no scheme. The URI production rejects it.</rdfs:comment>
+    <rdfs:label xml:lang="en">relative reference</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/css#SchemeBearingValue"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#UriValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#Statement">
+    <rdfs:comment xml:lang="en">A statement is a functional complex that is either a rule set or an at-rule.</rdfs:comment>
+    <rdfs:label xml:lang="en">statement</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/css#Declaration"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css/language">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/css/language/2026-12-05"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-09</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/css/language/2026-12-09"/>
+    <rdfs:comment xml:lang="en">
+        Domain module. Reference decisions, copied from the spine before any
+        class axiom. The spine imports gUFO and markup only.
+
+        T1. Grove, XDM, functions and operators, and serialization are not
+        incorporated. No import. No classes of those namespaces.
+
+        T2. The 12 May 1998 and 11 April 2008 CSS Recommendations are earlier
+        editions, cited, modeled by this ontology, not imported. The Color
+        Proposed Recommendation of 28 October 2010 and the Media Queries
+        Candidate Recommendation of 27 July 2010 are earlier editions of
+        modules axiomatized here at their Recommendation dates. ISO 8879:1986(E)
+        is not the edition gufo-sgml models (1986 plus Cor.1 and Cor.2).
+        Citation. No import. No SGML element class.
+
+        T4. Citation only, including HTML 4.01, Namespaces in XML 1.0 Third
+        Edition (no namespace construct here), DOM Level 3 Core (gufo-dom is
+        not on main), and Selectors of 15 December 2009 (gufo-selectors is
+        not on main and tracks a different edition). css:Selector is the
+        CSS 2.1 selector. The remaining bibliographic entries in the spine
+        comment are the same row. Family drafts are recorded, not imported.
+
+        T5. Styled element, related, different identity. This owner axiom is
+        false: an xml1:Element is delimited by a start-tag and an end-tag, or
+        by an empty-element tag, and tags are not omitted. A CSS styled
+        element may be an HTML 4.01 element. css:StyledElement is not a
+        subclass of xml1:Element. The alignment module states
+        markup:alignsWith. This module does not import
+        https://hiltonroscoe.com/ns/gufo/xml#. URI value, related, different
+        identity. This owner axiom is false: a uri:URI matches the URI
+        production, which requires a scheme. A CSS 2.1 URI value may be a
+        relative reference. css:UriValue is not a subclass of uri:URI. This
+        module does not declare uri:URI and does not import
+        https://hiltonroscoe.com/ns/gufo/uri#. css:SchemeBearingValue is a
+        CSS value that matches the scheme-bearing production. It is not a
+        declaration of uri:URI.
+
+        A media query is not a CSS 2.1 media type. A writing mode is not the
+        CSS 2.1 direction. A user agent is not the cascade event.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-CSS Core Modules language</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#ColorProperty">
+    <rdfs:comment xml:lang="en">The color property. An instance of css:Property and a subclass of the color values.</rdfs:comment>
+    <rdfs:label xml:lang="en">color</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#ColorValue"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#PropertyValue"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/css#Property"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#StyleSheetLanguage">
+    <rdfs:comment xml:lang="en">A formal language of style sheets. The language is an abstract individual. The style sheet that is written in it is an object.</rdfs:comment>
+    <rdfs:label xml:lang="en">style sheet language</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/css#StyleSheet"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#Layout">
+    <rdfs:comment xml:lang="en">An event in which a user agent builds a box tree from used values.</rdfs:comment>
+    <rdfs:label xml:lang="en">layout</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#Property">
+    <rdfs:comment xml:lang="en">A property is a higher-order type of its values. Each named property is an instance of this type and a subclass of css:PropertyValue. It is not itself a value.</rdfs:comment>
+    <rdfs:label xml:lang="en">property</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/css#PropertyValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#FormattingContext">
+    <rdfs:comment xml:lang="en">A formatting context is a situation in which boxes of one kind are laid out together.</rdfs:comment>
+    <rdfs:label xml:lang="en">formatting context</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#SchemeBearingValue">
+    <rdfs:comment xml:lang="en">A scheme-bearing value is a URI value that matches the URI production. It is not declared as uri:URI.</rdfs:comment>
+    <rdfs:label xml:lang="en">scheme-bearing value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#UriValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#UsedValue">
+    <rdfs:comment xml:lang="en">A used value is the quality that inheres in a styled element after the cascade and before layout.</rdfs:comment>
+    <rdfs:label xml:lang="en">used value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#ColorValue">
+    <rdfs:comment xml:lang="en">A color value is a property value in a color space. CSS Color 3 values are wider than the CSS 2.1 color keywords, and both are this class. The numeric conversion between spaces is outside OWL 2 DL.</rdfs:comment>
+    <rdfs:label xml:lang="en">color value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/css#PropertyValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/css#StyleSheet">
+    <rdfs:comment xml:lang="en">A style sheet is a functional complex of statements.</rdfs:comment>
+    <rdfs:label xml:lang="en">style sheet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
