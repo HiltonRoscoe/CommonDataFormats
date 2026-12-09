@@ -10,10 +10,6 @@
     xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#designModeOff"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#contentEditableFalseKeyword">
     <html:keywordSelectsState rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableFalseState"/>
     <rdfs:label xml:lang="en">false</rdfs:label>
@@ -21,10 +17,6 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#spellcheckFalseByDefault"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#keywordSelectsState">
     <rdfs:label xml:lang="en">keyword selects state</rdfs:label>
@@ -34,7 +26,7 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#ContentEditableAttribute">
-    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#spellcheckInheritByDefault">
     <rdfs:label xml:lang="en">inherit-by-default</rdfs:label>
@@ -45,10 +37,14 @@
     <cov:clauseNumber>7.6.1</cov:clauseNumber>
     <skos:definition xml:lang="en">One of the contenteditable keywords: the empty string, true, and false. The inherit state is the missing attribute, and it is not one of these keywords.</skos:definition>
     <rdfs:label xml:lang="en">contenteditable keyword</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A4"/>
-    <owl:equivalentClass rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <owl:equivalentClass rdf:nodeID="A2"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:oneOf rdf:nodeID="A4"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#contentEditableTrueState">
@@ -57,43 +53,25 @@
     <rdfs:label xml:lang="en">true state</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ContentEditableState"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <owl:oneOf rdf:nodeID="A7"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#DesignModeState">
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Setting the state also focuses the document and resets the selection; those steps are not this class.</rdfs:comment>
     <cov:clauseNumber>7.6.2</cov:clauseNumber>
     <skos:definition xml:lang="en">The designMode of a document: either enabled or disabled.</skos:definition>
     <rdfs:label xml:lang="en">designMode state</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A6"/>
+    <owl:equivalentClass rdf:nodeID="A3"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#spellcheckTrueByDefault"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#contentEditableTrueKeyword">
     <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableFalseKeyword"/>
     <html:keywordSelectsState rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableTrueState"/>
     <rdfs:label xml:lang="en">true</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ContentEditableKeyword"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <owl:oneOf rdf:nodeID="A9"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#DesignModeState"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasDesignMode"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableFalseKeyword"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#spellcheckInheritByDefault"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#contentEditableKeyword">
     <rdfs:label xml:lang="en">contenteditable keyword</rdfs:label>
@@ -105,14 +83,16 @@
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:oneOf rdf:nodeID="A12"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#designModeOn">
     <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#designModeOff"/>
     <rdfs:label xml:lang="en">on</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#DesignModeState"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#DesignModeState"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasDesignMode"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#interaction">
     <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/html/2026-12-05/interaction"/>
@@ -126,9 +106,9 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
     <dc:title xml:lang="en">gUFO-HTML interaction</dc:title>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:nodeID="A13"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableEmptyKeyword"/>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:oneOf rdf:nodeID="A5"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#spellcheckTrueByDefault">
     <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#spellcheckInheritByDefault"/>
@@ -136,9 +116,21 @@
     <rdfs:label xml:lang="en">true-by-default</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SpellcheckDefault"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#designModeOn"/>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ContentEditableKeyword"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableKeyword"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableTrueState"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ContentEditableState"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#keywordSelectsState"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#contentEditableFalseState">
     <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableInheritState"/>
@@ -156,23 +148,35 @@
     <rdfs:label xml:lang="en">empty contenteditable keyword</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ContentEditableKeyword"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#spellcheckTrueByDefault"/>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableInheritState"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A16"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableFalseState"/>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#designModeOff"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#spellcheckFalseByDefault"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:oneOf rdf:nodeID="A14"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#SpellcheckDefault">
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The three defaults are the whole set.</rdfs:comment>
     <cov:clauseNumber>7.6.5</cov:clauseNumber>
     <skos:definition xml:lang="en">The default spelling-and-grammar behavior of an element: true-by-default, false-by-default, or inherit-by-default.</skos:definition>
     <rdfs:label xml:lang="en">spellcheck default</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A17"/>
+    <owl:equivalentClass rdf:nodeID="A8"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableFalseState"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#Focused">
     <rdfs:comment xml:lang="en">Object, then Role.</rdfs:comment>
@@ -183,42 +187,44 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#designModeOn"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#spellcheckFalseByDefault">
     <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/html#spellcheckInheritByDefault"/>
     <rdfs:label xml:lang="en">false-by-default</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#SpellcheckDefault"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:nodeID="A11"/>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableFalseKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A15"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableTrueKeyword"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument">
-    <rdfs:subClassOf rdf:nodeID="A10"/>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableEmptyKeyword"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A17">
-    <owl:oneOf rdf:nodeID="A14"/>
+    <owl:oneOf rdf:nodeID="A9"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableInheritState"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#Element">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/html#Attribute"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableTrueState"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ContentEditableKeyword"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#contentEditableKeyword"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#contentEditableInheritState">
     <rdfs:label xml:lang="en">inherit state</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ContentEditableState"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/html#spellcheckInheritByDefault"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasDesignMode">
     <rdfs:label xml:lang="en">has design mode</rdfs:label>
@@ -227,18 +233,12 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ContentEditableState"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#keywordSelectsState"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#ContentEditableState">
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The three states are the whole set.</rdfs:comment>
     <cov:clauseNumber>7.6.1</cov:clauseNumber>
     <skos:definition xml:lang="en">One of the contenteditable states true, false, and inherit. The empty keyword and the true keyword both select the true state.</skos:definition>
     <rdfs:label xml:lang="en">contenteditable state</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A8"/>
+    <owl:equivalentClass rdf:nodeID="A17"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>

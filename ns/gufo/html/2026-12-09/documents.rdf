@@ -31,6 +31,12 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ElementType"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#XhtmlSyntax">
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of an XML document. The cited XML edition is undated, so the XML ontology is not imported.</rdfs:comment>
     <cov:clauseNumber>9.1</cov:clauseNumber>
@@ -56,6 +62,11 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/html#xhtmlSyntax"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasConcreteSyntax"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasContentModel">
     <cov:clauseNumber>3.2.3</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ContentModel"/>
@@ -73,11 +84,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/html#xhtmlSyntax"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasConcreteSyntax"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#yieldsDocument">
     <cov:clauseNumber>8.2</cov:clauseNumber>
@@ -146,12 +152,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#Element"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#inheresInElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#HtmlNamespace">
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
     <cov:clauseNumber>2.8</cov:clauseNumber>
@@ -188,12 +188,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ConcreteSyntax"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasConcreteSyntax"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#HtmlProcessor">
     <rdfs:comment xml:lang="en">Object, then Kind. No finer gUFO class: a processor is not a functional complex of the document, not a collection of documents, and not a quantity.</rdfs:comment>
@@ -239,12 +233,18 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#Element"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#inheresInElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#XhtmlSyntaxDocument">
     <rdfs:comment xml:lang="en">Object, then SubKind. Not a subclass of https://hiltonroscoe.com/ns/gufo/xml#Document.</rdfs:comment>
     <cov:clauseNumber>9.1</cov:clauseNumber>
     <skos:definition xml:lang="en">A document written in the XHTML syntax. The syntax rules are the cited XML and Namespaces rules. This recommendation adds none. The document is not a subclass of the XML document class, because the cited XML edition is not the modeled Fifth Edition.</skos:definition>
     <rdfs:label xml:lang="en">XHTML-syntax document</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -258,12 +258,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ElementType"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasElementType"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#ConformingDocument">
     <rdfs:comment xml:lang="en">Object, then Role. The parent kind is the HTML document. There is no implied link from this role to a user agent.</rdfs:comment>
     <cov:clauseNumber>2.2.1</cov:clauseNumber>
@@ -276,21 +270,26 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdfs:label xml:lang="en">HTML document</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A0"/>
-    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
     <skos:definition xml:lang="en">An authoring document in the HTML language: one functional complex with a single root element and one concrete syntax. It is the document authors and authoring tools produce. It is not the DOM document object.</skos:definition>
     <cov:clauseNumber>2.2.1</cov:clauseNumber>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
     <rdfs:comment xml:lang="en">Object, then Kind, under functional complex. Not a subclass of an XML document and not a subclass of an SGML document. Alignment is not subclass.</rdfs:comment>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/html#htmlSyntax"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasConcreteSyntax"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#Attribute">
     <rdfs:comment xml:lang="en">Intrinsic mode, then Kind.</rdfs:comment>
     <cov:clauseNumber>3.2.3</cov:clauseNumber>
     <skos:definition xml:lang="en">A characteristic of an element other than its type or its content. It inheres in that one element. Attributes defined by this recommendation have no namespace except where a clause says otherwise.</skos:definition>
     <rdfs:label xml:lang="en">attribute</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -321,7 +320,7 @@
     <cov:clauseNumber>3.2.1</cov:clauseNumber>
     <skos:definition xml:lang="en">A node of the authoring tree, classified by exactly one element type. An HTML element is an element in the HTML namespace, whether the document uses the HTML syntax or the XHTML syntax.</skos:definition>
     <rdfs:label xml:lang="en">element</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -348,6 +347,12 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/html#ConcreteSyntax"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasConcreteSyntax"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#hasRootElement">
     <cov:clauseNumber>8.1</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/html#RootElement"/>
@@ -356,10 +361,5 @@
     <rdfs:label xml:lang="en">has root element</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/html#htmlSyntax"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/html#hasConcreteSyntax"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
 </rdf:RDF>
