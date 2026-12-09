@@ -59,6 +59,13 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#ItemTypeElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceType"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdfs:comment xml:lang="en">quantifiedExprInClause is one binding. The quantified expression stays xpath31:QuantifiedExpression. This owner axiom is false of the element: xpath31:VariableBinding rdfs:subClassOf gufo:AbstractIndividual, skos:definition "The binding of a variable name to one sequence." The element is a functional complex, not that abstract individual.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#VariableBinding"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#QuantifiedExprInClauseElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#OccurrenceIndicatorElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceTypeExpression"/>
   </rdf:Description>
@@ -83,15 +90,15 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#SimpleMapExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SimpleMapExpression"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <rdfs:comment xml:lang="en">arrayElem is an exprWrapper. squareArray and curlyArray are the constructors. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#ArrayElemElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#EndExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdfs:comment xml:lang="en">switchExprDefaultClause is the default clause. That clause has no 2017 class. xquery31:SwitchExpression is the switch. The result is an expression. The closest class of the clause is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#SwitchExprDefaultClauseElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#OperandElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
@@ -117,11 +124,11 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#TypedArrayTestElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdfs:comment xml:lang="en">orderBySpec is one ordering specification. OrderSpec has no 2017 class. xquery31:OrderByClause is the clause. The spec's key is an expression. The optional modifier is not xquery31:EmptyOrderMode and not xquery31:OrderingMode. The closest class of the key is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+  <rdf:Description rdf:nodeID="A2">
+    <rdfs:comment xml:lang="en">occurrenceIndicator is the marker ?, *, or +. The 2017 ontology has no occurrence-indicator class. xpath31:SequenceType is the sequence type, the container, and the marker is not that type. The closest existing class that is still about a sequence type, and is not that container, is xpath31:SequenceTypeExpression. This owner axiom is false of the element: xpath31:SequenceTypeExpression is a subclass of xpath31:Expression, skos:definition "An expression that tests, casts, or treats a value against a sequence type." The marker is not that expression. xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceTypeExpression"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#OrderBySpecElement"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#OccurrenceIndicatorElement"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#ArithmeticOpElement">
@@ -129,6 +136,13 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#DefaultCollationDeclElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#DefaultCollationDeclaration"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdfs:comment xml:lang="en">typeswitchExprCaseClause is one case clause. CaseClause has no 2017 class. xquery31:TypeswitchExpression is the typeswitch. The sequence type stays on the child element. The result of the clause is an expression. The closest class of the clause is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#TypeswitchExprCaseClauseElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#RangeSequenceExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceExpression"/>
@@ -138,6 +152,13 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#TypeswitchExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#TypeswitchExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdfs:comment xml:lang="en">thenClause is an exprWrapper. ifThenElseExpr is the conditional. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#ThenClauseElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#SwitchCaseExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
@@ -162,13 +183,6 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#ContextItemDeclElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#ContextItemDeclaration"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdfs:comment xml:lang="en">windowEndCondition is the end condition. WindowEndCondition has no 2017 class. xquery31:WindowClause is the window clause, the container. The closest condition class is xpath31:Predicate. This owner axiom is false of the element: xpath31:Predicate rdfs:subClassOf gufo:AbstractIndividual, skos:definition "A condition attached to a step or a filter. It is evaluated once per candidate item." A window end condition is not attached to a step or a filter. The element is a functional complex, not that abstract individual.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Predicate"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#WindowEndConditionElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#FilterExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#FilterExpression"/>
@@ -239,11 +253,11 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#QuantifiedExprInClauseElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#VariableBinding"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdfs:comment xml:lang="en">forClauseItem is one binding. ForBinding has no separate 2017 class. The for clause stays xquery31:ForClause. This owner axiom is false of the element: xpath31:VariableBinding rdfs:subClassOf gufo:AbstractIndividual, skos:definition "The binding of a variable name to one sequence." The element is a functional complex, not that abstract individual.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#VariableBinding"/>
+  <rdf:Description rdf:nodeID="A5">
+    <rdfs:comment xml:lang="en">mapConstructorEntry is one entry. MapConstructorEntry has no 2017 class. xpath31:MapConstructor is the constructor. The entry is a key expression and a value expression. The closest class is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#ForClauseItemElement"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#MapConstructorEntryElement"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#TypeswitchExprCaseClauseElement">
@@ -252,34 +266,34 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#PositionalVariableBindingElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#VariableBinding"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdfs:comment xml:lang="en">letClauseItem is one binding. LetBinding has no separate 2017 class. The let clause stays xquery31:LetClause. This owner axiom is false of the element: xpath31:VariableBinding rdfs:subClassOf gufo:AbstractIndividual, skos:definition "The binding of a variable name to one sequence." The element is a functional complex, not that abstract individual.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#VariableBinding"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#LetClauseItemElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#AtomicTypeElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceType"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#VarDeclElement">
-    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#VariableDeclaration"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#QuantifiedExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#QuantifiedExpression"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#VarDeclElement">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#VariableDeclaration"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#NamespaceDeclElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#NamespaceDeclaration"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdfs:comment xml:lang="en">arrayElem is an exprWrapper. squareArray and curlyArray are the constructors. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#ArrayElemElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#GroupByClauseElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#GroupByClause"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdfs:comment xml:lang="en">mapConstructorEntry is one entry. MapConstructorEntry has no 2017 class. xpath31:MapConstructor is the constructor. The entry is a key expression and a value expression. The closest class is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#MapConstructorEntryElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdfs:comment xml:lang="en">thenClause is an exprWrapper. ifThenElseExpr is the conditional. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#ThenClauseElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#CatchClauseElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicError"/>
@@ -318,18 +332,18 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#ComparisonOpElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdfs:comment xml:lang="en">elseClause is an exprWrapper. ifThenElseExpr is the conditional. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#ElseClauseElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#SlidingWindowClauseElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#SlidingWindow"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#OrderByClauseElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#OrderByClause"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdfs:comment xml:lang="en">tryClause is an exprWrapper for the try target. tryCatchExpr is the try/catch expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#TryClauseElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#ElseClauseElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
@@ -352,13 +366,6 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#PrefixExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdfs:comment xml:lang="en">arguments is an exprOrPlaceholderList. ArgumentList has no 2017 class. It is not one expression, and it is not the call that contains the list. The closest list class is xpath31:SequenceExpression. This owner axiom is false of the element: xpath31:SequenceExpression is a subclass of xpath31:Expression, skos:definition "An expression that builds a sequence by concatenation or by the range operator." An argument list is not that operator. xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceExpression"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#ArgumentsElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#RootExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PathExpression"/>
   </rdf:Description>
@@ -380,42 +387,14 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#CurlyArrayElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#ArrayConstructor"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdfs:comment xml:lang="en">functionItem contains the filterExpr group. It is the left-hand filter expression. dynamicFunctionInvocationExpr is the call. This owner axiom is false of the element: xpath31:FilterExpression rdfs:subClassOf xpath31:PostfixExpression, skos:definition "A postfix expression that keeps the items of a sequence for which a predicate holds." xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#FilterExpression"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#FunctionItemElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#ComputedCommentConstructorElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#ComputedCommentConstructor"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdfs:comment xml:lang="en">typeswitchExprDefaultClause is the default clause. That clause has no 2017 class. xquery31:TypeswitchExpression is the typeswitch. The result is an expression. The closest class of the clause is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#TypeswitchExprDefaultClauseElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#SecondOperandElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdfs:comment xml:lang="en">occurrenceIndicator is the marker ?, *, or +. The 2017 ontology has no occurrence-indicator class. xpath31:SequenceType is the sequence type, the container, and the marker is not that type. The closest existing class that is still about a sequence type, and is not that container, is xpath31:SequenceTypeExpression. This owner axiom is false of the element: xpath31:SequenceTypeExpression is a subclass of xpath31:Expression, skos:definition "An expression that tests, casts, or treats a value against a sequence type." The marker is not that expression. xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceTypeExpression"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#OccurrenceIndicatorElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#OrOpElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#LogicalExpression"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdfs:comment xml:lang="en">switchExprDefaultClause is the default clause. That clause has no 2017 class. xquery31:SwitchExpression is the switch. The result is an expression. The closest class of the clause is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#SwitchExprDefaultClauseElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#ContentExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
@@ -492,13 +471,6 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#TextTestElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#KindTest"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdfs:comment xml:lang="en">ifClause is an exprWrapper. ifThenElseExpr is the conditional. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#IfClauseElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#SequenceTypeElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceType"/>
   </rdf:Description>
@@ -516,6 +488,13 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#LibraryModuleElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#LibraryModule"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdfs:comment xml:lang="en">ifClause is an exprWrapper. ifThenElseExpr is the conditional. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#IfClauseElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#MapValueExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
@@ -535,6 +514,13 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#XpathAxisElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Axis"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdfs:comment xml:lang="en">orderBySpec is one ordering specification. OrderSpec has no 2017 class. xquery31:OrderByClause is the clause. The spec's key is an expression. The optional modifier is not xquery31:EmptyOrderMode and not xquery31:OrderingMode. The closest class of the key is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#OrderBySpecElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#OrderComparisonOpElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
   </rdf:Description>
@@ -549,6 +535,13 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#DefaultNamespaceDeclElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#DefaultNamespaceDeclaration"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdfs:comment xml:lang="en">arguments is an exprOrPlaceholderList. ArgumentList has no 2017 class. It is not one expression, and it is not the call that contains the list. The closest list class is xpath31:SequenceExpression. This owner axiom is false of the element: xpath31:SequenceExpression is a subclass of xpath31:Expression, skos:definition "An expression that builds a sequence by concatenation or by the range operator." An argument list is not that operator. xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceExpression"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#ArgumentsElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#IsOpElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#NodeComparison"/>
@@ -571,31 +564,24 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#VarRefElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#VariableReference"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdfs:comment xml:lang="en">switchExprCaseClause is one case clause. SwitchCaseClause has no 2017 class. xquery31:SwitchExpression is the switch. The case operands and the result are expressions. The closest class of the clause is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+  <rdf:Description rdf:nodeID="A12">
+    <rdfs:comment xml:lang="en">catchClause is the catch. CatchClause has no 2017 class. xquery31:TryCatchExpression is the try/catch expression. The closest class of the error the catch names is xpath31:DynamicError. This owner axiom is false of the element: xpath31:DynamicError rdfs:subClassOf markup:Violation, skos:definition "A situation in which dynamic evaluation of an expression fails." The element is a functional complex, not that situation.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicError"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#SwitchExprCaseClauseElement"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#CatchClauseElement"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#IfThenElseExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#ConditionalExpression"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdfs:comment xml:lang="en">groupingSpec is one grouping specification. GroupingSpec has no 2017 class. xquery31:GroupByClause is the clause. The spec names one grouping variable. The closest class is xpath31:VariableBinding. This owner axiom is false of the element: xpath31:VariableBinding rdfs:subClassOf gufo:AbstractIndividual, skos:definition "The binding of a variable name to one sequence." The element is a functional complex, not that abstract individual.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#VariableBinding"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#GroupingSpecElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#ExceptOpElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#NodeCombination"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdfs:comment xml:lang="en">catchClause is the catch. CatchClause has no 2017 class. xquery31:TryCatchExpression is the try/catch expression. The closest class of the error the catch names is xpath31:DynamicError. This owner axiom is false of the element: xpath31:DynamicError rdfs:subClassOf markup:Violation, skos:definition "A situation in which dynamic evaluation of an expression fails." The element is a functional complex, not that situation.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicError"/>
+  <rdf:Description rdf:nodeID="A13">
+    <rdfs:comment xml:lang="en">typeswitchExprDefaultClause is the default clause. That clause has no 2017 class. xquery31:TypeswitchExpression is the typeswitch. The result is an expression. The closest class of the clause is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#CatchClauseElement"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#TypeswitchExprDefaultClauseElement"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#EqualOpElement">
@@ -616,31 +602,24 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#ElementContentElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdfs:comment xml:lang="en">predicates is an exprList. PredicateList has no 2017 class. xpath31:Predicate is one predicate. The step, the filter, and the call are the containers. The closest list class is xpath31:SequenceExpression. This owner axiom is false of the element: xpath31:SequenceExpression is a subclass of xpath31:Expression, skos:definition "An expression that builds a sequence by concatenation or by the range operator." A predicate list is not that operator. xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceExpression"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#PredicatesElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#ExtensionExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#ExtensionExpression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#SequenceExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceExpression"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdfs:comment xml:lang="en">windowStartCondition is the start condition. WindowStartCondition has no 2017 class. xquery31:WindowClause is the window clause, the container. The closest condition class is xpath31:Predicate. This owner axiom is false of the element: xpath31:Predicate rdfs:subClassOf gufo:AbstractIndividual, skos:definition "A condition attached to a step or a filter. It is evaluated once per candidate item." A window start condition is not attached to a step or a filter. The element is a functional complex, not that abstract individual.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Predicate"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#WindowStartConditionElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#SwitchExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#SwitchExpression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#StepExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Step"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <rdfs:comment xml:lang="en">tryClause is an exprWrapper for the try target. tryCatchExpr is the try/catch expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#TryClauseElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#IfClauseElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
@@ -678,15 +657,22 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#ContextItemTypeElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdfs:comment xml:lang="en">windowStartCondition is the start condition. WindowStartCondition has no 2017 class. xquery31:WindowClause is the window clause, the container. The closest condition class is xpath31:Predicate. This owner axiom is false of the element: xpath31:Predicate rdfs:subClassOf gufo:AbstractIndividual, skos:definition "A condition attached to a step or a filter. It is evaluated once per candidate item." A window start condition is not attached to a step or a filter. The element is a functional complex, not that abstract individual.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Predicate"/>
+  <rdf:Description rdf:nodeID="A15">
+    <rdfs:comment xml:lang="en">forClauseItem is one binding. ForBinding has no separate 2017 class. The for clause stays xquery31:ForClause. This owner axiom is false of the element: xpath31:VariableBinding rdfs:subClassOf gufo:AbstractIndividual, skos:definition "The binding of a variable name to one sequence." The element is a functional complex, not that abstract individual.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#VariableBinding"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#WindowStartConditionElement"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#ForClauseItemElement"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#ComputedElementConstructorElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#ComputedElementConstructor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdfs:comment xml:lang="en">predicates is an exprList. PredicateList has no 2017 class. xpath31:Predicate is one predicate. The step, the filter, and the call are the containers. The closest list class is xpath31:SequenceExpression. This owner axiom is false of the element: xpath31:SequenceExpression is a subclass of xpath31:Expression, skos:definition "An expression that builds a sequence by concatenation or by the range operator." A predicate list is not that operator. xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceExpression"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#PredicatesElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#IntersectOpElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#NodeCombination"/>
@@ -699,6 +685,13 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#CountClauseElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#CountClause"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdfs:comment xml:lang="en">groupingSpec is one grouping specification. GroupingSpec has no 2017 class. xquery31:GroupByClause is the clause. The spec names one grouping variable. The closest class is xpath31:VariableBinding. This owner axiom is false of the element: xpath31:VariableBinding rdfs:subClassOf gufo:AbstractIndividual, skos:definition "The binding of a variable name to one sequence." The element is a functional complex, not that abstract individual.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#VariableBinding"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#GroupingSpecElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#ComputedAttributeConstructorElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#ComputedAttributeConstructor"/>
@@ -721,11 +714,25 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#TypeDeclarationElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceType"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdfs:comment xml:lang="en">elseClause is an exprWrapper. ifThenElseExpr is the conditional. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#ElseClauseElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#BindingSequenceElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#LessThanOpElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#GeneralComparison"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdfs:comment xml:lang="en">functionItem contains the filterExpr group. It is the left-hand filter expression. dynamicFunctionInvocationExpr is the call. This owner axiom is false of the element: xpath31:FilterExpression rdfs:subClassOf xpath31:PostfixExpression, skos:definition "A postfix expression that keeps the items of a sequence for which a predicate holds." xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#FilterExpression"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#FunctionItemElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#DocumentTestElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#KindTest"/>
@@ -735,13 +742,6 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#WinEndExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdfs:comment xml:lang="en">letClauseItem is one binding. LetBinding has no separate 2017 class. The let clause stays xquery31:LetClause. This owner axiom is false of the element: xpath31:VariableBinding rdfs:subClassOf gufo:AbstractIndividual, skos:definition "The binding of a variable name to one sequence." The element is a functional complex, not that abstract individual.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#VariableBinding"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#LetClauseItemElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#GroupingSpecElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#VariableBinding"/>
@@ -754,13 +754,6 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#KindTestElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#KindTest"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdfs:comment xml:lang="en">quantifiedExprInClause is one binding. The quantified expression stays xpath31:QuantifiedExpression. This owner axiom is false of the element: xpath31:VariableBinding rdfs:subClassOf gufo:AbstractIndividual, skos:definition "The binding of a variable name to one sequence." The element is a functional complex, not that abstract individual.</rdfs:comment>
-    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#VariableBinding"/>
-    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#QuantifiedExprInClauseElement"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#PrologPartOneItemElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#PrologComponent"/>
@@ -786,6 +779,13 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#PrologPartTwoItemElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xquery#PrologComponent"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdfs:comment xml:lang="en">windowEndCondition is the end condition. WindowEndCondition has no 2017 class. xquery31:WindowClause is the window clause, the container. The closest condition class is xpath31:Predicate. This owner axiom is false of the element: xpath31:Predicate rdfs:subClassOf gufo:AbstractIndividual, skos:definition "A condition attached to a step or a filter. It is evaluated once per candidate item." A window end condition is not attached to a step or a filter. The element is a functional complex, not that abstract individual.</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Predicate"/>
+    <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#WindowEndConditionElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqueryx#InlineFunctionExprElement">
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#InlineFunctionExpression"/>
   </rdf:Description>
@@ -802,10 +802,10 @@
     <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A21">
-    <rdfs:comment xml:lang="en">typeswitchExprCaseClause is one case clause. CaseClause has no 2017 class. xquery31:TypeswitchExpression is the typeswitch. The sequence type stays on the child element. The result of the clause is an expression. The closest class of the clause is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
+    <rdfs:comment xml:lang="en">switchExprCaseClause is one case clause. SwitchCaseClause has no 2017 class. xquery31:SwitchExpression is the switch. The case operands and the result are expressions. The closest class of the clause is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition "An XPath 3.1 expression. Its value is one sequence.", and the class comment says this class is not an element and not a node-set.</rdfs:comment>
     <owl:annotatedTarget rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
     <owl:annotatedProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#alignsWith"/>
-    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#TypeswitchExprCaseClauseElement"/>
+    <owl:annotatedSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xqueryx#SwitchExprCaseClauseElement"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
   </rdf:Description>
 </rdf:RDF>
