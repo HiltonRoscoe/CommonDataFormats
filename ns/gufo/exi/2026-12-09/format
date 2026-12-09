@@ -39,6 +39,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#EndDocumentEvent"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#CharactersEvent">
     <cov:clauseNumber>B</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of infoset:CharacterInformationItem.</rdfs:comment>
@@ -59,6 +63,10 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:members rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#preservesPrefixes">
     <cov:clauseNumber>6.3</cov:clauseNumber>
     <rdfs:comment xml:lang="en">A flag of an abstract option set. Not a quality.</rdfs:comment>
@@ -67,10 +75,6 @@
     <skos:definition xml:lang="en">True when the fidelity options keep the prefixes of namespace bindings.</skos:definition>
     <rdfs:label xml:lang="en">preserves prefixes</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#EndElementEvent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#usesAlignment">
     <cov:clauseNumber>5.4</cov:clauseNumber>
@@ -81,6 +85,10 @@
     <rdfs:label xml:lang="en">uses alignment</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CanonicalizationRun"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiProcessor">
     <cov:clauseNumber>10.2</cov:clauseNumber>
@@ -115,17 +123,13 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#EntityReferenceEvent"/>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#StartDocumentEvent"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#DocTypeEvent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:unionOf rdf:nodeID="A6"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#StartElementEvent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ContentCoding">
     <cov:clauseNumber>F.1</cov:clauseNumber>
@@ -165,10 +169,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CanonicalizationRun"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#BitPackedAlignment">
     <rdfs:label xml:lang="en">bit-packed alignment</rdfs:label>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#PreCompressionAlignment"/>
@@ -201,10 +201,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#EncodingRun"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#preservesComments">
     <cov:clauseNumber>6.3</cov:clauseNumber>
     <rdfs:comment xml:lang="en">A flag of an abstract option set. Not a quality and not hasQualityValue.</rdfs:comment>
@@ -223,6 +219,10 @@
     <rdfs:label xml:lang="en">has event</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ProcessingInstructionEvent"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiFormatVersion">
     <cov:clauseNumber>5.3</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The bit layout of the version field is recorded. The version itself is this class.</rdfs:comment>
@@ -233,8 +233,8 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#EndDocumentEvent"/>
+    <owl:unionOf rdf:nodeID="A9"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiBody">
     <cov:clauseNumber>4</cov:clauseNumber>
@@ -246,16 +246,16 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#StartDocumentEvent"/>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#EndElementEvent"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A11">
     <rdf:rest rdf:nodeID="A12"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#NamespaceDeclarationEvent"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiEvent">
     <cov:clauseNumber>3</cov:clauseNumber>
@@ -295,6 +295,10 @@
     <rdfs:label xml:lang="en">preserves lexical values</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CommentEvent"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#DocTypeEvent">
     <cov:clauseNumber>B</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of infoset:DocumentTypeDeclarationInformationItem.</rdfs:comment>
@@ -314,14 +318,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <owl:members rdf:nodeID="A10"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CharactersEvent"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiOptions">
     <cov:clauseNumber>5.4</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a quality. The bit layout of the options document is recorded. The schema for that document is not re-axiomatized.</rdfs:comment>
@@ -330,6 +326,10 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#SelfContainedEvent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ConformingExiStream">
     <cov:clauseNumber>10.1</cov:clauseNumber>
@@ -344,7 +344,7 @@
     <cov:clauseNumber>10.2</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Not a relator. The run is the event and the processor is the object.</rdfs:comment>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiProcessor"/>
-    <rdfs:domain rdf:nodeID="A5"/>
+    <rdfs:domain rdf:nodeID="A8"/>
     <skos:definition xml:lang="en">Relates an encoding run or a canonicalization run to the EXI processor that performs it.</skos:definition>
     <rdfs:label xml:lang="en">performed by</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -359,6 +359,10 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#DocTypeEvent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#CompressionAlignment">
     <cov:clauseNumber>9</cov:clauseNumber>
@@ -408,10 +412,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#StartElementEvent"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#AttributeEvent">
     <cov:clauseNumber>B</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of infoset:AttributeInformationItem.</rdfs:comment>
@@ -422,13 +422,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#SelfContainedEvent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A14"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#AttributeEvent"/>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#EntityReferenceEvent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiProfileRecommendation">
     <cov:clauseNumber>profile-1</cov:clauseNumber>
@@ -451,9 +447,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
+  <rdf:Description rdf:nodeID="A10">
     <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CommentEvent"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#AttributeEvent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#hasFormatVersion">
     <cov:clauseNumber>5.3</cov:clauseNumber>
@@ -495,8 +491,8 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ProcessingInstructionEvent"/>
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CharactersEvent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#PreCompressionAlignment">
     <cov:clauseNumber>5.4</cov:clauseNumber>
@@ -583,5 +579,9 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#EncodingRun"/>
   </rdf:Description>
 </rdf:RDF>
