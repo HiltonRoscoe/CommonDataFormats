@@ -12,6 +12,11 @@
     <owl:complementOf rdf:nodeID="A1"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Namespaces10ThirdEdition"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#amends"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#refRelativeUriBallot">
     <cov:clauseNumber>B</cov:clauseNumber>
     <skos:definition xml:lang="en">The 2000 plenary ballot that deprecated relative URI references as namespace names. Deprecation is not a prohibition in this edition.</skos:definition>
@@ -29,16 +34,17 @@
     <rdfs:label xml:lang="en">Namespaces second-edition errata</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NonNormativeReference"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Namespaces10ThirdEdition"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#amends"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#refErrata10">
     <cov:clauseNumber>B</cov:clauseNumber>
     <skos:definition xml:lang="en">The errata list of the first edition. It was input to a later edition. It is not an erratum of the third edition.</skos:definition>
     <rdfs:label xml:lang="en">Namespaces 1.0 errata</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NonNormativeReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:targetIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Namespaces10ThirdEdition"/>
+    <owl:assertionProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#amends"/>
+    <owl:sourceIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#refErrata10"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NegativePropertyAssertion"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#appendices-abox">
     <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns/2026-12-05/appendices-abox"/>
@@ -57,11 +63,5 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#Erratum">
     <rdfs:subClassOf rdf:nodeID="A0"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:targetIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Namespaces10ThirdEdition"/>
-    <owl:assertionProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#amends"/>
-    <owl:sourceIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#refErrata10"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NegativePropertyAssertion"/>
   </rdf:Description>
 </rdf:RDF>

@@ -11,12 +11,15 @@
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
   <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedNamespaceDeclaration"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <owl:intersectionOf rdf:nodeID="A2"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Prefix"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#declaredPrefix"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#prefixXmlns">
     <cov:clauseNumber>xmlReserved</cov:clauseNumber>
@@ -27,14 +30,10 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NCName"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Prefix"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#DefaultNamespaceDeclaration"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#prefixXml"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundPrefix"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A4">
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <owl:intersectionOf rdf:nodeID="A6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NCName">
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Name"/>
@@ -48,8 +47,9 @@
     <cov:clauseNumber>NT-4</cov:clauseNumber>
     <j.0:tokenName>NCName</j.0:tokenName>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#DefaultNamespaceDeclaration"/>
+  <rdf:Description rdf:nodeID="A7">
+    <rdfs:subClassOf rdf:nodeID="A8"/>
+    <owl:intersectionOf rdf:nodeID="A9"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#boundNamespaceName">
@@ -59,24 +59,33 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#DefaultBindingValue"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#nsXml"/>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundNamespaceName"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A9"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A11"/>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A12"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedNamespaceDeclaration"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
+  <rdf:Description rdf:nodeID="A13">
     <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#nsXmlns"/>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundNamespaceName"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#DefaultNamespaceDeclaration"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#prefixXml"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#declaredPrefix"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdfs:subClassOf rdf:nodeID="A15"/>
+    <owl:intersectionOf rdf:nodeID="A11"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NonFatalReservedPrefixUse">
     <cov:clauseNumber>xmlReserved</cov:clauseNumber>
@@ -92,15 +101,14 @@
     <skos:definition xml:lang="en">The binding of the prefix xmlns to the xmlns namespace name. That prefix is not declared.</skos:definition>
     <rdfs:label xml:lang="en">Built-in xmlns binding</rdfs:label>
     <rdfs:subClassOf rdf:nodeID="A13"/>
-    <rdfs:subClassOf rdf:nodeID="A14"/>
+    <rdfs:subClassOf rdf:nodeID="A17"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#BuiltInXmlBinding"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#BuiltInPrefixBinding"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdfs:subClassOf rdf:nodeID="A2"/>
-    <owl:intersectionOf rdf:nodeID="A16"/>
+  <rdf:Description rdf:nodeID="A18">
+    <owl:unionOf rdf:nodeID="A19"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#nscReserved">
@@ -115,14 +123,15 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#nsXml"/>
+  <rdf:Description rdf:nodeID="A20">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#nsXmlns"/>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundNamespaceName"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#DefaultNamespaceDeclaration"/>
+  <rdf:Description rdf:nodeID="A21">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#prefixXml"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundPrefix"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_NSAttName">
     <cov:clauseNumber>NT-1</cov:clauseNumber>
@@ -132,6 +141,11 @@
     <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#nsXml"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundNamespaceName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#BuiltInPrefixBinding">
     <cov:clauseNumber>xmlReserved</cov:clauseNumber>
     <skos:definition xml:lang="en">A prefix binding that holds by definition and does not require a declaration attribute.</skos:definition>
@@ -140,11 +154,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixBinding"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#nsXml"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundNamespaceName"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#Prefix">
     <j.0:tokenName>Prefix</j.0:tokenName>
@@ -156,10 +165,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#nsXmlns"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundNamespaceName"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A24"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#declarations">
     <owl:versionInfo>2026-12-09</owl:versionInfo>
@@ -186,17 +194,8 @@
     <cov:clauseNumber>6.2</cov:clauseNumber>
     <skos:definition xml:lang="en">The value of a default namespace declaration: a namespace name, or the empty string.</skos:definition>
     <rdfs:label xml:lang="en">Default-declaration value</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A21"/>
+    <owl:equivalentClass rdf:nodeID="A18"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A22"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedNamespaceDeclaration"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <rdfs:subClassOf rdf:nodeID="A24"/>
-    <owl:intersectionOf rdf:nodeID="A25"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#DefaultNamespaceDeclaration">
@@ -204,22 +203,28 @@
     <cov:clauseNumber>NT-3</cov:clauseNumber>
     <skos:definition xml:lang="en">A declaration whose name is xmlns. The value is either a namespace name or the empty string. The empty string removes the default namespace.</skos:definition>
     <rdfs:label xml:lang="en">Default namespace declaration</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A7"/>
+    <rdfs:subClassOf rdf:nodeID="A25"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedNamespaceDeclaration"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceDeclaration"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A26">
-    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#DefaultNamespaceDeclaration"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#EmptyString"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#DefaultNamespaceDeclaration"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#prefixXml"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#declaredPrefix"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A29">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#nsXml"/>
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundNamespaceName"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
@@ -231,22 +236,22 @@
     <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <owl:unionOf rdf:nodeID="A0"/>
+  <rdf:Description rdf:nodeID="A30">
+    <rdfs:subClassOf rdf:nodeID="A31"/>
+    <owl:intersectionOf rdf:nodeID="A32"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A12"/>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedNamespaceDeclaration"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
+  <rdf:Description rdf:nodeID="A33">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#EmptyString"/>
+    <rdf:first rdf:nodeID="A20"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A30">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundNamespaceName"/>
+  <rdf:Description rdf:nodeID="A24">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#prefixXmlns"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#declaredPrefix"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#prefixXml">
@@ -257,36 +262,35 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NCName"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Prefix"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A31">
-    <rdfs:subClassOf rdf:nodeID="A17"/>
-    <owl:intersectionOf rdf:nodeID="A32"/>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#DefaultNamespaceDeclaration"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A33">
-    <rdfs:subClassOf rdf:nodeID="A6"/>
-    <owl:intersectionOf rdf:nodeID="A18"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedNamespaceDeclaration"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
+  <rdf:Description rdf:nodeID="A12">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A34"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A20"/>
+    <rdf:first rdf:nodeID="A10"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#BuiltInXmlBinding">
     <cov:clauseNumber>xmlReserved</cov:clauseNumber>
     <skos:definition xml:lang="en">The binding of the prefix xml to the XML namespace name.</skos:definition>
     <rdfs:label xml:lang="en">Built-in xml binding</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A29"/>
-    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:nodeID="A34"/>
+    <rdfs:subClassOf rdf:nodeID="A21"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#BuiltInPrefixBinding"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A28"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedNamespaceDeclaration"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A36">
+    <rdfs:subClassOf rdf:nodeID="A22"/>
+    <owl:intersectionOf rdf:nodeID="A37"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#ReservedPrefixConstraint">
@@ -298,9 +302,17 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
+  <rdf:Description rdf:nodeID="A37">
+    <rdf:rest rdf:nodeID="A35"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedNamespaceDeclaration"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#DefaultNamespaceDeclaration"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
     <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#prefixXmlns"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#declaredPrefix"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundPrefix"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceDeclaration">
@@ -322,15 +334,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A35">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#nsXml"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundNamespaceName"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A31">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedNamespaceDeclaration"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A34">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#nsXmlns"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundNamespaceName"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A38"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_PrefixedAttName">
     <cov:clauseNumber>NT-2</cov:clauseNumber>
@@ -340,21 +350,9 @@
     <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A36">
-    <rdfs:subClassOf rdf:nodeID="A26"/>
-    <owl:intersectionOf rdf:nodeID="A3"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#prefixXmlns"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundPrefix"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A37">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Prefix"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#declaredPrefix"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A39"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_NCName">
     <cov:clauseNumber>NT-4</cov:clauseNumber>
@@ -366,10 +364,10 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedNamespaceDeclaration">
-    <rdfs:subClassOf rdf:nodeID="A30"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceDeclaration"/>
     <cov:clauseNumber>nsc-NoPrefixUndecl</cov:clauseNumber>
-    <rdfs:subClassOf rdf:nodeID="A37"/>
+    <rdfs:subClassOf rdf:nodeID="A29"/>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
     <rdfs:label xml:lang="en">Prefixed namespace declaration</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <cov:clauseNumber>NT-2</cov:clauseNumber>
@@ -381,23 +379,19 @@
     <rdfs:label xml:lang="en">built-in xmlns binding</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#BuiltInXmlnsBinding"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A38">
-    <rdfs:subClassOf rdf:nodeID="A39"/>
-    <owl:intersectionOf rdf:nodeID="A10"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A39">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#prefixXml"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#declaredPrefix"/>
+  <rdf:Description rdf:nodeID="A25">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#DefaultBindingValue"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundNamespaceName"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A32">
-    <rdf:rest rdf:nodeID="A27"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedNamespaceDeclaration"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#builtinXml">
     <rdfs:label xml:lang="en">built-in xml binding</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#BuiltInXmlBinding"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceName"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#declaredPrefix">
     <cov:clauseNumber>3</cov:clauseNumber>
@@ -408,6 +402,11 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#nsXml"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundNamespaceName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixBinding">
     <cov:clauseNumber>3</cov:clauseNumber>
     <skos:definition xml:lang="en">An association of one prefix with one namespace name that holds by definition, without a declaration attribute. A declaration attribute is an XML attribute that records a binding; it is not this abstract association.</skos:definition>
@@ -416,17 +415,18 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A35"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#prefixXml"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#declaredPrefix"/>
+  <rdf:Description rdf:nodeID="A38">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#nsXmlns"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundNamespaceName"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedNamespaceDeclaration"/>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedNamespaceDeclaration"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A39">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#nsXml"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#boundNamespaceName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
 </rdf:RDF>

@@ -10,6 +10,11 @@
     xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xml#"
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#usesPrefix"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#hasLocalPart">
     <cov:clauseNumber>4</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#LocalPart"/>
@@ -30,13 +35,13 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#UnprefixedName">
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NCName"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
     <rdfs:subClassOf rdf:nodeID="A0"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <j.0:tokenName>UnprefixedName</j.0:tokenName>
     <rdfs:label xml:lang="en">Unprefixed name</rdfs:label>
     <cov:clauseNumber>NT-9</cov:clauseNumber>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:nodeID="A1"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#QName"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedName"/>
     <skos:definition xml:lang="en">A qualified name with no prefix. Its character sequence is an NCName.</skos:definition>
@@ -96,11 +101,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#usesPrefix"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_LocalPart">
     <cov:clauseNumber>NT-11</cov:clauseNumber>
     <j.0:tokenName>LocalPart</j.0:tokenName>
@@ -110,19 +110,7 @@
     <j.0:normative rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</j.0:normative>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NormativeProduction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Prefix"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#usesPrefix"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#LocalPart"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#hasLocalPart"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
+  <rdf:Description rdf:nodeID="A1">
     <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#LocalPart"/>
     <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#hasLocalPart"/>
@@ -137,6 +125,12 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#Prefix"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#usesPrefix"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#LocalPart">
     <j.0:tokenName>LocalPart</j.0:tokenName>
     <cov:clauseNumber>NT-11</cov:clauseNumber>
@@ -146,6 +140,12 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NCName"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#LocalPart"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#hasLocalPart"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#GS_QName">
     <cov:clauseNumber>NT-7</cov:clauseNumber>
@@ -158,13 +158,13 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixedName">
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#QName"/>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
     <j.0:tokenName>PrefixedName</j.0:tokenName>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NCName"/>
     <rdfs:subClassOf rdf:nodeID="A2"/>
     <skos:definition xml:lang="en">A qualified name with one prefix, a colon, and a local part. The prefix is a placeholder for a namespace name.</skos:definition>
     <cov:clauseNumber>NT-8</cov:clauseNumber>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
-    <rdfs:subClassOf rdf:nodeID="A3"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="en">Prefixed name</rdfs:label>
   </rdf:Description>

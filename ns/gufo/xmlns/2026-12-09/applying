@@ -10,12 +10,6 @@
     xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xml#"
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
-  <rdf:Description rdf:nodeID="A0">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#ScopeNamespace"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#effectiveDefault"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#effectiveDefault">
     <cov:clauseNumber>6.2</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#ScopeNamespace"/>
@@ -24,6 +18,11 @@
     <rdfs:label xml:lang="en">effective default</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#noNamespaceName"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#hasNamespaceName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#declaredDefault">
     <cov:clauseNumber>6.2</cov:clauseNumber>
@@ -61,11 +60,6 @@
     <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
     <dc:title xml:lang="en">gUFO-XMLNS applying namespaces</dc:title>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#noNamespaceName"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#hasNamespaceName"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#hasBinding">
     <cov:clauseNumber>6.1</cov:clauseNumber>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceWellFormedElement"/>
@@ -82,18 +76,24 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#ScopeNamespace"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#effectiveDefault"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#UnprefixedAttributeName">
     <rdfs:comment xml:lang="en">The hasValue axiom is what a reasoner uses to reject the claim that the in-scope default is this name's namespace.</rdfs:comment>
     <cov:clauseNumber>6.2</cov:clauseNumber>
     <skos:definition xml:lang="en">An attribute name with no prefix. Its namespace name has no value. A default namespace does not apply to it.</skos:definition>
     <rdfs:label xml:lang="en">Unprefixed attribute name</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#AttributeQualifiedName"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#UnprefixedName"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceWellFormedElement">
-    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
   </rdf:Description>
 </rdf:RDF>
