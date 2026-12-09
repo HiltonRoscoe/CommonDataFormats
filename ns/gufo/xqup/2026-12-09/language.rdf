@@ -19,13 +19,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#RenamePrimitive"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#codeXUDY0030">
     <rdfs:label xml:lang="en">err:XUDY0030</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdateErrorCode"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#ReplaceValuePrimitive"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#UpdateStaticContext">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not a subclass of the XQuery 3.1 static context.</rdfs:comment>
@@ -46,15 +46,11 @@
   </rdf:Description>
   <rdf:Description rdf:nodeID="A3">
     <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#InsertIntoAsFirst"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#RenameExpression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#codeXUTY0005">
     <rdfs:label xml:lang="en">err:XUTY0005</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdateErrorCode"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#DeleteNodes"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#codeXUST0028">
     <rdfs:label xml:lang="en">err:XUST0028</rdfs:label>
@@ -80,17 +76,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#strictRevalidation"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#mayLevel">
     <rdfs:label xml:lang="en">MAY</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#RequirementKeyword"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <owl:members rdf:nodeID="A10"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#codeXUDY0015">
     <rdfs:label xml:lang="en">err:XUDY0015</rdfs:label>
@@ -99,10 +87,6 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#codeXUDY0027">
     <rdfs:label xml:lang="en">err:XUDY0027</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdateErrorCode"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#laxRevalidation"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#UpdatingFunctionCall">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The call does not denote an XDM function item.</rdfs:comment>
@@ -121,6 +105,10 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:members rdf:nodeID="A6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#RevalidationDeclaration">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The setter is not the mode it chooses.</rdfs:comment>
@@ -162,6 +150,12 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdateProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#supportedRevalidationModes">
     <rdfs:label xml:lang="en">supported revalidation modes</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#ImplementationDefinedItem"/>
@@ -200,6 +194,10 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#InsertIntoAsLast"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#ReplaceNodePrimitive">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
@@ -283,9 +281,17 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#PutPrimitive"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#codeXUTY0007">
     <rdfs:label xml:lang="en">err:XUTY0007</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdateErrorCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:oneOf rdf:nodeID="A11"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#skipRevalidation">
     <rdfs:label xml:lang="en">skip</rdfs:label>
@@ -307,6 +313,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#InsertAttributes"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#runsModule">
     <skos:definition xml:lang="en">Relates an update run to the module text it executes. The text is not the run.</skos:definition>
     <rdfs:label xml:lang="en">runs module</rdfs:label>
@@ -322,29 +332,37 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:nodeID="A13"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#mayLevel"/>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#ReplaceExpression"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdatingFunctionCall"/>
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#InsertExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#DeleteNodes"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#InsertAfter"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#laxRevalidation">
     <rdfs:label xml:lang="en">lax</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#RevalidationMode"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#InsertAttributes"/>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#skipRevalidation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#mustLevel"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#codeXUTY0011">
     <rdfs:label xml:lang="en">err:XUTY0011</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdateErrorCode"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A14"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#RenameExpression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#codeXUDY0017">
     <rdfs:label xml:lang="en">err:XUDY0017</rdfs:label>
@@ -354,25 +372,25 @@
     <rdfs:label xml:lang="en">err:XUDY0029</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdateErrorCode"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#InsertInto"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#mayLevel"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#codeXUTY0008">
     <rdfs:label xml:lang="en">err:XUTY0008</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdateErrorCode"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:oneOf rdf:nodeID="A20"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#codeXUDY0031">
     <rdfs:label xml:lang="en">err:XUDY0031</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdateErrorCode"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <owl:members rdf:nodeID="A18"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#ReplaceElementContent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:nodeID="A20"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#InsertExpression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#SimpleVariableInitializer">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A constraint, not the variable.</rdfs:comment>
@@ -419,10 +437,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#shouldLevel"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#shouldLevel">
     <rdfs:label xml:lang="en">SHOULD</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#RequirementKeyword"/>
@@ -438,13 +452,17 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#strictRevalidation"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#strictRevalidation">
     <rdfs:label xml:lang="en">strict</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#RevalidationMode"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#InsertInto"/>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#InsertIntoAsFirst"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#hasPendingUpdateList">
     <skos:definition xml:lang="en">Relates an expression to the one pending update list in its result. The list may be empty.</skos:definition>
@@ -460,10 +478,6 @@
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdatingOrVacuousExpression"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdatingFunctionDeclaration"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#InsertIntoAsLast"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#putSemantics">
     <rdfs:label xml:lang="en">fn:put semantics</rdfs:label>
@@ -521,10 +535,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#PutPrimitive"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#codeXUDY0019">
     <rdfs:label xml:lang="en">err:XUDY0019</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdateErrorCode"/>
@@ -536,12 +546,6 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#ApplyUpdates"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdateProcessor"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#TransformExpression">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdatingExpression"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The modify clause may be updating. The transform is disjoint from the updating category.</rdfs:comment>
@@ -552,6 +556,14 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#ExpressionKind"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#ReplaceValuePrimitive"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <owl:members rdf:nodeID="A14"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#performedBy">
     <skos:definition xml:lang="en">Relates an update run to the processor that executes it.</skos:definition>
@@ -578,10 +590,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A24"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#InsertBefore"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#VacuousExpression">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The host forms that are vacuous, such as an empty parenthesized expression, stay with XQuery 1.0 and are not redeclared.</rdfs:comment>
     <skos:definition xml:lang="en">An expression this recommendation identifies as one that static analysis can judge to return an empty sequence or to raise an error. It is not an updating expression.</skos:definition>
@@ -592,6 +600,10 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#ExpressionKind"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdatingFunctionCall"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#MinimalConformance">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Minimal conformance is a constraint. It is not a run. The XQuery 1.0 feature classes are not redeclared.</rdfs:comment>
@@ -606,8 +618,8 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdateErrorCode"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:nodeID="A21"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#InsertAfter"/>
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#laxRevalidation"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#ReplaceExpression">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The two forms are disjoint subclasses.</rdfs:comment>
@@ -639,9 +651,9 @@
     <rdfs:label xml:lang="en">err:XUST0002</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdateErrorCode"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#skipRevalidation"/>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#DeleteExpression"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#UpdateFacilityLanguage">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. This is not the XQuery 3.1 language, which embeds XPath 3.1.</rdfs:comment>
@@ -658,9 +670,9 @@
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#PendingUpdateList"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A25"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#DeleteExpression"/>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#InsertBefore"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#codeXUST0026">
     <rdfs:label xml:lang="en">err:XUST0026</rdfs:label>
@@ -675,6 +687,10 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#ExpressionKind"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#ReplaceElementContent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#appliesList">
     <skos:definition xml:lang="en">Relates an apply-updates event to the pending update list it applies.</skos:definition>
@@ -722,7 +738,7 @@
     <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The feature inheres in one update processor. The inference rules themselves are not OWL class axioms.</rdfs:comment>
     <skos:definition xml:lang="en">An optional mode of a processor that reports type errors during static analysis.</skos:definition>
     <rdfs:label xml:lang="en">update static typing feature</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A23"/>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -735,10 +751,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <rdf:rest rdf:nodeID="A12"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#mustLevel"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#ReplaceValueExpression">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Node identity stays with the unimported XDM edition.</rdfs:comment>
     <skos:definition xml:lang="en">A replace expression that replaces the value of a target node and leaves the node identity in place.</skos:definition>
@@ -748,10 +760,6 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#ExpressionKind"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdf:rest rdf:nodeID="A22"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#RenamePrimitive"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#codeXUDY0009">
     <rdfs:label xml:lang="en">err:XUDY0009</rdfs:label>
@@ -779,10 +787,6 @@
     <rdfs:label xml:lang="en">err:XUTY0004</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdateErrorCode"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:nodeID="A16"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#ReplaceExpression"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#codeXUDY0023">
     <rdfs:label xml:lang="en">err:XUDY0023</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdateErrorCode"/>
@@ -803,22 +807,18 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <owl:oneOf rdf:nodeID="A7"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#ReplaceNodePrimitive"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#RevalidationMode">
-    <owl:equivalentClass rdf:nodeID="A27"/>
+    <owl:equivalentClass rdf:nodeID="A10"/>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The value space is closed by the declaration grammar. The supported subset is not closed here.</rdfs:comment>
     <skos:definition xml:lang="en">The static-context component that controls how type information is recovered after an update. The value is strict, lax, or skip. Which of those three an implementation supports is a separate implementation-defined choice, and at least one is supported.</skos:definition>
     <rdfs:label xml:lang="en">revalidation mode</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#ReplaceNodePrimitive"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#UpdateFacilityRecommendation">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The publication is not the language and not a run.</rdfs:comment>
@@ -847,6 +847,10 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#codeXUST0003">
     <rdfs:label xml:lang="en">err:XUST0003</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#UpdateErrorCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#shouldLevel"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#defaultRevalidationMode">
     <rdfs:label xml:lang="en">default revalidation mode</rdfs:label>
@@ -879,10 +883,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#Expression"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqup#ExpressionKind"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:oneOf rdf:nodeID="A26"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqup#UpdateErrorCode">
