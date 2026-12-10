@@ -27,6 +27,16 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A0">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#shiftIn"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#closedBy"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#OutsideStandardInterpretation"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#interpretedUnder"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
     <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#shiftOut"/>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#openedBy"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
@@ -49,6 +59,11 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#OutsideStandardInterpretation"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#interpretedUnder"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#openedBy">
     <cov:clauseNumber>5.2</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#ControlCharacter"/>
@@ -57,11 +72,6 @@
     <rdfs:label xml:lang="en">opened by</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#lineFeed"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#appliesToCharacter"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#Deviation">
     <cov:clauseNumber>6.2</cov:clauseNumber>
@@ -72,17 +82,12 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#OutsideStandardInterpretation"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#interpretedUnder"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#NewLineAgreement">
     <cov:clauseNumber>5.2</cov:clauseNumber>
     <rdfs:comment xml:lang="en">The agreement is optional. Line feed remains a move to the next line when the parties have not agreed.</rdfs:comment>
     <skos:definition xml:lang="en">A relationship in which sender and recipient agree to read line feed as a move to the first position of the next line.</skos:definition>
     <rdfs:label xml:lang="en">new-line agreement</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -131,11 +136,6 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#OutsideStandardInterpretation"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#interpretedUnder"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#OutOfScopeTopic">
     <cov:clauseNumber>6.1</cov:clauseNumber>
     <skos:definition xml:lang="en">A topic the coded set leaves undefined.</skos:definition>
@@ -155,8 +155,8 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A4">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#shiftIn"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#closedBy"/>
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#lineFeed"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#appliesToCharacter"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#doesNotDefine">
@@ -178,14 +178,14 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#ShiftedSpan">
     <cov:clauseNumber>5.2</cov:clauseNumber>
-    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
     <skos:definition xml:lang="en">A situation that opens at shift out and closes at shift in, and whose characters are read outside the standard table.</skos:definition>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
     <rdfs:label xml:lang="en">shifted span</rdfs:label>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
-    <rdfs:subClassOf rdf:nodeID="A4"/>
     <rdfs:subClassOf rdf:nodeID="A2"/>
   </rdf:Description>
 </rdf:RDF>

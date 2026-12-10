@@ -10,11 +10,6 @@
     xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
-  <rdf:Description rdf:nodeID="A0">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#highBitClear"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#violates"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#HighOrderBitConstraint">
     <cov:clauseNumber>0</cov:clauseNumber>
     <skos:definition xml:lang="en">The rule that an interchange byte keeps its high-order bit clear.</skos:definition>
@@ -31,10 +26,15 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
+  <rdf:Description rdf:nodeID="A0">
     <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#Character"/>
     <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:qualifiedCardinality>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#chosenBreak"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#ReceivingHost"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#adoptedBy"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#adoptedBy">
@@ -58,14 +58,14 @@
     <cov:clauseNumber>0</cov:clauseNumber>
     <skos:definition xml:lang="en">A situation in which an interchange byte has its high-order bit set.</skos:definition>
     <rdfs:label xml:lang="en">high-bit violation</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A2">
-    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#ReceivingHost"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#adoptedBy"/>
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#highBitClear"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#violates"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#NetworkInterchangeByte">
@@ -78,21 +78,27 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:hasValue>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#highOrderBit"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#HostBreakConvention">
     <cov:clauseNumber>0</cov:clauseNumber>
     <rdfs:comment xml:lang="en">The coded set does not fix one break character for every host.</rdfs:comment>
     <skos:definition xml:lang="en">A relationship in which one receiving host selects one code character as its break.</skos:definition>
     <rdfs:label xml:lang="en">host break convention</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A2"/>
     <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#highOrderBit"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#CodePosition"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#lowSevenBits"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#statedIssue">
     <cov:clauseNumber>3</cov:clauseNumber>
@@ -102,12 +108,6 @@
     <rdfs:label xml:lang="en">stated issue</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#CodePosition"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#lowSevenBits"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#InterchangeUse">
     <cov:clauseNumber>0</cov:clauseNumber>
