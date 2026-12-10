@@ -1,0 +1,652 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:abnf="https://hiltonroscoe.com/ns/gufo/abnf#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:json="https://hiltonroscoe.com/ns/gufo/json#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Array"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#InsignificantWhitespace">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/json#JsonValue"/>
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: endurant. Stereotype: gufo:Kind. Direct parent gufo:FunctionalComplex.</rdfs:comment>
+    <skos:definition xml:lang="en">Space, tab, line feed, and carriage return, in any count including zero, where the grammar allows them before or after a structural token or a value. It is not a value.</skos:definition>
+    <rdfs:label xml:lang="en">insignificant whitespace</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Object"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleFalse">
+    <cov:clauseNumber>3.p.false</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of the lowercase literal name false.</skos:definition>
+    <rdfs:label xml:lang="en">false</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#String">
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: endurant. Stereotype: gufo:Kind. Direct parent gufo:FunctionalComplex. The code-point intervals are a calculation and are recorded.</rdfs:comment>
+    <skos:definition xml:lang="en">A sequence of characters between quotation marks. Quotation mark, reverse solidus, and the controls from U+0000 through U+001F are written with escapes.</skos:definition>
+    <rdfs:label xml:lang="en">JSON string</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/json#JsonValue"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleEscape">
+    <cov:clauseNumber>7.p.escape</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of the escape character, the reverse solidus.</skos:definition>
+    <rdfs:label xml:lang="en">escape</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#beginObjectChar"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#StructuralCharacter">
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">One of the six characters that mark arrays, objects, names, and values.</skos:definition>
+    <rdfs:label xml:lang="en">structural character</rdfs:label>
+    <owl:oneOf rdf:nodeID="A6"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#endArrayChar">
+    <rdfs:label xml:lang="en">end-array</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#StructuralCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#JsonValue">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: endurant. Stereotype: gufo:Category. A category over the five value kinds. Not itself a kind.</rdfs:comment>
+    <skos:definition xml:lang="en">An object, an array, a number, a string, or a literal. These five do not share one principle of identity.</skos:definition>
+    <rdfs:label xml:lang="en">JSON value</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Category"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#beginObjectChar">
+    <rdfs:label xml:lang="en">begin-object</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#StructuralCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleValueSeparator">
+    <cov:clauseNumber>2.p.value-separator</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of a comma with whitespace around it.</skos:definition>
+    <rdfs:label xml:lang="en">value-separator</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleInt">
+    <cov:clauseNumber>6.p.int</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of an integer part: either zero, or a digit from 1 through 9 followed by digits.</skos:definition>
+    <rdfs:label xml:lang="en">int</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#beginArrayChar">
+    <rdfs:label xml:lang="en">begin-array</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#StructuralCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#nullName">
+    <rdfs:label xml:lang="en">null</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#LiteralName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleBeginObject">
+    <cov:clauseNumber>2.p.begin-object</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of a left curly bracket with whitespace around it.</skos:definition>
+    <rdfs:label xml:lang="en">begin-object</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleTrue">
+    <cov:clauseNumber>3.p.true</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of the lowercase literal name true.</skos:definition>
+    <rdfs:label xml:lang="en">true</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:unionOf rdf:nodeID="A2"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleQuotationMark">
+    <cov:clauseNumber>7.p.quotation-mark</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of the quotation mark character.</skos:definition>
+    <rdfs:label xml:lang="en">quotation-mark</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#usesLiteralName">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/json#LiteralName"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Literal"/>
+    <skos:definition xml:lang="en">Relates a literal occurrence to the one name it spells.</skos:definition>
+    <rdfs:label xml:lang="en">uses literal name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#Member">
+    <rdfs:subClassOf rdf:nodeID="A8"/>
+    <rdfs:subClassOf rdf:nodeID="A9"/>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: endurant. Stereotype: gufo:Kind. Direct parent gufo:Relator. The two mediated endurants are the name occurrence and the value occurrence.</rdfs:comment>
+    <skos:definition xml:lang="en">The relationship that pairs one name string with one value. The member is neither the name nor the value.</skos:definition>
+    <rdfs:label xml:lang="en">object member</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleChar">
+    <cov:clauseNumber>7.p.char</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of one string character, either unescaped or introduced by an escape.</skos:definition>
+    <rdfs:label xml:lang="en">char</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#LiteralCaseConstraint">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The three literal names are lowercase, and no other literal name is admitted.</skos:definition>
+    <rdfs:label xml:lang="en">literal case constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleExp">
+    <cov:clauseNumber>6.p.exp</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of an exponent: the exponent letter, an optional sign, and one or more digits.</skos:definition>
+    <rdfs:label xml:lang="en">exp</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#Number">
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: endurant. Stereotype: gufo:Kind. Direct parent gufo:FunctionalComplex. Infinity and NaN are outside this class because they are not this token.</rdfs:comment>
+    <skos:definition xml:lang="en">A lexical base-10 token. An optional sign, an integer part that does not use a leading zero, an optional fraction, and an optional exponent. It is not an IEEE 754 value.</skos:definition>
+    <rdfs:label xml:lang="en">JSON number</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/json#JsonValue"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#trueName">
+    <rdfs:label xml:lang="en">true</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#LiteralName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#falseName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#nameSeparatorChar">
+    <rdfs:label xml:lang="en">name-separator</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#StructuralCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Array"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#JsonText">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Object"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/json#JsonValue"/>
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: endurant. Stereotype: gufo:Kind. Direct parent gufo:FunctionalComplex. This edition admits any value, not only an object or an array. The text is a character serialization, not an octet sequence.</rdfs:comment>
+    <skos:definition xml:lang="en">One serialization of one value, with insignificant whitespace permitted before and after that value. The text is not the value.</skos:definition>
+    <rdfs:label xml:lang="en">JSON text</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleDecimalPoint">
+    <cov:clauseNumber>6.p.decimal-point</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of the decimal-point character.</skos:definition>
+    <rdfs:label xml:lang="en">decimal-point</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/json#StructuralCharacter"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/json#usesCharacter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleBeginArray">
+    <cov:clauseNumber>2.p.begin-array</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of a left square bracket with whitespace around it.</skos:definition>
+    <rdfs:label xml:lang="en">begin-array</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleJsonText">
+    <cov:clauseNumber>2.p.JSON-text</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of one value wrapped by insignificant whitespace.</skos:definition>
+    <rdfs:label xml:lang="en">JSON-text</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#Json">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. One language, defined by both host publications.</rdfs:comment>
+    <skos:definition xml:lang="en">The text language whose values are objects, arrays, numbers, strings, and three literal names. The publication that states the language is a different individual.</skos:definition>
+    <rdfs:label xml:lang="en">JSON</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#hasGrammarRule">
+    <rdfs:comment xml:lang="en">abnf:hasRule is not used. Its domain is abnf:AugmentedBnf, and that owner axiom is false of this language.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Json"/>
+    <skos:definition xml:lang="en">Relates the JSON language to a production of its grammar. The production is an ABNF rule. The language is not the ABNF metalanguage.</skos:definition>
+    <rdfs:label xml:lang="en">has grammar rule</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#endArrayChar"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleNull">
+    <cov:clauseNumber>3.p.null</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of the lowercase literal name null.</skos:definition>
+    <rdfs:label xml:lang="en">null</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ParserAcceptsGrammar">
+    <cov:clauseNumber>9</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Acceptance is a transition with one after-state. The other representation is not a class.</rdfs:comment>
+    <skos:definition xml:lang="en">A parser accepts every text that conforms to the grammar. The representation it produces is not part of this constraint.</skos:definition>
+    <rdfs:label xml:lang="en">parser accepts the grammar</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#language">
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#requirement-levels"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#language"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/json#"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/json/2026-12-10/language"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <rdfs:comment xml:lang="en">Grammar, values, and conformance constraints of RFC 8259 that OWL 2 DL can state.</rdfs:comment>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdfs:label xml:lang="en">JSON language</rdfs:label>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleFrac">
+    <cov:clauseNumber>6.p.frac</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of a fraction: a decimal point and one or more digits.</skos:definition>
+    <rdfs:label xml:lang="en">frac</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#hasElement">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/json#JsonValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Array"/>
+    <skos:definition xml:lang="en">Relates an array to a value in it. The property does not state the position.</skos:definition>
+    <rdfs:label xml:lang="en">has element</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#LiteralName">
+    <rdfs:label xml:lang="en">literal name</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Json"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <owl:oneOf rdf:nodeID="A10"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">One of the three lowercase names false, null, and true. No other literal name is in the set.</skos:definition>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The closed set is the lowercase requirement.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#beginArrayChar"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleEndObject">
+    <cov:clauseNumber>2.p.end-object</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of a right curly bracket with whitespace around it.</skos:definition>
+    <rdfs:label xml:lang="en">end-object</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#valueSeparatorChar">
+    <rdfs:label xml:lang="en">value-separator</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#StructuralCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleArray">
+    <cov:clauseNumber>5.p.array</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of an array: a begin-array, optional values separated by value-separator, and an end-array.</skos:definition>
+    <rdfs:label xml:lang="en">array</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Literal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#trueName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#applicationJson">
+    <cov:clauseNumber>11</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The type name, the extension, and the absence of a charset parameter. Original wording of the registration facts.</rdfs:comment>
+    <skos:definition xml:lang="en">The media type for JSON text. The file extension is .json. The registration defines no parameters and does not use a charset parameter.</skos:definition>
+    <rdfs:label xml:lang="en">application/json</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ValueFormConstraint">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A value is an object, an array, a number, a string, or one of the three literal names.</skos:definition>
+    <rdfs:label xml:lang="en">value form constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#hasRootValue">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/json#JsonValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/json#JsonText"/>
+    <skos:definition xml:lang="en">Relates a JSON text to the one value it serializes.</skos:definition>
+    <rdfs:label xml:lang="en">has root value</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleString">
+    <cov:clauseNumber>7.p.string</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of a string: a quotation mark, characters, and a quotation mark.</skos:definition>
+    <rdfs:label xml:lang="en">string</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#usesCharacter">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/json#StructuralCharacter"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/json#StructuralToken"/>
+    <skos:definition xml:lang="en">Relates a structural token to the one structural character it spells.</skos:definition>
+    <rdfs:label xml:lang="en">uses character</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#EscapeConstraint">
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The intervals themselves are recorded.</rdfs:comment>
+    <skos:definition xml:lang="en">Quotation mark, reverse solidus, and the controls from U+0000 through U+001F are escaped inside a string. Other characters may be escaped.</skos:definition>
+    <rdfs:label xml:lang="en">escape constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#Array">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: endurant. Stereotype: gufo:Kind. Direct parent gufo:FunctionalComplex. Order of an unbounded sequence is not stated in OWL.</rdfs:comment>
+    <skos:definition xml:lang="en">An ordered sequence of zero or more values. The values need not share a kind.</skos:definition>
+    <rdfs:label xml:lang="en">JSON array</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/json#JsonValue"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#endObjectChar"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Number"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleDigit1To9">
+    <cov:clauseNumber>6.p.digit1-9</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of a digit from 1 through 9.</skos:definition>
+    <rdfs:label xml:lang="en">digit1-9</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Literal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#Literal">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: endurant. Stereotype: gufo:Kind. Direct parent gufo:FunctionalComplex.</rdfs:comment>
+    <skos:definition xml:lang="en">An occurrence of one of the three literal names.</skos:definition>
+    <rdfs:label xml:lang="en">JSON literal</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/json#JsonValue"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#String"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#GeneratorConforms">
+    <cov:clauseNumber>10</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Generation is a transition whose after-state is conforming text, not one specific text.</rdfs:comment>
+    <skos:definition xml:lang="en">A generator produces text that strictly conforms to the grammar.</skos:definition>
+    <rdfs:label xml:lang="en">generator conforms</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#Object">
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: endurant. Stereotype: gufo:Kind. Direct parent gufo:Collection. Not a fixed collection: the memo does not give objects an extensional identity when a name is repeated.</rdfs:comment>
+    <skos:definition xml:lang="en">An unordered collection of name/value members. The syntax gives no significance to the order of those members.</skos:definition>
+    <rdfs:label xml:lang="en">JSON object</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/json#JsonValue"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Collection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleZero">
+    <cov:clauseNumber>6.p.zero</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of the digit zero.</skos:definition>
+    <rdfs:label xml:lang="en">zero</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#valueSeparatorChar"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#String"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/json#JsonValue"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/json#memberValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleWs">
+    <cov:clauseNumber>2.p.ws</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of insignificant whitespace, including the empty run.</skos:definition>
+    <rdfs:label xml:lang="en">ws</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleValue">
+    <cov:clauseNumber>3.p.value</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of a literal name, an object, an array, a number, or a string.</skos:definition>
+    <rdfs:label xml:lang="en">value</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleEndArray">
+    <cov:clauseNumber>2.p.end-array</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of a right square bracket with whitespace around it.</skos:definition>
+    <rdfs:label xml:lang="en">end-array</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#rulePlus">
+    <cov:clauseNumber>6.p.plus</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of the plus sign.</skos:definition>
+    <rdfs:label xml:lang="en">plus</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <owl:members rdf:nodeID="A23"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#memberValue">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/json#JsonValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Member"/>
+    <skos:definition xml:lang="en">Relates a member to the value it pairs with the name.</skos:definition>
+    <rdfs:label xml:lang="en">member value</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleMember">
+    <cov:clauseNumber>4.p.member</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of a member: a string, a name-separator, and a value.</skos:definition>
+    <rdfs:label xml:lang="en">member</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleObject">
+    <cov:clauseNumber>4.p.object</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of an object: a begin-object, optional members separated by value-separator, and an end-object.</skos:definition>
+    <rdfs:label xml:lang="en">object</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#nameSeparatorChar"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleE">
+    <cov:clauseNumber>6.p.e</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of the exponent letter in either case.</skos:definition>
+    <rdfs:label xml:lang="en">e</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#Bcp14Adoption">
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">This memo uses the five imported requirement levels for words in all capitals, and it does not declare a second set of levels.</skos:definition>
+    <rdfs:label xml:lang="en">BCP 14 adoption</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#nullName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#StructuralToken">
+    <rdfs:subClassOf rdf:nodeID="A13"/>
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: endurant. Stereotype: gufo:Kind. Direct parent gufo:FunctionalComplex.</rdfs:comment>
+    <skos:definition xml:lang="en">An occurrence of one structural character, with insignificant whitespace permitted around it.</skos:definition>
+    <rdfs:label xml:lang="en">structural token</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#memberName">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/json#String"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Member"/>
+    <skos:definition xml:lang="en">Relates a member to the string that is its name.</skos:definition>
+    <rdfs:label xml:lang="en">member name</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/json#String"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/json#memberName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#endObjectChar">
+    <rdfs:label xml:lang="en">end-object</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#StructuralCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Object"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Number"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#UniqueNamesRecommendation">
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The receiver behavior is recorded, not a second class.</rdfs:comment>
+    <skos:definition xml:lang="en">Names inside one object should be unique. The memo does not choose what a receiver does when they are not.</skos:definition>
+    <rdfs:label xml:lang="en">unique names recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#falseName">
+    <rdfs:label xml:lang="en">false</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#LiteralName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#hasMember">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Member"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Object"/>
+    <skos:definition xml:lang="en">Relates an object to one of its name/value members.</skos:definition>
+    <rdfs:label xml:lang="en">has member</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleUnescaped">
+    <cov:clauseNumber>7.p.unescaped</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of a character the grammar admits without an escape.</skos:definition>
+    <rdfs:label xml:lang="en">unescaped</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleMinus">
+    <cov:clauseNumber>6.p.minus</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of the minus sign.</skos:definition>
+    <rdfs:label xml:lang="en">minus</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleNameSeparator">
+    <cov:clauseNumber>2.p.name-separator</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of a colon with whitespace around it.</skos:definition>
+    <rdfs:label xml:lang="en">name-separator</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#jsonLanguage">
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleMinus"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleTrue"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleEndArray"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleDigit1To9"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleExp"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleString"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleEscape"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleJsonText"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleFrac"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleWs"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleFalse"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleUnescaped"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleArray"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleZero"/>
+    <rdfs:label xml:lang="en">the JSON language</rdfs:label>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleE"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleBeginArray"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleValueSeparator"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleValue"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleMember"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleNameSeparator"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleChar"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleObject"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#rulePlus"/>
+    <rdfs:comment xml:lang="en">The one language this ontology models. RFC 8259 and ECMA-404 both define this individual.</rdfs:comment>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleInt"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleNull"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleNumber"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleEndObject"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Json"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleDecimalPoint"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleQuotationMark"/>
+    <json:hasGrammarRule rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ruleBeginObject"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ruleNumber">
+    <cov:clauseNumber>6.p.number</cov:clauseNumber>
+    <skos:definition xml:lang="en">The production of a number: an optional minus, an integer part, an optional fraction, and an optional exponent.</skos:definition>
+    <rdfs:label xml:lang="en">number</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#Rule"/>
+  </rdf:Description>
+</rdf:RDF>

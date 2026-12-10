@@ -1,0 +1,85 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:utf8="https://hiltonroscoe.com/ns/gufo/utf8#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:json="https://hiltonroscoe.com/ns/gufo/json#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#encodes">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/json#JsonText"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/json#NetworkUtf8Text"/>
+    <skos:definition xml:lang="en">Relates a networked UTF-8 sequence to the JSON text it serializes.</skos:definition>
+    <rdfs:label xml:lang="en">encodes</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/json#JsonText"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/json#encodes"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#NetworkUtf8Text">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">The octet sequence of a JSON text exchanged between systems that are not part of a closed ecosystem. It is well-formed UTF-8, and it is not a bare byte order mark.</skos:definition>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. T5 narrowing of utf8:WellFormedUtf8Sequence. Not a kind of object. The first-octets check is not OWL.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#ByteOrderMark"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:label xml:lang="en">networked UTF-8 JSON text</rdfs:label>
+    <cov:clauseNumber>8.1</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#WellFormedUtf8Sequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#NoAddedByteOrderMark">
+    <cov:clauseNumber>8.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Whether a parser ignores a mark or rejects it is not chosen by the memo.</rdfs:comment>
+    <skos:definition xml:lang="en">An implementation does not add a byte order mark at the beginning of networked-transmitted JSON text.</skos:definition>
+    <rdfs:label xml:lang="en">no added byte order mark</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#encoding">
+    <rdfs:comment xml:lang="en">UTF-8 interchange of JSON text. The character text stays in the language module.</rdfs:comment>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#requirement-levels"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#well-formedness"/>
+    <rdfs:label xml:lang="en">JSON encoding</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/json#language"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/json/2026-12-10/encoding"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#Utf8InterchangeConstraint">
+    <cov:clauseNumber>8.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">JSON text exchanged outside a closed ecosystem is encoded as UTF-8.</skos:definition>
+    <rdfs:label xml:lang="en">UTF-8 interchange constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ClosedEcosystemEncoding">
+    <cov:clauseNumber>8.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not a subclass of utf8:WellFormedUtf8Sequence, and not disjoint with it.</rdfs:comment>
+    <skos:definition xml:lang="en">An encoding used inside a closed ecosystem. It is not required to be UTF-8, and it is not forbidden from being UTF-8.</skos:definition>
+    <rdfs:label xml:lang="en">closed-ecosystem encoding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

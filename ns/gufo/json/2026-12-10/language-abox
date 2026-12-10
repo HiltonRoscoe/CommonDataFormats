@@ -1,0 +1,111 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:json="https://hiltonroscoe.com/ns/gufo/json#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#bcp14Adoption">
+    <rdfs:label xml:lang="en">this memo's BCP 14 adoption</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Bcp14Adoption"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#sampleArray">
+    <rdfs:label xml:lang="en">sample array</rdfs:label>
+    <json:hasElement rdf:resource="https://hiltonroscoe.com/ns/gufo/json#sampleNumber"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Array"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#sampleText">
+    <rdfs:label xml:lang="en">sample text</rdfs:label>
+    <json:hasRootValue rdf:resource="https://hiltonroscoe.com/ns/gufo/json#sampleObject"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#JsonText"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#literalCase">
+    <rdfs:label xml:lang="en">literal names are lowercase</rdfs:label>
+    <markup:hasRequirementLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#LiteralCaseConstraint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#uniqueNames">
+    <rdfs:label xml:lang="en">names in one object should be unique</rdfs:label>
+    <markup:hasRequirementLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldLevel"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#UniqueNamesRecommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#sampleMember">
+    <rdfs:label xml:lang="en">sample member</rdfs:label>
+    <gufo:mediates rdf:resource="https://hiltonroscoe.com/ns/gufo/json#sampleNumber"/>
+    <gufo:mediates rdf:resource="https://hiltonroscoe.com/ns/gufo/json#sampleName"/>
+    <json:memberValue rdf:resource="https://hiltonroscoe.com/ns/gufo/json#sampleNumber"/>
+    <json:memberName rdf:resource="https://hiltonroscoe.com/ns/gufo/json#sampleName"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Member"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#sampleNumber">
+    <rdfs:label xml:lang="en">sample number</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Number"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#rfc8259">
+    <cov:clauseNumber>1.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The modeled publication. December 2017. It obsoletes RFC 7159. No separate corrigendum is in force.</rdfs:comment>
+    <rdfs:label xml:lang="en">RFC 8259</rdfs:label>
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/json#jsonLanguage"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#IetfRfc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#sampleObject">
+    <cov:clauseNumber>13</cov:clauseNumber>
+    <rdfs:label xml:lang="en">sample object</rdfs:label>
+    <json:hasMember rdf:resource="https://hiltonroscoe.com/ns/gufo/json#sampleMember"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Object"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#parserAccepts">
+    <rdfs:label xml:lang="en">a parser accepts conforming text</rdfs:label>
+    <markup:hasRequirementLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ParserAcceptsGrammar"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#valueForm">
+    <rdfs:label xml:lang="en">a value has one of the five forms</rdfs:label>
+    <markup:hasRequirementLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#ValueFormConstraint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#ecma404">
+    <cov:clauseNumber>1.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The other host of the same grammar. The RFC cites it without a date. It is not an IETF RFC.</rdfs:comment>
+    <rdfs:label xml:lang="en">ECMA-404</rdfs:label>
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/json#jsonLanguage"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#InternationalStandard"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#language-abox">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <dc:title xml:lang="en">JSON language examples</dc:title>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/json#language"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/json/2026-12-10/language-abox"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#requirement-levels"/>
+    <rdfs:comment xml:lang="en">Host publications, one object, and the requirement-level individuals. Not a copy of the RFC examples.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#escapeRule">
+    <rdfs:label xml:lang="en">required escapes</rdfs:label>
+    <markup:hasRequirementLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#EscapeConstraint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#sampleLiteral">
+    <rdfs:label xml:lang="en">sample literal</rdfs:label>
+    <json:usesLiteralName rdf:resource="https://hiltonroscoe.com/ns/gufo/json#trueName"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Literal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#generatorConforms">
+    <rdfs:label xml:lang="en">a generator conforms</rdfs:label>
+    <markup:hasRequirementLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#GeneratorConforms"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#sampleName">
+    <rdfs:label xml:lang="en">sample name</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#String"/>
+  </rdf:Description>
+</rdf:RDF>

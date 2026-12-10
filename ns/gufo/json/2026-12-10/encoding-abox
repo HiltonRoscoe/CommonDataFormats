@@ -1,0 +1,36 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:json="https://hiltonroscoe.com/ns/gufo/json#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#encoding-abox">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/json/2026-12-10/encoding-abox"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#requirement-levels"/>
+    <dc:title xml:lang="en">JSON encoding examples</dc:title>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/json#encoding"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdfs:comment xml:lang="en">One networked encoding of the sample text, and the two clause 8.1 levels.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#noAddedBom">
+    <rdfs:label xml:lang="en">do not add a byte order mark</rdfs:label>
+    <markup:hasRequirementLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustNotLevel"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#NoAddedByteOrderMark"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#sampleNetwork">
+    <rdfs:label xml:lang="en">sample networked text</rdfs:label>
+    <json:encodes rdf:resource="https://hiltonroscoe.com/ns/gufo/json#sampleText"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#NetworkUtf8Text"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/json#utf8Interchange">
+    <rdfs:label xml:lang="en">interchange uses UTF-8</rdfs:label>
+    <markup:hasRequirementLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/json#Utf8InterchangeConstraint"/>
+  </rdf:Description>
+</rdf:RDF>
