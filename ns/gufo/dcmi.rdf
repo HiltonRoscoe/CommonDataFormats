@@ -1,0 +1,291 @@
+<rdf:RDF
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:dcmi="https://hiltonroscoe.com/ns/gufo/dcmi#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="http://purl.org/dc/elements/1.1/identifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#notedEquivalentUri">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <skos:definition xml:lang="en">An external property URI the recommendation names as equivalent. The annotation is not owl:equivalentProperty.</skos:definition>
+    <rdfs:label xml:lang="en">noted equivalent URI</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/elements/1.1/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#memberOfScheme">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#VocabularyScheme"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#Term"/>
+    <skos:definition xml:lang="en">Relates a term to the vocabulary encoding scheme the recommendation says contains it.</skos:definition>
+    <rdfs:label xml:lang="en">member of scheme</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#suggestsRange">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#Term"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#PropertyTerm"/>
+    <skos:definition xml:lang="en">Relates a property term to a term the recommendation suggests for values. The object may be a class term or a syntax encoding scheme. The link is not rdfs:range.</skos:definition>
+    <rdfs:label xml:lang="en">suggests range</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#specQuote">
+    <rdfs:comment xml:lang="en">Local fidelity annotation. Committed files contain zero triples of this property.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quotation</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#LiteralRangedProperty">
+    <cov:clauseNumber>section-2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The literal class is an external IRI, not a declared class.</rdfs:comment>
+    <skos:definition xml:lang="en">A property term whose specified value is a literal.</skos:definition>
+    <rdfs:label xml:lang="en">literal-ranged property</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#PropertyTerm"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#narrowsClass">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#ClassTerm"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#ClassTerm"/>
+    <skos:definition xml:lang="en">Relates a class term to a class term the recommendation calls a broader class. The link is not rdfs:subClassOf, because those terms are not one gUFO particular.</skos:definition>
+    <rdfs:label xml:lang="en">narrows class</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#valueClass">
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#SyntaxEncodingScheme"/>
+    <skos:definition xml:lang="en">Relates a syntax encoding scheme to the class of values that scheme names. The object is a class already declared by an imported ontology.</skos:definition>
+    <rdfs:label xml:lang="en">value class</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#ElementProperty">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#LiteralRangedProperty"/>
+    <cov:clauseNumber>section-3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The mirrored property in the terms namespace is a different term.</rdfs:comment>
+    <skos:definition xml:lang="en">A property term in the fifteen-element namespace. The recommendation states no formal literal range for these properties.</skos:definition>
+    <rdfs:label xml:lang="en">element property</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#PropertyTerm"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#seeAlsoUri">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <skos:definition xml:lang="en">A URI the recommendation points to for a term, recorded as a reference token.</skos:definition>
+    <rdfs:label xml:lang="en">see also</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#termUri">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <skos:definition xml:lang="en">The global identifier the recommendation assigns to a term.</skos:definition>
+    <rdfs:label xml:lang="en">term URI</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#instanceOfTerm">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#ClassTerm"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#ClassTerm"/>
+    <skos:definition xml:lang="en">Relates a class term to a class term the recommendation says classifies it. The link is not rdf:type.</skos:definition>
+    <rdfs:label xml:lang="en">instance of term</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#TermNamespace">
+    <cov:clauseNumber>section-1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Section 1 names four namespaces.</rdfs:comment>
+    <skos:definition xml:lang="en">A base URI that identifies one set of DCMI terms.</skos:definition>
+    <rdfs:label xml:lang="en">term namespace</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#suggestsDomain">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#ClassTerm"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#PropertyTerm"/>
+    <skos:definition xml:lang="en">Relates a property term to a class term the recommendation suggests for subjects. The link is not rdfs:domain.</skos:definition>
+    <rdfs:label xml:lang="en">suggests domain</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#ClassTerm">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#VocabularyScheme"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#SyntaxEncodingScheme"/>
+    <cov:clauseNumber>section-1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not a powertype. A single gufo:categorizes base would treat an occurrence and a document as one particular, and the recommendation's subclass links cross place, period, and jurisdiction.</rdfs:comment>
+    <skos:definition xml:lang="en">A DCMI term that names a kind of described resource. The term is the vocabulary entry, not that resource.</skos:definition>
+    <rdfs:label xml:lang="en">class term</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#Term"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#inNamespace">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#TermNamespace"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#Term"/>
+    <skos:definition xml:lang="en">Relates a term to the namespace whose base URI is the prefix of the term's identifier.</skos:definition>
+    <rdfs:label xml:lang="en">in namespace</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#VocabularyScheme">
+    <cov:clauseNumber>section-4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A DCMI term that names an enumerated set of resources.</skos:definition>
+    <rdfs:label xml:lang="en">vocabulary encoding scheme</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#Term"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#">
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi/2026-12-10"/>
+    <dc:title xml:lang="en">gUFO-DCMI Metadata Terms spine</dc:title>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <rdfs:comment xml:lang="en">
+        Edition: DCMI Metadata Terms, a DCMI Recommendation issued 2020-01-20.
+        Document identifier http://dublincore.org/specifications/dublin-core/dcmi-terms/2020-01-20/.
+        Pinned copy: references/dcmi-terms-2020-01-20.html, the specification body of that recommendation.
+        The fifteen-element set and the DCMI Type Vocabulary are sections of this edition.
+        Definitions here are original wording. dcmi:specQuote is unused.
+
+        Imports, before any domain axiom.
+        gUFO and markup are the two shared imports. They are not reference-table rows.
+        markup:Recommendation is a W3C Recommendation. This document's status line says
+        DCMI Recommendation, so the publication is a markup:NormativePublication and is
+        explicitly not a markup:Recommendation. It is not an markup:InternationalStandard.
+        ISO 15836-1:2017 and ISO 15836-2:2019 are other publications. T4. No ontology.
+        The DCMI Namespace Policy cited from section 1 is T4. No ontology.
+        RDF and RDFS are how the recommendation expresses terms. gufo-rdf11-owl2 has no
+        repository. T4. This ontology does not import an RDF ontology, does not declare
+        rdfs:Literal or rdfs:Class, and does not use rdfs:domain, rdfs:range, or
+        rdfs:subClassOf for those external IRIs. A literal range and the rdfs:Class
+        superclass of Agent Class are annotation strings.
+        The DCMI Abstract Model of 2007-06-04, cited from memberOf, is T4. No ontology.
+        RFC 3986 (http://www.ietf.org/rfc/rfc3986.txt) is the January 2005 URI syntax.
+        gufo-rfc3986 models RFC 3986, STD 66, January 2005. The strings name the same
+        document, edition, and date. T5, same construct. No owner axiom is false of
+        using uri:URI as the value class of the URI syntax encoding scheme: a URI stays
+        an abstract individual, disjoint from the grammar and from objects. This spine
+        imports https://hiltonroscoe.com/ns/gufo/uri#. It does not declare a second URI class.
+        RFC 5646 (http://www.ietf.org/rfc/rfc5646.txt) is the September 2009 language-tag
+        syntax. bcp47:LanguageTag, in https://hiltonroscoe.com/ns/gufo/bcp47#grammar,
+        is that set of tags. T5, same construct. No owner axiom is false of using that
+        class as the value class of the RFC 5646 syntax encoding scheme. This spine
+        imports the grammar ontology. It does not declare a second language-tag class.
+        RFC 4646, RFC 3066, and RFC 1766 are earlier language-tag documents. The grammar
+        models RFC 5646, not those editions. T2. Citation records are in
+        ontology/references.ttl, which is not in the reasoned closure. Those schemes
+        do not use bcp47:LanguageTag as a value class and are not subclasses of it.
+        ISO 8601, the W3C date-and-time note, and EDTF are T4. gufo-rfc3339-datetime
+        models RFC 3339, a different document, and is not imported.
+        The historical DCMI Terms URL, the Dublin Core Metadata Element Set 1.1, and
+        the DCMI Type Vocabulary of 2010-10-11 are earlier publications of parts this
+        edition states. No ontology of those editions. T4. The elements and the types
+        are encoded from this edition, in this namespace.
+        FOAF maker is named as an equivalent property of creator. No FOAF ontology. T4.
+        The annotation records the IRI. The properties are not owl:equivalentProperty.
+        Class terms are vocabulary entries, abstract individuals. They are not a
+        powertype over one base type: the type vocabulary includes an occurrence and
+        the class LocationPeriodOrJurisdiction groups a place, a period, and a
+        jurisdiction, which are not one gUFO particular. narrowsClass records the
+        recommendation's subclass link. It is not rdfs:subClassOf.
+        Publication, formal language, constraint, violation, amends, and alignsWith
+        stay in https://hiltonroscoe.com/ns/gufo/markup#.
+    </rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#grammar"/>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/elements/1.1/date">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#SyntaxEncodingScheme">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#VocabularyScheme"/>
+    <cov:clauseNumber>section-5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A DCMI term that names a set of literal values identified by a syntax specification. The recommendation's badge for this kind is Datatype.</skos:definition>
+    <rdfs:label xml:lang="en">syntax encoding scheme</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#Term"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#PropertyTerm">
+    <cov:clauseNumber>section-1</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <rdfs:label xml:lang="en">property term</rdfs:label>
+    <skos:definition xml:lang="en">A DCMI term that relates a described resource to a value.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#ClassTerm"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#SyntaxEncodingScheme"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#Term"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#VocabularyScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#literalRangeUri">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <skos:definition xml:lang="en">The external literal class the recommendation names as a value range. The annotation is not rdfs:range.</skos:definition>
+    <rdfs:label xml:lang="en">literal range URI</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#rdfSuperclassUri">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <skos:definition xml:lang="en">An external class URI the recommendation names as a superclass. The annotation is not rdfs:subClassOf.</skos:definition>
+    <rdfs:label xml:lang="en">RDF superclass URI</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#hasRangeTerm">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#ClassTerm"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#PropertyTerm"/>
+    <skos:definition xml:lang="en">Relates a property term to a class term the recommendation names as its range. The link is not rdfs:range.</skos:definition>
+    <rdfs:label xml:lang="en">has range term</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#MetadataVocabulary">
+    <cov:clauseNumber>section-1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom is false of this class. The vocabulary is a formal language. The publication that states it is an object.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule-set of DCMI metadata terms: properties, classes, syntax encoding schemes, and vocabulary encoding schemes, identified in four namespaces.</skos:definition>
+    <rdfs:label xml:lang="en">metadata vocabulary</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#Term">
+    <cov:clauseNumber>section-1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Section 1 lists the attributes every term carries.</rdfs:comment>
+    <skos:definition xml:lang="en">One named entry in the DCMI metadata vocabulary. The entry is not the resource a description is about.</skos:definition>
+    <rdfs:label xml:lang="en">metadata term</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#narrowsProperty">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#PropertyTerm"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#PropertyTerm"/>
+    <skos:definition xml:lang="en">Relates a property term to a property term the recommendation calls a broader property. The link is not rdfs:subPropertyOf.</skos:definition>
+    <rdfs:label xml:lang="en">narrows property</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#hasDomain">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#ClassTerm"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dcmi#PropertyTerm"/>
+    <skos:definition xml:lang="en">Relates a property term to the class term the recommendation names as its domain. The link is not rdfs:domain.</skos:definition>
+    <rdfs:label xml:lang="en">has domain</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dcmi#notedRangeUri">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <skos:definition xml:lang="en">A value URI the recommendation names that is not a term in this edition. The annotation is not rdfs:range.</skos:definition>
+    <rdfs:label xml:lang="en">noted range URI</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>
