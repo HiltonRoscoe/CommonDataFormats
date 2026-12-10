@@ -11,10 +11,6 @@
     <rdfs:label xml:lang="en">sample default emoji presentation character</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#DefaultEmojiPresentationCharacter"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCharacter"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#emojiLanguage">
     <rdfs:comment xml:lang="en">The rule-set defined by the host publication.</rdfs:comment>
     <rdfs:label xml:lang="en">Unicode Emoji language</rdfs:label>
@@ -35,17 +31,13 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#sampleFuturePictograph">
-    <rdf:type rdf:nodeID="A1"/>
+    <rdf:type rdf:nodeID="A0"/>
     <rdfs:comment xml:lang="en">ED-4 includes future and unassigned code points that are not emoji characters.</rdfs:comment>
     <rdfs:label xml:lang="en">sample extended pictographic that is not an emoji character</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#ExtendedPictographicCharacter"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCharacter"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#sampleComponentNonEmoji">
-    <rdf:type rdf:nodeID="A0"/>
+    <rdf:type rdf:nodeID="A1"/>
     <rdfs:comment xml:lang="en">Tag characters and ZWJ are components and are not emoji characters. This individual stands for that case.</rdfs:comment>
     <rdfs:label xml:lang="en">sample emoji component that is not an emoji character</rdfs:label>
     <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#sampleComponentEmoji"/>
@@ -71,6 +63,10 @@
     <rdfs:label xml:lang="en">sample emoji implementation</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiImplementation"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCharacter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#sampleNonRgiFlag">
     <rdfs:comment xml:lang="en">A valid flag sequence outside the RGI subset.</rdfs:comment>
     <rdfs:label xml:lang="en">sample non-RGI valid flag sequence</rdfs:label>
@@ -81,5 +77,9 @@
     <rdfs:label xml:lang="en">sample emoji component that is an emoji character</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCharacter"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCharacter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
 </rdf:RDF>
