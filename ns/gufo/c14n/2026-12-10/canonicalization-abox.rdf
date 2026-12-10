@@ -1,0 +1,70 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:c14n="https://hiltonroscoe.com/ns/gufo/c14n#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#exampleNodeSet">
+    <rdfs:label xml:lang="en">example node-set</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#ReadInput"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#exclusiveCanonicalXmlRules">
+    <rdfs:label xml:lang="en">Exclusive XML Canonicalization rules</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#ExclusiveCanonicalXmlLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#exampleOctets">
+    <rdfs:label xml:lang="en">example canonical octets</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#CanonicalOctetSequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#canonicalXml11Rules">
+    <rdfs:label xml:lang="en">Canonical XML 1.1 rules</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#CanonicalXmlLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#exclusiveCanonicalXml">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#exclusiveCanonicalXmlRules"/>
+    <rdfs:comment xml:lang="en">W3C Recommendation 18 July 2002. The tracked exclusive method.</rdfs:comment>
+    <rdfs:label xml:lang="en">Exclusive XML Canonicalization Version 1.0</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#exampleInclusive">
+    <c14n:hasDefaultExpression rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#exampleExpression"/>
+    <c14n:rendersComments rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</c14n:rendersComments>
+    <c14n:emits rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#exampleOctets"/>
+    <c14n:hasInputNodeSet rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#exampleNodeSet"/>
+    <rdfs:label xml:lang="en">example inclusive canonicalization</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#InclusiveCanonicalization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#exampleApex">
+    <rdfs:label xml:lang="en">example apex</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#ApexNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#exampleExpression">
+    <rdfs:label xml:lang="en">example default expression</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#canonicalXml11">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#canonicalXml11Rules"/>
+    <rdfs:comment xml:lang="en">W3C Recommendation 2 May 2008. The tracked inclusive method.</rdfs:comment>
+    <rdfs:label xml:lang="en">Canonical XML Version 1.1</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#exampleExclusive">
+    <c14n:inclusivePrefix>dsig</c14n:inclusivePrefix>
+    <c14n:rendersComments rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</c14n:rendersComments>
+    <c14n:hasInputNodeSet rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#exampleNodeSet"/>
+    <rdfs:label xml:lang="en">example exclusive canonicalization</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#ExclusiveCanonicalization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/c14n#canonicalization-abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n/2026-12-09/canonicalization-abox"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n/2026-12-10/canonicalization-abox"/>
+    <rdfs:comment xml:lang="en">Examples for the competency questions. One inclusive event and one exclusive event. They are not the same event. The example node-set is not typed as an XPath class. This ontology does not declare a second node-set class.</rdfs:comment>
+    <rdfs:label xml:lang="en">canonicalization examples</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#canonicalization"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>
