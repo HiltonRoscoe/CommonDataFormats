@@ -1,0 +1,87 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:xproc="https://hiltonroscoe.com/ns/gufo/xproc#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:infoset="https://hiltonroscoe.com/ns/gufo/infoset#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlbase#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#sampleStylesheet">
+    <rdfs:label xml:lang="en">stylesheet document on the port</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#sampleStylesheetBinding">
+    <rdfs:label xml:lang="en">binding of the stylesheet document to the stylesheet port</rdfs:label>
+    <gufo:mediates rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#sampleStylesheet"/>
+    <gufo:mediates rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#sampleStylesheetPort"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Connection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#sampleBase">
+    <rdfs:label xml:lang="en">base URI of the sample pipeline document</rdfs:label>
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#samplePipeline"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#BaseUri"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#xprocLanguage">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#XProcLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#samplePipeline">
+    <xproc:containsStep rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#sampleXslt"/>
+    <rdfs:label xml:lang="en">sample pipeline document</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#PipelineDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#sampleRun">
+    <rdfs:label xml:lang="en">run of the sample p:xslt step</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StepRun"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#sampleStylesheetPort">
+    <rdfs:label xml:lang="en">stylesheet port</rdfs:label>
+    <xproc:carriesInformationSet rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#sampleStylesheetInfoset"/>
+    <xproc:portName>stylesheet</xproc:portName>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#StylesheetPort"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#sampleXslt">
+    <gufo:participatedIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#sampleRun"/>
+    <xproc:hasPort rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#sampleStylesheetPort"/>
+    <rdfs:label xml:lang="en">sample p:xslt step</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#XsltStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#pipeline-abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc/2026-12-09/pipeline-abox"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc/2026-12-10/pipeline-abox"/>
+    <rdfs:comment xml:lang="en">
+        Three distinct individuals: one pipeline document, the p:xslt declaration
+        (one of the required standard step declarations), and one run of a step.
+        The step instance has a stylesheet port, an option, and a connection to a
+        stylesheet document. The run is an event. No URI individual is asserted.
+        xmlbase:BaseUri stays the quality. No xml1:Element individual is asserted.
+    </rdfs:comment>
+    <dc:title xml:lang="en">XProc examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#pipeline"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#sampleStylesheetInfoset">
+    <rdfs:label xml:lang="en">information set on the stylesheet port</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationSet"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#recommendation">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#xprocLanguage"/>
+    <rdfs:label xml:lang="en">XProc Version 1.0, 11 May 2010</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#sampleExpression">
+    <rdfs:label xml:lang="en">sample XPath expression</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#XPathExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xproc#sampleTemplateName">
+    <rdfs:label xml:lang="en">template-name option of the sample step</rdfs:label>
+    <xproc:hasOptionValue>main</xproc:hasOptionValue>
+    <xproc:optionName>template-name</xproc:optionName>
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#sampleXslt"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xproc#Option"/>
+  </rdf:Description>
+</rdf:RDF>
