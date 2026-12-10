@@ -1,0 +1,475 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:dom="https://hiltonroscoe.com/ns/gufo/dom#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:uievents="https://hiltonroscoe.com/ns/gufo/uievents#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#pointerTypeTouch">
+    <rdfs:label xml:lang="en">touch pointer type</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#PointerDeviceType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#EventFiring">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The interface object is not this happening.</rdfs:comment>
+    <cov:clauseNumber>x3-1-3-firing-events-using-the-pointerevent-interface</cov:clauseNumber>
+    <skos:definition xml:lang="en">A happening in which an event interface object is dispatched to a target.</skos:definition>
+    <rdfs:label xml:lang="en">event firing</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#UiEvent"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#PointerDeviceType">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not closed, because a vendor prefix is still a value.</rdfs:comment>
+    <cov:clauseNumber>x3-1-pointerevent-interface</cov:clauseNumber>
+    <skos:definition xml:lang="en">The device kind that produced a pointer event. The table names mouse, pen, and touch. An undetected device has the empty value. A further device uses a vendor-prefixed value.</skos:definition>
+    <rdfs:label xml:lang="en">pointer device type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#pointerTypeMouse"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#NfcKeyStringConstraint">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>keys-unicode</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule that a key string is in canonical composition and is not a control character.</skos:definition>
+    <rdfs:label xml:lang="en">NFC key-string constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:members rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#PredictedPointerEvents">
+    <rdfs:comment xml:lang="en">Particular: collection. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>x9-2-predicted-events</cov:clauseNumber>
+    <skos:definition xml:lang="en">A collection of pointer events that a user agent predicts ahead of the delivered pointer event.</skos:definition>
+    <rdfs:label xml:lang="en">predicted pointer events</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#CoalescedPointerEvents"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Collection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#pointerTypePen">
+    <rdfs:label xml:lang="en">pen pointer type</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#PointerDeviceType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#KeyAttributeValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>key-attr-values</cov:clauseNumber>
+    <skos:definition xml:lang="en">A value stored in the key field of a keyboard event. It is either a named token or a Unicode key string.</skos:definition>
+    <rdfs:label xml:lang="en">key attribute value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#keyLocationNumpad"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#keyLocationNumpad"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#KeyString">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The NFC form is the UAX 15 individual of revision 58. The cited annex is revision 56, so this class is not that individual and the annex is not imported.</rdfs:comment>
+    <cov:clauseNumber>keys-unicode</cov:clauseNumber>
+    <skos:definition xml:lang="en">A Unicode key value of at most one non-control base character followed by combining marks, in canonical composition. Control characters are not key strings.</skos:definition>
+    <rdfs:label xml:lang="en">key string</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#UnicodeKeyValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#UiEventsLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The language is not the working draft.</rdfs:comment>
+    <cov:clauseNumber>abstract</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set for user-interface event interfaces and event types in the working draft of 21 February 2026. The publication that states the rules is an object.</skos:definition>
+    <rdfs:label xml:lang="en">UI Events language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#CompositionEvent">
+    <rdfs:comment xml:lang="en">Particular: functional complex. Stereotype: gufo:SubKind.</rdfs:comment>
+    <cov:clauseNumber>idl-compositionevent</cov:clauseNumber>
+    <skos:definition xml:lang="en">A UI event object that carries text produced by an input method.</skos:definition>
+    <rdfs:label xml:lang="en">composition event</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#UiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#CoalescedPointerEvents">
+    <rdfs:comment xml:lang="en">Particular: collection. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>x9-1-coalesced-events</cov:clauseNumber>
+    <skos:definition xml:lang="en">A collection of pointer events that a user agent folded into one delivered pointer event.</skos:definition>
+    <rdfs:label xml:lang="en">coalesced pointer events</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Collection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#UnicodeKeyValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>keys-unicode</cov:clauseNumber>
+    <skos:definition xml:lang="en">A key attribute value that is a Unicode string rather than a named token.</skos:definition>
+    <rdfs:label xml:lang="en">Unicode key value</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#NamedKeyValue"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#KeyAttributeValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#FocusEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#EventTypeName">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not an enumeration, because the extending-events section allows further names.</rdfs:comment>
+    <cov:clauseNumber>event-types-list</cov:clauseNumber>
+    <skos:definition xml:lang="en">The name of an event type these editions define, such as keydown or pointerdown. A host may define further names, so the set is not closed.</skos:definition>
+    <rdfs:label xml:lang="en">event type name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#hasKeyValue">
+    <cov:clauseNumber>idl-keyboardevent</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#KeyAttributeValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#KeyboardEvent"/>
+    <skos:definition xml:lang="en">Relates a keyboard event to its one key attribute value.</skos:definition>
+    <rdfs:label xml:lang="en">has key value</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:members rdf:nodeID="A6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#KeyboardEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:oneOf rdf:nodeID="A12"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#keyLocationNumpad">
+    <rdfs:label xml:lang="en">numpad key location</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#KeyLocation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#InteractiveUserAgent">
+    <rdfs:comment xml:lang="en">Particular: functional complex. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>conf-interactive-ua</cov:clauseNumber>
+    <skos:definition xml:lang="en">A user agent that presents interactive content and implements the event interfaces.</skos:definition>
+    <rdfs:label xml:lang="en">interactive user agent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#keyLocationRight"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#hasKeyLocation">
+    <cov:clauseNumber>events-keyboard-key-location</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#KeyLocation"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#KeyboardEvent"/>
+    <skos:definition xml:lang="en">Relates a keyboard event to the location of the key that produced it.</skos:definition>
+    <rdfs:label xml:lang="en">has key location</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#keyLocationStandard"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#PointerLockLanguage">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#PointerEventsLanguage"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdfs:label xml:lang="en">pointer lock language</rdfs:label>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>x2-1-the-pointer-lock-state-definition</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#UiEventsLanguage"/>
+    <skos:definition xml:lang="en">The rule-set for pointer lock in the working draft of 25 February 2026.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#KeyValueLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#FocusEvent">
+    <rdfs:comment xml:lang="en">Particular: functional complex. Stereotype: gufo:SubKind.</rdfs:comment>
+    <cov:clauseNumber>idl-focusevent</cov:clauseNumber>
+    <skos:definition xml:lang="en">A UI event object that carries focus movement between targets.</skos:definition>
+    <rdfs:label xml:lang="en">focus event</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#UiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#MouseEvent">
+    <rdfs:comment xml:lang="en">Particular: functional complex. Stereotype: gufo:SubKind. Defined by the pointer-events draft, extending UIEvent.</rdfs:comment>
+    <cov:clauseNumber>x11-1-mouseevent-interface</cov:clauseNumber>
+    <skos:definition xml:lang="en">A UI event object that carries a pointing-device activation, including events that a pointer or a wheel also are.</skos:definition>
+    <rdfs:label xml:lang="en">mouse event</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#UiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#keyLocationLeft"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#KeyboardEvent">
+    <rdfs:comment xml:lang="en">Particular: functional complex. Stereotype: gufo:SubKind.</rdfs:comment>
+    <cov:clauseNumber>idl-keyboardevent</cov:clauseNumber>
+    <skos:definition xml:lang="en">A UI event object that carries a key value and a key location.</skos:definition>
+    <rdfs:label xml:lang="en">keyboard event</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#UiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#pointerTypeUndetected"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#ConformanceConstraint">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>ui-events-conformance</cov:clauseNumber>
+    <skos:definition xml:lang="en">A rule about which party conforms to one of the pinned editions.</skos:definition>
+    <rdfs:label xml:lang="en">conformance constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#pointerTypePen"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#PointerEvent">
+    <rdfs:comment xml:lang="en">Particular: functional complex. Stereotype: gufo:SubKind. No owner axiom of MouseEvent is false of this class.</rdfs:comment>
+    <cov:clauseNumber>x3-1-pointerevent-interface</cov:clauseNumber>
+    <skos:definition xml:lang="en">A mouse event object that also carries a pointer identity, a device type, and contact geometry.</skos:definition>
+    <rdfs:label xml:lang="en">pointer event</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#MouseEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#pointerTypeMouse">
+    <rdfs:label xml:lang="en">mouse pointer type</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#PointerDeviceType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#UnidentifiedKeyConstraint">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>keys-special</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule that a keyboard event uses the Unidentified token when the implementation cannot identify another key value, and that using only that token for every key is not conformance.</skos:definition>
+    <rdfs:label xml:lang="en">unidentified-key constraint</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#NfcKeyStringConstraint"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#pointerTypeUndetected">
+    <rdfs:label xml:lang="en">undetected pointer type</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#PointerDeviceType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#AuthoringTool">
+    <rdfs:comment xml:lang="en">Particular: functional complex. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>conf-author-tools</cov:clauseNumber>
+    <skos:definition xml:lang="en">A tool that produces content which listens for these events.</skos:definition>
+    <rdfs:label xml:lang="en">authoring tool</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#InteractiveUserAgent"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#KeyValueLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>key-attr-values</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set for KeyboardEvent key attribute values in the recommendation of 22 April 2025.</skos:definition>
+    <rdfs:label xml:lang="en">key-value language</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#UiEventsLanguage"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#CompositionEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#keyLocationRight"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#PointerLock">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
+    <cov:clauseNumber>x2-1-the-pointer-lock-state-definition</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which pointer lock holds, so later mouse movement is reported as a delta rather than as a cursor position.</skos:definition>
+    <rdfs:label xml:lang="en">pointer lock</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#PointerCapture"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#keyLocationLeft">
+    <rdfs:label xml:lang="en">left key location</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#KeyLocation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#NamedKeyValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The individuals and the closed set are in ontology/named-keys.ttl.</rdfs:comment>
+    <cov:clauseNumber>named-key-attribute-values</cov:clauseNumber>
+    <skos:definition xml:lang="en">A key attribute value whose token is one of the named keys in the recommendation of 22 April 2025.</skos:definition>
+    <rdfs:label xml:lang="en">named key value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#KeyAttributeValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#model">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents/2026-12-10/model"/>
+    <rdfs:comment xml:lang="en">Domain module for the four pinned editions. The spine imports gUFO and markup only.</rdfs:comment>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dc:title xml:lang="en">gUFO-UI Events interfaces, keys, and pointer model</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#keyLocationStandard">
+    <rdfs:label xml:lang="en">standard key location</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#KeyLocation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#WheelEvent">
+    <rdfs:comment xml:lang="en">Particular: functional complex. Stereotype: gufo:SubKind. No owner axiom of MouseEvent is false of this class. A wheel event is not a pointer event.</rdfs:comment>
+    <cov:clauseNumber>interface-wheelevent</cov:clauseNumber>
+    <skos:definition xml:lang="en">A mouse event object that carries wheel movement and is not a pointer event.</skos:definition>
+    <rdfs:label xml:lang="en">wheel event</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#PointerEvent"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#MouseEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#UiEvent">
+    <skos:definition xml:lang="en">The interface object for a user-interface event. It is the object that carries the event fields. The dispatch of that object is a separate happening.</skos:definition>
+    <cov:clauseNumber>idl-uievent</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#EventFiring"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>event-interfaces</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:label xml:lang="en">UI event</rdfs:label>
+    <cov:clauseNumber>interface-uievent</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: functional complex. Stereotype: gufo:Kind. Not a subclass of dom:EventObject. The cited DOM edition is the living standard, and gufo-dom models the review draft of 15 June 2020.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#hasEventType">
+    <cov:clauseNumber>event-types-list</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#EventTypeName"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#UiEvent"/>
+    <skos:definition xml:lang="en">Relates an event interface object to the one event-type name it carries.</skos:definition>
+    <rdfs:label xml:lang="en">has event type</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#pointerTypeTouch"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#MouseEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#hasPointerType">
+    <cov:clauseNumber>x3-1-pointerevent-interface</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#PointerDeviceType"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#PointerEvent"/>
+    <skos:definition xml:lang="en">Relates a pointer event to the device type that produced it.</skos:definition>
+    <rdfs:label xml:lang="en">has pointer type</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#InputEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#KeyLocation">
+    <owl:equivalentClass rdf:nodeID="A11"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The set is closed.</rdfs:comment>
+    <cov:clauseNumber>events-keyboard-key-location</cov:clauseNumber>
+    <skos:definition xml:lang="en">The location of the physical key that produced a keyboard event. The working draft allows four locations and no fifth: standard, left, right, and numpad.</skos:definition>
+    <rdfs:label xml:lang="en">key location</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#PointerCapture">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The element is not redeclared; the DOM living standard owns it.</rdfs:comment>
+    <cov:clauseNumber>x8-pointer-capture</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which one element is the target that receives later events for one pointer.</skos:definition>
+    <rdfs:label xml:lang="en">pointer capture</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#HostLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. HTML is not imported. This class is not a subclass of an HTML class.</rdfs:comment>
+    <cov:clauseNumber>conf-specs</cov:clauseNumber>
+    <skos:definition xml:lang="en">A language that incorporates this event model and states how its own constructs use the events.</skos:definition>
+    <rdfs:label xml:lang="en">host language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#keyLocationLeft"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <owl:members rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#keyLocationStandard"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#keyLocationRight">
+    <rdfs:label xml:lang="en">right key location</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#KeyLocation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#InputEvent">
+    <rdfs:comment xml:lang="en">Particular: functional complex. Stereotype: gufo:SubKind.</rdfs:comment>
+    <cov:clauseNumber>idl-inputevent</cov:clauseNumber>
+    <skos:definition xml:lang="en">A UI event object that carries a change to editable content.</skos:definition>
+    <rdfs:label xml:lang="en">input event</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#UiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uievents#PointerEventsLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>x3-1-pointerevent-interface</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set for pointer, mouse, and wheel event interfaces in the working draft of 8 October 2026.</skos:definition>
+    <rdfs:label xml:lang="en">pointer events language</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#KeyValueLanguage"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uievents#UiEventsLanguage"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
