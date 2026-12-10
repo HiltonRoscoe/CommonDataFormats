@@ -1,0 +1,105 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:webidl="https://hiltonroscoe.com/ns/gufo/webidl#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#Extensibility">
+    <cov:clauseNumber>extensibility</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule that a host specification may add definitions and extended attributes without changing the classes already declared here.</skos:definition>
+    <rdfs:label xml:lang="en">extensibility</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#IdlConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#WebIdl">
+    <cov:clauseNumber>idl</cov:clauseNumber>
+    <skos:definition xml:lang="en">The interface definition language whose fragments declare the surface of a platform object and whose binding states how that surface is exposed to JavaScript.</skos:definition>
+    <rdfs:label xml:lang="en">Web IDL</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#IdlViolation">
+    <skos:definition xml:lang="en">A situation in which an IDL constraint fails of a fragment or of a binding.</skos:definition>
+    <rdfs:label xml:lang="en">IDL violation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#JavaScriptBinding">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Interface"/>
+    <skos:definition xml:lang="en">The rule-set that exposes an IDL construct in a JavaScript realm. It belongs to this language. It is not a class of the ECMAScript specification.</skos:definition>
+    <rdfs:label xml:lang="en">JavaScript binding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#IdlConstraint">
+    <skos:definition xml:lang="en">A rule of this language. The same rule applies to every fragment. The rule does not itself obtain or fail.</skos:definition>
+    <rdfs:label xml:lang="en">IDL constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#IdlFragment">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Interface"/>
+    <skos:definition xml:lang="en">A written sequence of definitions. The fragment is the text. A definition inside it is not the fragment.</skos:definition>
+    <rdfs:label xml:lang="en">IDL fragment</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#Implementation">
+    <skos:definition xml:lang="en">A user agent that carries out this language.</skos:definition>
+    <rdfs:label xml:lang="en">implementation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#ConformingImplementation">
+    <cov:clauseNumber>conformance</cov:clauseNumber>
+    <skos:definition xml:lang="en">An implementation in the role of satisfying the conformance rules of this standard.</skos:definition>
+    <rdfs:label xml:lang="en">conforming implementation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Implementation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#Identifier">
+    <cov:clauseNumber>idl-names</cov:clauseNumber>
+    <skos:definition xml:lang="en">A name token of the language. The lexical rule is a regular language over Unicode and is not restated here as a class axiom.</skos:definition>
+    <rdfs:label xml:lang="en">identifier</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#CommonDefinition">
+    <cov:clauseNumber>common</cov:clauseNumber>
+    <skos:definition xml:lang="en">A definition this standard states for every conforming implementation, rather than a definition a host specification invents.</skos:definition>
+    <rdfs:label xml:lang="en">common definition</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#language">
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl/2026-12-10/language"/>
+    <rdfs:comment xml:lang="en">The language, the fragment, the identifier, conformance, and the binding rule-set. No domain class of DOM, HTML, or ECMAScript.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Web IDL language</dc:title>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/legalcode"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>

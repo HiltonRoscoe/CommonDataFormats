@@ -1,0 +1,95 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:webidl="https://hiltonroscoe.com/ns/gufo/webidl#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:cit="https://hiltonroscoe.com/ns/gufo/citation#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/citation#modeledBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/citation#citedEdition">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#references">
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:comment xml:lang="en">Edition strings for the rows in docs/clause-map.md. Bookkeeping stays out of the spine.</rdfs:comment>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl/2026-12-10/references"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/citation#"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/legalcode"/>
+    <dc:title xml:lang="en">gUFO-Web IDL citation records</dc:title>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#refInfra">
+    <rdfs:comment xml:lang="en">T4. No ontology of this cited edition is on main. Not an import. No Infra list, map, or string class is declared in this namespace.</rdfs:comment>
+    <cit:citedEdition>Infra Living Standard</cit:citedEdition>
+    <rdfs:label xml:lang="en">[Infra]</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#">
+    <cit:modeledEdition>Web IDL Living Standard, 7 December 2026, revision 99ebca57cfef5f0e751c4171e46bff011b52278d</cit:modeledEdition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/citation#modeledEdition">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#refECMA402">
+    <rdfs:comment xml:lang="en">T4. No ontology of this cited edition is on main. Not an import. No classes of this document are declared in this namespace.</rdfs:comment>
+    <cit:citedEdition>ECMAScript Internationalization API Specification</cit:citedEdition>
+    <rdfs:label xml:lang="en">[ECMA-402]</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#">
+    <cit:modeledEdition>HTML5, W3C Recommendation, 28 October 2014</cit:modeledEdition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dom#">
+    <cit:modeledEdition>DOM Standard Review Draft, 15 June 2020</cit:modeledEdition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#refECMA262">
+    <rdfs:comment xml:lang="en">T4. No ontology of this cited edition is on main. Not an import. The binding is not a class of that language.</rdfs:comment>
+    <cit:citedEdition>ECMAScript Language Specification</cit:citedEdition>
+    <rdfs:label xml:lang="en">[ECMA-262]</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#refDOM">
+    <rdfs:comment xml:lang="en">T2. The living standard is not the review draft of 15 June 2020. Not an import. A platform object is not a DOM node.</rdfs:comment>
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/dom#"/>
+    <cit:citedEdition>DOM Living Standard</cit:citedEdition>
+    <rdfs:label xml:lang="en">[DOM]</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#refHTML">
+    <rdfs:comment xml:lang="en">T2. The living standard is not HTML5 of 28 October 2014. Not an import. An interface is not an HTML element.</rdfs:comment>
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/html#"/>
+    <cit:citedEdition>HTML Living Standard</cit:citedEdition>
+    <rdfs:label xml:lang="en">[HTML]</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#refPerl">
+    <rdfs:comment xml:lang="en">T4. No ontology of this cited edition is on main. Not an import. The identifier lexical rule is not a Perl class.</rdfs:comment>
+    <cit:citedEdition>Perl regular expressions (Perl 5.8.8), February 2006</cit:citedEdition>
+    <rdfs:label xml:lang="en">[PERLRE]</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#refIEEE754">
+    <rdfs:comment xml:lang="en">T4. No ontology of this cited edition is on main. Not an import. Float and double stay Web IDL types.</rdfs:comment>
+    <cit:citedEdition>IEEE Standard for Floating-Point Arithmetic, 22 July 2019</cit:citedEdition>
+    <rdfs:label xml:lang="en">[IEEE-754]</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+</rdf:RDF>

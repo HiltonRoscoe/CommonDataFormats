@@ -1,0 +1,396 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:webidl="https://hiltonroscoe.com/ns/gufo/webidl#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#Attribute">
+    <skos:definition xml:lang="en">A mode that inheres in a platform object or a dictionary value. The declaration of that mode is a separate type.</skos:definition>
+    <rdfs:label xml:lang="en">attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#Operation">
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#OperationInvocation"/>
+    <cov:clauseNumber>idl-operations</cov:clauseNumber>
+    <skos:definition xml:lang="en">The declaration of a behavior a platform object can carry out.</skos:definition>
+    <rdfs:label xml:lang="en">operation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Member"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#CallbackFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#CallbackFunction">
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#CallbackInvocation"/>
+    <cov:clauseNumber>idl-callback-function</cov:clauseNumber>
+    <cov:clauseNumber>idl-callback-functions</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration of a single function a caller can invoke.</skos:definition>
+    <rdfs:label xml:lang="en">callback function</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Definition"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#Dictionary">
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#DictionaryValue"/>
+    <cov:clauseNumber>idl-dictionary</cov:clauseNumber>
+    <cov:clauseNumber>idl-dictionaries</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration of named members of a dictionary value. A dictionary is not an interface.</skos:definition>
+    <rdfs:label xml:lang="en">dictionary</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Definition"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#definitions">
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl/2026-12-10/definitions"/>
+    <rdfs:comment xml:lang="en">Interfaces, mixins, dictionaries, namespaces, enumerations, callbacks, typedefs, members, and exceptions.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Web IDL definitions</dc:title>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/legalcode"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#Namespace">
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#NamespaceObject"/>
+    <cov:clauseNumber>idl-namespaces</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration of members exposed as one namespace object. A namespace is not an interface.</skos:definition>
+    <rdfs:label xml:lang="en">namespace</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Definition"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#includes">
+    <skos:definition xml:lang="en">Relates an interface to a mixin whose members are included into that interface. The mixin is not itself the interface.</skos:definition>
+    <rdfs:label xml:lang="en">includes</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#InterfaceMixin"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Interface"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#QuotaExceededError">
+    <cov:clauseNumber>idl-DOMException-derived-predefineds</cov:clauseNumber>
+    <skos:definition xml:lang="en">A DOMException interface for a quota failure, with optional quota and requested members. The interface is not the error-name token of the base table.</skos:definition>
+    <rdfs:label xml:lang="en">quota exceeded error</rdfs:label>
+    <webidl:inherits rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#DOMException"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#PlatformObject"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#DOMException"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#ExceptionInterface"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#Enumeration">
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#EnumerationValue"/>
+    <cov:clauseNumber>idl-enumeration</cov:clauseNumber>
+    <cov:clauseNumber>idl-enums</cov:clauseNumber>
+    <skos:definition xml:lang="en">A closed set of string tokens. The enumeration is not an interface.</skos:definition>
+    <rdfs:label xml:lang="en">enumeration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Definition"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#StaticMember">
+    <cov:clauseNumber>idl-static-attributes-and-operations</cov:clauseNumber>
+    <skos:definition xml:lang="en">A member of the interface object rather than of each platform object.</skos:definition>
+    <rdfs:label xml:lang="en">static member</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Member"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#Typedef">
+    <cov:clauseNumber>idl-typedefs</cov:clauseNumber>
+    <skos:definition xml:lang="en">A name for a type that is already in the language. The typedef is not a new interface.</skos:definition>
+    <rdfs:label xml:lang="en">typedef</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Definition"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#ToJsonOperation">
+    <cov:clauseNumber>idl-tojson-operation</cov:clauseNumber>
+    <skos:definition xml:lang="en">The operation that supplies a JSON form of a platform object. The operation is not itself a JSON document.</skos:definition>
+    <rdfs:label xml:lang="en">toJSON operation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Operation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#Constructor">
+    <cov:clauseNumber>idl-constructors</cov:clauseNumber>
+    <skos:definition xml:lang="en">An operation that returns a new platform object of the interface.</skos:definition>
+    <rdfs:label xml:lang="en">constructor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Operation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Enumeration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#IndexedProperty">
+    <cov:clauseNumber>idl-indexed-properties</cov:clauseNumber>
+    <skos:definition xml:lang="en">A special operation identified by an integer index.</skos:definition>
+    <rdfs:label xml:lang="en">indexed property</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#SpecialOperation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#CallbackInvocation">
+    <skos:definition xml:lang="en">An event in which a caller passes arguments to a callback function.</skos:definition>
+    <rdfs:label xml:lang="en">callback invocation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#Stringifier">
+    <cov:clauseNumber>idl-stringifiers</cov:clauseNumber>
+    <skos:definition xml:lang="en">An operation or attribute that supplies the string form of a platform object.</skos:definition>
+    <rdfs:label xml:lang="en">stringifier</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Operation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#NamedProperty">
+    <cov:clauseNumber>idl-named-properties</cov:clauseNumber>
+    <skos:definition xml:lang="en">A special operation identified by a string name. The name is not an XML qualified name.</skos:definition>
+    <rdfs:label xml:lang="en">named property</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#SpecialOperation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#AttributeDeclaration">
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Attribute"/>
+    <cov:clauseNumber>idl-attributes</cov:clauseNumber>
+    <skos:definition xml:lang="en">The declaration of an attribute. Each specific declaration categorizes the attribute modes of implementing objects.</skos:definition>
+    <rdfs:label xml:lang="en">attribute declaration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Member"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#IterableDeclaration">
+    <cov:clauseNumber>idl-iterable</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration that a platform object can be iterated.</skos:definition>
+    <rdfs:label xml:lang="en">iterable declaration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Member"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#Partial">
+    <cov:clauseNumber>using-mixins-and-partials</cov:clauseNumber>
+    <skos:definition xml:lang="en">An additional member block of one interface, mixin, dictionary, or namespace that is already declared.</skos:definition>
+    <rdfs:label xml:lang="en">partial</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Definition"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#DictionaryValue">
+    <skos:definition xml:lang="en">A collection of dictionary members. It is not a platform object.</skos:definition>
+    <rdfs:label xml:lang="en">dictionary value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Collection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#CallbackInterface">
+    <cov:clauseNumber>idl-callback-interface</cov:clauseNumber>
+    <cov:clauseNumber>idl-callback-interfaces</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration of callback members a user object can exhibit. It is not an interface.</skos:definition>
+    <rdfs:label xml:lang="en">callback interface</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Definition"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#OperationInvocation">
+    <skos:definition xml:lang="en">An event in which a platform object carries out one declared operation.</skos:definition>
+    <rdfs:label xml:lang="en">operation invocation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#PlatformObject">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#DictionaryValue"/>
+    <cov:clauseNumber>idl-objects</cov:clauseNumber>
+    <skos:definition xml:lang="en">An object that implements an interface. It is a functional complex of its attribute modes. It need not be a node in a document tree.</skos:definition>
+    <rdfs:label xml:lang="en">platform object</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#DOMException">
+    <cov:clauseNumber>idl-DOMException</cov:clauseNumber>
+    <skos:definition xml:lang="en">The interface of a platform object that represents a named failure. It is not a document node.</skos:definition>
+    <rdfs:label xml:lang="en">DOMException</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#PlatformObject"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#ExceptionInterface"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#InterfaceMixin">
+    <cov:clauseNumber>idl-interface-mixins</cov:clauseNumber>
+    <skos:definition xml:lang="en">A block of members included into one or more interfaces. An object does not implement a mixin by itself.</skos:definition>
+    <rdfs:label xml:lang="en">interface mixin</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Definition"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#inherits">
+    <skos:definition xml:lang="en">Relates an interface to the interface whose members it also has. Inheritance is not a subclass of a DOM node.</skos:definition>
+    <rdfs:label xml:lang="en">inherits</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Interface"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Interface"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Dictionary"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:members rdf:nodeID="A6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#InterfaceMixin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#Definition">
+    <skos:definition xml:lang="en">A named declaration in an IDL fragment: an interface, a mixin, a partial, a callback interface, a namespace, a dictionary, an enumeration, a callback function, a typedef, or a member.</skos:definition>
+    <rdfs:label xml:lang="en">definition</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#NamespaceObject">
+    <skos:definition xml:lang="en">The object that exposes the members of one namespace.</skos:definition>
+    <rdfs:label xml:lang="en">namespace object</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#OverloadSet">
+    <cov:clauseNumber>idl-overloading-vs-union</cov:clauseNumber>
+    <cov:clauseNumber>idl-overloading</cov:clauseNumber>
+    <skos:definition xml:lang="en">The collection of operations that share one identifier. The set is not a union type.</skos:definition>
+    <rdfs:label xml:lang="en">overload set</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Collection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Namespace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#Constant">
+    <cov:clauseNumber>idl-constants</cov:clauseNumber>
+    <skos:definition xml:lang="en">A named value declared on an interface or a namespace. The value is fixed for the declaration and is not a mode of each implementing object.</skos:definition>
+    <rdfs:label xml:lang="en">constant</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Member"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#EnumerationValue">
+    <skos:definition xml:lang="en">One string token of an enumeration.</skos:definition>
+    <rdfs:label xml:lang="en">enumeration value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#ExceptionName">
+    <cov:clauseNumber>idl-DOMException-error-names</cov:clauseNumber>
+    <skos:definition xml:lang="en">A string token allowed as the name of a base DOMException. A derived interface has its own name and is not one of these tokens.</skos:definition>
+    <rdfs:label xml:lang="en">exception name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#declares">
+    <skos:definition xml:lang="en">Relates an IDL fragment to a definition the fragment states.</skos:definition>
+    <rdfs:label xml:lang="en">declares</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Definition"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#IdlFragment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#SetlikeDeclaration">
+    <cov:clauseNumber>idl-setlike</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration that a platform object exposes set behavior. The declaration is not an Infra set.</skos:definition>
+    <rdfs:label xml:lang="en">setlike declaration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Member"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#AsyncIterableDeclaration">
+    <cov:clauseNumber>idl-async-iterable-declaration</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration that a platform object can be iterated asynchronously.</skos:definition>
+    <rdfs:label xml:lang="en">asynchronously iterable declaration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Member"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#Member">
+    <cov:clauseNumber>idl-members</cov:clauseNumber>
+    <skos:definition xml:lang="en">A constant, attribute, or operation declared on an interface, a mixin, a callback interface, or a namespace.</skos:definition>
+    <rdfs:label xml:lang="en">member</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Definition"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#SpecialOperation">
+    <cov:clauseNumber>idl-special-operations</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration of indexed or named property behavior. It is not an ordinary named operation.</skos:definition>
+    <rdfs:label xml:lang="en">special operation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Operation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Interface"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Partial"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#CallbackInterface"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#ExceptionInterface">
+    <cov:clauseNumber>idl-DOMException-derived-interfaces</cov:clauseNumber>
+    <cov:clauseNumber>idl-exceptions</cov:clauseNumber>
+    <skos:definition xml:lang="en">An interface whose objects represent failures. It is still an interface.</skos:definition>
+    <rdfs:label xml:lang="en">exception interface</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Interface"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#MaplikeDeclaration">
+    <cov:clauseNumber>idl-maplike</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration that a platform object exposes map behavior. The declaration is not an Infra map.</skos:definition>
+    <rdfs:label xml:lang="en">maplike declaration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Member"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#Interface">
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#PlatformObject"/>
+    <cov:clauseNumber>idl-interface</cov:clauseNumber>
+    <cov:clauseNumber>idl-interfaces</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration of the members a platform object can exhibit. A specific interface is an individual of this class and a class of those objects.</skos:definition>
+    <rdfs:label xml:lang="en">interface</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Definition"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Typedef"/>
+  </rdf:Description>
+</rdf:RDF>

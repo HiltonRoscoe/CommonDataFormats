@@ -1,0 +1,107 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:webidl="https://hiltonroscoe.com/ns/gufo/webidl#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#quotaDecl">
+    <skos:definition xml:lang="en">The declaration of the quota attribute of a quota-exceeded error.</skos:definition>
+    <rdfs:label xml:lang="en">quota declaration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Attribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#AttributeDeclaration"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#sampleQuota">
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#sampleError"/>
+    <rdfs:label xml:lang="en">sample quota attribute</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#model-abox">
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl/2026-12-10/model-abox"/>
+    <rdfs:comment xml:lang="en">One publication, one fragment, one interface, one mixin, one exception object, and one attribute mode. The mixin is not an interface.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Web IDL examples</dc:title>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/legalcode"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#webIdlLanguage">
+    <rdfs:label xml:lang="en">the Web IDL language</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#WebIdl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#sampleEnumValue">
+    <rdfs:label xml:lang="en">sample enumeration value</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#sampleEnum"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#sampleDictValue">
+    <rdfs:label xml:lang="en">sample dictionary value</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#sampleDictionary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#webIdlStandard">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#webIdlLanguage"/>
+    <skos:definition xml:lang="en">The living standard of 7 December 2026, revision 99ebca57cfef5f0e751c4171e46bff011b52278d. It is not a W3C Recommendation.</skos:definition>
+    <rdfs:label xml:lang="en">Web IDL</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#sampleFragment">
+    <webidl:declares rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#sampleDictionary"/>
+    <webidl:declares rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#sampleInterface"/>
+    <webidl:declares rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#DOMException"/>
+    <rdfs:label xml:lang="en">sample fragment</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#IdlFragment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#sampleMixin">
+    <skos:definition xml:lang="en">An example mixin. It is not an interface.</skos:definition>
+    <rdfs:label xml:lang="en">sample mixin</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#InterfaceMixin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#sampleEnum">
+    <skos:definition xml:lang="en">An example enumeration. Each token of that enumeration is an enumeration value.</skos:definition>
+    <rdfs:label xml:lang="en">sample enumeration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#EnumerationValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Enumeration"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#sampleDictionary">
+    <skos:definition xml:lang="en">An example dictionary. Each value of that dictionary is a dictionary value.</skos:definition>
+    <rdfs:label xml:lang="en">sample dictionary</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#DictionaryValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Dictionary"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#sampleInterface">
+    <webidl:includes rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#sampleMixin"/>
+    <skos:definition xml:lang="en">An example interface that includes one mixin.</skos:definition>
+    <rdfs:label xml:lang="en">sample interface</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#PlatformObject"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Interface"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#indexSizeErr">
+    <rdfs:label xml:lang="en">INDEX_SIZE_ERR</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#Constant"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/webidl#sampleError">
+    <rdfs:label xml:lang="en">sample exception</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/webidl#DOMException"/>
+  </rdf:Description>
+</rdf:RDF>
