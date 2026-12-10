@@ -1,0 +1,74 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlevents#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#language">
+    <rdfs:label xml:lang="en">XML Events language</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#XmlEventsLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#sampleHandler">
+    <gufo:participatedIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#sampleActivation"/>
+    <rdfs:label xml:lang="en">sample handler element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#HandlerElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#events-abox">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents/2026-12-10/events-abox"/>
+    <rdfs:comment xml:lang="en">One listener element, the registration it spells, and one activation. The element is not the registration. The handler is a different element. No schema datatype is declared.</rdfs:comment>
+    <dc:title xml:lang="en">XML Events examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#events"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#namespaceName">
+    <rdfs:label xml:lang="en">http://www.w3.org/2001/xml-events</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#XmlEventsNamespace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#sampleElement">
+    <gufo:participatedIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#sampleActivation"/>
+    <j.1:spells rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#sampleRegistration"/>
+    <rdfs:label xml:lang="en">sample listener element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#sampleEventAttribute">
+    <gufo:inheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#sampleElement"/>
+    <rdfs:label xml:lang="en">event attribute of the sample listener</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#EventAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#sampleDocument">
+    <rdfs:label xml:lang="en">sample events document</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#EventsDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#sampleObserver">
+    <gufo:participatedIn rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#sampleActivation"/>
+    <rdfs:label xml:lang="en">sample observer</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#Observer"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ParticipantElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#recommendation">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#language"/>
+    <rdfs:label xml:lang="en">XML Events, 14 October 2003</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#XmlEventsRecommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#sampleRegistration">
+    <j.1:eventTypeName>activate</j.1:eventTypeName>
+    <j.1:hasPropagate rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#propagateContinue"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerRegistration"/>
+    <j.1:hasPhase rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#phaseDefault"/>
+    <j.1:hasDefaultAction rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#defaultActionPerform"/>
+    <j.1:hasHandler rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#sampleHandler"/>
+    <rdfs:label xml:lang="en">sample listener registration</rdfs:label>
+    <gufo:mediates rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#sampleHandler"/>
+    <j.1:hasObserver rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#sampleObserver"/>
+    <gufo:mediates rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#sampleObserver"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#sampleActivation">
+    <rdfs:label xml:lang="en">sample listener activation</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerActivation"/>
+  </rdf:Description>
+</rdf:RDF>

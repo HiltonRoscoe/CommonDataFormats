@@ -1,0 +1,568 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlevents#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerActivation">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. Capture matches the capturing phase. Default matches the bubbling phase or the target phase. Stopping propagation and applying the default action are later states of this event, not further classes. This owner axiom is false: DOM event dispatch routes an event object. ontology/alignment.ttl states markup:alignsWith.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">An event in which a registered listener is activated because the dispatch phase matches the listener's phase keyword.</skos:definition>
+    <rdfs:label xml:lang="en">listener activation</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerRegistration"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#HostCarrierElement"/>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerElement"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#defaultActionPerform"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#ParticipantElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. The kind is gufo:FunctionalComplex. Observer and target are roles of this kind. The same element may play both roles.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that can be identified as an observer, a target, or a handler of a registration.</skos:definition>
+    <rdfs:label xml:lang="en">participant element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#phaseCapture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#TargetElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Role. The kind is xmlevents:ParticipantElement. The target may be the observer. The two roles are not disjoint.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The element at which the event occurs. When a registration names a target, only an event aimed at that element is processed.</skos:definition>
+    <rdfs:label xml:lang="en">target element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ParticipantElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#PhaseAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind. The selected value is one xmlevents:PhaseKeyword. The default token is default.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute that selects the dispatch phase in which the listener is activated. The values are capture and default.</skos:definition>
+    <rdfs:label xml:lang="en">phase attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#PhaseKeyword">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The two individuals and no others. Not every event bubbles.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The closed pair of phase tokens. Capture activates the listener during the capturing phase. Default activates it during the bubbling phase or the target phase.</skos:definition>
+    <rdfs:label xml:lang="en">phase keyword</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#defaultActionPerform">
+    <rdfs:label xml:lang="en">perform</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#DefaultActionKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#defaultActionCancel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#XmlEventsNamespace">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. This class is not a URI. The cited Namespaces edition is 14 January 1999, not the modeled Third Edition of 8 December 2009, so this class is not a subclass of the namespace class. ontology/alignment.ttl states markup:alignsWith.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The namespace whose local names are the listener element and the listener attributes. The namespace name is the characters http://www.w3.org/2001/xml-events.</skos:definition>
+    <rdfs:label xml:lang="en">XML Events namespace</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#propagateStop"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#propagateStop">
+    <rdfs:label xml:lang="en">stop</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#PropagateKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#propagateStop"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#propagateContinue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#PropagateKeyword"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#hasPropagate"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#DefaultActionKeyword">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The two individuals and no others. The keyword is ignored when the event is not cancelable.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The closed pair of default-action tokens. Cancel cancels the default action when the event is cancelable. Perform performs that action unless something else cancels it.</skos:definition>
+    <rdfs:label xml:lang="en">default-action keyword</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A12"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#phaseDefault"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#XmlEventsLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The recommendation that states the rules is an object. This class is the rule-set.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set that recognizes listener bindings, their attributes, and the registrations those bindings spell.</skos:definition>
+    <rdfs:label xml:lang="en">XML Events language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#Observer">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Role. The kind is xmlevents:ParticipantElement. The role is not the registration.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The element with which a listener registration is registered. A handler on this element is activated when the event passes through it.</skos:definition>
+    <rdfs:label xml:lang="en">observer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ParticipantElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#TargetAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind. The registration has at most one target.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The optional attribute that identifies the target element. Only an event aimed at that element is processed when the attribute is present.</skos:definition>
+    <rdfs:label xml:lang="en">target attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#ExternalHandler">
+    <skos:definition xml:lang="en">A handler resource that is not an element of the document. The basic profile does not require a processor to read one.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ParticipantElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#HandlerElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#Handler"/>
+    <rdfs:label xml:lang="en">external handler</rdfs:label>
+    <cov:clauseNumber>3.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. No finer gUFO class applies: a handler may be a script, a document fragment, or a service, so it is not always a functional complex, a collection, or a quantity.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#HostCarrierElement"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#DefaultActionAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind. The selected value is one xmlevents:DefaultActionKeyword. The attribute is ignored when the event is not cancelable. The default token is perform.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute that selects whether the event's default action is cancelled or performed after the listeners are processed. The values are cancel and perform.</skos:definition>
+    <rdfs:label xml:lang="en">defaultAction attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#hasPhase">
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a registration to the one phase keyword that selects when the listener is activated.</skos:definition>
+    <rdfs:label xml:lang="en">has phase</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#PhaseKeyword"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerRegistration"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerRegistration">
+    <rdfs:label xml:lang="en">listener registration</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Particular: relator. Stereotype: gufo:Kind. It mediates the observer and the handler. The phase, propagate, and default-action values are the keywords after defaulting. The omission procedure is not a cardinality. This owner axiom is false: a DOM EventListener is an interface object. ontology/alignment.ttl states markup:alignsWith.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+    <rdfs:subClassOf rdf:nodeID="A14"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#HostCarrierElement"/>
+    <rdfs:subClassOf rdf:nodeID="A15"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerActivation"/>
+    <rdfs:subClassOf rdf:nodeID="A16"/>
+    <rdfs:subClassOf rdf:nodeID="A17"/>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A18"/>
+    <rdfs:subClassOf rdf:nodeID="A11"/>
+    <skos:definition xml:lang="en">A binding of one handler to one event type on one observer. The binding element spells the registration and is not it.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:nodeID="A19"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#defaultActionCancel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#hasTarget">
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a registration to its target, when a target is named.</skos:definition>
+    <rdfs:label xml:lang="en">has target</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#TargetElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerRegistration"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <owl:distinctMembers rdf:nodeID="A2"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#PhaseKeyword"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#hasPhase"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The cited XML edition is not the modeled Fifth Edition, so this class is not a subclass of the XML attribute class. ontology/alignment.ttl states markup:alignsWith.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute of a listener binding. The attribute is a mode of the binding element and is not the registration.</skos:definition>
+    <rdfs:label xml:lang="en">listener attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#phaseDefault"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#UserAgentConformance">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">The constraint a user agent meets when it supports the features this recommendation requires.</skos:definition>
+    <rdfs:label xml:lang="en">user agent conformance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <owl:oneOf rdf:nodeID="A7"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#HandlerElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The kind is xmlevents:ParticipantElement.</rdfs:comment>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that defines the action for a registration. The element is not the registration and not the activation.</skos:definition>
+    <rdfs:label xml:lang="en">handler element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#Handler"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ParticipantElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#defaultActionCancel">
+    <rdfs:label xml:lang="en">cancel</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#DefaultActionKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#phaseDefault">
+    <rdfs:label xml:lang="en">default</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#PhaseKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#HostLanguageConformance">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The constraint a host language meets when it includes the facilities of this recommendation and includes the listener element and attributes in its content model.</skos:definition>
+    <rdfs:label xml:lang="en">host language conformance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#phaseCapture"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#TargetElement"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#hasTarget"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#BindingElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Category. The kinds are xmlevents:ListenerElement and xmlevents:HostCarrierElement. The category supplies no identity of its own.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that spells one listener registration. The element is the listener element or a host element that carries the listener attributes.</skos:definition>
+    <rdfs:label xml:lang="en">binding element</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A24"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Category"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#EventAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind. The kind is xmlevents:ListenerAttribute. The value is xmlevents:eventTypeName on the registration, an xsd:string, not a schema NMTOKEN class.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute that names the event type for which the listener is registered.</skos:definition>
+    <rdfs:label xml:lang="en">event attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#hasObserver">
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a registration to its one observer.</skos:definition>
+    <rdfs:label xml:lang="en">has observer</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#Observer"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerRegistration"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#Handler">
+    <rdfs:comment xml:lang="en">Particular: object, from the kinds that specialize this category. Stereotype: gufo:Category. No single handler method is required.</rdfs:comment>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A resource that defines the action performed when a listener is activated. The resource may be an element or a resource outside the element kinds.</skos:definition>
+    <rdfs:label xml:lang="en">handler</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Category"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#Observer"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#hasObserver"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#HandlerAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind. The lexical space of the reference is the 2 May 2001 anyURI datatype, which this module does not declare. The registration has exactly one handler.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute that identifies the handler resource by a URI reference. When the attribute is omitted, the handler is the element that carries the other attributes.</skos:definition>
+    <rdfs:label xml:lang="en">handler attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#BasicProfile">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The two restrictions are permitted, not required. They are not a maximum on xmlevents:ListenerRegistration.</rdfs:comment>
+    <cov:clauseNumber>3.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">The constraint a processor may adopt to limit listener bindings for a small device. External handlers and bindings that occur after the observer's end tag are optional under this profile, and neither limit is a cardinality.</skos:definition>
+    <rdfs:label xml:lang="en">basic XML Events profile</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#defaultActionPerform"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerRegistration"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#spells"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#hasDefaultAction">
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a registration to the one default-action keyword.</skos:definition>
+    <rdfs:label xml:lang="en">has default action</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#DefaultActionKeyword"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerRegistration"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. The kind is gufo:FunctionalComplex. Emptiness is a grammar of child elements, not a cardinality of parts. The element is not a subclass of the XML element class.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The empty listener element. It spells one registration and is not that registration.</skos:definition>
+    <rdfs:label xml:lang="en">listener element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#BindingElement"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#PropagateKeyword">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The two individuals and no others.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The closed pair of propagate tokens. Stop ends the path after the listeners at the current node. Continue leaves the path able to proceed.</skos:definition>
+    <rdfs:label xml:lang="en">propagate keyword</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A22"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#DefaultActionKeyword"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#hasDefaultAction"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#spells">
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a binding element to the one registration it declares. The element is not the registration.</skos:definition>
+    <rdfs:label xml:lang="en">spells</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerRegistration"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#BindingElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#PropagateAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind. The selected value is one xmlevents:PropagateKeyword. The default token is continue.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute that selects whether the event continues along its path after the listeners at the current node are processed. The values are stop and continue.</skos:definition>
+    <rdfs:label xml:lang="en">propagate attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#propagateContinue">
+    <rdfs:label xml:lang="en">continue</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#PropagateKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#eventTypeName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#hasPropagate">
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a registration to the one propagate keyword.</skos:definition>
+    <rdfs:label xml:lang="en">has propagate</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#PropagateKeyword"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerRegistration"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#Handler"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#hasHandler"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#propagateContinue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:oneOf rdf:nodeID="A23"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#IdAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind. It inheres only in a listener element. The other listener attributes may be attached to a host element.</rdfs:comment>
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The optional document-unique identifier of a listener element. It is not a global attribute.</skos:definition>
+    <rdfs:label xml:lang="en">id attribute</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#hasHandler">
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a registration to its one handler.</skos:definition>
+    <rdfs:label xml:lang="en">has handler</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#Handler"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerRegistration"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#events">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents/2026-12-10/events"/>
+    <rdfs:comment xml:lang="en">
+        Phase 2. Particular, then stereotype, for every class in this module.
+        XmlEventsLanguage, XmlEventsNamespace, and the three keyword classes:
+        abstract individual, then gufo:AbstractIndividualType.
+        The conformance classes and BasicProfile: abstract individual, then
+        gufo:AbstractIndividualType, under markup:Constraint.
+        XmlEventsRecommendation: object, then gufo:SubKind.
+        EventsDocument, ListenerElement, HostCarrierElement, and
+        ParticipantElement: object, then gufo:Kind, under gufo:FunctionalComplex.
+        BindingElement and Handler: object, then gufo:Category.
+        ExternalHandler: object, then gufo:Kind, directly under gufo:Object,
+        because no finer gUFO class applies.
+        Observer, TargetElement, and HandlerElement: object, then gufo:Role
+        or gufo:SubKind, under ParticipantElement.
+        ListenerAttribute and its attribute classes: intrinsic mode, then
+        gufo:Kind or gufo:SubKind, under gufo:IntrinsicMode.
+        ListenerRegistration: relator, then gufo:Kind.
+        ListenerActivation: event, then gufo:EventType.
+        No class in this module is a quality.
+    </rdfs:comment>
+    <rdfs:label xml:lang="en">XML Events constructs</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#XmlEventsRecommendation">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The kind is markup:NormativePublication.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">The W3C Recommendation of 14 October 2003 that states the XML Events rule-set.</skos:definition>
+    <rdfs:label xml:lang="en">XML Events recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#eventTypeName">
+    <rdfs:comment xml:lang="en">The value is a string. This property is not a schema datatype and not a quality.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The name of the event type for which the listener is registered. One registration has one name.</skos:definition>
+    <rdfs:label xml:lang="en">event type name</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerRegistration"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#EventsDocumentConformance">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. XML Events is not a stand-alone document type.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The constraint a host-language document meets when it uses only the mandatory facilities of this recommendation and of its host language, and declares the XML Events namespace.</skos:definition>
+    <rdfs:label xml:lang="en">events document conformance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#HostCarrierElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. The kind is gufo:FunctionalComplex. It is not the listener element. The cited XML edition is not the modeled Fifth Edition, so this class is not a subclass of the XML element class.</rdfs:comment>
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A host-language element that carries the listener attributes other than id. It spells one registration.</skos:definition>
+    <rdfs:label xml:lang="en">host carrier element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#BindingElement"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#phaseCapture">
+    <rdfs:label xml:lang="en">capture</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#PhaseKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:oneOf rdf:nodeID="A5"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#EventsDocument">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. The kind is gufo:FunctionalComplex. The cited XML edition is the Second Edition of 6 October 2000, not the Fifth Edition of 26 November 2008, so this class is not a subclass of the XML document class. ontology/alignment.ttl states markup:alignsWith.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A host-language document that uses the XML Events module and declares the XML Events namespace.</skos:definition>
+    <rdfs:label xml:lang="en">events document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlevents#ObserverAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind. Omission is a procedure over a missing token. The registration still has exactly one observer.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute that identifies the observer element. When the attribute is omitted, the observer is supplied by the defaulting table.</skos:definition>
+    <rdfs:label xml:lang="en">observer attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlevents#ListenerAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
