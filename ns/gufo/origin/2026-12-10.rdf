@@ -1,0 +1,172 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:uri="https://hiltonroscoe.com/ns/gufo/uri#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:abnf="https://hiltonroscoe.com/ns/gufo/abnf#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:origin="https://hiltonroscoe.com/ns/gufo/origin#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/origin#OriginSyntax">
+    <cov:clauseNumber>7.1</cov:clauseNumber>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom of markup:FormalLanguage is false of this class. The character match against the grammar is recorded.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule-set for a serialized origin and for the Origin header field, written in ABNF. The grammar is not the ABNF notation, and the publication that states the rules is a different individual.</skos:definition>
+    <rdfs:label xml:lang="en">origin syntax</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#AugmentedBnf"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/origin#">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/origin/2026-12-10"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdfs:comment xml:lang="en">
+        Spine for RFC 6454, December 2011. No erratum is in force.
+        The rejected erratum 3249 is not part of the edition.
+        gUFO and markup are imported. Those two imports are not reference-table rows.
+        Publication, formal language, constraint, violation, amends, and alignsWith
+        stay in https://hiltonroscoe.com/ns/gufo/markup#.
+        Definitions are original wording. origin:specQuote is unused.
+
+        Reference rows, before the axioms:
+
+        RFC 3986, STD 66, January 2005. Cited edition and modeled edition are the
+        same document. T5, same construct. No owner axiom is false of uri:URI as
+        this specification uses a URI. This spine imports
+        https://hiltonroscoe.com/ns/gufo/uri# and uses uri:URI. It does not
+        declare a second URI class. An origin is not that identifier.
+
+        RFC 5234, STD 68, January 2008. Cited edition and modeled edition are the
+        same document. T5, same construct. No owner axiom is false of
+        abnf:AugmentedBnf. This spine imports
+        https://hiltonroscoe.com/ns/gufo/abnf#language and does not declare an
+        ABNF class. The origin grammar is written in that notation.
+        This owner axiom is false of origin:OriginSyntax: abnf:AugmentedBnf is
+        the notation of RFC 5234, and the origin grammar is not that notation.
+        origin:OriginSyntax is not a subclass of abnf:AugmentedBnf.
+        The two are not the same idea, so there is no alignsWith triple.
+
+        RFC 2119, BCP 14, March 1997. T4. Citation. The keyword convention is not
+        a class. gufo-markup does not declare one. This spine does not import a
+        second ontology for it.
+
+        RFC 20, October 1969. T4. Citation. No ontology models that edition.
+        This module does not declare a character-code class.
+
+        RFC 2616, June 1999. T4. Citation. The HTTP role words and the HTTP
+        message are that edition. No ontology of that edition is imported.
+        This module does not declare an HTTP message class.
+
+        RFC 3864, BCP 90, September 2004. T4. Citation. The header registry
+        procedure is not a class of an origin.
+
+        RFC 4790, March 2007. T4. Citation. The ASCII case-map collation is not
+        a class here. The host-case procedure is recorded.
+
+        RFC 5890 and RFC 5891, August 2010. T4. Citation. No ontology models
+        those editions. This module does not declare an IDNA class and does not
+        import https://hiltonroscoe.com/ns/gufo/idna#.
+
+        Unicode 6.0.0, 2011. T4. Citation. No ontology models that edition.
+        This module does not import a Unicode ontology and does not declare a
+        character class.
+
+        origin:OriginSyntax narrows markup:FormalLanguage. No owner axiom is
+        false of that narrowing: a formal language is a rule-set, and this
+        grammar is that rule-set.
+    </rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/abnf#language"/>
+    <dc:title xml:lang="en">gUFO-The Web Origin Concept spine</dc:title>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/origin#TupleOrigin">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom of origin:Origin is false of this class. Every tuple origin is an origin. A globally unique origin is not a tuple.</rdfs:comment>
+    <skos:definition xml:lang="en">An origin whose value is one scheme, one host, and one port. A difference in any of those parts keeps it from being the same individual as another tuple origin.</skos:definition>
+    <rdfs:label xml:lang="en">tuple origin</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/origin#GloballyUniqueOrigin"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/origin#Origin"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/origin#Origin">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not a subclass of uri:URI. A URI remains the imported identifier class.</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/origin#OriginSyntax"/>
+    <rdfs:label xml:lang="en">origin</rdfs:label>
+    <skos:definition xml:lang="en">A protection domain that groups URIs. The value is a scheme, host, and port, or a globally unique identifier. The origin is not the URI it groups and not the publication that defines the grouping.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#URI"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/origin#port">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">The port part of a tuple origin, including a default port supplied for a scheme that omitted one.</skos:definition>
+    <rdfs:label xml:lang="en">port</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/origin#TupleOrigin"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/origin#scheme">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">The scheme part of a tuple origin.</skos:definition>
+    <rdfs:label xml:lang="en">scheme</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/origin#TupleOrigin"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/origin#specQuote">
+    <rdfs:comment xml:lang="en">Local fidelity annotation. Committed files contain zero triples of this property.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quotation</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/origin#GloballyUniqueOrigin">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom of origin:Origin is false of this class. The fresh value is not a URI.</rdfs:comment>
+    <skos:definition xml:lang="en">An origin whose value is a fresh identifier, different from every origin value that already exists. It is not a scheme, host, and port.</skos:definition>
+    <rdfs:label xml:lang="en">globally unique origin</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/origin#Origin"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/origin#host">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">The host part of a tuple origin.</skos:definition>
+    <rdfs:label xml:lang="en">host</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/origin#TupleOrigin"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/origin#hasOrigin">
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The computation that chooses the origin is recorded. The relation is the result of that computation, not the steps.</rdfs:comment>
+    <skos:definition xml:lang="en">Relates a URI to an origin assigned to it. The property is not functional: a URI without a hierarchical naming authority can be assigned a fresh globally unique origin on each computation.</skos:definition>
+    <rdfs:label xml:lang="en">has origin</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/origin#Origin"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#URI"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>
