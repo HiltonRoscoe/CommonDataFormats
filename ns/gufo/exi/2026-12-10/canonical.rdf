@@ -1,0 +1,96 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:exi="https://hiltonroscoe.com/ns/gufo/exi#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:infoset="https://hiltonroscoe.com/ns/gufo/infoset#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#canonicalizes">
+    <cov:clauseNumber>c14n-2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. The information set is not redeclared.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationSet"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CanonicalizationRun"/>
+    <skos:definition xml:lang="en">Relates a canonicalization run to the information set whose canonical EXI stream it selects. The set is the infoset owner's class.</skos:definition>
+    <rdfs:label xml:lang="en">canonicalizes</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#CanonicalizationRun">
+    <cov:clauseNumber>c14n-2</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">An event in which an EXI processor selects the canonical EXI stream for one information set.</skos:definition>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdfs:label xml:lang="en">canonicalization run</rdfs:label>
+    <rdfs:comment xml:lang="en">Event, then EventType. The processor is an object. The canonical stream is an abstract individual. This event is neither of those.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CanonicalExiStream"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#EncodingRun"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiProcessor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#CanonicalExiStream">
+    <cov:clauseNumber>c14n-2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. No owner axiom of an EXI stream is false of a canonical EXI stream. This owner axiom is false of compression: the format permits a compressed stream, and this class does not. The stream is not a subclass of an XML document.</rdfs:comment>
+    <skos:definition xml:lang="en">The one conforming EXI stream that Canonical EXI selects for an information set. It is an EXI stream. It is not a compressed stream and not an XML document.</skos:definition>
+    <rdfs:label xml:lang="en">canonical EXI stream</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CompressedExiStream"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ConformingExiStream"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#CompressedExiStream">
+    <cov:clauseNumber>c14n-4.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The compression coding is recorded. This class is the stream that uses it, not the coding algorithm.</rdfs:comment>
+    <skos:definition xml:lang="en">An EXI stream whose alignment is compression. The format permits this. A canonical EXI stream does not.</skos:definition>
+    <rdfs:label xml:lang="en">compressed EXI stream</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ConformingExiStream"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#canonical">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/exi/2026-12-09/canonical"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/exi/2026-12-10/canonical"/>
+    <rdfs:comment xml:lang="en">Canonical EXI of 7 June 2018. A canonical EXI stream is an EXI stream. The canonicalization run is an event. The stream is not an XML document and not a compressed stream.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Canonical EXI</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#format"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#CanonicalExiConstraint">
+    <cov:clauseNumber>c14n-2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The parent constraint is markup:Constraint.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraint that picks the canonical EXI stream from the EXI streams of one information set. The constraint is not the canonicalization run.</skos:definition>
+    <rdfs:label xml:lang="en">canonical EXI constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#CanonicalExiOptions">
+    <cov:clauseNumber>c14n-2.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. No owner axiom of an EXI option set is false of a canonical option set.</rdfs:comment>
+    <skos:definition xml:lang="en">The option set of a canonical EXI stream. Compression is not selected. Where the general format would compress, the canonical options use pre-compression.</skos:definition>
+    <rdfs:label xml:lang="en">canonical EXI options</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiOptions"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#producesCanonical">
+    <cov:clauseNumber>c14n-2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CanonicalExiStream"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CanonicalizationRun"/>
+    <skos:definition xml:lang="en">Relates a canonicalization run to the canonical EXI stream it selects.</skos:definition>
+    <rdfs:label xml:lang="en">produces canonical stream</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>

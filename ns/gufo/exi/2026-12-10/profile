@@ -1,0 +1,130 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:exi="https://hiltonroscoe.com/ns/gufo/exi#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ProfileProcessor">
+    <cov:clauseNumber>profile-6.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The parent kind is ExiProcessor through ConformingExiProcessor. No owner axiom of an EXI processor is false of a profile processor.</rdfs:comment>
+    <skos:definition xml:lang="en">A conforming EXI processor that honors a profile parameter set. It is an object. It is not the encoding run.</skos:definition>
+    <rdfs:label xml:lang="en">EXI profile processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ConformingExiProcessor"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#GrammarLearningDisabling">
+    <cov:clauseNumber>profile-3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The profile mechanism that disables further learning of built-in element grammars.</skos:definition>
+    <rdfs:label xml:lang="en">grammar-learning disabling</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#GrammarCapping"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#UnboundedBuiltInLearning">
+    <cov:clauseNumber>profile-3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. This is the feature a profile stream forbids. It is not itself a profile stream.</rdfs:comment>
+    <skos:definition xml:lang="en">An EXI stream whose built-in grammars may learn without a profile cap. The format permits this. A profile stream does not.</skos:definition>
+    <rdfs:label xml:lang="en">unbounded built-in learning</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiStream"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ProfileStream">
+    <cov:clauseNumber>profile-6.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. No owner axiom of an EXI stream is false of a profile stream. This owner axiom is false of unbounded built-in learning: the format permits it, and this class does not.</rdfs:comment>
+    <skos:definition xml:lang="en">A conforming EXI stream that also obeys grammar capping and local-value capping. Every profile stream is an EXI stream. It is not an XML document.</skos:definition>
+    <rdfs:label xml:lang="en">EXI profile stream</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#UnboundedBuiltInLearning"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ConformingExiStream"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#hasProfileParameters">
+    <cov:clauseNumber>profile-3.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ProfileParameters"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ProfileStream"/>
+    <skos:definition xml:lang="en">Relates a profile stream to the one parameter set that caps it.</skos:definition>
+    <rdfs:label xml:lang="en">has profile parameters</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ProfileParameters">
+    <cov:clauseNumber>profile-3.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a quality. The header bits that carry the parameters are recorded.</rdfs:comment>
+    <skos:definition xml:lang="en">The bounds a profile places on built-in grammar learning and on local value partitions. The bounds are numbers on an abstract parameter set, not qualities.</skos:definition>
+    <rdfs:label xml:lang="en">profile parameters</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#profile">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/exi/2026-12-09/profile"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/exi/2026-12-10/profile"/>
+    <rdfs:comment xml:lang="en">EXI Profile of 9 September 2014. A profile stream is an EXI stream with grammar capping and local-value capping. It is not a second language.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-EXI profile</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#grammars"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#GrammarCapping">
+    <cov:clauseNumber>profile-3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The profile mechanism that stops built-in grammar learning once a stated bound is reached.</skos:definition>
+    <rdfs:label xml:lang="en">grammar capping</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#LocalValueCapping">
+    <cov:clauseNumber>profile-4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The profile mechanism that bounds how many local value partitions a processor keeps.</skos:definition>
+    <rdfs:label xml:lang="en">local value capping</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#GrammarCapping"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#localValuePartitions">
+    <cov:clauseNumber>profile-4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A number on an abstract parameter set. Not a quality.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ProfileParameters"/>
+    <skos:definition xml:lang="en">The bound on local value partitions a profile processor keeps.</skos:definition>
+    <rdfs:label xml:lang="en">local value partitions</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#maximumNumberOfBuiltInElementGrammars">
+    <cov:clauseNumber>profile-3.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A number on an abstract parameter set. Not a quality and not hasQualityValue.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ProfileParameters"/>
+    <skos:definition xml:lang="en">The greatest number of built-in element grammars a profile processor may learn.</skos:definition>
+    <rdfs:label xml:lang="en">maximum number of built-in element grammars</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#maximumNumberOfBuiltInProductions">
+    <cov:clauseNumber>profile-3.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A number on an abstract parameter set. Not a quality.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ProfileParameters"/>
+    <skos:definition xml:lang="en">The greatest number of productions a profile processor may learn for a built-in element grammar.</skos:definition>
+    <rdfs:label xml:lang="en">maximum number of built-in productions</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>

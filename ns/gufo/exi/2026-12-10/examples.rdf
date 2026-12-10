@@ -1,0 +1,126 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:xsdstr="https://hiltonroscoe.com/ns/gufo/xsdstr#"
+    xmlns:exi="https://hiltonroscoe.com/ns/gufo/exi#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:infoset="https://hiltonroscoe.com/ns/gufo/infoset#"
+    xmlns:xsddt="https://hiltonroscoe.com/ns/gufo/xsddt#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#orderDeclaration">
+    <rdfs:comment xml:lang="en">A specific element declaration. It is an instance of the structures powertype and a higher-order type. An order element information item is an instance of this declaration.</rdfs:comment>
+    <rdfs:label xml:lang="en">order element declaration</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#ElementDeclaration"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#sampleCanonicalRun">
+    <rdfs:label xml:lang="en">one canonicalization run</rdfs:label>
+    <exi:canonicalizes rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#sampleInfoset"/>
+    <exi:producesCanonical rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#sampleStream"/>
+    <exi:performedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#sampleProcessor"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CanonicalizationRun"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#profilePublication">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#theLanguage"/>
+    <rdfs:label xml:lang="en">EXI Profile, 9 September 2014</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiProfileRecommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#sampleInfoset">
+    <rdfs:label xml:lang="en">the information set the sample stream encodes</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationSet"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#theLanguage">
+    <rdfs:label xml:lang="en">the EXI language</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#sampleRun">
+    <rdfs:label xml:lang="en">one encoding run</rdfs:label>
+    <exi:produces rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#sampleStream"/>
+    <exi:performedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#sampleProcessor"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#EncodingRun"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#formatPublication">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#theLanguage"/>
+    <rdfs:label xml:lang="en">EXI Format 1.0 (Second Edition), 11 February 2014</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiFormatRecommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#sampleStart">
+    <rdfs:label xml:lang="en">start-element event of the sample body</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#StartElementEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#sampleOptions">
+    <rdfs:label xml:lang="en">canonical options of the sample stream</rdfs:label>
+    <exi:strict rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</exi:strict>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CanonicalExiOptions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#orderGrammar">
+    <rdfs:label xml:lang="en">schema-informed grammar of the order declaration</rdfs:label>
+    <exi:usesElementDeclaration rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#orderDeclaration"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#SchemaInformedElementGrammar"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#sampleProcessor">
+    <rdfs:label xml:lang="en">one profile processor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ProfileProcessor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#sampleParameters">
+    <rdfs:label xml:lang="en">profile parameters of the sample stream</rdfs:label>
+    <exi:maximumNumberOfBuiltInElementGrammars rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">32</exi:maximumNumberOfBuiltInElementGrammars>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ProfileParameters"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#orderItem">
+    <rdfs:label xml:lang="en">one order element information item</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#orderDeclaration"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#examples">
+    <dc:title xml:lang="en">gUFO-EXI examples</dc:title>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/exi/2026-12-09/examples"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#alignment"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#canonical"/>
+    <rdfs:comment xml:lang="en">One language, one stream that is both a profile stream and a canonical stream, and one element declaration. The declaration is a powertype instance. It is not an information item. The three recommendations define that one language.</rdfs:comment>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#profile"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/exi/2026-12-10/examples"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#sampleValue">
+    <rdfs:label xml:lang="en">one atomic value carried by the stream</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#sampleTable">
+    <rdfs:label xml:lang="en">string table of the sample stream</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#StringTable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#sampleHeader">
+    <rdfs:label xml:lang="en">header of the sample stream</rdfs:label>
+    <exi:hasOptions rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#sampleOptions"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiHeader"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#canonicalPublication">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#theLanguage"/>
+    <rdfs:label xml:lang="en">Canonical EXI, 7 June 2018</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CanonicalExiRecommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#sampleBody">
+    <rdfs:label xml:lang="en">body of the sample stream</rdfs:label>
+    <exi:hasEvent rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#sampleStart"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiBody"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#sampleStream">
+    <rdfs:label xml:lang="en">one profile stream that is also canonical</rdfs:label>
+    <exi:hasProfileParameters rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#sampleParameters"/>
+    <exi:hasStringTable rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#sampleTable"/>
+    <exi:usesGrammar rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#orderGrammar"/>
+    <exi:hasBody rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#sampleBody"/>
+    <exi:hasHeader rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#sampleHeader"/>
+    <exi:represents rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#sampleInfoset"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CanonicalExiStream"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ProfileStream"/>
+  </rdf:Description>
+</rdf:RDF>

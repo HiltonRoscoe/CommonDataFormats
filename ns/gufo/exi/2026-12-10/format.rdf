@@ -1,0 +1,587 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:exi="https://hiltonroscoe.com/ns/gufo/exi#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:infoset="https://hiltonroscoe.com/ns/gufo/infoset#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiLanguage">
+    <cov:clauseNumber>1.0</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The formal language of EXI streams, headers, events, and grammars. The profile and the canonical form restrict this language. They are not second languages.</skos:definition>
+    <rdfs:label xml:lang="en">EXI language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#hasHeader">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiHeader"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiStream"/>
+    <skos:definition xml:lang="en">Relates an EXI stream to its one header.</skos:definition>
+    <rdfs:label xml:lang="en">has header</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#FidelityOptions">
+    <cov:clauseNumber>6.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The options that say whether comments, processing instructions, document type declarations, prefixes, and lexical values are kept in the stream.</skos:definition>
+    <rdfs:label xml:lang="en">fidelity options</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiOptions"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#EndDocumentEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#CharactersEvent">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of infoset:CharacterInformationItem.</rdfs:comment>
+    <skos:definition xml:lang="en">The EXI event that carries character content. It aligns with a character information item and is not that item.</skos:definition>
+    <rdfs:label xml:lang="en">characters event</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#CharacterInformationItem"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CharactersEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#hasBody">
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiBody"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiStream"/>
+    <skos:definition xml:lang="en">Relates an EXI stream to its one body.</skos:definition>
+    <rdfs:label xml:lang="en">has body</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CanonicalizationRun"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#preservesPrefixes">
+    <cov:clauseNumber>6.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A flag of an abstract option set. Not a quality.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#FidelityOptions"/>
+    <skos:definition xml:lang="en">True when the fidelity options keep the prefixes of namespace bindings.</skos:definition>
+    <rdfs:label xml:lang="en">preserves prefixes</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#usesAlignment">
+    <cov:clauseNumber>5.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#AlignmentSetting"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiStream"/>
+    <skos:definition xml:lang="en">Relates an EXI stream to its one alignment setting.</skos:definition>
+    <rdfs:label xml:lang="en">uses alignment</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ProcessingInstructionEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiProcessor">
+    <cov:clauseNumber>10.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Kind, under functional complex. A processor is a functional complex of implementation parts. It is not an event.</rdfs:comment>
+    <skos:definition xml:lang="en">A program that writes and reads EXI streams. It is an object. It is not the encoding run and not the canonicalization run.</skos:definition>
+    <rdfs:label xml:lang="en">EXI processor</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CanonicalizationRun"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#EncodingRun"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#EncodingRun"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#StartElementEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#represents">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. The information set is not redeclared.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationSet"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiStream"/>
+    <skos:definition xml:lang="en">Relates an EXI stream to the information set it encodes. The stream is not that set.</skos:definition>
+    <rdfs:label xml:lang="en">represents</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#hasOptions">
+    <cov:clauseNumber>5.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiOptions"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiHeader"/>
+    <skos:definition xml:lang="en">Relates an EXI header to the option set it carries, when the header includes options.</skos:definition>
+    <rdfs:label xml:lang="en">has options</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:unionOf rdf:nodeID="A7"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ContentCoding">
+    <cov:clauseNumber>F.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The content-coding token that identifies an EXI body on a transport that uses content codings.</skos:definition>
+    <rdfs:label xml:lang="en">EXI content coding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#SelfContainedEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#StartElementEvent">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of infoset:ElementInformationItem. That class is not redeclared.</rdfs:comment>
+    <skos:definition xml:lang="en">The EXI event that opens an element. It aligns with an element information item and is not that item.</skos:definition>
+    <rdfs:label xml:lang="en">start-element event</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#DocTypeEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#preservesDtds">
+    <cov:clauseNumber>6.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A flag of an abstract option set. Not a quality.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#FidelityOptions"/>
+    <skos:definition xml:lang="en">True when the fidelity options keep doctype and entity-reference events.</skos:definition>
+    <rdfs:label xml:lang="en">preserves document type declarations</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#EntityReferenceEvent">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of infoset:UnexpandedEntityReferenceInformationItem.</rdfs:comment>
+    <skos:definition xml:lang="en">The EXI event that carries an unexpanded entity reference when the fidelity options keep it.</skos:definition>
+    <rdfs:label xml:lang="en">entity-reference event</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#UnexpandedEntityReferenceInformationItem"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#BitPackedAlignment">
+    <rdfs:label xml:lang="en">bit-packed alignment</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#PreCompressionAlignment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#AlignmentSetting"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ByteAlignedAlignment"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CompressionAlignment"/>
+    <skos:definition xml:lang="en">The alignment that packs event codes and values on bit boundaries.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5.4</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#EncodingRun">
+    <cov:clauseNumber>10.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Event, then EventType. The processor is an object. The stream is an abstract individual. This event is neither of those.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which an EXI processor writes or reads one EXI stream.</skos:definition>
+    <rdfs:label xml:lang="en">encoding run</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiStream"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiProcessor"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#EndElementEvent">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The EXI event that closes the element opened by a start-element event.</skos:definition>
+    <rdfs:label xml:lang="en">end-element event</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#preservesComments">
+    <cov:clauseNumber>6.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A flag of an abstract option set. Not a quality and not hasQualityValue.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#FidelityOptions"/>
+    <skos:definition xml:lang="en">True when the fidelity options keep comment events.</skos:definition>
+    <rdfs:label xml:lang="en">preserves comments</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#hasEvent">
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiEvent"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiBody"/>
+    <skos:definition xml:lang="en">Relates an EXI body to an event it carries.</skos:definition>
+    <rdfs:label xml:lang="en">has event</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiFormatVersion">
+    <cov:clauseNumber>5.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The bit layout of the version field is recorded. The version itself is this class.</rdfs:comment>
+    <skos:definition xml:lang="en">The version marker in an EXI header. It names which edition of the format the stream uses.</skos:definition>
+    <rdfs:label xml:lang="en">EXI format version</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CommentEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiBody">
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The body is not the stream and not the header.</rdfs:comment>
+    <skos:definition xml:lang="en">The part of an EXI stream that follows the header and carries the events.</skos:definition>
+    <rdfs:label xml:lang="en">EXI body</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiStream"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#NamespaceDeclarationEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:members rdf:nodeID="A14"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiEvent">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not an event in the gUFO sense: the encoding run is that event. This class is the grammar terminal.</rdfs:comment>
+    <skos:definition xml:lang="en">A terminal of an EXI grammar. An event is one step in the body. It is not the processor and not the run that writes the stream.</skos:definition>
+    <rdfs:label xml:lang="en">EXI event</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#NamespaceDeclarationEvent">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of infoset:NamespaceInformationItem. This module does not import a Namespaces ontology.</rdfs:comment>
+    <skos:definition xml:lang="en">The EXI event that carries one namespace binding. It aligns with a namespace information item and is not that item.</skos:definition>
+    <rdfs:label xml:lang="en">namespace-declaration event</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#NamespaceInformationItem"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#StartDocumentEvent">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The EXI event that opens a document body.</skos:definition>
+    <rdfs:label xml:lang="en">start-document event</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#DocumentInformationItem"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#preservesLexicalValues">
+    <cov:clauseNumber>6.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A flag of an abstract option set. Not a quality. The value remains xsddt:AtomicValue.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#FidelityOptions"/>
+    <skos:definition xml:lang="en">True when the fidelity options keep the lexical form of a value rather than only the value itself.</skos:definition>
+    <rdfs:label xml:lang="en">preserves lexical values</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#EndElementEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#DocTypeEvent">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of infoset:DocumentTypeDeclarationInformationItem.</rdfs:comment>
+    <skos:definition xml:lang="en">The EXI event that carries a document type declaration when that fidelity option is set.</skos:definition>
+    <rdfs:label xml:lang="en">doctype event</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#DocumentTypeDeclarationInformationItem"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ConformingExiProcessor">
+    <cov:clauseNumber>10.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The parent kind is ExiProcessor.</rdfs:comment>
+    <skos:definition xml:lang="en">An EXI processor that meets the responsibilities the format recommendation states for the options it claims.</skos:definition>
+    <rdfs:label xml:lang="en">conforming EXI processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiProcessor"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#AttributeEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiOptions">
+    <cov:clauseNumber>5.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a quality. The bit layout of the options document is recorded. The schema for that document is not re-axiomatized.</rdfs:comment>
+    <skos:definition xml:lang="en">The option set carried by an EXI header: alignment, fidelity, strict mode, and the limits that bound tables and blocks.</skos:definition>
+    <rdfs:label xml:lang="en">EXI options</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ConformingExiStream">
+    <cov:clauseNumber>10.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. No owner axiom of an EXI stream is false of a conforming stream. Every conforming stream is an EXI stream.</rdfs:comment>
+    <skos:definition xml:lang="en">An EXI stream that satisfies the stream conformance rules of the format recommendation.</skos:definition>
+    <rdfs:label xml:lang="en">conforming EXI stream</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiStream"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#performedBy">
+    <cov:clauseNumber>10.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. The run is the event and the processor is the object.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiProcessor"/>
+    <rdfs:domain rdf:nodeID="A9"/>
+    <skos:definition xml:lang="en">Relates an encoding run or a canonicalization run to the EXI processor that performs it.</skos:definition>
+    <rdfs:label xml:lang="en">performed by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiHeader">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The header is not the stream.</rdfs:comment>
+    <skos:definition xml:lang="en">The opening part of an EXI stream. It carries the cookie when present, the distinguishing bits, the format version, and the options when present.</skos:definition>
+    <rdfs:label xml:lang="en">EXI header</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiBody"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiStream"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#CompressionAlignment">
+    <cov:clauseNumber>9</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The compression coding is recorded. It is not an OWL axiom.</rdfs:comment>
+    <skos:definition xml:lang="en">The alignment that groups values into channels and then applies the compression coding.</skos:definition>
+    <rdfs:label xml:lang="en">compression alignment</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#AlignmentSetting"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#CommentEvent">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The EXI event that carries one comment when comments are preserved. It aligns with a comment information item and is not that item.</skos:definition>
+    <rdfs:label xml:lang="en">comment event</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#CommentInformationItem"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#strict">
+    <cov:clauseNumber>5.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A flag of an abstract option set. Not a quality.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiOptions"/>
+    <skos:definition xml:lang="en">True when the options select the strict schema-informed productions and omit the productions that would preserve comments, processing instructions, and other deviations.</skos:definition>
+    <rdfs:label xml:lang="en">strict</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiFormatRecommendation">
+    <cov:clauseNumber>1.0</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The parent is markup:Recommendation.</rdfs:comment>
+    <skos:definition xml:lang="en">The W3C Recommendation that states EXI Format 1.0 (Second Edition). The edition of 11 February 2014 is the tracked edition.</skos:definition>
+    <rdfs:label xml:lang="en">EXI format recommendation</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CanonicalExiRecommendation"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiProfileRecommendation"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#SelfContainedEvent">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The self-contained layout bits are recorded.</rdfs:comment>
+    <skos:definition xml:lang="en">The EXI event that marks a self-contained section of the body when that option is set.</skos:definition>
+    <rdfs:label xml:lang="en">self-contained event</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#AttributeEvent">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of infoset:AttributeInformationItem.</rdfs:comment>
+    <skos:definition xml:lang="en">The EXI event that carries one attribute. It aligns with an attribute information item and is not that item.</skos:definition>
+    <rdfs:label xml:lang="en">attribute event</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiProfileRecommendation">
+    <cov:clauseNumber>profile-1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The profile Working Draft of 31 July 2012 is an earlier draft and is not this class.</rdfs:comment>
+    <skos:definition xml:lang="en">The W3C Recommendation of 9 September 2014 that limits dynamic memory used by an EXI processor. It is not a second language.</skos:definition>
+    <rdfs:label xml:lang="en">EXI profile recommendation</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CanonicalExiRecommendation"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#StartDocumentEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ByteAlignedAlignment">
+    <cov:clauseNumber>5.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The alignment that starts each event code on a byte boundary.</skos:definition>
+    <rdfs:label xml:lang="en">byte-aligned alignment</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CompressionAlignment"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#PreCompressionAlignment"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#AlignmentSetting"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#hasFormatVersion">
+    <cov:clauseNumber>5.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiFormatVersion"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiHeader"/>
+    <skos:definition xml:lang="en">Relates an EXI header to the format version it names.</skos:definition>
+    <rdfs:label xml:lang="en">has format version</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#format">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/exi/2026-12-09/format"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/exi/2026-12-10/format"/>
+    <rdfs:comment xml:lang="en">EXI stream, header, events, options, processor, and encoding run. The stream aligns with the information set and is not an XML document. There is no class named Document.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-EXI format</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#CanonicalExiRecommendation">
+    <cov:clauseNumber>c14n-1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. Canonical XML 1.1 is a citation. This class is not that octet sequence.</rdfs:comment>
+    <skos:definition xml:lang="en">The W3C Recommendation of 7 June 2018 that selects one EXI stream for an information set. It is not a second language and not Canonical XML.</skos:definition>
+    <rdfs:label xml:lang="en">Canonical EXI recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#EntityReferenceEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#hasCookie">
+    <cov:clauseNumber>5.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiCookie"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiHeader"/>
+    <skos:definition xml:lang="en">Relates an EXI header to the cookie it carries, when the cookie is present.</skos:definition>
+    <rdfs:label xml:lang="en">has cookie</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#PreCompressionAlignment">
+    <cov:clauseNumber>5.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Canonical EXI uses this setting where the general format would have used compression.</rdfs:comment>
+    <skos:definition xml:lang="en">The alignment that groups values into channels without applying the compression coding.</skos:definition>
+    <rdfs:label xml:lang="en">pre-compression alignment</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#CompressionAlignment"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#AlignmentSetting"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#EndDocumentEvent">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The EXI event that closes a document body.</skos:definition>
+    <rdfs:label xml:lang="en">end-document event</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiMediaType">
+    <cov:clauseNumber>F.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. RFC 7303 is a later media-type specification and is not the cited edition, so it is not imported.</rdfs:comment>
+    <skos:definition xml:lang="en">The media type that identifies an EXI payload. The registration text cites RFC 3023. This class is not a second media-type ontology.</skos:definition>
+    <rdfs:label xml:lang="en">EXI media type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#preservesProcessingInstructions">
+    <cov:clauseNumber>6.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A flag of an abstract option set. Not a quality.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#FidelityOptions"/>
+    <skos:definition xml:lang="en">True when the fidelity options keep processing-instruction events.</skos:definition>
+    <rdfs:label xml:lang="en">preserves processing instructions</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiStream">
+    <skos:definition xml:lang="en">An abstract sequence made of an EXI header and an EXI body. The body is a sequence of events. The stream encodes an information set and is not that set.</skos:definition>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationSet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. This owner axiom is false of this class: an XML document is the markup. An EXI stream is not a subclass of an XML document. This module does not declare that class. The stream is not an information item and not a document information item. Those classes are not redeclared.</rdfs:comment>
+    <rdfs:label xml:lang="en">EXI stream</rdfs:label>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#DocumentInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#produces">
+    <cov:clauseNumber>10.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiStream"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#EncodingRun"/>
+    <skos:definition xml:lang="en">Relates an encoding run to the EXI stream it writes or reads.</skos:definition>
+    <rdfs:label xml:lang="en">produces</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ProcessingInstructionEvent">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of infoset:ProcessingInstructionInformationItem.</rdfs:comment>
+    <skos:definition xml:lang="en">The EXI event that carries one processing instruction when processing instructions are preserved.</skos:definition>
+    <rdfs:label xml:lang="en">processing-instruction event</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ProcessingInstructionInformationItem"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/exi#ExiEvent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#ExiCookie">
+    <cov:clauseNumber>5.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The optional distinguishing prefix of an EXI header that lets a reader recognize the stream without looking at the rest of the header.</skos:definition>
+    <rdfs:label xml:lang="en">EXI cookie</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#AlignmentSetting">
+    <cov:clauseNumber>5.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. A closed set. Not a quality.</rdfs:comment>
+    <skos:definition xml:lang="en">One of the four ways an EXI stream packs bits: bit-packed, byte-aligned, pre-compression, or compression.</skos:definition>
+    <rdfs:label xml:lang="en">alignment setting</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

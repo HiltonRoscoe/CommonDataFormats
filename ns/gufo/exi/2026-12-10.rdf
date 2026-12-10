@@ -1,0 +1,57 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:exi="https://hiltonroscoe.com/ns/gufo/exi#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#">
+    <dc:title xml:lang="en">gUFO-EXI spine</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#information-items"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/exi/2026-12-10"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/exi/2026-12-09"/>
+    <rdfs:comment xml:lang="en">
+        Spine of EXI 1.0 (Second Edition), 11 February 2014, the EXI Profile
+        of 9 September 2014, and Canonical EXI of 7 June 2018.
+        Imports gUFO, markup, the infoset, the XSD 1.1 structures ontology,
+        the components document, and the datatype value classes those
+        structures import. ValidationRun stays declared in the validation
+        module that the components document imports. This spine does not
+        declare that class.
+        No domain class is declared in this file.
+        An EXI stream aligns with the information set and is not a subclass of
+        an XML document. Information items are not redeclared.
+        An element declaration is a powertype in the structures ontology.
+        A schema-informed grammar uses that declaration and is not one.
+        An atomic value is the datatypes owner's abstract individual.
+        This repository does not import XQuery.
+        Best Practices and Impacts are Working Drafts and are not axiomatized.
+        Do not paste specification text.
+        exi:specQuote is declared for local fidelity checks and must stay unused.
+        Clause numbers use https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber, declared below.
+    </rdfs:comment>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsdstr#components"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#values"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/exi#specQuote">
+    <rdfs:comment xml:lang="en">Local fidelity annotation. Committed files contain zero triples of this property.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quotation</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>
