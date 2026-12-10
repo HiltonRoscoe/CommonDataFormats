@@ -32,9 +32,13 @@
     <rdfs:label xml:lang="en">RFC 6839</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#multipartDigest"/>
+  </rdf:Description>
   <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#sevenBit"/>
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#encodingB"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#encodingQ">
     <rdfs:label xml:lang="en">Q</rdfs:label>
@@ -46,9 +50,9 @@
     <rdfs:label xml:lang="en">RFC 3236</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#applicationPostscript"/>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#eightBit"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#rfc9694">
     <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MimeLanguage"/>
@@ -56,39 +60,39 @@
     <rdfs:label xml:lang="en">RFC 9694</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:distinctMembers rdf:nodeID="A5"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#binary"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#multipartTop">
     <rdfs:label xml:lang="en">multipart</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#CompositeTopLevelType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#multipartMixed"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A8">
     <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#textTop"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#multipartRelated"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#multipartMixed"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#multipartTop"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <owl:distinctMembers rdf:nodeID="A15"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#sampleBody">
     <rdfs:label xml:lang="en">sample body</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Body"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#applicationTop"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#rfc2049">
     <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MimeLanguage"/>
     <rdfs:comment xml:lang="en">MIME Part Five, November 1996. Conformance. Pinned as references/rfc2049.html.</rdfs:comment>
     <rdfs:label xml:lang="en">RFC 2049</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#textPlain"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#rfc2978">
     <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MimeLanguage"/>
@@ -100,9 +104,21 @@
     <rdfs:label xml:lang="en">image</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#DiscreteTopLevelType"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#messageRfc822"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#applicationOctetStream"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#textTop">
     <rdfs:label xml:lang="en">text</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#DiscreteTopLevelType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#textTop"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#rfc2046">
     <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MimeLanguage"/>
@@ -117,17 +133,13 @@
     <rdfs:label xml:lang="en">message/partial</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
+  <rdf:Description rdf:nodeID="A4">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#fontTop"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#encodingQ"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:nodeID="A14"/>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A17"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#messageExternalBody"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#multipartAlternative"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#multipartAlternative">
     <mime:hasTopLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#multipartTop"/>
@@ -144,6 +156,10 @@
     <rdfs:label xml:lang="en">8bit</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#ContentTransferEncoding"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#videoTop"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#language-abox">
     <owl:versionInfo>2026-12-10</owl:versionInfo>
     <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/mime/2026-12-10/language-abox"/>
@@ -159,21 +175,17 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#language"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A17"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#encodingB"/>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#applicationPostscript"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#messageTop"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#applicationTop">
     <rdfs:label xml:lang="en">application</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#DiscreteTopLevelType"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#multipartParallel"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A21"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#messageRfc822"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#applicationPostscript">
     <mime:hasTopLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#applicationTop"/>
@@ -186,9 +198,13 @@
     <rdfs:label xml:lang="en">base64</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#ContentTransferEncoding"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A18"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#multipartDigest"/>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#textPlain"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#audioTop"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#rfc2854">
     <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MimeLanguage"/>
@@ -196,9 +212,9 @@
     <rdfs:label xml:lang="en">RFC 2854</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:nodeID="A23"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#quotedPrintable"/>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#fontTop"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#usAscii">
     <rdfs:comment xml:lang="en">The charset named by the text/plain default. The code chart is a T4 citation, not this individual.</rdfs:comment>
@@ -208,6 +224,10 @@
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#quotedPrintable">
     <rdfs:label xml:lang="en">quoted-printable</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#ContentTransferEncoding"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <owl:distinctMembers rdf:nodeID="A27"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#videoTop">
     <rdfs:label xml:lang="en">video</rdfs:label>
@@ -232,14 +252,6 @@
     <rdfs:label xml:lang="en">sample message</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Message"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#base64"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A24"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#eightBit"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#textPlain">
     <rdfs:comment xml:lang="en">RFC 6657 keeps the text/plain absent-charset default as US-ASCII. Other text subtypes are not given that default here.</rdfs:comment>
     <mime:absentCharset rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#usAscii"/>
@@ -249,12 +261,8 @@
     <rdfs:label xml:lang="en">text/plain</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:nodeID="A12"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#messageTop"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A26"/>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A25"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#imageTop"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#MimeLanguage">
@@ -262,9 +270,9 @@
     <rdfs:label xml:lang="en">MIME</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Mime"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <rdf:rest rdf:nodeID="A13"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#messagePartial"/>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#multipartAlternative"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#sampleContentType">
     <mime:namesMediaType rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#textPlain"/>
@@ -272,25 +280,9 @@
     <rdfs:label xml:lang="en">sample Content-Type</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#ContentTypeField"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#videoTop"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdf:rest rdf:nodeID="A20"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#multipartRelated"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
+  <rdf:Description rdf:nodeID="A28">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#encodingQ"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:nodeID="A22"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#binary"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <rdf:rest rdf:nodeID="A27"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#audioTop"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#base64"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#rfc2047">
     <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MimeLanguage"/>
@@ -298,11 +290,23 @@
     <rdfs:label xml:lang="en">RFC 2047</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <owl:distinctMembers rdf:nodeID="A24"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#quotedPrintable"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#rfc2387">
     <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MimeLanguage"/>
     <rdfs:comment xml:lang="en">The multipart/related registration. Pinned as references/rfc2387.html.</rdfs:comment>
     <rdfs:label xml:lang="en">RFC 2387</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#sevenBit"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#mimeConformance">
     <rdfs:comment xml:lang="en">The conformance criterion RFC 2049 states for a MIME implementation. A failure of it is a situation, not a further class.</rdfs:comment>
@@ -316,15 +320,15 @@
     <rdfs:label xml:lang="en">multipart/related</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#applicationTop"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#rfc6838">
     <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MimeLanguage"/>
     <rdfs:comment xml:lang="en">Media type registration procedures, January 2013. A constituent of BCP 13. Pinned as references/rfc6838.html.</rdfs:comment>
     <rdfs:label xml:lang="en">RFC 6838</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#applicationOctetStream"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#audioTop">
     <rdfs:label xml:lang="en">audio</rdfs:label>
@@ -339,14 +343,6 @@
     <rdfs:label xml:lang="en">font</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#TopLevelType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:nodeID="A25"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#multipartTop"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <owl:distinctMembers rdf:nodeID="A16"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#messageExternalBody">
     <mime:hasTopLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#messageTop"/>
     <mime:subtypeName>external-body</mime:subtypeName>
@@ -354,9 +350,9 @@
     <rdfs:label xml:lang="en">message/external-body</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <owl:distinctMembers rdf:nodeID="A8"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#messagePartial"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#messageRfc822">
     <mime:hasTopLevel rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#messageTop"/>
@@ -388,6 +384,10 @@
     <mime:typeName>multipart</mime:typeName>
     <rdfs:label xml:lang="en">multipart/mixed</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#multipartParallel"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#rfc4289">
     <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MimeLanguage"/>
