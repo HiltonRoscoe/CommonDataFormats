@@ -1,0 +1,127 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfa="https://hiltonroscoe.com/ns/gufo/rdfa#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:cit="https://hiltonroscoe.com/ns/gufo/citation#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#refIri">
+    <rdfs:comment xml:lang="en">T5. Editions match. IRI resolution stays in that ontology. This module does not import it and does not declare an IRI class.</rdfs:comment>
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#"/>
+    <cit:citedEdition>RFC 3987, January 2005</cit:citedEdition>
+    <rdfs:label xml:lang="en">RFC 3987</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#refDom">
+    <rdfs:comment xml:lang="en">T4. No DOM ontology is imported. Infoset and DOM extraction sections are recorded as prefix mappings of this language, not as DOM classes.</rdfs:comment>
+    <cit:citedEdition>Document Object Model (DOM) Level 1, 1 October 1998, and DOM Level 2 Core, 13 November 2000</cit:citedEdition>
+    <rdfs:label xml:lang="en">DOM</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/citation#citedEdition">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/citation#modeledBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#refXml10">
+    <rdfs:comment xml:lang="en">T2. The modeled edition is the Fifth Edition, 26 November 2008. Not an import and not a subclass.</rdfs:comment>
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#"/>
+    <cit:citedEdition>XML 1.0 Fourth Edition, 16 August 2006</cit:citedEdition>
+    <rdfs:label xml:lang="en">XML 1.0</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/iri#">
+    <cit:modeledEdition>RFC 3987, January 2005</cit:modeledEdition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#refRdf11">
+    <rdfs:comment xml:lang="en">T4. No ontology at https://hiltonroscoe.com/ns/gufo/swstack# is loaded. No graph, triple, blank node, literal, or IRI class is declared in this namespace.</rdfs:comment>
+    <cit:citedEdition>RDF 1.1 Concepts, RDF 1.1 Semantics, and RDF 1.1 XML Syntax, 25 February 2014</cit:citedEdition>
+    <rdfs:label xml:lang="en">RDF 1.1</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#refHtml5">
+    <rdfs:comment xml:lang="en">T5. Editions match. ontology/host-html.ttl imports https://hiltonroscoe.com/ns/gufo/html#elements and subclasses the HTML document and attribute.</rdfs:comment>
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/html#"/>
+    <cit:citedEdition>HTML5, W3C Recommendation, 28 October 2014</cit:citedEdition>
+    <rdfs:label xml:lang="en">HTML5</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#references">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa/2026-12-10/references"/>
+    <rdfs:comment xml:lang="en">Edition strings for the rows in docs/clause-map.md. This file is not loaded by the gate.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-RDFa citation records</dc:title>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/citation#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/citation#modeledEdition">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#">
+    <cit:modeledEdition>RDFa Core 1.1 Third Edition, RDFa Lite 1.1 Second Edition, HTML+RDFa 1.1 Second Edition, and XHTML+RDFa 1.1 Third Edition, 17 March 2015</cit:modeledEdition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/html#">
+    <cit:modeledEdition>HTML5, W3C Recommendation, 28 October 2014</cit:modeledEdition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#refOwl2">
+    <rdfs:comment xml:lang="en">T4. Vocabulary-expansion entailment is not re-axiomatized. Not an import.</rdfs:comment>
+    <cit:citedEdition>OWL 2 Web Ontology Language, Second Edition, 11 December 2012</cit:citedEdition>
+    <rdfs:label xml:lang="en">OWL 2</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#refEarlierCore">
+    <rdfs:comment xml:lang="en">T2. This ontology models the 17 March 2015 editions. The earlier recommendations are citation rows, not pinned HTML.</rdfs:comment>
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#"/>
+    <cit:citedEdition>RDFa Syntax, 14 October 2008; RDFa Core 1.1, 7 June 2012; RDFa Core 1.1 Second Edition, 22 August 2013; RDFa Lite 1.1, 7 June 2012; HTML+RDFa 1.1, 22 August 2013</cit:citedEdition>
+    <rdfs:label xml:lang="en">earlier RDFa editions</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#refXsd">
+    <rdfs:comment xml:lang="en">T4. No datatype ontology is imported. Lexical forms use xsd:string as a literal range only.</rdfs:comment>
+    <cit:citedEdition>W3C XML Schema Definition Language (XSD) 1.1 Part 2: Datatypes, 5 April 2012</cit:citedEdition>
+    <rdfs:label xml:lang="en">XSD 1.1 Datatypes</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#">
+    <cit:modeledEdition>Namespaces in XML 1.0 Third Edition, 8 December 2009</cit:modeledEdition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#refXmlns11">
+    <rdfs:comment xml:lang="en">T2. The host recommendations cite the 1.1 edition. The ontology models the 1.0 Third Edition. Not an import.</rdfs:comment>
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#"/>
+    <cit:citedEdition>Namespaces in XML 1.1 Second Edition, 16 August 2006</cit:citedEdition>
+    <rdfs:label xml:lang="en">Namespaces in XML 1.1</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#refRfc2119">
+    <rdfs:comment xml:lang="en">T4. Requirement levels stay in the markup module this spine already imports. No second level class.</rdfs:comment>
+    <cit:citedEdition>RFC 2119, March 1997</cit:citedEdition>
+    <rdfs:label xml:lang="en">RFC 2119</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#refXmlns10">
+    <rdfs:comment xml:lang="en">T5. Editions match. A CURIE is not a QName. Not an import. Alignment only.</rdfs:comment>
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#"/>
+    <cit:citedEdition>Namespaces in XML 1.0 Third Edition, 8 December 2009</cit:citedEdition>
+    <rdfs:label xml:lang="en">Namespaces in XML 1.0</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#">
+    <cit:modeledEdition>XML 1.0 Fifth Edition, 26 November 2008</cit:modeledEdition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+</rdf:RDF>

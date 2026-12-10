@@ -1,0 +1,456 @@
+<rdf:RDF
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfa="https://hiltonroscoe.com/ns/gufo/rdfa#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeRole">
+    <owl:equivalentClass rdf:nodeID="A0"/>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The role is not a relator between the attribute and the element.</rdfs:comment>
+    <cov:clauseNumber>h-attribute_roles</cov:clauseNumber>
+    <skos:definition xml:lang="en">One of the core RDFa attribute roles. The set is closed. A host language may add an attribute kind; that kind is not an extra member of this set.</skos:definition>
+    <rdfs:label xml:lang="en">attribute role</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#about">
+    <rdfs:label xml:lang="en">about</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#IncompleteTriple">
+    <cov:clauseNumber>h-s_completing_incomplete_triples</cov:clauseNumber>
+    <skos:definition xml:lang="en">A predicate recorded on an element whose object is supplied by a descendant. It is not an RDF triple.</skos:definition>
+    <rdfs:label xml:lang="en">incomplete triple</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#prefix"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#vocab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#specQuote">
+    <rdfs:comment xml:lang="en">Local fidelity annotation. Committed files contain zero triples of this property.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quotation</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#src">
+    <rdfs:label xml:lang="en">src</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#vocab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#VocabularyMapping">
+    <cov:clauseNumber>h-s_vocab_guidelines</cov:clauseNumber>
+    <skos:definition xml:lang="en">The association of a local vocabulary with the evaluation context. It is not the RDF entailment of that vocabulary.</skos:definition>
+    <rdfs:label xml:lang="en">vocabulary mapping</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#SafeCurie">
+    <cov:clauseNumber>h-general-use-of-curies-in-attributes</cov:clauseNumber>
+    <skos:definition xml:lang="en">A CURIE written so a processor can tell it from an IRI. It is still a CURIE, and it is not a term.</skos:definition>
+    <rdfs:label xml:lang="en">safe CURIE</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#Term"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#Curie"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa/2026-12-10"/>
+    <rdfs:comment xml:lang="en">RDFa Core 1.1 Third Edition and the host-language recommendations of 17 March 2015. Definitions are original wording. rdfa:specQuote is unused.</rdfs:comment>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dc:title xml:lang="en">gUFO-RDFa spine</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#inlist"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaProcessor">
+    <rdfs:comment xml:lang="en">Object, then Kind. No finer gUFO class: a processor is not a functional complex of the document, not a collection of documents, and not a quantity.</rdfs:comment>
+    <cov:clauseNumber>h-processorconf</cov:clauseNumber>
+    <skos:definition xml:lang="en">A program that reads a host document and applies the RDFa rules. It is not the walk of those rules.</skos:definition>
+    <rdfs:label xml:lang="en">RDFa processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#src"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#property"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#property"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#typeof">
+    <rdfs:label xml:lang="en">typeof</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#datatype">
+    <rdfs:label xml:lang="en">datatype</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:oneOf rdf:nodeID="A11"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#href">
+    <rdfs:label xml:lang="en">href</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaAttribute">
+    <rdfs:comment xml:lang="en">Intrinsic mode, then Kind. Not a subclass of html:Attribute.</rdfs:comment>
+    <cov:clauseNumber>h-rdfa-attributes</cov:clauseNumber>
+    <skos:definition xml:lang="en">A characteristic that inheres in one host element and carries one attribute role. It is not the element and not the lexical form.</skos:definition>
+    <rdfs:label xml:lang="en">RDFa attribute</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#HostElement"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#vocab">
+    <rdfs:label xml:lang="en">vocab</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#inlist"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#href"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#HostLanguage">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The host language is not the RDFa rule-set and not the host document.</rdfs:comment>
+    <cov:clauseNumber>h-hostlangconf</cov:clauseNumber>
+    <skos:definition xml:lang="en">A formal language that incorporates the RDFa facilities and states which attributes its content model includes.</skos:definition>
+    <rdfs:label xml:lang="en">host language</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaLanguage"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#rev">
+    <rdfs:label xml:lang="en">rev</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#about"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#inheresInAttribute">
+    <cov:clauseNumber>h-white_space</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a lexical form to the RDFa attribute that bears it.</skos:definition>
+    <rdfs:label xml:lang="en">inheres in attribute</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaAttribute"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeLexicalForm"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#rel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#ListMapping">
+    <cov:clauseNumber>h-list-generation</cov:clauseNumber>
+    <skos:definition xml:lang="en">The association, in an evaluation context, of a predicate with the elements that a list attribute gathers. It is not an RDF list.</skos:definition>
+    <rdfs:label xml:lang="en">list mapping</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaProcessing">
+    <rdfs:comment xml:lang="en">Event, then EventType. A before/after step of the sequence is not a new class. The RDF graph that step would emit is not this class.</rdfs:comment>
+    <cov:clauseNumber>h-s_sequence</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a processor walks one host element and updates the evaluation context.</skos:definition>
+    <rdfs:label xml:lang="en">RDFa processing</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaProcessor"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#datatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#content"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#content"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#about"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#resource">
+    <rdfs:label xml:lang="en">resource</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#Term">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with CURIE.</rdfs:comment>
+    <cov:clauseNumber>h-s_terms</cov:clauseNumber>
+    <skos:definition xml:lang="en">A token that a processor expands with the active vocabulary, rather than with a prefix mapping.</skos:definition>
+    <rdfs:label xml:lang="en">term</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#inheresInHost">
+    <cov:clauseNumber>h-rdfa-attributes</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an RDFa attribute to the one host element that bears it.</skos:definition>
+    <rdfs:label xml:lang="en">inheres in host element</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#HostElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaAttribute"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#resource"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaLiteDocument">
+    <rdfs:comment xml:lang="en">Role of the host-document kind. Lite is not a second language.</rdfs:comment>
+    <cov:clauseNumber>h-vocab-typeof-and-property</cov:clauseNumber>
+    <skos:definition xml:lang="en">A host document while it uses only the Lite attribute facilities: vocab, typeof, property, resource, and prefix. The same document remains a host document when it uses the rest of Core.</skos:definition>
+    <rdfs:label xml:lang="en">RDFa Lite document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#HostDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#prefix">
+    <rdfs:label xml:lang="en">prefix</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#HostElement">
+    <rdfs:comment xml:lang="en">Object, then Kind. Alignment with an XML element or an HTML element is in the alignment module. This class subclasses neither.</rdfs:comment>
+    <cov:clauseNumber>h-markup-fragments-and-rdfa</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element of a host document. RDFa attributes inhere in it. The element is not an attribute and not an RDF node.</skos:definition>
+    <rdfs:label xml:lang="en">host element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#lexicalValue">
+    <cov:clauseNumber>h-white_space</cov:clauseNumber>
+    <skos:definition xml:lang="en">The string that is the lexical form of an RDFa attribute.</skos:definition>
+    <rdfs:label xml:lang="en">lexical value</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeLexicalForm"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#src"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#rev"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#HostDocument">
+    <rdfs:comment xml:lang="en">Object, then Kind. Not a subclass of an HTML5 document: a host document may be XML+RDFa or XHTML+RDFa.</rdfs:comment>
+    <cov:clauseNumber>h-document-conformance</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document in a host language that carries RDFa markup. It is a functional complex of host elements. It is not the RDFa rule-set.</skos:definition>
+    <rdfs:label xml:lang="en">host document</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaLanguage"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#hasRole">
+    <cov:clauseNumber>h-attribute_roles</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an RDFa attribute to the one core role it plays.</skos:definition>
+    <rdfs:label xml:lang="en">has role</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeRole"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaAttribute"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#typeof"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#InitialContext">
+    <cov:clauseNumber>h-s_initialcontexts</cov:clauseNumber>
+    <skos:definition xml:lang="en">The evaluation context a host language defines before the first element is visited, including its default vocabulary and prefix mappings.</skos:definition>
+    <rdfs:label xml:lang="en">initial context</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#EvaluationContext"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeLexicalForm">
+    <rdfs:comment xml:lang="en">Quality, then Kind. The value is a string, not the attribute.</rdfs:comment>
+    <cov:clauseNumber>h-white_space</cov:clauseNumber>
+    <skos:definition xml:lang="en">The character value of an RDFa attribute, including how white space separates tokens.</skos:definition>
+    <rdfs:label xml:lang="en">attribute lexical form</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaConstraint">
+    <cov:clauseNumber>h-conformance</cov:clauseNumber>
+    <skos:definition xml:lang="en">A rule of RDFa processing or of a host-language content model. It is the same rule for every document.</skos:definition>
+    <rdfs:label xml:lang="en">RDFa constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#PrefixMapping">
+    <cov:clauseNumber>h-scoping-of-prefix-mappings</cov:clauseNumber>
+    <skos:definition xml:lang="en">A mapping from a prefix token to an IRI reference, in scope for a host element. The mapping is not a relator and not the IRI.</skos:definition>
+    <rdfs:label xml:lang="en">prefix mapping</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaLanguage">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The publication that states the rules is an object.</rdfs:comment>
+    <cov:clauseNumber>h-s_motivation</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set of RDFa Core 1.1: attributes, CURIE and term syntax, and the processing rules a host language incorporates.</skos:definition>
+    <rdfs:label xml:lang="en">RDFa language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#XmlRdfaDocument">
+    <cov:clauseNumber>h-xmlrdfaconformance</cov:clauseNumber>
+    <skos:definition xml:lang="en">A host document that is well-formed XML and carries RDFa in the way Core states for XML+RDFa.</skos:definition>
+    <rdfs:label xml:lang="en">XML+RDFa document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#HostDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#typeof"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#href"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#prefix"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#content">
+    <rdfs:label xml:lang="en">content</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#inlist">
+    <rdfs:label xml:lang="en">inlist</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#rel">
+    <rdfs:label xml:lang="en">rel</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaRecommendation">
+    <cov:clauseNumber>w3c-recommendation-17-march-2015</cov:clauseNumber>
+    <skos:definition xml:lang="en">A W3C Recommendation that states RDFa Core 1.1 or a host-language RDFa recommendation of 17 March 2015.</skos:definition>
+    <rdfs:label xml:lang="en">RDFa recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#ConformingProcessor">
+    <rdfs:comment xml:lang="en">Role of the processor kind. Anti-rigid.</rdfs:comment>
+    <cov:clauseNumber>h-processorconf</cov:clauseNumber>
+    <skos:definition xml:lang="en">An RDFa processor while it makes the mandatory facilities available to an application. The same program is still a processor when that claim is not under test.</skos:definition>
+    <rdfs:label xml:lang="en">conforming RDFa processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaProcessor"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#rel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#property">
+    <rdfs:label xml:lang="en">property</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <owl:distinctMembers rdf:nodeID="A21"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#datatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#resource"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaViolation">
+    <rdfs:comment xml:lang="en">Situation, then SituationType. The processor graph that reports the situation is not this class.</rdfs:comment>
+    <cov:clauseNumber>h-processor-status</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which an RDFa constraint fails of a host document or a processor.</skos:definition>
+    <rdfs:label xml:lang="en">RDFa violation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#EvaluationContext">
+    <rdfs:comment xml:lang="en">Situation, then SituationType. The context is not the processor and not the host element.</rdfs:comment>
+    <cov:clauseNumber>h-evaluation-context</cov:clauseNumber>
+    <skos:definition xml:lang="en">The situation of one processing step: the current base, parent subject, parent object, language, incomplete triples, list mappings, and local vocabulary.</skos:definition>
+    <rdfs:label xml:lang="en">evaluation context</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#Curie">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Alignment with a QName is in the alignment module. This class does not import that ontology and is not a subclass of it.</rdfs:comment>
+    <cov:clauseNumber>h-s_curies</cov:clauseNumber>
+    <skos:definition xml:lang="en">A compact expression that a processor expands with a prefix mapping. It is not a term.</skos:definition>
+    <rdfs:label xml:lang="en">CURIE</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#Term"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#rev"/>
+  </rdf:Description>
+</rdf:RDF>

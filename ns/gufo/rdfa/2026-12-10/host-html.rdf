@@ -1,0 +1,57 @@
+<rdf:RDF
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:html="https://hiltonroscoe.com/ns/gufo/html#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfa="https://hiltonroscoe.com/ns/gufo/rdfa#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#HtmlRdfaDocument">
+    <rdfs:comment xml:lang="en">Object, then SubKind. Both parents are kinds of functional complex.</rdfs:comment>
+    <cov:clauseNumber>h-document-conformance</cov:clauseNumber>
+    <skos:definition xml:lang="en">A host document that is an HTML5 document and carries RDFa markup under HTML+RDFa 1.1.</skos:definition>
+    <rdfs:label xml:lang="en">HTML+RDFa document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#HostDocument"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#HtmlDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#HtmlHostElement">
+    <cov:clauseNumber>h-processing-rdfa-attributes</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element of an HTML+RDFa document. It is an HTML element and a host element.</skos:definition>
+    <rdfs:label xml:lang="en">HTML host element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#HostElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#Element"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#HtmlRdfaAttribute">
+    <rdfs:comment xml:lang="en">Intrinsic mode, then SubKind. The HTML5 syntax extensions for RDFa attributes are this class, not a second attribute kind in the core role enumeration.</rdfs:comment>
+    <cov:clauseNumber>h-extensions-to-the-html5-syntax</cov:clauseNumber>
+    <skos:definition xml:lang="en">An RDFa attribute that inheres in an element of an HTML+RDFa document. It is an HTML attribute and an RDFa attribute.</skos:definition>
+    <rdfs:label xml:lang="en">HTML+RDFa attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaAttribute"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/html#Attribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#host-html">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa/2026-12-10/host-html"/>
+    <rdfs:comment xml:lang="en">HTML+RDFa 1.1 Second Edition, 17 March 2015, narrowed onto HTML5, 28 October 2014.</rdfs:comment>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dc:title xml:lang="en">gUFO-RDFa HTML host</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/html#elements"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>

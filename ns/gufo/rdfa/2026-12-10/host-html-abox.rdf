@@ -1,0 +1,36 @@
+<rdf:RDF
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:html="https://hiltonroscoe.com/ns/gufo/html#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfa="https://hiltonroscoe.com/ns/gufo/rdfa#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#sampleVocab">
+    <rdfs:label xml:lang="en">sample vocab attribute</rdfs:label>
+    <html:inheresInElement rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#sampleHtmlElement"/>
+    <rdfa:inheresInHost rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#sampleHtmlElement"/>
+    <rdfa:hasRole rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#vocab"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#HtmlRdfaAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#sampleHtmlElement">
+    <rdfs:label xml:lang="en">sample HTML host element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#HtmlHostElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#host-html-abox">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa/2026-12-10/host-html-abox"/>
+    <rdfs:comment xml:lang="en">One HTML+RDFa document, element, and attribute. The attribute inheres in the element both as a host element and as an HTML element.</rdfs:comment>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dc:title xml:lang="en">gUFO-RDFa HTML host examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#host-html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#sampleHtmlDocument">
+    <rdfs:label xml:lang="en">sample HTML+RDFa document</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#HtmlRdfaDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>

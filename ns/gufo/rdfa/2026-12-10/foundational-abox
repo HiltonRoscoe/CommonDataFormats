@@ -1,0 +1,75 @@
+<rdf:RDF
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfa="https://hiltonroscoe.com/ns/gufo/rdfa#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#sampleCurie">
+    <rdfs:label xml:lang="en">sample CURIE</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#Curie"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#sampleLexical">
+    <rdfs:label xml:lang="en">sample lexical form</rdfs:label>
+    <rdfa:lexicalValue>https://example.org/subject</rdfa:lexicalValue>
+    <rdfa:inheresInAttribute rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#sampleAbout"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#AttributeLexicalForm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#sampleDocument">
+    <rdfs:label xml:lang="en">sample host document</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#HostDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#sampleLite">
+    <rdfs:label xml:lang="en">sample Lite document</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaLiteDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#sampleElement">
+    <rdfs:label xml:lang="en">sample host element</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#HostElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#sampleInitial">
+    <rdfs:label xml:lang="en">sample initial context</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#InitialContext"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#rdfaCoreRecommendation">
+    <rdfs:label xml:lang="en">RDFa Core 1.1 Third Edition</rdfs:label>
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#rdfaCoreLanguage"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaRecommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#sampleProcessor">
+    <rdfs:label xml:lang="en">sample conforming processor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#ConformingProcessor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#sampleTerm">
+    <rdfs:label xml:lang="en">sample term</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#Term"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#rdfaCoreLanguage">
+    <rdfs:label xml:lang="en">RDFa Core 1.1</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#sampleSafeCurie">
+    <rdfs:label xml:lang="en">sample safe CURIE</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#SafeCurie"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#sampleAbout">
+    <rdfs:label xml:lang="en">sample about attribute</rdfs:label>
+    <rdfa:inheresInHost rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#sampleElement"/>
+    <rdfa:hasRole rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#about"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#RdfaAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/rdfa#foundational-abox">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa/2026-12-10/foundational-abox"/>
+    <rdfs:comment xml:lang="en">Examples of the spine. Not a second model of the language.</rdfs:comment>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dc:title xml:lang="en">gUFO-RDFa spine examples</dc:title>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/rdfa#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>
