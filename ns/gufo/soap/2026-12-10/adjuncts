@@ -1,0 +1,338 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:infoset="https://hiltonroscoe.com/ns/gufo/infoset#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:soap="https://hiltonroscoe.com/ns/gufo/soap#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#DataGraph">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#Envelope"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>2-3-values</cov:clauseNumber>
+    <skos:definition xml:lang="en">A directed graph of nodes and labeled edges in the SOAP data model. It is not an element information item.</skos:definition>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#GraphNode"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The encoding that writes the graph as elements is soap:EncodingRun.</rdfs:comment>
+    <rdfs:label xml:lang="en">SOAP data graph</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#SingleReferenceNode">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2-2-1-single-and-multi-reference-nodes</cov:clauseNumber>
+    <skos:definition xml:lang="en">A graph node that is the target of at most one edge.</skos:definition>
+    <rdfs:label xml:lang="en">single-reference node</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#GraphNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#Encoding">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4-2-3-soap-encoding-restriction</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set that relates a SOAP data graph to element information items. It is not the graph and not the run that applies it.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP encoding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#RpcInvocation">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#Fault"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4-2-1-rpc-invocation</cov:clauseNumber>
+    <skos:definition xml:lang="en">A body child that carries the call structured by the RPC convention.</skos:definition>
+    <rdfs:label xml:lang="en">RPC invocation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#BodyChild"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#ArrayValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#MultiReferenceNode">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2-2-1-single-and-multi-reference-nodes</cov:clauseNumber>
+    <skos:definition xml:lang="en">A graph node that is the target of more than one edge, or that is identified so that it can be.</skos:definition>
+    <rdfs:label xml:lang="en">multi-reference node</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SingleReferenceNode"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#GraphNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#SimpleValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The schema type name of the 28 October 2004 datatype edition is not declared here.</rdfs:comment>
+    <cov:clauseNumber>3-1-2-encoding-simple-values</cov:clauseNumber>
+    <skos:definition xml:lang="en">A graph node that carries one lexical value and does not itself have outbound edges.</skos:definition>
+    <rdfs:label xml:lang="en">simple value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#GraphNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#EncodingRun">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The mapping steps and the 2004 datatype edition are not this event.</rdfs:comment>
+    <cov:clauseNumber>3-1-1-encoding-graph-edges-and-nodes</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a SOAP data graph is written as element information items, or read back from them.</skos:definition>
+    <rdfs:label xml:lang="en">encoding run</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#NodeTypeAttribute">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3-1-7-nodetype-attribute-information-item</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute information item that says whether an encoded node is a simple value, a struct, or an array.</skos:definition>
+    <rdfs:label xml:lang="en">nodeType attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#GraphNode">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2-3-values</cov:clauseNumber>
+    <skos:definition xml:lang="en">A node of a SOAP data graph. It is a simple value, a struct, or an array.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP graph node</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#Envelope"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SimpleValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#RequestResponseExchange">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. Also an instance of soap:MessageExchangePattern, and a subclass of soap:MessageExchange. The state table is not this class.</rdfs:comment>
+    <cov:clauseNumber>6-2-1-soap-feature-name</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a requesting node sends a message and a responding node returns a message.</skos:definition>
+    <rdfs:label xml:lang="en">request-response exchange</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#MessageExchange"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#MessageExchangePattern"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#ItemTypeAttribute">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom of an attribute information item is false of this class.</rdfs:comment>
+    <cov:clauseNumber>3-1-4-1-itemtype-attribute-information-item</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute information item that names the item type of an array.</skos:definition>
+    <rdfs:label xml:lang="en">itemType attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#HttpBinding">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The HTTP state tables and RFC 2616 are not this class.</rdfs:comment>
+    <cov:clauseNumber>7-2-binding-name</cov:clauseNumber>
+    <skos:definition xml:lang="en">The protocol binding that carries SOAP messages in HTTP.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP HTTP binding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#ProtocolBinding"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#RpcResponse">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4-2-2-rpc-response</cov:clauseNumber>
+    <skos:definition xml:lang="en">A body child that carries the result structured by the RPC convention.</skos:definition>
+    <rdfs:label xml:lang="en">RPC response</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#BodyChild"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#ArrayValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3-1-3-encoding-compound-values</cov:clauseNumber>
+    <skos:definition xml:lang="en">A compound graph node whose outbound edges are distinguished by position.</skos:definition>
+    <rdfs:label xml:lang="en">array value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#GraphNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#RefAttribute">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The same item is not an id attribute. Sameness of values across a document is not stated here.</rdfs:comment>
+    <cov:clauseNumber>3-1-5-2-ref-attribute-information-item</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute information item that points at the identifier of an encoded element.</skos:definition>
+    <rdfs:label xml:lang="en">ref attribute</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#IdAttribute"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#ArraySizeAttribute">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The asterisk grammar of the size list is not a class.</rdfs:comment>
+    <cov:clauseNumber>section</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute information item that carries the size list of an array.</skos:definition>
+    <rdfs:label xml:lang="en">arraySize attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#StructValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#RpcConvention">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4-2-3-soap-encoding-restriction</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set that uses the data graph and the encoding for a remote call and its response.</skos:definition>
+    <rdfs:label xml:lang="en">RPC convention</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:members rdf:nodeID="A1"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#WebMethodFeature">
+    <cov:clauseNumber>6-4-1-soap-feature-name</cov:clauseNumber>
+    <skos:definition xml:lang="en">The feature that names the Web method of a request.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP web method feature</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#adjuncts">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/soap/2026-12-09/adjuncts"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/soap/2026-12-10/adjuncts"/>
+    <rdfs:comment xml:lang="en">
+        Part 2. The graph and its nodes are abstract individuals.
+        An edge is an abstract individual, not a relator: the nodes are not endurants.
+        Encoding and the RPC convention are rule-sets.
+        EncodingRun is an event. RequestResponseExchange and ResponseExchange
+        are events and instances of the exchange pattern.
+        WebMethodFeature and ActionFeature are feature individuals.
+        HttpBinding is a protocol binding. Contexts are situations.
+        FeatureProperty is an abstract individual.
+    </rdfs:comment>
+    <rdfs:label xml:lang="en">SOAP adjuncts</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#hasLabel">
+    <skos:definition xml:lang="en">Relates an edge to its label.</skos:definition>
+    <rdfs:label xml:lang="en">has label</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#EdgeLabel"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#GraphEdge"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#FeatureProperty">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5-1-1-properties</cov:clauseNumber>
+    <skos:definition xml:lang="en">A named slot in the convention for describing features and bindings. It is not a quality of a node.</skos:definition>
+    <rdfs:label xml:lang="en">feature property</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#StructValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3-1-3-encoding-compound-values</cov:clauseNumber>
+    <skos:definition xml:lang="en">A compound graph node whose outbound edges have distinct labels.</skos:definition>
+    <rdfs:label xml:lang="en">struct value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#GraphNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#RpcFault">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4-4-rpc-faults</cov:clauseNumber>
+    <skos:definition xml:lang="en">A fault used when an RPC convention fails.</skos:definition>
+    <rdfs:label xml:lang="en">RPC fault</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#Fault"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#ResponseExchange">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. Also an instance of soap:MessageExchangePattern, and a subclass of soap:MessageExchange.</rdfs:comment>
+    <cov:clauseNumber>6-3-1-soap-feature-name</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a response message is returned for a non-SOAP request.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP-response exchange</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#MessageExchange"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#MessageExchangePattern"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#edgeSource">
+    <skos:definition xml:lang="en">Relates an edge to the node it leaves.</skos:definition>
+    <rdfs:label xml:lang="en">edge source</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#GraphNode"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#GraphEdge"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#EdgeLabel">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2-1-1-edge-labels</cov:clauseNumber>
+    <skos:definition xml:lang="en">The name on a graph edge. A struct uses distinct labels. An array may repeat a label and still distinguish positions.</skos:definition>
+    <rdfs:label xml:lang="en">edge label</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#ActionFeature">
+    <cov:clauseNumber>6-5-1-soap-feature-name</cov:clauseNumber>
+    <skos:definition xml:lang="en">The feature that carries an action identifier for a message.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP action feature</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#SoapFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#EnvironmentContext">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
+    <cov:clauseNumber>5-1-2-2-environment-context</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation that holds property values outside a single message exchange.</skos:definition>
+    <rdfs:label xml:lang="en">environment context</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#edgeTarget">
+    <skos:definition xml:lang="en">Relates an edge to the node it enters.</skos:definition>
+    <rdfs:label xml:lang="en">edge target</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#GraphNode"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#GraphEdge"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#GraphEdge">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not a relator: the ends are abstract nodes, not endurants.</rdfs:comment>
+    <cov:clauseNumber>2-1-1-edge-labels</cov:clauseNumber>
+    <skos:definition xml:lang="en">A directed connection from one graph node to another, carrying one label.</skos:definition>
+    <rdfs:label xml:lang="en">SOAP graph edge</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#DecodingFailure">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
+    <cov:clauseNumber>3-2-decoding-faults</cov:clauseNumber>
+    <skos:definition xml:lang="en">A processing failure that occurs while reading an encoded graph.</skos:definition>
+    <rdfs:label xml:lang="en">decoding failure</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/soap#ProcessingFailure"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#IdAttribute">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3-1-5-1-id-attribute-information-item</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute information item that assigns an identifier to an encoded element.</skos:definition>
+    <rdfs:label xml:lang="en">id attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#AttributeInformationItem"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/soap#MessageExchangeContext">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
+    <cov:clauseNumber>5-1-2-1-message-exchange-context</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation that holds the property values of one message exchange.</skos:definition>
+    <rdfs:label xml:lang="en">message exchange context</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
