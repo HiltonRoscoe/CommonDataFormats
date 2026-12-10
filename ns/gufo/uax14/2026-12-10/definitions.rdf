@@ -14,12 +14,8 @@
     <rdfs:label xml:lang="en">LD10 prohibited break</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#DefinedTerm"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld2"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#SpacingBreak">
-    <owl:equivalentClass rdf:nodeID="A2"/>
+    <owl:equivalentClass rdf:nodeID="A0"/>
     <cov:clauseNumber>2-definitions</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Direct and indirect are the two readings defined for that distinction. They are not a fourth rule mark.</rdfs:comment>
     <skos:definition xml:lang="en">A permitted or refused opportunity distinguished by whether the two classes are adjacent or separated by spaces.</skos:definition>
@@ -28,34 +24,62 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld1"/>
+  </rdf:Description>
   <rdf:Description rdf:nodeID="A3">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#indirectBreak"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A4">
-    <owl:oneOf rdf:nodeID="A5"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld3"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A6">
     <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#mandatoryBreak"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:members rdf:nodeID="A11"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld7"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#allowedBreak">
     <rdfs:comment xml:lang="en">The mark for a position where a break is permitted.</rdfs:comment>
     <rdfs:label xml:lang="en">permitted break</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#RuleSymbol"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld1"/>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld8"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#mandatoryBreak"/>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#RuleSymbol"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld3"/>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#directBreak"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <owl:members rdf:nodeID="A18"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#prohibitedBreak"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#definitions">
     <owl:versionInfo>2026-12-10</owl:versionInfo>
@@ -87,33 +111,33 @@ UAX #9, UTS #55, UTS #35, CLDR, UTS #10, UAX #53, and UTN #54 are mentioned and 
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:nodeID="A12"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld2"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:nodeID="A14"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#RuleSymbol"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#ld6">
     <rdfs:comment xml:lang="en">The characters that share one value of the line breaking property.</rdfs:comment>
     <rdfs:label xml:lang="en">LD6 line breaking class</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#DefinedTerm"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A15"/>
+  <rdf:Description rdf:nodeID="A21">
+    <owl:oneOf rdf:nodeID="A22"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A27"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#prohibitedBreak"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A17"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld5"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#indirectBreak"/>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#mandatoryBreak"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#DefinedTerm">
-    <owl:equivalentClass rdf:nodeID="A4"/>
+    <owl:equivalentClass rdf:nodeID="A21"/>
     <cov:clauseNumber>2-definitions</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. This revision defines eleven terms and no twelfth. The set is closed. A term is not a line breaking class and not a numbered rule.</rdfs:comment>
     <skos:definition xml:lang="en">An abstract individual that names one term defined for this annex.</skos:definition>
@@ -122,70 +146,74 @@ UAX #9, UTS #55, UTS #35, CLDR, UTS #10, UAX #53, and UTN #54 are mentioned and 
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdf:rest rdf:nodeID="A20"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld7"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld8"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#indirectBreak">
     <rdfs:comment xml:lang="en">An opportunity between two classes only when at least one space stands between them.</rdfs:comment>
     <rdfs:label xml:lang="en">indirect break</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#SpacingBreak"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A22"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld8"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <rdf:rest rdf:nodeID="A24"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld6"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:oneOf rdf:nodeID="A25"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
+  <rdf:Description rdf:nodeID="A28">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#allowedBreak"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld11"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld10"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld4"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#ld1">
     <rdfs:comment xml:lang="en">How much text fits the width that remains on one line.</rdfs:comment>
     <rdfs:label xml:lang="en">LD1 line fitting</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#DefinedTerm"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#SpacingBreak"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#DefinedTerm"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#ld5">
     <rdfs:comment xml:lang="en">The enumerated character property whose values classify characters for this algorithm.</rdfs:comment>
     <rdfs:label xml:lang="en">LD5 line breaking property</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#DefinedTerm"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A32"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld8"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#ld9">
     <rdfs:comment xml:lang="en">An opportunity between two classes only when at least one space stands between them.</rdfs:comment>
     <rdfs:label xml:lang="en">LD9 indirect break</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#DefinedTerm"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <rdf:rest rdf:nodeID="A28"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#directBreak"/>
-  </rdf:Description>
   <rdf:Description rdf:about="http://purl.org/dc/terms/license">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <rdf:rest rdf:nodeID="A13"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#DefinedTerm"/>
+  <rdf:Description rdf:nodeID="A34">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A35"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld9"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A30">
-    <rdf:rest rdf:nodeID="A31"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#mandatoryBreak"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#RuleSymbol">
-    <owl:equivalentClass rdf:nodeID="A32"/>
+    <owl:equivalentClass rdf:nodeID="A36"/>
     <cov:clauseNumber>2-definitions</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The three marks are a required break, a refused break, and a permitted break. Direct and indirect breaks are not these marks.</rdfs:comment>
     <skos:definition xml:lang="en">One of the three marks a numbered rule uses to say whether a position breaks.</skos:definition>
@@ -194,37 +222,33 @@ UAX #9, UTS #55, UTS #35, CLDR, UTS #10, UAX #53, and UTN #54 are mentioned and 
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#allowedBreak"/>
+  <rdf:Description rdf:nodeID="A37">
+    <owl:members rdf:nodeID="A31"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A33">
-    <rdf:rest rdf:nodeID="A23"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld5"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A34">
-    <rdf:rest rdf:nodeID="A35"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld10"/>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A34"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld2"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#directBreak">
     <rdfs:comment xml:lang="en">An opportunity between two classes that stand next to each other.</rdfs:comment>
     <rdfs:label xml:lang="en">direct break</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#SpacingBreak"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#allowedBreak"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#mandatoryBreak">
     <rdfs:comment xml:lang="en">The mark for a position where a break is required.</rdfs:comment>
     <rdfs:label xml:lang="en">required break</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#RuleSymbol"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A32">
-    <owl:oneOf rdf:nodeID="A30"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld2"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A31">
-    <rdf:rest rdf:nodeID="A26"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#prohibitedBreak"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A35">
+  <rdf:Description rdf:nodeID="A38">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld11"/>
   </rdf:Description>
@@ -233,81 +257,57 @@ UAX #9, UTS #55, UTS #35, CLDR, UTS #10, UAX #53, and UTN #54 are mentioned and 
     <rdfs:label xml:lang="en">LD4 line breaking</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#DefinedTerm"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A36">
-    <owl:members rdf:nodeID="A37"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#ld8">
     <rdfs:comment xml:lang="en">An opportunity between two classes that stand next to each other.</rdfs:comment>
     <rdfs:label xml:lang="en">LD8 direct break</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#DefinedTerm"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#indirectBreak"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
+  <rdf:Description rdf:nodeID="A35">
     <rdf:rest rdf:nodeID="A38"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld10"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:nodeID="A18"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#directBreak"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A37">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld1"/>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#allowedBreak"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#ld11">
     <rdfs:comment xml:lang="en">A language-specific opportunity added inside a word. It is not one of the numbered rules.</rdfs:comment>
     <rdfs:label xml:lang="en">LD11 hyphenation</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#DefinedTerm"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#SpacingBreak"/>
+  <rdf:Description rdf:nodeID="A36">
+    <owl:oneOf rdf:nodeID="A6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A39">
-    <owl:members rdf:nodeID="A8"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld6"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A33"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld4"/>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:oneOf rdf:nodeID="A39"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#prohibitedBreak">
     <rdfs:comment xml:lang="en">The mark for a position where a break is refused.</rdfs:comment>
     <rdfs:label xml:lang="en">refused break</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#RuleSymbol"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:nodeID="A34"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld9"/>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld6"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:nodeID="A21"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld7"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A38">
-    <rdf:rest rdf:nodeID="A16"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld4"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld10"/>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#indirectBreak"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#ld3">
     <rdfs:comment xml:lang="en">A position where a line is allowed to end.</rdfs:comment>
     <rdfs:label xml:lang="en">LD3 line break opportunity</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#DefinedTerm"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A40">
-    <owl:members rdf:nodeID="A29"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  <rdf:Description rdf:nodeID="A39">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#directBreak"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#ld7"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax14#ld7">
     <rdfs:comment xml:lang="en">A forced break after a character whose class requires one.</rdfs:comment>
@@ -315,7 +315,7 @@ UAX #9, UTS #55, UTS #35, CLDR, UTS #10, UAX #53, and UTN #54 are mentioned and 
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uax14#DefinedTerm"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A41">
-    <owl:members rdf:nodeID="A27"/>
+    <owl:members rdf:nodeID="A1"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
 </rdf:RDF>
