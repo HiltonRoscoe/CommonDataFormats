@@ -1,0 +1,364 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:utf8="https://hiltonroscoe.com/ns/gufo/utf8#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#hexOctets">
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#OctetSequence"/>
+    <skos:definition xml:lang="en">The uppercase hexadecimal lexical form of an octet sequence, two digits per octet, with no separators.</skos:definition>
+    <rdfs:label xml:lang="en">hexadecimal octets</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#UnicodeScalarValue">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A character number from U+0000 through U+10FFFF that is not reserved as a UTF-16 surrogate.</skos:definition>
+    <rdfs:label xml:lang="en">Unicode scalar value</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#Utf8"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#ZeroWidthReading">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which U+FEFF is read as a zero-width no-break space.</skos:definition>
+    <rdfs:label xml:lang="en">zero-width reading</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#WellFormedUtf8Sequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#Utf8Character">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">The well-formed octet sequence of exactly one scalar value.</skos:definition>
+    <rdfs:label xml:lang="en">UTF-8 character</rdfs:label>
+    <owl:disjointUnionOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#WellFormedUtf8Sequence"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#FourOctetCharacter">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A scalar value above U+FFFF encoded in four octets, and not above U+10FFFF.</skos:definition>
+    <rdfs:label xml:lang="en">four-octet character</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#Utf8Character"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#UnicodeScalarValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#IllFormedUtf8Sequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#SurrogateCodePoint"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#Cesu8SupplementaryEncoding">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The cited compatibility scheme is not this encoding form.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A pair of three-octet surrogate patterns used for a character above U+FFFF by a compatibility scheme that encodes UTF-16 code units. That pair is not a well-formed sequence of the character.</skos:definition>
+    <rdfs:label xml:lang="en">CESU-8 supplementary encoding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#IllFormedUtf8Sequence"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#OctetSequence">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#SurrogateCodePoint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#UnicodeScalarValue"/>
+    <skos:definition xml:lang="en">A finite sequence of octets, named by the uppercase hexadecimal form of those octets. It is the byte string, not the character number a well-formed string may represent.</skos:definition>
+    <owl:disjointUnionOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#Utf8"/>
+    <rdfs:label xml:lang="en">octet sequence</rdfs:label>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#well-formedness">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdfs:comment xml:lang="en">
+        Well-formedness constraints of RFC 3629 that OWL 2 DL can state.
+        The octet syntax that OWL cannot count is the SHACL shape
+        utf8:WellFormedOctetShape. The bit-distribution procedure that
+        converts a character number to octets is not axiomatized.
+    </rdfs:comment>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8/2026-12-10/well-formedness"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#requirement-levels"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8/2026-12-09/well-formedness"/>
+    <rdfs:label xml:lang="en">UTF-8 well-formedness</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#IllFormedUtf8Sequence">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">An octet sequence that does not match the UTF-8 syntax.</skos:definition>
+    <rdfs:label xml:lang="en">ill-formed UTF-8 sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#OctetSequence"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#IllFormedSequenceViolation">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
+    <cov:clauseNumber>10</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which an ill-formed octet sequence is presented where a well-formed UTF-8 sequence is required.</skos:definition>
+    <rdfs:label xml:lang="en">ill-formed sequence violation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#FourOctetCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#OneOctetCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#ThreeOctetCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#codePoint">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:nodeID="A9"/>
+    <skos:definition xml:lang="en">The uppercase hexadecimal character number, with no U+ prefix.</skos:definition>
+    <rdfs:label xml:lang="en">code point</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#TwoOctetCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#NonInitialFeoffRule">
+    <skos:definition xml:lang="en">A U+FEFF that is not the first character of a stream is read as a zero-width no-break space. It is not read as a signature. The two readings of one occurrence are disjoint.</skos:definition>
+    <rdfs:label xml:lang="en">non-initial U+FEFF rule</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The rule is not the octet sequence EF BB BF.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:subClassOf rdf:nodeID="A10"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#Utf8"/>
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#OctetSequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#WellFormedUtf8Sequence">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">An octet sequence that matches the UTF-8 syntax. Each character uses one to four octets, in the shortest form, inside the scalar-value range, and never a surrogate.</skos:definition>
+    <rdfs:label xml:lang="en">well-formed UTF-8 sequence</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#IllFormedUtf8Sequence"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#OctetSequence"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#InvalidSequenceRejection">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Requirement level: absolute requirement, from the imported BCP 14 module.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A decoder must not accept an ill-formed octet sequence as a character. Overlong forms, surrogate encodings, and numbers above the scalar-value maximum are ill-formed.</skos:definition>
+    <rdfs:label xml:lang="en">invalid-sequence rejection</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#WellFormednessConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#WellFormednessConstraint">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A rule of the UTF-8 syntax. The same rule applies to every octet sequence. The rule is not itself an octet sequence.</skos:definition>
+    <rdfs:label xml:lang="en">UTF-8 well-formedness constraint</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#OctetSequence"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#Utf8"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#ScalarRangeConstraint">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Only character numbers from U+0000 through U+10FFFF are encoded. A number above that range has no well-formed sequence.</skos:definition>
+    <rdfs:label xml:lang="en">scalar-value range</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#WellFormednessConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#Utf8">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The rule-set, not an octet sequence.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">The encoding form that pairs Unicode scalar values with octet sequences under the syntax of this memo. The publication that states the form is a separate object.</skos:definition>
+    <rdfs:label xml:lang="en">UTF-8</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#ByteOrderMark">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <skos:definition xml:lang="en">The three-octet sequence of U+FEFF. In this encoding form that sequence is EF BB BF. It is a well-formed character, not a second encoding form.</skos:definition>
+    <rdfs:label xml:lang="en">UTF-8 byte order mark</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#ThreeOctetCharacter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#TwoOctetCharacter">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A scalar value encoded in the shortest two-octet form. The lead octet is not an overlong lead.</skos:definition>
+    <rdfs:label xml:lang="en">two-octet character</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#FourOctetCharacter"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#ThreeOctetCharacter"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#Utf8Character"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#ThreeOctetCharacter">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A scalar value encoded in the shortest three-octet form, excluding a surrogate.</skos:definition>
+    <rdfs:label xml:lang="en">three-octet character</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#FourOctetCharacter"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#Utf8Character"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#OneOctetCharacter">
+    <skos:definition xml:lang="en">A scalar value from U+0000 through U+007F, encoded as the single octet of that value.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <rdfs:label xml:lang="en">one-octet character</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#Utf8Character"/>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#FourOctetCharacter"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#TwoOctetCharacter"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#ThreeOctetCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#SignatureReading">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which an initial U+FEFF is read as an encoding signature rather than as a zero-width no-break space.</skos:definition>
+    <rdfs:label xml:lang="en">signature reading</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#ZeroWidthReading"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#SurrogateExclusionConstraint">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Code points reserved for UTF-16 surrogates are not encoded. A sequence that would produce one is ill-formed.</skos:definition>
+    <rdfs:label xml:lang="en">surrogate exclusion</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#WellFormednessConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#ShortestFormConstraint">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Each scalar value has one well-formed octet sequence. A longer encoding of the same number is ill-formed.</skos:definition>
+    <rdfs:label xml:lang="en">shortest form</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#WellFormednessConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#charsetLabel">
+    <cov:clauseNumber>8</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#Utf8"/>
+    <skos:definition xml:lang="en">The MIME charset parameter value that labels text encoded in this form. The label carries no version of the character repertoire.</skos:definition>
+    <rdfs:label xml:lang="en">charset label</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#SurrogateEncoding">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An octet sequence whose bytes are the three-octet pattern of a surrogate code point. It is not well-formed.</skos:definition>
+    <rdfs:label xml:lang="en">surrogate encoding</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#OutOfRangeEncoding"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#IllFormedUtf8Sequence"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#encodes">
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#UnicodeScalarValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#Utf8Character"/>
+    <skos:definition xml:lang="en">Links one well-formed character encoding in the examples to the scalar value it represents. It does not compute the conversion for an arbitrary number.</skos:definition>
+    <rdfs:label xml:lang="en">encodes</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#OutOfRangeEncoding">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>12</cov:clauseNumber>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An octet sequence for a number above U+10FFFF, including a five-octet or six-octet sequence from the obsoleted form. It is not well-formed.</skos:definition>
+    <rdfs:label xml:lang="en">out-of-range encoding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#IllFormedUtf8Sequence"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:unionOf rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#SurrogateCodePoint">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A code point reserved for a UTF-16 surrogate. It is not a scalar value, and this encoding form does not encode it.</skos:definition>
+    <rdfs:label xml:lang="en">surrogate code point</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#Utf8"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#UnicodeScalarValue"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/utf8#OverlongEncoding">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An octet sequence that uses more octets than the shortest form of a scalar value. It is not well-formed.</skos:definition>
+    <rdfs:label xml:lang="en">overlong encoding</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#OutOfRangeEncoding"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#SurrogateEncoding"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/utf8#IllFormedUtf8Sequence"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
