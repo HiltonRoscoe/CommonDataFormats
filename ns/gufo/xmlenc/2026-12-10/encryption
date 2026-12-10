@@ -1,0 +1,383 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xmldsig#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:j.1="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:j.2="https://hiltonroscoe.com/ns/gufo/xmlenc#"
+    xmlns:j.3="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:c14n="https://hiltonroscoe.com/ns/gufo/c14n#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#DerivedKeyElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedTypeElement">
+    <cov:clauseNumber>sec-EncryptedType</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The element is not the encryption event and not the ciphertext quality.</rdfs:comment>
+    <skos:definition xml:lang="en">The abstract element type shared by encrypted data and an encrypted key. It carries a method, optional key information, cipher data, and optional properties.</skos:definition>
+    <rdfs:label xml:lang="en">EncryptedType element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionSyntaxElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#ReferenceListElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionApplication">
+    <cov:clauseNumber>sec-Conformance</cov:clauseNumber>
+    <cov:clauseNumber>sec-Editorial</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Kind. A program is not an event.</rdfs:comment>
+    <skos:definition xml:lang="en">An implementation that can encrypt and decrypt for the algorithms this Recommendation requires. The application is not the encryption event.</skos:definition>
+    <rdfs:label xml:lang="en">encryption application</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionNamespace">
+    <cov:clauseNumber>sec-Versions</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not an expanded-name class from the Namespaces ontology, which this module does not import.</rdfs:comment>
+    <skos:definition xml:lang="en">A namespace URI that this Recommendation assigns to encryption syntax or to algorithm identifiers it controls.</skos:definition>
+    <rdfs:label xml:lang="en">encryption namespace</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#ReferenceListElement">
+    <cov:clauseNumber>sec-ReferenceList</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The list is not a second key class.</rdfs:comment>
+    <skos:definition xml:lang="en">The element that lists data references and key references identifying what an encrypted key is used for.</skos:definition>
+    <rdfs:label xml:lang="en">ReferenceList element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionSyntaxElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherDataElement">
+    <cov:clauseNumber>sec-CipherData</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The element that holds either a cipher value or a cipher reference. The element is not the ciphertext quality.</skos:definition>
+    <rdfs:label xml:lang="en">CipherData element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionSyntaxElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Encryption">
+    <cov:clauseNumber>sec-Processing-Encryption</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Event, then EventType. The ciphertext produced is a quality. This event is not that quality, not the EncryptedData element, and not an application.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which octets are encrypted and a ciphertext value is produced.</skos:definition>
+    <rdfs:label xml:lang="en">encryption</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CiphertextValue"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#Decryption"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionPropertiesElement">
+    <cov:clauseNumber>sec-EncryptionProperties</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The element that collects additional claims about an encryption. The claims are not a second encryption event.</skos:definition>
+    <rdfs:label xml:lang="en">EncryptionProperties element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionSyntaxElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#XmlEncryptionRecommendation">
+    <skos:definition xml:lang="en">The W3C Recommendation that states XML Encryption syntax and processing. The tracked edition is 11 April 2013. Earlier drafts and the decryption transform are not this publication.</skos:definition>
+    <rdfs:label xml:lang="en">XML Encryption 1.1 recommendation</rdfs:label>
+    <cov:clauseNumber>title</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <cov:clauseNumber>sec-Introduction</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The parent is markup:Recommendation. This publication is the document. A ciphertext value is not this publication, and the encryption is not this publication.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>w3c-recommendation-11-april-2013</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#DerivedKeyElement">
+    <cov:clauseNumber>sec-DerivedKey</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. ConcatKDF and PBKDF2 are citations.</rdfs:comment>
+    <skos:definition xml:lang="en">The element that names a master key and a key-derivation algorithm. The element does not compute the derived key.</skos:definition>
+    <rdfs:label xml:lang="en">DerivedKey element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionSyntaxElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedDataElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#AgreementMethodElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionMethodElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#producesCiphertext">
+    <cov:clauseNumber>sec-Processing-Encryption</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an encryption to the ciphertext quality it produces. The quality is not the event.</skos:definition>
+    <rdfs:label xml:lang="en">produces ciphertext</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CiphertextValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#Encryption"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionPropertiesElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherValueElement">
+    <cov:clauseNumber>sec-CipherData</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The element that spells a ciphertext value as base64 text. The element is not the quality and not the encryption event.</skos:definition>
+    <rdfs:label xml:lang="en">CipherValue element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CiphertextValue"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionSyntaxElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedDataElement">
+    <cov:clauseNumber>sec-EncryptedData</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <skos:definition xml:lang="en">The element that carries or references ciphertext for one encrypted data item. It aligns with the XML element. It is not a document.</skos:definition>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The element is not the encryption event, not the ciphertext quality, and not the element declaration. It is not a subclass of an XML document.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#Encryption"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
+    <rdfs:label xml:lang="en">EncryptedData element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#encryptedDataElementDeclaration"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#Decryption"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedTypeElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#PlaintextClassification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#AgreementMethodElement">
+    <cov:clauseNumber>sec-Alg-KeyAgreement</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The agreement algorithms are citations.</rdfs:comment>
+    <skos:definition xml:lang="en">The element that names a key-agreement method. The element does not compute Diffie-Hellman or elliptic-curve agreement.</skos:definition>
+    <rdfs:label xml:lang="en">AgreementMethod element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionSyntaxElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:members rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#CiphertextValue">
+    <skos:definition xml:lang="en">The quality that carries the encrypted octets. It is the result of encryption, and it is not itself the encryption.</skos:definition>
+    <cov:clauseNumber>sec-CipherData</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherValueElement"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:label xml:lang="en">ciphertext value</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#Decryption"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#Encryption"/>
+    <rdfs:comment xml:lang="en">Quality, then Kind. The literal is xmlenc:hasCiphertextValue, a subproperty of gufo:hasQualityValue. The quality is not an event and not the element that spells it.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#encryptedDataElementDeclaration">
+    <cov:clauseNumber>sec-xsdSchema</cov:clauseNumber>
+    <cov:clauseNumber>sec-Schema</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Types, then Type. Not an AbstractIndividualType. Not a subclass of the element it classifies. This ontology uses no structures class and does not redeclare one. The validation-run class is not declared.</rdfs:comment>
+    <skos:definition xml:lang="en">The element declaration for the EncryptedData element. It is a type. It is not an element and not the encryption event.</skos:definition>
+    <rdfs:label xml:lang="en">EncryptedData element declaration</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#PlaintextClassification"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedDataElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherReferenceElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#keySize">
+    <cov:clauseNumber>sec-Alg-KeyAgreement</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A literal on the method element. It is not a quality of the ciphertext and not an implementation of a cipher.</rdfs:comment>
+    <skos:definition xml:lang="en">The key-length parameter on an encryption method, in bits, when the algorithm identifier does not determine the length.</skos:definition>
+    <rdfs:label xml:lang="en">key size</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionMethodElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#appliesCanonicalization">
+    <cov:clauseNumber>sec-Inclusive-Canonicalization</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The range is the imported event. This ontology does not redeclare canonicalization and does not make it a subclass of a document. Canonical XML 1.0 is not that inclusive event.</rdfs:comment>
+    <skos:definition xml:lang="en">Relates an encryption of XML to the canonicalization event used to serialize the octets that are encrypted.</skos:definition>
+    <rdfs:label xml:lang="en">applies canonicalization</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/c14n#Canonicalization"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#Encryption"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherReferenceElement">
+    <cov:clauseNumber>sec-CipherReference</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The transform list is the imported signature transforms element. That class is not redeclared. The fetch procedure is not a class.</rdfs:comment>
+    <skos:definition xml:lang="en">The element that refers to ciphertext stored outside the cipher value, with optional transforms.</skos:definition>
+    <rdfs:label xml:lang="en">CipherReference element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionSyntaxElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#hasCiphertext">
+    <cov:clauseNumber>sec-EncryptedData</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an encrypted-data element to a ciphertext value that inheres in it. The value is a quality. The relation is not the encryption event.</skos:definition>
+    <rdfs:label xml:lang="en">has ciphertext</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CiphertextValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedDataElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#usesTransforms">
+    <cov:clauseNumber>sec-CipherReference</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The range is the imported signature class. That class is not redeclared. The transform algorithms are citations.</rdfs:comment>
+    <skos:definition xml:lang="en">Relates a cipher reference to the transform list applied before the referenced octets are used as ciphertext.</skos:definition>
+    <rdfs:label xml:lang="en">uses transforms</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#TransformsElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherReferenceElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionSyntaxElement">
+    <cov:clauseNumber>sec-Encryption-Syntax</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Kind. The parent is gufo:FunctionalComplex. The encrypted-data element is not a subclass of an XML document. There is no document class in this namespace.</rdfs:comment>
+    <skos:definition xml:lang="en">An element of the encryption syntax. The encrypted-data element aligns with the XML element. None of these elements is a document.</skos:definition>
+    <rdfs:label xml:lang="en">encryption syntax element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#hasPlaintextClassification">
+    <cov:clauseNumber>sec-Type-Parameters</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an encrypted-data element to the type that classifies its plaintext. The type is not the element.</skos:definition>
+    <rdfs:label xml:lang="en">has plaintext classification</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#PlaintextClassification"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedDataElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#XmlEncryptionLanguage">
+    <cov:clauseNumber>abstract</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a second publication.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule-set of encryption syntax and processing stated by the 11 April 2013 Recommendation. The recommendation is an object. This language is the abstract individual those rules define.</skos:definition>
+    <rdfs:label xml:lang="en">XML Encryption 1.1 language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#encryption">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc/2026-12-09/encryption"/>
+    <j.1:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc/2026-12-10/encryption"/>
+    <rdfs:comment xml:lang="en">
+        Domain module. The publication is the 11 April 2013 Recommendation.
+        A ciphertext value is a quality. The encryption is an event.
+        The encrypted-data element aligns with the XML element and is not a document.
+        The element declaration is a type in this namespace, not an element.
+        Signature classes are not redeclared. Algorithms are not implemented here.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-XML Encryption 1.1 syntax and encryption</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#inheresInEncryptedData">
+    <cov:clauseNumber>sec-CipherData</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a ciphertext value to the one encrypted-data element it qualifies.</skos:definition>
+    <rdfs:label xml:lang="en">inheres in encrypted data</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedDataElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CiphertextValue"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedKeyElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedKeyElement">
+    <cov:clauseNumber>sec-EncryptedKey</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The element is not the encryption event. It may be carried in the imported key-information element, which is not redeclared.</rdfs:comment>
+    <skos:definition xml:lang="en">The element that carries or references ciphertext for a key, and that may list the data and keys that use it.</skos:definition>
+    <rdfs:label xml:lang="en">EncryptedKey element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedDataElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedTypeElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#performs">
+    <cov:clauseNumber>sec-Editorial</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The application is the object. The encryption is the event.</rdfs:comment>
+    <skos:definition xml:lang="en">Relates an application to an encryption it performs.</skos:definition>
+    <rdfs:label xml:lang="en">performs</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#Encryption"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionApplication"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherDataElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#PlaintextClassification">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedDataElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
+    <rdfs:comment xml:lang="en">Types, then Type. Not an AbstractIndividualType. Not a subclass of the encrypted-data element, of the XML element, or of an XML document. There is no document class in this namespace.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#encryptedDataElementDeclaration"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+    <cov:clauseNumber>sec-Type-Parameters</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <skos:definition xml:lang="en">A type that classifies the plaintext named by a Type attribute, such as an element, element content, or an octet stream. It is not that plaintext and not the encrypted-data element.</skos:definition>
+    <rdfs:label xml:lang="en">plaintext classification</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Decryption">
+    <cov:clauseNumber>sec-Processing-Decryption</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Event, then EventType. The ciphertext read is a quality. This event is not that quality.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which a ciphertext value is decrypted.</skos:definition>
+    <rdfs:label xml:lang="en">decryption</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CiphertextValue"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#carriedInKeyInfo">
+    <cov:clauseNumber>sec-Extensions-to-KeyInfo</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The range is the imported signature class. That class is not redeclared.</rdfs:comment>
+    <skos:definition xml:lang="en">Relates an encrypted key to the key-information element that carries it.</skos:definition>
+    <rdfs:label xml:lang="en">carried in key info</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmldsig#KeyInfoElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedKeyElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherValueElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionMethodElement">
+    <cov:clauseNumber>sec-EncryptionMethod</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. RSA, AES, and the other named algorithms remain citations.</rdfs:comment>
+    <skos:definition xml:lang="en">The element that names an encryption, key-transport, or key-agreement algorithm by a URI. The element does not implement that algorithm.</skos:definition>
+    <rdfs:label xml:lang="en">EncryptionMethod element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionSyntaxElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#hasCiphertextValue">
+    <cov:clauseNumber>sec-CipherData</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A subproperty of gufo:hasQualityValue. The domain is the quality, not the element and not the event. This property states no rdfs:range.</rdfs:comment>
+    <skos:definition xml:lang="en">The base64Binary literal of a ciphertext quality.</skos:definition>
+    <rdfs:label xml:lang="en">has ciphertext value</rdfs:label>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CiphertextValue"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>

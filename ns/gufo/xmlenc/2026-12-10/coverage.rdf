@@ -1,0 +1,739 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlenc#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-015-sec-eg-Element-Content-Character">
+    <rdfs:label>sec-eg-Element-Content-Character coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The example encrypts character data inside element content. The carrier is xmlenc:EncryptedDataElement. The character data is not a second class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-eg-Element-Content-Character</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-003-abstract">
+    <rdfs:label>abstract coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#XmlEncryptionLanguage"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>abstract</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-054-sec-Alg-KeyDerivation">
+    <rdfs:label>sec-Alg-KeyDerivation coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Key derivation algorithms are citations named from xmlenc:DerivedKeyElement. The derived octets are not a second ciphertext class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Alg-KeyDerivation</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-085-sec-InformationRevealed">
+    <rdfs:label>sec-InformationRevealed coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Information revealed by an encrypted element is guidance about xmlenc:EncryptedDataElement. It adds no second element class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-InformationRevealed</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-062-sec-DHKeyAgreement">
+    <rdfs:label>sec-DHKeyAgreement coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Diffie-Hellman agreement is RFC 2631, cited as xmlenc:citedDh. The element is xmlenc:AgreementMethodElement. Leading-zero and parameter-size checks are not an OWL implementation of the agreement. The encryption remains the event xmlenc:Encryption.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-DHKeyAgreement</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-095-sec-MediaType-Registration">
+    <rdfs:label>sec-MediaType-Registration coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The application/xenc+xml name is used only when the root element is from the encryption namespace. That element is xmlenc:EncryptionSyntaxElement. The registration is not a document class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-MediaType-Registration</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-031-sec-ReferenceList">
+    <rdfs:label>sec-ReferenceList coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#ReferenceListElement"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-ReferenceList</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-052-sec-AES-GCM">
+    <rdfs:label>sec-AES-GCM coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>AES-GCM is SP 800-38D, cited as xmlenc:citedGcm. The identifier sits on xmlenc:EncryptionMethodElement. GCM is not implemented in OWL. The ciphertext is the quality xmlenc:CiphertextValue.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-AES-GCM</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-058-sec-RSA-1_5">
+    <rdfs:label>sec-RSA-1_5 coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>RSA version 1.5 is RFC 3447, cited as xmlenc:citedPkcs1. Support is limited to transporting 192-bit Triple DES keys. RSA is not implemented in OWL. The ciphertext is the quality xmlenc:CiphertextValue.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-RSA-1_5</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-036-sec-Processing-Encryption">
+    <rdfs:label>sec-Processing-Encryption coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#Encryption"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-Processing-Encryption</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-049-sec-Padding">
+    <rdfs:label>sec-Padding coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Padding for a block cipher is part of the cited algorithm. The ciphertext is xmlenc:CiphertextValue. The padding steps are not a class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Padding</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-040-sec-Decrypt-Replace-Imp">
+    <rdfs:label>sec-Decrypt-Replace-Imp coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The non-normative replace sketch must yield the same octets as decrypting the element and reparsing the host serialization. That event is xmlenc:Decryption. The XPath note is a citation. Node-set replacement is not a class, and there is no document class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Decrypt-Replace-Imp</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-006-sec-Introduction">
+    <rdfs:label>sec-Introduction coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#XmlEncryptionRecommendation"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-Introduction</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-024-sec-CipherData">
+    <rdfs:label>sec-CipherData coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CiphertextValue"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-CipherData</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-101-references">
+    <rdfs:label>references coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The references annex points at the normative and informative lists. Each cited publication is recorded in ontology/citations.ttl. The annex adds no encryption class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>references</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-077-sec-Inclusive-Canonicalization">
+    <rdfs:label>sec-Inclusive-Canonicalization coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Inclusive canonicalization names Canonical XML 1.0 of 15 March 2001 and Canonical XML 1.1 of 2 May 2008. The 2 May 2008 method is the imported inclusive event. The 1.0 method is a citation and is not that event. Neither is a document.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Inclusive-Canonicalization</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-069-sec-kw-aes">
+    <rdfs:label>sec-kw-aes coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>AES key wrap is RFC 3394, cited as xmlenc:citedAesWrap. Wrapping 128-bit and 256-bit keys is required. The wrap is not implemented in OWL. The ciphertext is the quality xmlenc:CiphertextValue.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-kw-aes</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-042-sec-Default-Namespace-Considerations">
+    <rdfs:label>sec-Default-Namespace-Considerations coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Default-namespace inheritance during serialization is a constraint on the imported canonicalization event. It is not a second namespace class and not a document.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Default-Namespace-Considerations</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-044-sec-Text-Wrapping">
+    <rdfs:label>sec-Text-Wrapping coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Text wrapping adds a dummy root so a fragment can be serialized in UTF-8 and then unwrapped. The dummy root is not a document class. The encryption remains xmlenc:Encryption.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Text-Wrapping</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-074-sec-SHA512">
+    <rdfs:label>sec-SHA512 coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>SHA-512 is the FIPS 180-3 digest named as an identifier. The hash is not implemented in OWL.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-SHA512</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-022-sec-EncryptedType">
+    <rdfs:label>sec-EncryptedType coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedTypeElement"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-EncryptedType</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-013-sec-eg-Element">
+    <rdfs:label>sec-eg-Element coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The example replaces one element with xmlenc:EncryptedDataElement. The plaintext classification is xmlenc:PlaintextClassification. The example is not a second element class and not a document.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-eg-Element</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-081-sec-edata-attacks">
+    <rdfs:label>sec-edata-attacks coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Attacks on encrypted data are guidance about the quality xmlenc:CiphertextValue. They are not an OWL implementation of a cipher.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-edata-attacks</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-004-sotd">
+    <rdfs:label>sotd coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The status section names the Recommendation track and the patent policy. The publication is xmlenc:XmlEncryptionRecommendation. The status section adds no encryption class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sotd</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-038-sec-Processing-XML">
+    <rdfs:label>sec-Processing-XML coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Encrypting XML is the event xmlenc:Encryption applied to serialized octets. The carrier is xmlenc:EncryptedDataElement. This section adds no document class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Processing-XML</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-007-sec-Editorial">
+    <rdfs:label>sec-Editorial coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionApplication"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-Editorial</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-068-sec-kw-tripledes">
+    <rdfs:label>sec-kw-tripledes coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Triple-DES key wrap is RFC 3217, cited as xmlenc:citedCmsWrap. Wrapping 168-bit keys is required. The wrap is not implemented in OWL. The ciphertext is the quality xmlenc:CiphertextValue.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-kw-tripledes</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-065-sec-ECCKeyValue">
+    <rdfs:label>sec-ECCKeyValue coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Elliptic-curve public values are parameters of xmlenc:AgreementMethodElement. When curve parameters are explicit, the cofactor is included. The curve arithmetic is not implemented in OWL.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-ECCKeyValue</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-011-sec-Overview">
+    <rdfs:label>sec-Overview coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The overview introduces the examples that follow. The element those examples illustrate is xmlenc:EncryptedDataElement.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Overview</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-078-sec-Exclusive-Canonicalization">
+    <rdfs:label>sec-Exclusive-Canonicalization coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Exclusive XML Canonicalization 1.0 of 18 July 2002 is the imported exclusive event. This ontology does not restate the octet procedure and does not declare a second canonicalization class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Exclusive-Canonicalization</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-053-sec-Alg-Stream">
+    <rdfs:label>sec-Alg-Stream coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>No stream cipher is defined here. If a key-size parameter disagrees with the key, the application reports an error. That check is not an OWL cipher. The event remains xmlenc:Encryption.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Alg-Stream</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-017-sec-eg-Super-Encryption">
+    <rdfs:label>sec-eg-Super-Encryption coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Super-encryption encrypts an EncryptedData element. The event is still xmlenc:Encryption and the carrier is still xmlenc:EncryptedDataElement. The example adds no second event.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-eg-Super-Encryption</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-050-sec-tripledes-cbc">
+    <rdfs:label>sec-tripledes-cbc coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Triple DES in CBC is SP 800-67, cited as xmlenc:citedTripleDes. The identifier sits on xmlenc:EncryptionMethodElement. Triple DES is not implemented in OWL. The ciphertext is the quality xmlenc:CiphertextValue.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-tripledes-cbc</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-082-sec-bleichenbacher-attack">
+    <rdfs:label>sec-bleichenbacher-attack coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The attack on PKCS #1 v1.5 key transport is a citation of that risk. RSA is not implemented in OWL. The encrypted key remains xmlenc:EncryptedKeyElement.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-bleichenbacher-attack</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-001-title">
+    <rdfs:label>title coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#XmlEncryptionRecommendation"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>title</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-093-sec-MediaType">
+    <rdfs:label>sec-MediaType coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The media type names data whose root element is encryption syntax. There is no document class. The carrier is xmlenc:EncryptedDataElement.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-MediaType</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-079-sec-Security">
+    <rdfs:label>sec-Security coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The security overview introduces the considerations that follow. It does not add a class beside xmlenc:Encryption and xmlenc:CiphertextValue.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Security</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-046-sec-AlgID">
+    <rdfs:label>sec-AlgID coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Algorithm identifiers are the imported xmldsig:AlgorithmIdentifier. This ontology does not redeclare that class. Requirement levels name which citations an application supports. They are not OWL implementations of those algorithms.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-AlgID</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-064-sec-DHKeyAgreementLegacyKDF">
+    <rdfs:label>sec-DHKeyAgreementLegacyKDF coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Implementations that provide Diffie-Hellman must support the legacy derivation. That function is a citation, not an OWL hash. The element remains xmlenc:AgreementMethodElement.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-DHKeyAgreementLegacyKDF</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-099-reserved-algorithm-identifiers">
+    <rdfs:label>reserved-algorithm-identifiers coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Reserved identifiers name algorithms with no implementation requirement. They are citations. They are not OWL implementations.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>reserved-algorithm-identifiers</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-016-sec-eg-Arbitrary-Data">
+    <rdfs:label>sec-eg-Arbitrary-Data coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The example encrypts arbitrary octets or an XML document. The carrier is xmlenc:EncryptedDataElement. There is no document class in this namespace, and the octets are the ciphertext quality xmlenc:CiphertextValue.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-eg-Arbitrary-Data</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-043-sec-XML-Attribute-Considerations">
+    <rdfs:label>sec-XML-Attribute-Considerations coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>xml: attributes during serialization are a constraint on the imported canonicalization event. They are not a second attribute class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-XML-Attribute-Considerations</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-018-sec-Usage">
+    <rdfs:label>sec-Usage coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The usage overview introduces encrypted data and encrypted keys. Those elements are xmlenc:EncryptedDataElement and xmlenc:EncryptedKeyElement.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Usage</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-075-sec-RIPEMD-160">
+    <rdfs:label>sec-RIPEMD-160 coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>RIPEMD-160 is an optional digest, cited as xmlenc:citedRipemd. The hash is not implemented in OWL.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-RIPEMD-160</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-063-sec-DHKeyAgreementExplicitKDF">
+    <rdfs:label>sec-DHKeyAgreementExplicitKDF coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Explicit key derivation for Diffie-Hellman uses ConcatKDF, cited from SP 800-56A. The function is not implemented in OWL. The element remains xmlenc:AgreementMethodElement.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-DHKeyAgreementExplicitKDF</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-033-sec-Processing">
+    <rdfs:label>sec-Processing coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The processing overview names encryption and decryption. Those events are xmlenc:Encryption and xmlenc:Decryption. The overview adds no further class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Processing</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-005-toc">
+    <rdfs:label>toc coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The table of contents is navigation. It states no encryption class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>toc</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-089-sec-Errors">
+    <rdfs:label>sec-Errors coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Error messages are application behavior of xmlenc:EncryptionApplication. The message text is not a class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Errors</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-072-sec-SHA256">
+    <rdfs:label>sec-SHA256 coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>SHA-256 is the FIPS 180-3 digest this Recommendation requires. The hash is not implemented in OWL.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-SHA256</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-012-sec-eg-Granularity">
+    <rdfs:label>sec-eg-Granularity coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The granularity overview introduces element, content, and octet encryption. The carrier is xmlenc:EncryptedDataElement. The overview adds no document class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-eg-Granularity</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-047-sec-Table-of-Algorithms">
+    <rdfs:label>sec-Table-of-Algorithms coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The table names required and optional algorithm URIs, including Triple DES, AES, RSA-OAEP, ConcatKDF, and SHA-256. Each name is a citation recorded in ontology/citations.ttl. The ciphertext remains the quality xmlenc:CiphertextValue. None of the algorithms is implemented in OWL.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Table-of-Algorithms</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-060-sec-Alg-KeyAgreement">
+    <rdfs:label>sec-Alg-KeyAgreement coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#AgreementMethodElement"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-Alg-KeyAgreement</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-034-sec-Intended-Processing">
+    <rdfs:label>sec-Intended-Processing coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The intended model is the application xmlenc:EncryptionApplication performing xmlenc:Encryption and xmlenc:Decryption. Schema validity of a host document is not required and is not a document class. When element or content plaintext is serialized inside the application, the serialization is still the encryption event.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Intended-Processing</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-019-sec-eg-Symmetric-Key">
+    <rdfs:label>sec-eg-Symmetric-Key coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The symmetric-key example names a key inside the imported key-information element. The carrier is xmlenc:EncryptedDataElement. The example adds no second key class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-eg-Symmetric-Key</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-008-sec-Design">
+    <rdfs:label>sec-Design coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The design philosophy explains granularity and super-encryption. The element is xmlenc:EncryptedDataElement and the ciphertext is the quality xmlenc:CiphertextValue. The philosophy adds no further class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Design</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-026-sec-EncryptedData">
+    <rdfs:label>sec-EncryptedData coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedDataElement"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-EncryptedData</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-087-sec-Denial">
+    <rdfs:label>sec-Denial coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Denial of service is guidance for xmlenc:EncryptionApplication. It is not a second application class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Denial</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-059-sec-RSA-OAEP">
+    <rdfs:label>sec-RSA-OAEP coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>RSA-OAEP is RFC 3447, cited as xmlenc:citedPkcs1. The mask-generation element is omitted when the default applies. RSA-OAEP is not implemented in OWL. The ciphertext is the quality xmlenc:CiphertextValue.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-RSA-OAEP</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-088-sec-Unsafe-Content">
+    <rdfs:label>sec-Unsafe-Content coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Unsafe content after decryption is guidance for xmlenc:Decryption. It is not a document class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Unsafe-Content</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-090-sec-TimingAttacks">
+    <rdfs:label>sec-TimingAttacks coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Timing attacks are guidance about xmlenc:Encryption and xmlenc:Decryption. They are not an OWL cipher.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-TimingAttacks</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-041-sec-Serializing-XML">
+    <rdfs:label>sec-Serializing-XML coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Serializing XML before encryption is the imported canonicalization event, not a document class. The encryption remains xmlenc:Encryption.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Serializing-XML</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-096-sec-Schema">
+    <rdfs:label>sec-Schema coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#encryptedDataElementDeclaration"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-Schema</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-070-sec-Alg-MessageDigest">
+    <rdfs:label>sec-Alg-MessageDigest coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Message digests are citations of FIPS 180-3. SHA-1 is required only for compatibility. The digest is not an OWL hash and not the ciphertext quality.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Alg-MessageDigest</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-014-sec-eg-Element-Content">
+    <rdfs:label>sec-eg-Element-Content coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The example replaces element content with xmlenc:EncryptedDataElement. The carrier aligns with the XML element and is not a document.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-eg-Element-Content</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-100-sec-kw-aes-with-pad">
+    <rdfs:label>sec-kw-aes-with-pad coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>AES key wrap with padding is RFC 5649, cited as xmlenc:citedAesWrapPad. The identifiers are reserved. The wrap is not implemented in OWL.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-kw-aes-with-pad</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-002-w3c-recommendation-11-april-2013">
+    <rdfs:label>w3c-recommendation-11-april-2013 coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#XmlEncryptionRecommendation"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>w3c-recommendation-11-april-2013</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-080-sec-chosen-ciphertext-attacks">
+    <rdfs:label>sec-chosen-ciphertext-attacks coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Chosen-ciphertext attacks are guidance about xmlenc:Encryption and xmlenc:Decryption. The attack steps are not a cipher class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-chosen-ciphertext-attacks</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-076-sec-Alg-Canonicalition">
+    <rdfs:label>sec-Alg-Canonicalition coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Canonicalization algorithms serialize XML to the octets that xmlenc:Encryption encrypts. The events are the imported canonicalization classes. They are not redeclared and they are not documents.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Alg-Canonicalition</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-084-sec-Sign-with-Encrypt">
+    <rdfs:label>sec-Sign-with-Encrypt coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Signing and encrypting together uses the imported signing event and xmlenc:Encryption. The signature classes are not redeclared. This section adds no document class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Sign-with-Encrypt</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-092-sec-Conformance">
+    <rdfs:label>sec-Conformance coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionApplication"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-Conformance</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-094-sec-MediaType-Introduction">
+    <rdfs:label>sec-MediaType-Introduction coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The media-type introduction names application/xenc+xml. The root element is encryption syntax. There is no document class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-MediaType-Introduction</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-057-sec-Alg-KeyTransport">
+    <rdfs:label>sec-Alg-KeyTransport coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Key transport algorithms are citations named by xmlenc:EncryptionMethodElement. RSA is not implemented in OWL. The transported key is not the encryption event.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Alg-KeyTransport</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-010-sec-Acknowledgements">
+    <rdfs:label>sec-Acknowledgements coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The acknowledgements name contributors. They state no encryption class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Acknowledgements</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-071-sec-SHA1">
+    <rdfs:label>sec-SHA1 coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>SHA-1 is the FIPS 180-3 digest required only for compatibility. The hash is not implemented in OWL.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-SHA1</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-103-informative-references">
+    <rdfs:label>informative-references coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The informative references include the requirements note and earlier material recorded in ontology/citations.ttl. They are not a second encryption class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>informative-references</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-051-sec-AES">
+    <rdfs:label>sec-AES coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>AES is FIPS 197, cited as xmlenc:citedAes. The identifier sits on xmlenc:EncryptionMethodElement. AES is not implemented in OWL. The ciphertext is the quality xmlenc:CiphertextValue.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-AES</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-086-sec-Nonce">
+    <rdfs:label>sec-Nonce coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>A nonce or initialization vector is a parameter of the cited cipher. It is not a second ciphertext quality.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Nonce</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-083-sec-backwards-compatibility-attacks">
+    <rdfs:label>sec-backwards-compatibility-attacks coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Backwards-compatibility attacks are guidance about algorithm identifiers that remain citations. They add no cipher class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-backwards-compatibility-attacks</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-061-sec-DHKeyValue">
+    <rdfs:label>sec-DHKeyValue coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Diffie-Hellman public values are parameters of xmlenc:AgreementMethodElement. The arithmetic is RFC 2631, cited as xmlenc:citedDh. It is not implemented in OWL.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-DHKeyValue</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-032-sec-EncryptionProperties">
+    <rdfs:label>sec-EncryptionProperties coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionPropertiesElement"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-EncryptionProperties</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-039-sec-Decrypt-Imp">
+    <rdfs:label>sec-Decrypt-Imp coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The non-normative decrypt sketch is the event xmlenc:Decryption. The ciphertext read is the quality xmlenc:CiphertextValue. The sketch adds no second event.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Decrypt-Imp</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-091-sec-cbcBlockEncryptionAttacks">
+    <rdfs:label>sec-cbcBlockEncryptionAttacks coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>CBC vulnerabilities are guidance about the cited block ciphers. AES and Triple DES are not implemented in OWL. The ciphertext remains the quality xmlenc:CiphertextValue.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-cbcBlockEncryptionAttacks</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-066-sec-ECDH-ES">
+    <rdfs:label>sec-ECDH-ES coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>ECDH-ES must support the P-256 curve from FIPS 186-3, cited as xmlenc:citedFips186, and must implement ConcatKDF. The agreement is not implemented in OWL. The element is xmlenc:AgreementMethodElement and the encryption is the event xmlenc:Encryption.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-ECDH-ES</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-055-sec-ConcatKDF">
+    <rdfs:label>sec-ConcatKDF coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>ConcatKDF is SP 800-56A, cited as xmlenc:citedSp80056a. SHA-256 is required and SHA-1 is only for compatibility, both as FIPS 180-3. The hash is not implemented in OWL. The derivation is not an event besides xmlenc:Encryption.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-ConcatKDF</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-056-sec-PBKDF2">
+    <rdfs:label>sec-PBKDF2 coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>PBKDF2 is PKCS #5, cited as xmlenc:citedPkcs5. It is optional. This ontology does not implement password-based derivation.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-PBKDF2</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-029-sec-DerivedKey">
+    <rdfs:label>sec-DerivedKey coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#DerivedKeyElement"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-DerivedKey</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-035-sec-Type-Parameters">
+    <rdfs:label>sec-Type-Parameters coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#PlaintextClassification"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-Type-Parameters</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-098-sec-rngSchema">
+    <rdfs:label>sec-rngSchema coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The RELAX NG schema is an alternative spelling of the same encrypted-data element. The element declaration this ontology uses is xmlenc:encryptedDataElementDeclaration. RELAX NG is not a second declaration class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-rngSchema</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-025-sec-CipherReference">
+    <rdfs:label>sec-CipherReference coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#CipherReferenceElement"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-CipherReference</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-102-normative-references">
+    <rdfs:label>normative-references coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The normative references name the editions recorded in ontology/citations.ttl. XML Signature 1.1 is imported. Algorithms stay citations. Structures is cited and not imported.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>normative-references</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-009-sec-Versions">
+    <rdfs:label>sec-Versions coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionNamespace"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-Versions</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-073-sec-SHA384">
+    <rdfs:label>sec-SHA384 coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>SHA-384 is the FIPS 180-3 digest named as an identifier. The hash is not implemented in OWL.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-SHA384</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-027-sec-Extensions-to-KeyInfo">
+    <rdfs:label>sec-Extensions-to-KeyInfo coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Key information is the imported xmldsig:KeyInfoElement, which is not redeclared. Implementations must support xmlenc:EncryptedKeyElement inside it, and same-document retrieval stays on that imported element. Agreement is xmlenc:AgreementMethodElement. No signature class is redeclared.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Extensions-to-KeyInfo</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-030-sec-ds-RetrievalMethod">
+    <rdfs:label>sec-ds-RetrievalMethod coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Retrieval of key information is the imported xmldsig:KeyInfoElement. Same-document retrieval is required of that element. This ontology does not redeclare a retrieval class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-ds-RetrievalMethod</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#coverage">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc/2026-12-09/coverage"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc/2026-12-10/coverage"/>
+    <rdfs:comment xml:lang="en">One entry per manifest leaf. Encoded entries name a class in ontology/encryption.ttl. Recorded entries say which citation or imported class covers the section. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology.</rdfs:comment>
+    <dc:title xml:lang="en">XML Encryption 1.1 clause coverage</dc:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-067-sec-Alg-SymmetricKeyWrap">
+    <rdfs:label>sec-Alg-SymmetricKeyWrap coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Symmetric key wrap algorithms are citations. The wrapped key is not a second encryption event.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Alg-SymmetricKeyWrap</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-021-sec-Encryption-Syntax">
+    <rdfs:label>sec-Encryption-Syntax coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionSyntaxElement"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-Encryption-Syntax</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-048-sec-Alg-Block">
+    <rdfs:label>sec-Alg-Block coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>Block encryption algorithms are citations named by xmlenc:EncryptionMethodElement. The ciphertext is xmlenc:CiphertextValue. This section adds no cipher class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Alg-Block</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-045-sec-Algorithms">
+    <rdfs:label>sec-Algorithms coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The algorithms overview introduces identifiers defined by other specifications. Each identifier is a citation. None is an OWL implementation of a cipher.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-Algorithms</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-020-sec-eg-EncryptedKey">
+    <rdfs:label>sec-eg-EncryptedKey coverage</rdfs:label>
+    <cov:nonAxiomatizationRationale>The example shows an encrypted key, a reference list, retrieval, and a carried key name. The element is xmlenc:EncryptedKeyElement. Retrieval stays on the imported key-information element and is not a second class.</cov:nonAxiomatizationRationale>
+    <cov:status>recorded</cov:status>
+    <cov:clauseNumber>sec-eg-EncryptedKey</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-028-sec-EncryptedKey">
+    <rdfs:label>sec-EncryptedKey coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptedKeyElement"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-EncryptedKey</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-097-sec-xsdSchema">
+    <rdfs:label>sec-xsdSchema coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#encryptedDataElementDeclaration"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-xsdSchema</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-037-sec-Processing-Decryption">
+    <rdfs:label>sec-Processing-Decryption coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#Decryption"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-Processing-Decryption</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlenc#Coverage-023-sec-EncryptionMethod">
+    <rdfs:label>sec-EncryptionMethod coverage</rdfs:label>
+    <cov:addressedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlenc#EncryptionMethodElement"/>
+    <cov:status>encoded</cov:status>
+    <cov:clauseNumber>sec-EncryptionMethod</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/coverage#ClauseCoverage"/>
+  </rdf:Description>
+</rdf:RDF>
