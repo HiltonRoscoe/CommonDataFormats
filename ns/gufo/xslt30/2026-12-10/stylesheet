@@ -1,0 +1,1417 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:xdm="https://hiltonroscoe.com/ns/gufo/xdm#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xpath31="https://hiltonroscoe.com/ns/gufo/xpath31#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xslt30="https://hiltonroscoe.com/ns/gufo/xslt30#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#TypeError">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The required type stays with the datatype owner or with XPath. This class does not declare a datatype.</rdfs:comment>
+    <cov:clauseNumber>2.14</cov:clauseNumber>
+    <skos:definition xml:lang="en">A dynamic error raised when a value does not have the type an expression or an instruction requires.</skos:definition>
+    <rdfs:label xml:lang="en">type error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#DynamicError"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#NumberInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>12</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that formats a number and writes it as text.</skos:definition>
+    <rdfs:label xml:lang="en">number</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#hasBody">
+    <rdfs:comment xml:lang="en">The body is a sequence of sibling nodes. It is not the template element.</rdfs:comment>
+    <cov:clauseNumber>6.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a template to the sequence constructor that is its body.</skos:definition>
+    <rdfs:label xml:lang="en">has body</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#SequenceConstructor"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Template"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#XsltStaticContext">
+    <cov:clauseNumber>5.3.1</cov:clauseNumber>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom is false: the XPath components are still present. Added components do not remove them. This class was not a class of the data model.</rdfs:comment>
+    <rdfs:label xml:lang="en">XSLT static context</rdfs:label>
+    <skos:definition xml:lang="en">The static context of an XPath expression in a stylesheet, including the XPath components and the components XSLT adds.</skos:definition>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticContext"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltDynamicContext"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#BackwardsCompatibility"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetModule">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetAnalysis"/>
+    <cov:clauseNumber>3.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">One stylesheet module. The recommendation represents it by an XDM element node, and this class is that node.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom is false: the node has a name and may have children, and it is not an XML element. The XML edition is implementation-defined, so the module is not a subclass of an XML element. The module is not the transformation.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation"/>
+    <rdfs:label xml:lang="en">stylesheet module</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ElementNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#SourceDocumentInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#PerformSort">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>13.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that sorts a selected sequence.</skos:definition>
+    <rdfs:label xml:lang="en">perform sort</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#OnEmpty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#currentTemplate">
+    <rdfs:comment xml:lang="en">The rule is an additional dynamic component.</rdfs:comment>
+    <cov:clauseNumber>5.3.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an XSLT dynamic context to the template rule being evaluated.</skos:definition>
+    <rdfs:label xml:lang="en">current template rule</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#TemplateRule"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltDynamicContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#hasPrincipalModule">
+    <rdfs:comment xml:lang="en">The principal module is one of the package's modules.</rdfs:comment>
+    <cov:clauseNumber>3.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a package to the one stylesheet module from which its other modules are found.</skos:definition>
+    <rdfs:label xml:lang="en">has principal module</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetModule"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Package"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#TemplateRule">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The rule matches items. The pattern is not the rule. The sequence constructor is not the rule.</rdfs:comment>
+    <cov:clauseNumber>6.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A template that has a match pattern. It may also have a name.</skos:definition>
+    <rdfs:label xml:lang="en">template rule</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Template"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#LocalVariable">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>9.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that binds a name to a sequence for the following siblings.</skos:definition>
+    <rdfs:label xml:lang="en">local variable</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Variable"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#DocumentInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#BreakInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>7.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that stops an iteration and supplies the iteration result.</skos:definition>
+    <rdfs:label xml:lang="en">break</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#TextInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>11.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that constructs one text node.</skos:definition>
+    <rdfs:label xml:lang="en">text constructor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#CharacterMap">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The octet production stays with the serialization owner.</rdfs:comment>
+    <cov:clauseNumber>26.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration that maps a character to a string used during serialization.</skos:definition>
+    <rdfs:label xml:lang="en">character map</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Declaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#CommentInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>11.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that constructs one comment node.</skos:definition>
+    <rdfs:label xml:lang="en">comment constructor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#hasPrincipalResult">
+    <rdfs:comment xml:lang="en">A raw result is a sequence. A result tree is a document node, and a document node is an item and therefore a sequence.</rdfs:comment>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a transformation to the one sequence that is its principal result.</skos:definition>
+    <rdfs:label xml:lang="en">has principal result</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#XsltDynamicContext">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom is false: the dynamic context still refers to a static context and a focus. It is not the static context.</rdfs:comment>
+    <cov:clauseNumber>5.3.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">The dynamic context of an expression or instruction, including the focus and the XSLT components such as the current mode and the current template rule.</skos:definition>
+    <rdfs:label xml:lang="en">XSLT dynamic context</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicContext"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Fallback">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>24.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that supplies recovery content for an unknown instruction.</skos:definition>
+    <rdfs:label xml:lang="en">fallback</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#OnNonEmpty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#AssertInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>23.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that raises a dynamic error when a test is false.</skos:definition>
+    <rdfs:label xml:lang="en">assert</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#analyzes">
+    <rdfs:comment xml:lang="en">The stylesheet is not the event.</rdfs:comment>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a stylesheet analysis to the stylesheet it inspects.</skos:definition>
+    <rdfs:label xml:lang="en">analyzes</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Stylesheet"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetAnalysis"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#SequenceConstructor">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom is false: a sequence is an ordered collection of items. The sibling nodes are the members. The result of evaluation is a different sequence.</rdfs:comment>
+    <cov:clauseNumber>5.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">A sequence of zero or more sibling nodes in a stylesheet that is evaluated to return a sequence of items.</skos:definition>
+    <rdfs:label xml:lang="en">sequence constructor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#XPath31Feature">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor accepts XPath 3.1 and XDM 3.1.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
+    <rdfs:label xml:lang="en">XPath 3.1 feature</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <cov:clauseNumber>27.7</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The mode inheres in the processor. Basic conformance does not require the mode. The mode is not the language.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Xslt30Language"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Pattern">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>5.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A condition on an item. An item that satisfies the condition matches the pattern.</skos:definition>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">pattern</rdfs:label>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. This owner axiom is false of an expression: an expression's value is one sequence. A pattern's result is a match. The pattern aligns with an expression and is not a subclass of it.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Template"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#CallTemplate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Variable">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The bound value is an XDM sequence. The declaration is not that sequence.</rdfs:comment>
+    <cov:clauseNumber>9.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration that binds a name to one sequence.</skos:definition>
+    <rdfs:label xml:lang="en">variable</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Declaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Include">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Inclusion is not import. The included module is a stylesheet module.</rdfs:comment>
+    <cov:clauseNumber>3.11</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration that incorporates another stylesheet module at the same import precedence.</skos:definition>
+    <rdfs:label xml:lang="en">include</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Declaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#ApplyImports">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>6.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that applies template rules of lower import precedence.</skos:definition>
+    <rdfs:label xml:lang="en">apply imports</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#NamedTemplate">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A named template may also be a template rule. The name does not make it a different individual from the declaration.</rdfs:comment>
+    <cov:clauseNumber>10.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A template that has a name and may be invoked by that name.</skos:definition>
+    <rdfs:label xml:lang="en">named template</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Template"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#performedBy">
+    <rdfs:comment xml:lang="en">The processor is a functional complex. The event is not the processor.</rdfs:comment>
+    <cov:clauseNumber>27.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a transformation or an analysis to the processor that performs it.</skos:definition>
+    <rdfs:label xml:lang="en">performed by</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltProcessor"/>
+    <rdfs:domain rdf:nodeID="A10"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#StaticVariable">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The value is still one sequence. The analysis is a separate event.</rdfs:comment>
+    <cov:clauseNumber>9.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A global variable whose value is computed during static analysis.</skos:definition>
+    <rdfs:label xml:lang="en">static variable</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#GlobalVariable"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#DynamicError"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ValueOf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#ProcessingInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>11.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that constructs one processing-instruction node.</skos:definition>
+    <rdfs:label xml:lang="en">processing instruction constructor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#OnCompletion">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>7.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that supplies the result of an iteration when no break supplies one.</skos:definition>
+    <rdfs:label xml:lang="en">on completion</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#CopyOf">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>11.9</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that copies a selected sequence.</skos:definition>
+    <rdfs:label xml:lang="en">copy of</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#ValueTemplate">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The expression inside a variable part is xpath31:Expression. The value template is not that expression.</rdfs:comment>
+    <cov:clauseNumber>5.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A string of fixed parts and variable parts. A variable part is an optional XPath expression in curly brackets.</skos:definition>
+    <rdfs:label xml:lang="en">value template</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30/2026-12-09/stylesheet"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30/2026-12-10/stylesheet"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <rdfs:comment xml:lang="en">Stylesheet text, templates, instructions, and the transformation event. Sequences and nodes stay in XDM. Expressions stay in XPath 3.1.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <dc:title xml:lang="en">gUFO XSLT 3.0 stylesheet</dc:title>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetAnalysis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#TextValueTemplate">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The text node is xdm:TextNode. This class is the template, not that node.</rdfs:comment>
+    <cov:clauseNumber>5.6.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A value template that supplies the string value of a text node.</skos:definition>
+    <rdfs:label xml:lang="en">text value template</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ValueTemplate"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#OnNonEmpty">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>8.4.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that supplies content when the enclosing constructor is not empty.</skos:definition>
+    <rdfs:label xml:lang="en">on non-empty</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#ValueOf">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>11.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that writes the string value of a selected sequence as text.</skos:definition>
+    <rdfs:label xml:lang="en">value of</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#XsltProcessor">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A functional complex. The processor is not the transformation event and not the stylesheet.</rdfs:comment>
+    <cov:clauseNumber>27.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A processor that implements the mandatory requirements of XSLT 3.0.</skos:definition>
+    <rdfs:label xml:lang="en">XSLT processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Fork">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>16.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that evaluates several sequence constructors independently.</skos:definition>
+    <rdfs:label xml:lang="en">fork</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#ResultDocument">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>25.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that constructs a secondary result document.</skos:definition>
+    <rdfs:label xml:lang="en">result document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Iterate">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>7.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that evaluates a sequence constructor once for each item, passing parameters from one item to the next.</skos:definition>
+    <rdfs:label xml:lang="en">iterate</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#WherePopulated"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#PerformSort"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Fork"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#AssertInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#MapInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>21.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that constructs one map.</skos:definition>
+    <rdfs:label xml:lang="en">map constructor instruction</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#bindsSequence">
+    <rdfs:comment xml:lang="en">The value is an XDM sequence. The variable is not that sequence.</rdfs:comment>
+    <cov:clauseNumber>9.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a variable to the one sequence that is its value.</skos:definition>
+    <rdfs:label xml:lang="en">binds sequence</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Variable"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#CommentInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#evaluatesTo">
+    <rdfs:comment xml:lang="en">The result is a different sequence from the sequence of sibling nodes that is the constructor.</rdfs:comment>
+    <cov:clauseNumber>5.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a sequence constructor to the sequence that is its result.</skos:definition>
+    <rdfs:label xml:lang="en">evaluates to</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#SequenceConstructor"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#hasInputDocument">
+    <rdfs:comment xml:lang="en">Each document is an XDM document node. Several documents need not share one XML edition.</rdfs:comment>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a transformation to a source document node. A transformation may have several.</skos:definition>
+    <rdfs:label xml:lang="en">has input document</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#DocumentNode"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#IfInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>8.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that evaluates a sequence constructor only when a test is true.</skos:definition>
+    <rdfs:label xml:lang="en">if</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#StaticError">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#DynamicError"/>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. A static error is a violation. It aligns with an XPath static error and is not a subclass of it, because an XSLT static error need not be the failure of one expression.</rdfs:comment>
+    <cov:clauseNumber>2.14</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which analysis of a stylesheet fails.</skos:definition>
+    <rdfs:label xml:lang="en">static error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#NextMatch">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>6.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that applies the next matching template rule in the same mode.</skos:definition>
+    <rdfs:label xml:lang="en">next match</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#TryInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>8.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that evaluates a sequence constructor and may recover from a dynamic error.</skos:definition>
+    <rdfs:label xml:lang="en">try</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ElementInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#KeyDeclaration">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The indexed items are XDM items. The key function stays with the function library.</rdfs:comment>
+    <cov:clauseNumber>20.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration that indexes items by a key value.</skos:definition>
+    <rdfs:label xml:lang="en">key</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Declaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#ForEach">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>7.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that evaluates a sequence constructor once for each item of a selected sequence.</skos:definition>
+    <rdfs:label xml:lang="en">for each</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#ForEachGroup">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>14.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that groups selected items and evaluates a sequence constructor once for each group.</skos:definition>
+    <rdfs:label xml:lang="en">for each group</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Merge"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#IfInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Merge">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>15.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that merges several sequences on merge keys.</skos:definition>
+    <rdfs:label xml:lang="en">merge</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetModule"/>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <skos:definition xml:lang="en">An event in which a processor applies one stylesheet to zero or more source trees and produces a principal result and zero or more secondary results.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Stylesheet"/>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The stylesheet text is not this event. Source trees and result trees are XDM nodes. A principal result may be a sequence.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Template"/>
+    <rdfs:label xml:lang="en">transformation</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Package"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetAnalysis"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ApplyTemplates"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#AttributeInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>11.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that constructs one attribute node.</skos:definition>
+    <rdfs:label xml:lang="en">attribute constructor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <owl:unionOf rdf:nodeID="A30"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A32"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#BreakInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#raisedFor">
+    <rdfs:comment xml:lang="en">The subject of an XSLT error may be an abstract construct, so this property is not markup:violationSubject.</rdfs:comment>
+    <cov:clauseNumber>2.14</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a static or dynamic error to the construct whose evaluation failed.</skos:definition>
+    <rdfs:label xml:lang="en">raised for</rdfs:label>
+    <rdfs:domain rdf:nodeID="A29"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#hasMatch">
+    <rdfs:comment xml:lang="en">The pattern is not the rule.</rdfs:comment>
+    <cov:clauseNumber>6.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a template rule to the pattern that selects the items it applies to.</skos:definition>
+    <rdfs:label xml:lang="en">has match</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Pattern"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#TemplateRule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Choose"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#ElementInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>11.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that constructs one element node.</skos:definition>
+    <rdfs:label xml:lang="en">element constructor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <rdf:rest rdf:nodeID="A35"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#NextMatch"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A36"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ResultDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#UsePackage">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The used package is a package. The declaration is not the package.</rdfs:comment>
+    <cov:clauseNumber>3.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration that makes the components of another package available.</skos:definition>
+    <rdfs:label xml:lang="en">use package</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Declaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#DocumentInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>11.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that constructs one document node.</skos:definition>
+    <rdfs:label xml:lang="en">document constructor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#containsRule">
+    <rdfs:comment xml:lang="en">The mode is a set of rules. The set is not a collection of endurants.</rdfs:comment>
+    <cov:clauseNumber>6.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a mode to a template rule that belongs to it.</skos:definition>
+    <rdfs:label xml:lang="en">contains rule</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#TemplateRule"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Mode"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#OutputDeclaration">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The parameters and the output methods stay with the serialization owner. This class does not restate them.</rdfs:comment>
+    <cov:clauseNumber>26</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration that names serialization parameters for a result.</skos:definition>
+    <rdfs:label xml:lang="en">output declaration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Declaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#GlobalVariable">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Variable"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#LocalVariable"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A global variable is not an instruction.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>9.5</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">A variable declared as a top-level element of a stylesheet module.</skos:definition>
+    <rdfs:label xml:lang="en">global variable</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#AnalyzeString"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#OnEmpty">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>8.4.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that supplies content when the enclosing constructor would otherwise be empty.</skos:definition>
+    <rdfs:label xml:lang="en">on empty</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Parameter">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A stylesheet parameter, a template parameter, and a function parameter are this class.</rdfs:comment>
+    <cov:clauseNumber>9.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A variable whose value may be supplied by a caller.</skos:definition>
+    <rdfs:label xml:lang="en">parameter</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Variable"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:unionOf rdf:nodeID="A37"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Accumulator">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The accumulator value is a sequence. The streamed read is not a second node class.</rdfs:comment>
+    <cov:clauseNumber>18.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration that computes a value while a document is read, for streaming and for other uses.</skos:definition>
+    <rdfs:label xml:lang="en">accumulator</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Declaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#usesPackage">
+    <rdfs:comment xml:lang="en">The used package is not required to be the top-level package.</rdfs:comment>
+    <cov:clauseNumber>3.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a use-package declaration to the package whose components it accepts.</skos:definition>
+    <rdfs:label xml:lang="en">uses package</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Package"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#UsePackage"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#StandardStylesheetModule">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#SimplifiedStylesheetModule"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The element node is an XDM element node.</rdfs:comment>
+    <cov:clauseNumber>3.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">A stylesheet module whose element is xsl:stylesheet or xsl:transform.</skos:definition>
+    <rdfs:label xml:lang="en">standard stylesheet module</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetModule"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#CallTemplate">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>10.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that invokes a named template.</skos:definition>
+    <rdfs:label xml:lang="en">call template</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Iterate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Xslt30Recommendation">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. A recommendation is a normative publication. It is not the transformation and not the stylesheet.</rdfs:comment>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The W3C Recommendation that states XSLT 3.0, dated 8 June 2017.</skos:definition>
+    <rdfs:label xml:lang="en">XSLT 3.0 recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Import">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Include"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The imported module is a stylesheet module. The declaration is not a relator: both ends are abstract nodes, and a relator mediates endurants.</rdfs:comment>
+    <cov:clauseNumber>3.11</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration that incorporates another stylesheet module at a lower import precedence.</skos:definition>
+    <rdfs:label xml:lang="en">import</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Declaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#AttributeSet">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The set is the declaration. The constructed attributes are XDM attribute nodes.</rdfs:comment>
+    <cov:clauseNumber>10.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A named declaration of attribute constructors that other constructors can expand.</skos:definition>
+    <rdfs:label xml:lang="en">attribute set</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Declaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#hasSelect">
+    <rdfs:comment xml:lang="en">The expression is xpath31:Expression. This property does not declare a second expression class.</rdfs:comment>
+    <cov:clauseNumber>5.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an instruction to the XPath expression that selects its input.</skos:definition>
+    <rdfs:label xml:lang="en">has select</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Instruction"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#SourceDocumentInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>18.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that reads a document and evaluates a sequence constructor with that document as the context.</skos:definition>
+    <rdfs:label xml:lang="en">source document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A39">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#LocalVariable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Declaration">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The declaration is the element node. It is not the value the component takes at run time.</rdfs:comment>
+    <cov:clauseNumber>3.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element in a stylesheet that declares a component, including a template, a function, a variable, or a key.</skos:definition>
+    <rdfs:label xml:lang="en">declaration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ElementNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#hasMode">
+    <rdfs:comment xml:lang="en">A rule may belong to more than one mode. The mode is not the rule.</rdfs:comment>
+    <cov:clauseNumber>6.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a template rule to a mode that contains it.</skos:definition>
+    <rdfs:label xml:lang="en">has mode</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Mode"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#TemplateRule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#currentMode">
+    <rdfs:comment xml:lang="en">The mode is an additional dynamic component. It is not the focus.</rdfs:comment>
+    <cov:clauseNumber>5.3.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an XSLT dynamic context to the mode in which template rules are chosen.</skos:definition>
+    <rdfs:label xml:lang="en">current mode</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Mode"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltDynamicContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Copy">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>11.9</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that copies the context item and evaluates content for a copied element.</skos:definition>
+    <rdfs:label xml:lang="en">copy</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#MessageInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetAnalysis">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The stylesheet is not this event. A static error is a situation, not this event.</rdfs:comment>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a processor inspects a stylesheet before a source document is required, including static variables and static errors.</skos:definition>
+    <rdfs:label xml:lang="en">stylesheet analysis</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#SelectionPattern">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The corresponding path is an expression. The pattern is not that expression.</rdfs:comment>
+    <cov:clauseNumber>5.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A pattern written as a restricted path. It matches a node that the corresponding path would select.</skos:definition>
+    <rdfs:label xml:lang="en">selection pattern</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Pattern"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#importsModule">
+    <rdfs:comment xml:lang="en">Both ends are abstract nodes. The declaration is not a relator.</rdfs:comment>
+    <cov:clauseNumber>3.11</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an import declaration to the stylesheet module it incorporates.</skos:definition>
+    <rdfs:label xml:lang="en">imports module</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetModule"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Import"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Package">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. An implicit package is not an element node, so this class is not a subclass of a node.</rdfs:comment>
+    <cov:clauseNumber>3.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A named or implicit unit of stylesheet modules. An explicit package is an xsl:package element. An implicit package has no such element.</skos:definition>
+    <rdfs:label xml:lang="en">package</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A34"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ApplyImports"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#NamespaceInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>11.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that constructs one namespace node.</skos:definition>
+    <rdfs:label xml:lang="en">namespace constructor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#currentGroup">
+    <rdfs:comment xml:lang="en">The group is an XDM sequence. It is not a second sequence class.</rdfs:comment>
+    <cov:clauseNumber>14.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an XSLT dynamic context to the sequence of items in the current group.</skos:definition>
+    <rdfs:label xml:lang="en">current group</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltDynamicContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Xslt30Language">
+    <rdfs:label xml:lang="en">XSLT 3.0</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XPath31Feature"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A different edition is a different language. This class is not the 1999 language and not the 2007 language.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#BackwardsCompatibility"/>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <skos:definition xml:lang="en">The formal language defined by the XSLT 3.0 recommendation of 8 June 2017.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetFunction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#FunctionItem"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The declaration is not the function item. The function item is xdm:FunctionItem.</rdfs:comment>
+    <cov:clauseNumber>10.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration of the name, parameters, and implementation of a function that expressions in the stylesheet can call.</skos:definition>
+    <rdfs:label xml:lang="en">stylesheet function</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Declaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#TextInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#EvaluateInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>10.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that evaluates an XPath expression supplied as a string.</skos:definition>
+    <rdfs:label xml:lang="en">evaluate</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A39"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Fallback"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A42">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#NumberInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Mode">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The mode is not a template rule. The unnamed mode is one individual of this class, not a second class.</rdfs:comment>
+    <cov:clauseNumber>6.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A named or unnamed set of template rules used together when items are processed.</skos:definition>
+    <rdfs:label xml:lang="en">mode</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#importPrecedence">
+    <rdfs:comment xml:lang="en">The module is an abstract node, so the integer is not a quality inhering in an endurant.</rdfs:comment>
+    <cov:clauseNumber>3.11</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a stylesheet module to the integer precedence of the declarations it contains.</skos:definition>
+    <rdfs:label xml:lang="en">import precedence</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetModule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A42"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ProcessingInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#OnCompletion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#ExtensionInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Which extension instructions exist is implementation-defined. Fallback content is a separate instruction.</rdfs:comment>
+    <cov:clauseNumber>24.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An instruction in a namespace other than the XSLT namespace, recognized by one processor.</skos:definition>
+    <rdfs:label xml:lang="en">extension instruction</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Instruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#TryInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A43"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#MapInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A44">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#NamespaceInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#EmbeddedStylesheetModule">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The host document is not required to be a Fifth Edition document.</rdfs:comment>
+    <cov:clauseNumber>3.12</cov:clauseNumber>
+    <skos:definition xml:lang="en">A stylesheet module whose outermost element is a child of a non-XSLT element in a host document.</skos:definition>
+    <rdfs:label xml:lang="en">embedded stylesheet module</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetModule"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#hasLibraryPackage">
+    <rdfs:comment xml:lang="en">A library package is a package that is not the top-level package of that stylesheet.</rdfs:comment>
+    <cov:clauseNumber>2.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a stylesheet to a package other than its top-level package.</skos:definition>
+    <rdfs:label xml:lang="en">has library package</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Package"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Stylesheet"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#WherePopulated">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>8.4.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that keeps constructed content only when a child constructor yields a nonempty result.</skos:definition>
+    <rdfs:label xml:lang="en">where populated</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A45">
+    <rdf:rest rdf:nodeID="A38"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ForEachGroup"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#NamespaceAlias">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The alias is not a prefix binding of the Namespaces recommendation. Those editions are not imported.</rdfs:comment>
+    <cov:clauseNumber>11.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration that maps a namespace used in the stylesheet to a namespace used in the result.</skos:definition>
+    <rdfs:label xml:lang="en">namespace alias</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Declaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Instruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The instruction aligns with the element that spells it. It is not a subclass of an XML element, because the stylesheet edition is implementation-defined. The constructed result is not the instruction.</rdfs:comment>
+    <cov:clauseNumber>2.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that is evaluated as part of a sequence constructor. It is either an XSLT instruction or an extension instruction.</skos:definition>
+    <rdfs:label xml:lang="en">instruction</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ElementNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction">
+    <cov:clauseNumber>2.4</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#LiteralResultElement"/>
+    <rdfs:label xml:lang="en">XSLT instruction</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Instruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Extension instructions are the other kind of instruction.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ExtensionInstruction"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Template"/>
+    <skos:definition xml:lang="en">An instruction in the XSLT namespace whose syntax summary marks it as an instruction.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#hasPrincipalSource">
+    <rdfs:comment xml:lang="en">The document is an XDM document node. A call that supplies no source document uses no value.</rdfs:comment>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a transformation to the one document node that is its principal source document, when a source document is supplied.</skos:definition>
+    <rdfs:label xml:lang="en">has principal source</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#DocumentNode"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#SimplifiedStylesheetModule">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The module is that element node. A later conversion wraps it in a standard module. The conversion is not this class.</rdfs:comment>
+    <cov:clauseNumber>3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A stylesheet module whose outermost element is a literal result element.</skos:definition>
+    <rdfs:label xml:lang="en">simplified stylesheet module</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#LiteralResultElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetModule"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#ApplyTemplates">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>6.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that selects items and processes each one with the template rules of a mode.</skos:definition>
+    <rdfs:label xml:lang="en">apply templates</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#hasTopLevelPackage">
+    <rdfs:comment xml:lang="en">The top-level package is a role of a package in a stylesheet. The class of packages is not split.</rdfs:comment>
+    <cov:clauseNumber>2.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a stylesheet to the one package that is its top-level package.</skos:definition>
+    <rdfs:label xml:lang="en">has top-level package</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Package"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Stylesheet"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#SequenceInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>11.10</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that inserts a selected sequence into the result.</skos:definition>
+    <rdfs:label xml:lang="en">sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#hasStylesheet">
+    <rdfs:comment xml:lang="en">The stylesheet is not the event.</rdfs:comment>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a transformation to the stylesheet it applies.</skos:definition>
+    <rdfs:label xml:lang="en">has stylesheet</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Stylesheet"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#LiteralResultElement">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The node is an XDM element node. It aligns with an XML element and is not a subclass of one, because the stylesheet edition is implementation-defined.</rdfs:comment>
+    <cov:clauseNumber>11.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element in no XSLT namespace that is copied to the result with its content evaluated.</skos:definition>
+    <rdfs:label xml:lang="en">literal result element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#ElementNode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#TunnelParameter">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The tunnel is a way of passing the parameter. It is not a second variable.</rdfs:comment>
+    <cov:clauseNumber>9.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A parameter that is passed through template invocations that do not name it.</skos:definition>
+    <rdfs:label xml:lang="en">tunnel parameter</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Parameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Choose">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>8.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that evaluates the sequence constructor of the first branch whose test is true.</skos:definition>
+    <rdfs:label xml:lang="en">choose</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#AttributeValueTemplate">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#TextValueTemplate"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The attribute node that is constructed is an XDM attribute node.</rdfs:comment>
+    <cov:clauseNumber>5.6.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A value template that supplies the value of an attribute.</skos:definition>
+    <rdfs:label xml:lang="en">attribute value template</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ValueTemplate"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A36">
+    <rdf:rest rdf:nodeID="A44"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#SequenceInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#AnalyzeString">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>17.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that splits a string on a regular expression and evaluates a constructor for each part.</skos:definition>
+    <rdfs:label xml:lang="en">analyze string</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#DecimalFormatDeclaration">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The picture string is not this class. The format function stays with the function library.</rdfs:comment>
+    <cov:clauseNumber>5.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A declaration that names the characters used to format a number.</skos:definition>
+    <rdfs:label xml:lang="en">decimal format</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Declaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#PredicatePattern">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#SelectionPattern"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The predicates are expressions. The pattern is not those expressions.</rdfs:comment>
+    <cov:clauseNumber>5.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A pattern written as a dot followed by predicates. It matches any item for which each predicate holds.</skos:definition>
+    <rdfs:label xml:lang="en">predicate pattern</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Pattern"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#hasModule">
+    <rdfs:comment xml:lang="en">Every package has at least one module. The minimum is not a global cardinality, because an incomplete package is a static error rather than an empty class.</rdfs:comment>
+    <cov:clauseNumber>3.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a package to a stylesheet module that belongs to it.</skos:definition>
+    <rdfs:label xml:lang="en">has module</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetModule"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Package"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#priorityValue">
+    <rdfs:comment xml:lang="en">The priority is a number on an abstract rule. The rule is not an endurant, so the number is not a quality.</rdfs:comment>
+    <cov:clauseNumber>6.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a template rule to the decimal priority used when several rules match.</skos:definition>
+    <rdfs:label xml:lang="en">priority value</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#TemplateRule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#includesModule">
+    <rdfs:comment xml:lang="en">Inclusion does not change import precedence.</rdfs:comment>
+    <cov:clauseNumber>3.11</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an include declaration to the stylesheet module it incorporates.</skos:definition>
+    <rdfs:label xml:lang="en">includes module</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetModule"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Include"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A37">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#EvaluateInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Template">
+    <rdfs:label xml:lang="en">template</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Declaration"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>6.1</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation"/>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">A declaration that pairs an optional name and an optional match pattern with a sequence constructor.</skos:definition>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The template is the XSLT construct. It aligns with the element that spells it. It is not a subclass of that XML element, because the stylesheet edition is implementation-defined.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#Stylesheet">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation"/>
+    <rdfs:label xml:lang="en">stylesheet</rdfs:label>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The stylesheet is the text that expresses a transformation. It is not the transformation event.</rdfs:comment>
+    <skos:definition xml:lang="en">One top-level package together with the library packages reached from it.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StylesheetAnalysis"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#hasSecondaryResult">
+    <rdfs:comment xml:lang="en">Each secondary result is an XDM document node.</rdfs:comment>
+    <cov:clauseNumber>25.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a transformation to a result document constructed as a secondary result.</skos:definition>
+    <rdfs:label xml:lang="en">has secondary result</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#DocumentNode"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Transformation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
+    <rdf:rest rdf:nodeID="A45"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#ForEach"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A46">
+    <owl:members rdf:nodeID="A28"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#DynamicError">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. A dynamic error is a violation. It aligns with an XPath dynamic error and is not a subclass of it, because an instruction can fail without an expression failing.</rdfs:comment>
+    <cov:clauseNumber>2.14</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which evaluation of a stylesheet fails.</skos:definition>
+    <rdfs:label xml:lang="en">dynamic error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#BackwardsCompatibility">
+    <rdfs:subClassOf rdf:nodeID="A14"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The mode inheres in the processor. It is not a language. XSLT 1.0 and XSLT 2.0 are citations, not superclasses.</rdfs:comment>
+    <cov:clauseNumber>3.9</cov:clauseNumber>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <skos:definition xml:lang="en">An intrinsic mode of a processor. It is in effect when the processor applies XSLT 1.0 behavior.</skos:definition>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Xslt30Language"/>
+    <rdfs:label xml:lang="en">backwards-compatible behavior</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltStaticContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xslt30#MessageInstruction">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#stylesheet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The result of the instruction is an XDM sequence or an XDM node. This class is the instruction, not that result.</rdfs:comment>
+    <cov:clauseNumber>23.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XSLT instruction that produces a diagnostic message.</skos:definition>
+    <rdfs:label xml:lang="en">message</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#XsltInstruction"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A41"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#AttributeInstruction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#StaticError"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A47">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#CopyOf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A47"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xslt30#Copy"/>
+  </rdf:Description>
+</rdf:RDF>
