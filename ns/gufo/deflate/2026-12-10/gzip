@@ -16,6 +16,11 @@
     <rdfs:label xml:lang="en">has member</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipMember"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#hasMember"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
@@ -24,7 +29,7 @@
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Direct parent gufo:FunctionalComplex. The member is not a zlib stream. Identification bytes, flag bits, CRC-32, and the size are recorded under clauses 1952-2.3 and 1952-2.3.1.</rdfs:comment>
     <skos:definition xml:lang="en">One gzip member: a header, optional extra fields, one deflate data set, and a trailing checksum and size.</skos:definition>
     <rdfs:label xml:lang="en">gzip member</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -51,6 +56,11 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#DataSet"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#hasCompressedData"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#GzipFormat">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipMember"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipFile"/>
@@ -61,18 +71,13 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#DataSet"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#hasCompressedData"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#GzipFile">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipMember"/>
     <cov:clauseNumber>1952-2.2</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Direct parent gufo:FunctionalComplex. A file is not itself one member.</rdfs:comment>
     <skos:definition xml:lang="en">A sequence of gzip members with nothing before, between, or after them.</skos:definition>
     <rdfs:label xml:lang="en">gzip file</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -86,10 +91,5 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipMember"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#hasMember"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
 </rdf:RDF>

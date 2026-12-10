@@ -11,7 +11,6 @@
     xmlns:deflate="https://hiltonroscoe.com/ns/gufo/deflate#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#DataSet">
-    <rdfs:subClassOf rdf:nodeID="A0"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#ZlibStream"/>
     <skos:definition xml:lang="en">A sequence of deflate blocks that ends at exactly one block whose final bit is set. The sequence is a concrete individual. The language that governs it is a different individual.</skos:definition>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
@@ -20,6 +19,7 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipFile"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#Block"/>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Direct parent gufo:FunctionalComplex. A data set is not a zlib stream and not a gzip member.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
     <cov:clauseNumber>1951-2</cov:clauseNumber>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -47,12 +47,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#Block"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#FinalBlock"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#hasBlock"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#deflate">
     <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
@@ -137,6 +131,12 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#Block"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#FinalBlock"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#hasBlock"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#ReservedBlockTypeViolation">
     <cov:clauseNumber>1951-3.2.3</cov:clauseNumber>
