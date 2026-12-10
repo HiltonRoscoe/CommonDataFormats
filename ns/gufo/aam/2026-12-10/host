@@ -1,0 +1,43 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:aam="https://hiltonroscoe.com/ns/gufo/aam#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#host">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/aam/2026-12-10/host"/>
+    <rdfs:comment xml:lang="en">Phase P5. Digital-publishing role tokens and ARIA-in-HTML constraints.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Accessibility API Mappings host languages</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/aam#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#DpubRole">
+    <rdfs:comment xml:lang="en">No owner axiom of aam:RoleToken is false of this class. Every digital-publishing role is a role token this mapping family names.</rdfs:comment>
+    <skos:definition xml:lang="en">A role token defined for digital publishing. The token is not an ARIA role class.</skos:definition>
+    <rdfs:label xml:lang="en">digital publishing role</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/aam#RoleToken"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#HtmlAriaConstraint">
+    <rdfs:comment xml:lang="en">Abstract individual. Not an HTML element and not a role token.</rdfs:comment>
+    <skos:definition xml:lang="en">A rule about which role, state, and property tokens an HTML host may carry.</skos:definition>
+    <rdfs:label xml:lang="en">HTML ARIA constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

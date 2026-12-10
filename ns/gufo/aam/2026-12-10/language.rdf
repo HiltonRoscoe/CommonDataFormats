@@ -1,0 +1,59 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:aam="https://hiltonroscoe.com/ns/gufo/aam#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#ConformanceRequirement">
+    <rdfs:comment xml:lang="en">Abstract individual, via markup:Constraint. Not a run of the user agent.</rdfs:comment>
+    <skos:definition xml:lang="en">A rule a user agent must meet to conform to a mapping publication.</skos:definition>
+    <rdfs:label xml:lang="en">conformance requirement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#ConformingUserAgent">
+    <rdfs:comment xml:lang="en">Role. The parent kind is aam:UserAgent. Playing the role does not create a second program.</rdfs:comment>
+    <skos:definition xml:lang="en">A user agent in the role of satisfying the conformance rules of one mapping publication.</skos:definition>
+    <rdfs:label xml:lang="en">conforming user agent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/aam#UserAgent"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#UserAgent">
+    <rdfs:comment xml:lang="en">Object, as a functional complex. The program is not the mapping run.</rdfs:comment>
+    <skos:definition xml:lang="en">A program that exposes a host document through platform accessibility APIs.</skos:definition>
+    <rdfs:label xml:lang="en">user agent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#AccessibilityMappingLanguage">
+    <rdfs:comment xml:lang="en">Abstract individual. One individual per member publication. Not a document.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule-set that states how a host feature is exposed through platform accessibility APIs, including name and description computation.</skos:definition>
+    <rdfs:label xml:lang="en">accessibility mapping language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#language">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/aam/2026-12-10/language"/>
+    <rdfs:comment xml:lang="en">Phase P2. The mapping rule-set, the user agent, and conformance. Imports the spine only.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Accessibility API Mappings language</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/aam#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>

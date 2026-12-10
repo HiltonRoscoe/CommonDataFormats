@@ -1,0 +1,100 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:aam="https://hiltonroscoe.com/ns/gufo/aam#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#NameComputation">
+    <rdfs:comment xml:lang="en">No owner axiom of aam:AccessibleTextComputation is false of this class. Every name computation computes an accessible text equivalent.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which a user agent computes an accessible name.</skos:definition>
+    <rdfs:label xml:lang="en">name computation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/aam#AccessibleTextComputation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#ExposureEvent">
+    <rdfs:comment xml:lang="en">Event. Disjoint with aam:MappingRule: the rule is not the notification. aam:MappingRule is declared in the mappings module; both files are in the gate union.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which a user agent tells a platform accessibility API that a tree node changed.</skos:definition>
+    <rdfs:label xml:lang="en">exposure event</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/aam#MappingRule"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#ComputationRule">
+    <rdfs:comment xml:lang="en">Abstract individual. Disjoint with the computation event.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule a name or description computation applies. The rule is not the run.</skos:definition>
+    <rdfs:label xml:lang="en">computation rule</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/aam#AccessibleTextComputation"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#parentStep">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/aam#ComputationStep"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/aam#ComputationStep"/>
+    <skos:definition xml:lang="en">The step that contains this step in the algorithm tree.</skos:definition>
+    <rdfs:label xml:lang="en">parent step</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#DescriptionComputation">
+    <rdfs:comment xml:lang="en">No owner axiom of aam:AccessibleTextComputation is false of this class. A description computation is not a name computation.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which a user agent computes an accessible description.</skos:definition>
+    <rdfs:label xml:lang="en">description computation</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/aam#NameComputation"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/aam#AccessibleTextComputation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#ComputationStep">
+    <rdfs:comment xml:lang="en">Abstract individual. A step is not a run and not a CSS box.</rdfs:comment>
+    <skos:definition xml:lang="en">One step of the text-equivalent rule. Steps form a tree, not a single sequence.</skos:definition>
+    <rdfs:label xml:lang="en">computation step</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#computation">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/aam/2026-12-10/computation"/>
+    <rdfs:comment xml:lang="en">Phase P4. Name and description runs, the rule they apply, and exposure events.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Accessibility API Mappings computation</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/aam#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#EventRule">
+    <rdfs:comment xml:lang="en">No owner axiom of aam:MappingRule is false of this class. The rule is not the exposure event.</rdfs:comment>
+    <skos:definition xml:lang="en">A mapping rule that states when an exposure event fires.</skos:definition>
+    <rdfs:label xml:lang="en">event rule</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/aam#MappingRule"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#stepOf">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/aam#ComputationRule"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/aam#ComputationStep"/>
+    <skos:definition xml:lang="en">The computation rule a step belongs to.</skos:definition>
+    <rdfs:label xml:lang="en">step of</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aam#AccessibleTextComputation">
+    <rdfs:comment xml:lang="en">Event. The user agent is not this event.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which a user agent computes an accessible text equivalent of a node.</skos:definition>
+    <rdfs:label xml:lang="en">accessible text computation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
