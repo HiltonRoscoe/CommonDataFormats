@@ -9,14 +9,6 @@
     xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
-  <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScxSet"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A2"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#OutOfContextUse">
     <cov:clauseNumber>1.6</cov:clauseNumber>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#AssignmentPrinciple"/>
@@ -26,14 +18,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:oneOf rdf:nodeID="A4"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A6"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#ScriptIdentity">
     <cov:clauseNumber>1.2</cov:clauseNumber>
     <rdfs:comment xml:lang="en">The encoding decision that a letter borrowed into another script is a distinct character of the borrowing script, while punctuation may be shared. No owner axiom of markup:Constraint is false of this class.</rdfs:comment>
@@ -42,33 +26,29 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#scriptExtensionsProperty"/>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#graphological"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A9"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#common"/>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#inherited"/>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScriptValue"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <owl:unionOf rdf:nodeID="A12"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
+  <rdf:Description rdf:nodeID="A3">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptValue"/>
+    <rdf:first rdf:nodeID="A4"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#collationGrouping"/>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A6"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A17"/>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#CodePoint"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A10"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#inheritedMark"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#legacyShortAlias">
@@ -78,13 +58,9 @@
     <rdfs:label xml:lang="en">legacy short alias</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:nodeID="A13"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ImplicitScriptValue"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#CodePoint">
-    <rdfs:subClassOf rdf:nodeID="A18"/>
-    <rdfs:subClassOf rdf:nodeID="A19"/>
+    <rdfs:subClassOf rdf:nodeID="A11"/>
+    <rdfs:subClassOf rdf:nodeID="A12"/>
     <rdfs:comment xml:lang="en">A code point as the bearer of one Script value and one scx set. The character repertoire, blocks, and general categories stay in the cited character database.</rdfs:comment>
     <rdfs:label xml:lang="en">code point</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
@@ -100,69 +76,78 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A21"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#CodePoint"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <owl:oneOf rdf:nodeID="A23"/>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:oneOf rdf:nodeID="A14"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#predominantUse"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
     <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#common"/>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScript"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#AssignmentPrinciple">
     <cov:clauseNumber>2.3</cov:clauseNumber>
-    <owl:equivalentClass rdf:nodeID="A24"/>
+    <owl:equivalentClass rdf:nodeID="A13"/>
     <rdfs:comment xml:lang="en">One of the four principles that choose the Script value of a character. The general-category test inside the Inherited principle reads the character database, which is cited and not imported, so no general-category class is declared. No owner axiom of markup:Constraint is false of this class.</rdfs:comment>
     <rdfs:label xml:lang="en">script assignment principle</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <owl:allValuesFrom rdf:nodeID="A26"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScxSet"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <owl:intersectionOf rdf:nodeID="A28"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <rdf:rest rdf:nodeID="A30"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#designatorSynonym"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A31">
-    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ImplicitScriptValue"/>
+  <rdf:Description rdf:nodeID="A16">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ImplicitScriptValue"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScriptValue"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A32">
-    <rdf:rest rdf:nodeID="A33"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#inherited"/>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:intersectionOf rdf:nodeID="A18"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <owl:oneOf rdf:nodeID="A20"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#widespreadImplicit"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#unknown"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScript"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#CodePoint"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <owl:oneOf rdf:nodeID="A26"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#collationGrouping"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <owl:oneOf rdf:nodeID="A21"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A34"/>
+    <rdf:first rdf:nodeID="A17"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A35">
-    <rdf:rest rdf:nodeID="A16"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#predominantUse"/>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#scriptProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A36">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A37"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A38">
-    <rdf:rest rdf:nodeID="A14"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#orthographical"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A39">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A10"/>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ImplicitScriptValue"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#NonScriptSubset">
     <cov:clauseNumber>5.6</cov:clauseNumber>
@@ -173,33 +158,15 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A40">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptValue"/>
-    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#denotesScript"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A41">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ImplicitScxSet"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#ScriptVarietyCode">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#MixedScriptCode"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#Script"/>
-    <rdfs:subClassOf rdf:nodeID="A42"/>
+    <rdfs:subClassOf rdf:nodeID="A34"/>
     <rdfs:comment xml:lang="en">An ISO 15924 code for a bibliographic variety, such as Fraktur or Gaelic, that the Unicode Standard does not treat as its own script.</rdfs:comment>
     <rdfs:label xml:lang="en">script variety code</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptCode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A43">
-    <rdf:rest rdf:nodeID="A44"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScxSet"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A45">
-    <rdf:rest rdf:nodeID="A39"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ImplicitScxSet"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptValue">
     <rdfs:comment xml:lang="en">A Script property value that names one script. New scripts add new values. The individuals in the example module are the scripts named in the annex's comparison table, not the whole catalog.</rdfs:comment>
@@ -218,16 +185,12 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#ScxAssignmentPrinciple">
     <cov:clauseNumber>3.2</cov:clauseNumber>
-    <owl:equivalentClass rdf:nodeID="A46"/>
+    <owl:equivalentClass rdf:nodeID="A29"/>
     <rdfs:comment xml:lang="en">One of the three principles that choose a Script_Extensions set. A widespread implicit value stays a singleton of that value. A small enumerable mix becomes an explicit set. Otherwise the set is the singleton of the Script value.</rdfs:comment>
     <rdfs:label xml:lang="en">scx assignment principle</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A47">
-    <rdf:rest rdf:nodeID="A35"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#singleScriptUse"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#hasScriptValue">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptValue"/>
@@ -236,44 +199,46 @@
     <rdfs:label xml:lang="en">has script value</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A48">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptValue"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#namesScript"/>
+  <rdf:Description rdf:nodeID="A35">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#unknown"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScript"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A49">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptValue"/>
-    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScriptValue"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#scriptProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
+  <rdf:Description rdf:nodeID="A36">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#otherwiseCommon"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#longAliasSynonym"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A50">
-    <owl:intersectionOf rdf:nodeID="A51"/>
+  <rdf:Description rdf:nodeID="A37">
+    <rdf:rest rdf:nodeID="A38"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ImplicitScxSet"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A39">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ImplicitScxSet"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <owl:unionOf rdf:nodeID="A32"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <owl:oneOf rdf:nodeID="A47"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A42">
+    <rdf:rest rdf:nodeID="A43"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#inherited"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScxSet">
     <cov:clauseNumber>5.3</cov:clauseNumber>
-    <rdfs:subClassOf rdf:nodeID="A52"/>
-    <rdfs:subClassOf rdf:nodeID="A49"/>
+    <rdfs:subClassOf rdf:nodeID="A44"/>
+    <rdfs:subClassOf rdf:nodeID="A45"/>
     <rdfs:comment xml:lang="en">An scx set whose members are explicit Script values. It contains no implicit value.</rdfs:comment>
     <rdfs:label xml:lang="en">explicit scx set</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptExtensionSet"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A44">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptValue"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScriptValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#namesScript">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptValue"/>
@@ -282,9 +247,14 @@
     <rdfs:label xml:lang="en">names script</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A46">
+    <owl:allValuesFrom rdf:nodeID="A47"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScxSet"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#CompatibilitySymbol">
     <cov:clauseNumber>2.7</cov:clauseNumber>
-    <rdfs:subClassOf rdf:nodeID="A53"/>
+    <rdfs:subClassOf rdf:nodeID="A48"/>
     <rdfs:comment xml:lang="en">An East Asian compatibility symbol whose Script value stays Common even when a compatibility decomposition contains characters of another script. The script of the symbol is not the script of that decomposition.</rdfs:comment>
     <rdfs:label xml:lang="en">compatibility symbol</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#CodePoint"/>
@@ -293,7 +263,7 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#ScriptNameSense">
     <cov:clauseNumber>2.6</cov:clauseNumber>
-    <owl:equivalentClass rdf:nodeID="A22"/>
+    <owl:equivalentClass rdf:nodeID="A49"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptValue"/>
     <rdfs:comment xml:lang="en">One informal sense of the withdrawn term script name. None of these senses is a Script property value. The formal terms are script value and script designator.</rdfs:comment>
     <rdfs:label xml:lang="en">script name sense</rdfs:label>
@@ -301,22 +271,33 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A54">
-    <rdf:rest rdf:nodeID="A55"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#enumerableScripts"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A56">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#unknown"/>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptValue"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScript"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A46">
-    <owl:oneOf rdf:nodeID="A57"/>
+  <rdf:Description rdf:nodeID="A50">
+    <owl:unionOf rdf:nodeID="A51"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A52">
+    <rdf:rest rdf:nodeID="A53"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#writingVariety"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptValue"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#varietyOf"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A23"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#ImplicitScxSet">
-    <rdfs:subClassOf rdf:nodeID="A31"/>
-    <rdfs:subClassOf rdf:nodeID="A58"/>
+    <rdfs:subClassOf rdf:nodeID="A54"/>
+    <rdfs:subClassOf rdf:nodeID="A16"/>
     <rdfs:comment xml:lang="en">An scx set whose only member is one implicit Script value.</rdfs:comment>
     <rdfs:label xml:lang="en">implicit scx set</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
@@ -324,26 +305,31 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A59">
-    <owl:intersectionOf rdf:nodeID="A60"/>
+  <rdf:Description rdf:nodeID="A55">
+    <owl:oneOf rdf:nodeID="A56"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A60">
-    <rdf:rest rdf:nodeID="A61"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ImplicitScxSet"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#UnknownCodePoint">
-    <rdfs:subClassOf rdf:nodeID="A62"/>
-    <owl:equivalentClass rdf:nodeID="A63"/>
+    <rdfs:subClassOf rdf:nodeID="A57"/>
+    <owl:equivalentClass rdf:nodeID="A58"/>
     <rdfs:comment xml:lang="en">A code point whose Script value is Unknown: unassigned, private-use, noncharacter, or surrogate. Its scx set is the singleton of Unknown.</rdfs:comment>
     <rdfs:label xml:lang="en">unknown code point</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#CodePoint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A64">
-    <owl:oneOf rdf:nodeID="A65"/>
+  <rdf:Description rdf:nodeID="A58">
+    <owl:intersectionOf rdf:nodeID="A7"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A59">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#unknown"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScriptValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#scriptExtensionsProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#shortAlias">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
@@ -352,24 +338,41 @@
     <rdfs:label xml:lang="en">short alias</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <owl:unionOf rdf:nodeID="A43"/>
+  <rdf:Description rdf:nodeID="A60">
+    <owl:intersectionOf rdf:nodeID="A24"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A53">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#common"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScript"/>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#orthographical"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A61">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptValue"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#namesScript"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#CharacterProperty">
     <cov:clauseNumber>1.5</cov:clauseNumber>
-    <owl:equivalentClass rdf:nodeID="A3"/>
+    <owl:equivalentClass rdf:nodeID="A19"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptValue"/>
     <rdfs:comment xml:lang="en">One of the two properties this annex specifies. The property is not itself a property value.</rdfs:comment>
     <rdfs:label xml:lang="en">character property</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A62">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#CodePoint"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A63"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#enumerableScripts"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#unknown"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#hasScxSet">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptExtensionSet"/>
@@ -386,34 +389,25 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A51">
-    <rdf:rest rdf:nodeID="A36"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#CodePoint"/>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A64"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ImplicitScxSet"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <rdf:rest rdf:nodeID="A66"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#orthographicName"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A34">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#unknown"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScript"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A63">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#singletonDefault"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#MixedScriptCode">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptValue"/>
-    <rdfs:subClassOf rdf:nodeID="A40"/>
+    <rdfs:subClassOf rdf:nodeID="A65"/>
     <rdfs:comment xml:lang="en">An ISO 15924 code that names a mix of scripts, such as the Japanese writing system. It is not one Script property value, and it is not the set of every character whose Script value is one of the named scripts.</rdfs:comment>
     <rdfs:label xml:lang="en">mixed-script code</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptCode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ImplicitScxSet"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#InheritedCodePoint">
-    <rdfs:subClassOf rdf:nodeID="A25"/>
+    <rdfs:subClassOf rdf:nodeID="A66"/>
     <owl:equivalentClass rdf:nodeID="A67"/>
     <rdfs:comment xml:lang="en">A code point whose Script value is Inherited. Its scx set is either the singleton of Inherited or an explicit set.</rdfs:comment>
     <rdfs:label xml:lang="en">inherited code point</rdfs:label>
@@ -421,21 +415,27 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptValue"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScript"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A68">
+    <rdf:rest rdf:nodeID="A52"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#orthographicName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A64">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A69"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#MatchingShortName">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#MixedScriptCode"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptVarietyCode"/>
-    <rdfs:subClassOf rdf:nodeID="A48"/>
+    <rdfs:subClassOf rdf:nodeID="A61"/>
     <rdfs:comment xml:lang="en">A four-letter code that is the preferred short name of one Script property value.</rdfs:comment>
     <rdfs:label xml:lang="en">matching short name</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptCode"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A70">
+    <rdf:rest rdf:nodeID="A71"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#CodePoint"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#denotesScript">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptValue"/>
@@ -444,17 +444,13 @@
     <rdfs:label xml:lang="en">denotes script</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A68">
-    <owl:oneOf rdf:nodeID="A69"/>
+  <rdf:Description rdf:nodeID="A72">
+    <owl:intersectionOf rdf:nodeID="A62"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A70">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScxSet"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A71">
-    <owl:intersectionOf rdf:nodeID="A72"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A56">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#bibliographical"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#ScriptDesignator">
     <cov:clauseNumber>2.6</cov:clauseNumber>
@@ -466,40 +462,62 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A73">
-    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScxSet"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScxSet"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A62">
-    <owl:allValuesFrom rdf:nodeID="A27"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScxSet"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A74">
-    <owl:unionOf rdf:nodeID="A70"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A53">
+    <rdf:rest rdf:nodeID="A36"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#designatorSynonym"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#UnlistedCodePoint">
     <cov:clauseNumber>2.1</cov:clauseNumber>
-    <rdfs:subClassOf rdf:nodeID="A56"/>
+    <rdfs:subClassOf rdf:nodeID="A35"/>
     <rdfs:comment xml:lang="en">A code point that Scripts.txt does not list. Its Script value is Unknown.</rdfs:comment>
     <rdfs:label xml:lang="en">unlisted code point</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#CodePoint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A72">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#CodePoint"/>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptValue"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScript"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A75">
-    <rdf:rest rdf:nodeID="A38"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#graphological"/>
+  <rdf:Description rdf:nodeID="A66">
+    <owl:allValuesFrom rdf:nodeID="A50"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScxSet"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#singleScriptUse"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A73">
+    <rdf:rest rdf:nodeID="A74"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ImplicitScxSet"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A71">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A75"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A76">
+    <owl:intersectionOf rdf:nodeID="A37"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A77">
+    <owl:intersectionOf rdf:nodeID="A73"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptExtensionSet"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScxSet"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#otherwiseCommon"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#ScriptExtensionSet">
     <cov:clauseNumber>3</cov:clauseNumber>
-    <owl:disjointUnionOf rdf:nodeID="A41"/>
+    <owl:disjointUnionOf rdf:nodeID="A39"/>
     <rdfs:comment xml:lang="en">The one non-empty Script_Extensions set of a code point. The set is either a single implicit value or one or more explicit values, and not both.</rdfs:comment>
     <rdfs:label xml:lang="en">script extension set</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
@@ -508,48 +526,29 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#ScriptValue">
     <cov:clauseNumber>2.1</cov:clauseNumber>
-    <owl:equivalentClass rdf:nodeID="A11"/>
+    <owl:equivalentClass rdf:nodeID="A41"/>
     <rdfs:comment xml:lang="en">One value of the Script property. The property is an enumerated catalog: every code point has one value, and the value is either an explicit script or one of the three implicit values. The explicit catalog grows; it is not a closed enumeration.</rdfs:comment>
     <rdfs:label xml:lang="en">script value</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A76">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A77"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
+  <rdf:Description rdf:nodeID="A28">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#scriptRun"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A52">
-    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptValue"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScriptValue"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#CommonCodePoint">
-    <rdfs:subClassOf rdf:nodeID="A78"/>
-    <owl:equivalentClass rdf:nodeID="A71"/>
+    <rdfs:subClassOf rdf:nodeID="A46"/>
+    <owl:equivalentClass rdf:nodeID="A72"/>
     <rdfs:comment xml:lang="en">A code point whose Script value is Common. Its scx set is either the singleton of Common or an explicit set.</rdfs:comment>
     <rdfs:label xml:lang="en">common code point</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#CodePoint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptExtensionSet"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScxSet"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A79">
-    <rdf:rest rdf:nodeID="A76"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#CodePoint"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A66">
-    <rdf:rest rdf:nodeID="A29"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#writingVariety"/>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A59"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#script">
     <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
@@ -560,9 +559,9 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A69">
-    <rdf:rest rdf:nodeID="A32"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#common"/>
+  <rdf:Description rdf:nodeID="A78">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A77"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#varietyOf">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptValue"/>
@@ -571,11 +570,18 @@
     <rdfs:label xml:lang="en">variety of</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A42">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptValue"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#varietyOf"/>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A48">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#common"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScript"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A42"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#common"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#ScriptPropertyAlias">
     <cov:clauseNumber>2.5</cov:clauseNumber>
@@ -587,7 +593,7 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#ImplicitScriptValue">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptValue"/>
-    <owl:equivalentClass rdf:nodeID="A68"/>
+    <owl:equivalentClass rdf:nodeID="A25"/>
     <rdfs:comment xml:lang="en">Common, Inherited, or Unknown. These three values do not name one script.</rdfs:comment>
     <rdfs:label xml:lang="en">implicit script value</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ScriptValue"/>
@@ -603,27 +609,54 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A63">
-    <owl:intersectionOf rdf:nodeID="A20"/>
+  <rdf:Description rdf:nodeID="A69">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#common"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScriptValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A79">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScxSet"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A67">
+    <owl:intersectionOf rdf:nodeID="A70"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A37">
-    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptValue"/>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScxSet"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A74">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A47">
+    <owl:unionOf rdf:nodeID="A79"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A45">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptValue"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScriptValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A75">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#inherited"/>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScript"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptCodePoint">
-    <rdfs:subClassOf rdf:nodeID="A73"/>
-    <owl:equivalentClass rdf:nodeID="A50"/>
+    <rdfs:subClassOf rdf:nodeID="A80"/>
+    <owl:equivalentClass rdf:nodeID="A60"/>
     <rdfs:comment xml:lang="en">A code point whose Script value names one script. Its scx set is an explicit set. The shape uax24:ExplicitValueInScxShape requires that Script value to be a member.</rdfs:comment>
     <rdfs:label xml:lang="en">explicit-script code point</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#CodePoint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A61">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A80"/>
+  <rdf:Description rdf:nodeID="A49">
+    <owl:oneOf rdf:nodeID="A68"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#longAlias">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
@@ -632,57 +665,19 @@
     <rdfs:label xml:lang="en">long alias</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A77">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#inherited"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScript"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A51">
+    <rdf:rest rdf:nodeID="A78"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScxSet"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A80">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#inherited"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScriptValue"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A30">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#longAliasSynonym"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#unknown"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScriptValue"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A65">
-    <rdf:rest rdf:nodeID="A75"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#bibliographical"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A55">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#singletonDefault"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A33">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#unknown"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A44">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:nodeID="A59"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <owl:intersectionOf rdf:nodeID="A45"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A78">
-    <owl:allValuesFrom rdf:nodeID="A74"/>
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScxSet"/>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScxSet"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A57">
-    <rdf:rest rdf:nodeID="A54"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#widespreadImplicit"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A67">
-    <owl:intersectionOf rdf:nodeID="A79"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:allValuesFrom rdf:nodeID="A76"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScxSet"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#ScriptPropertySpecification">
     <cov:clauseNumber>1.5</cov:clauseNumber>
@@ -694,16 +689,21 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax24#ScriptClassificationPurpose">
     <cov:clauseNumber>1.1</cov:clauseNumber>
-    <owl:equivalentClass rdf:nodeID="A64"/>
+    <owl:equivalentClass rdf:nodeID="A55"/>
     <rdfs:comment xml:lang="en">A purpose for classifying text by script, at document, character, or run granularity. A bibliographic variety is not thereby a Unicode script value.</rdfs:comment>
     <rdfs:label xml:lang="en">script classification purpose</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A58">
-    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ImplicitScriptValue"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  <rdf:Description rdf:nodeID="A65">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ExplicitScriptValue"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#denotesScript"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A54">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#ImplicitScriptValue"/>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uax24#hasScriptValue"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
