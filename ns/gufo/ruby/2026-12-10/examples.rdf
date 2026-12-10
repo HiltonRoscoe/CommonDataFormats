@@ -1,0 +1,91 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:ruby="https://hiltonroscoe.com/ns/gufo/ruby#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#sampleTextContainer">
+    <rdfs:label xml:lang="en">sample ruby text container</rdfs:label>
+    <ruby:hasChild rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#sampleComplexText"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rtc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#rubyLanguage">
+    <rdfs:label xml:lang="en">ruby markup</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyMarkupLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#sampleSpan">
+    <rdfs:label xml:lang="en">sample span of one</rdfs:label>
+    <ruby:rbspanInheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#sampleComplexText"/>
+    <ruby:spanCount rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</ruby:spanCount>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rbspan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#sampleDocument">
+    <rdfs:label xml:lang="en">sample simple ruby document</rdfs:label>
+    <ruby:containsMarkup rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#sampleMarkup"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#simpleDocumentType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#sampleSimple">
+    <rdfs:label xml:lang="en">sample simple ruby</rdfs:label>
+    <ruby:hasChild rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#sampleText"/>
+    <ruby:hasChild rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#sampleBase"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#SimpleRuby"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#sampleText">
+    <rdfs:label xml:lang="en">sample ruby text</rdfs:label>
+    <ruby:annotates rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#sampleBase"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rt"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#sampleComplex">
+    <rdfs:label xml:lang="en">sample complex ruby</rdfs:label>
+    <ruby:hasChild rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#sampleTextContainer"/>
+    <ruby:hasChild rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#sampleBaseContainer"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#ComplexRuby"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#recommendation">
+    <rdfs:label xml:lang="en">Ruby Annotation, 31 May 2001</rdfs:label>
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#rubyLanguage"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyAnnotationRecommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#sampleMarkup">
+    <rdfs:label xml:lang="en">sample simple ruby markup</rdfs:label>
+    <ruby:containsRuby rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#sampleSimple"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#SimpleRubyMarkup"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#examples">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby/2026-12-10/examples"/>
+    <rdfs:label xml:lang="en">Ruby annotation examples</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#sampleComplexBase">
+    <rdfs:label xml:lang="en">sample complex ruby base</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#simpleDocumentType">
+    <rdfs:label xml:lang="en">example simple ruby document type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#SimpleRubyDocument"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyDocument"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyDocumentType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#sampleComplexText">
+    <rdfs:label xml:lang="en">sample complex ruby text</rdfs:label>
+    <ruby:annotates rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#sampleComplexBase"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rt"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#sampleBase">
+    <rdfs:label xml:lang="en">sample ruby base</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#sampleBaseContainer">
+    <rdfs:label xml:lang="en">sample ruby base container</rdfs:label>
+    <ruby:hasChild rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#sampleComplexBase"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rbc"/>
+  </rdf:Description>
+</rdf:RDF>

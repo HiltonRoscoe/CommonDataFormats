@@ -1,0 +1,219 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:ruby="https://hiltonroscoe.com/ns/gufo/ruby#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#FullModuleImplementation">
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A module implementation that can integrate either simple or full ruby markup, for example by a switch or by two separate modules.</skos:definition>
+    <rdfs:label xml:lang="en">full ruby module implementation</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#ComplexModuleImplementation"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#SimpleModuleImplementation"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#ModuleImplementation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#ModuleImplementation">
+    <rdfs:comment xml:lang="en">Not an XSD component. XML Schema of 2 May 2001 is cited and not imported.</rdfs:comment>
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A DTD or schema module designed to add ruby markup to other modules when a document type is assembled.</skos:definition>
+    <rdfs:label xml:lang="en">ruby module implementation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#FullRubyMarkup">
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">Ruby markup whose ruby elements use the maximal content model, so both simple and complex ruby are allowed.</skos:definition>
+    <rdfs:label xml:lang="en">full ruby markup</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyMarkup"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#SimpleRuby"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#containsRuby"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#ComplexModuleImplementation">
+    <rdfs:comment xml:lang="en">The recommendation names this claim complex and says it integrates full ruby markup.</rdfs:comment>
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A module implementation designed to integrate full ruby markup into document types.</skos:definition>
+    <rdfs:label xml:lang="en">complex ruby module implementation</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#SimpleModuleImplementation"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#ModuleImplementation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#SimpleRuby"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#containsRuby"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#containsMarkup">
+    <skos:definition xml:lang="en">Relates a ruby document to ruby markup in that document.</skos:definition>
+    <rdfs:label xml:lang="en">contains markup</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyMarkup"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#SimpleModuleImplementation">
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A module implementation designed to integrate simple ruby markup into document types.</skos:definition>
+    <rdfs:label xml:lang="en">simple ruby module implementation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#ModuleImplementation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#FullInterpreter">
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">An interpreter that accepts full ruby markup and rejects ruby markup that does not conform.</skos:definition>
+    <rdfs:label xml:lang="en">full ruby interpreter</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#SimpleInterpreter"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Interpreter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#ConformanceClaim">
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A claim that markup, a document type, a module implementation, a document, a generator, or an interpreter meets simple or full ruby conformance.</skos:definition>
+    <rdfs:label xml:lang="en">conformance claim</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#Interpreter">
+    <rdfs:comment xml:lang="en">No finer gUFO class applies: an interpreter is a program, not a functional complex, a collection, or a quantity.</rdfs:comment>
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A program that accepts conforming ruby markup, rejects markup that does not conform, and reads the markup it accepts under this recommendation. Server-side tools and renderers are examples.</skos:definition>
+    <rdfs:label xml:lang="en">ruby interpreter</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#FullGenerator">
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A generator that produces full ruby markup and does not produce ruby markup outside the maximal content model.</skos:definition>
+    <rdfs:label xml:lang="en">full ruby generator</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#SimpleGenerator"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Generator"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#RubyDocument">
+    <rdfs:comment xml:lang="en">Not a subclass of an XML document. The cited XML edition is the Second Edition.</rdfs:comment>
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document that contains ruby markup and no ruby markup outside the content model it claims.</skos:definition>
+    <rdfs:label xml:lang="en">ruby document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#SimpleGenerator">
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A generator that produces simple ruby markup and does not produce complex ruby markup.</skos:definition>
+    <rdfs:label xml:lang="en">simple ruby generator</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Generator"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#containsRuby">
+    <skos:definition xml:lang="en">Relates ruby markup to a ruby element in that markup.</skos:definition>
+    <rdfs:label xml:lang="en">contains ruby</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Ruby"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyMarkup"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#FullRubyDocument">
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document that contains full ruby markup and does not contain ruby markup outside the maximal content model.</skos:definition>
+    <rdfs:label xml:lang="en">full ruby document</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#SimpleRubyMarkup">
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">Ruby markup whose ruby elements all use the minimal content model.</skos:definition>
+    <rdfs:label xml:lang="en">simple ruby markup</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyMarkup"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#conformance">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby/2026-12-10/conformance"/>
+    <rdfs:label xml:lang="en">Ruby annotation conformance</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#RubyMarkup">
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A fragment that contains one or more ruby elements.</skos:definition>
+    <rdfs:label xml:lang="en">ruby markup</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#FullRubyMarkup"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#containsMarkup"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#SimpleInterpreter">
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">An interpreter that accepts simple ruby markup and rejects simple ruby markup that does not conform.</skos:definition>
+    <rdfs:label xml:lang="en">simple ruby interpreter</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Interpreter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#Generator">
+    <rdfs:comment xml:lang="en">No finer gUFO class applies: a generator is a program, not a functional complex, a collection, or a quantity.</rdfs:comment>
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A program that produces ruby markup.</skos:definition>
+    <rdfs:label xml:lang="en">ruby generator</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#SimpleRubyMarkup"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#containsMarkup"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Ruby"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#containsRuby"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#RubyDocumentType">
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A type of ruby documents. A specific type is an instance of this class and a subclass of the ruby document. Both facets are asserted.</skos:definition>
+    <rdfs:label xml:lang="en">ruby document type</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#SimpleRubyDocument">
+    <cov:clauseNumber>fig3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document that contains simple ruby markup and does not contain complex ruby markup.</skos:definition>
+    <rdfs:label xml:lang="en">simple ruby document</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

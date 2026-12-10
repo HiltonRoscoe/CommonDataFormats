@@ -1,0 +1,415 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:ruby="https://hiltonroscoe.com/ns/gufo/ruby#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#RubyAnnotationRecommendation">
+    <rdfs:comment xml:lang="en">One recommendation, dated 31 May 2001. The markup-error correction of 25 June 2008 is in the same file. It is not a separate erratum, so it is not markup:amends.</rdfs:comment>
+    <cov:clauseNumber>status-of-this-document</cov:clauseNumber>
+    <cov:clauseNumber>abstract</cov:clauseNumber>
+    <cov:clauseNumber>w3c-recommendation-31-may-2001-markup-errors-corrected-25-june-2008</cov:clauseNumber>
+    <skos:definition xml:lang="en">The W3C Recommendation that states ruby markup.</skos:definition>
+    <rdfs:label xml:lang="en">ruby annotation recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rbc"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rtc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#Rt">
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <cov:clauseNumber>2-6-the-rt-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">The element that marks ruby text. It does not contain a ruby element. In complex markup it may span more than one ruby base.</skos:definition>
+    <rdfs:label xml:lang="en">ruby text element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#ElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#Rp">
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <cov:clauseNumber>fig1.5</cov:clauseNumber>
+    <cov:clauseNumber>2-7-the-rp-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional fallback delimiter used only in simple ruby markup. Its content is ignored when ruby is presented as ruby.</skos:definition>
+    <rdfs:label xml:lang="en">ruby parenthesis</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#ElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#RubyAbstractModule">
+    <rdfs:comment xml:lang="en">Not a subclass of the 2010 abstract module. The cited modularization is 10 April 2001.</rdfs:comment>
+    <cov:clauseNumber>2-1-abstract-definition-of-ruby-markup</cov:clauseNumber>
+    <skos:definition xml:lang="en">The abstract module that groups the ruby element types, their attributes, and the minimal content model, in the sense of the XHTML modularization framework.</skos:definition>
+    <rdfs:label xml:lang="en">ruby abstract module</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#ElementType">
+    <rdfs:comment xml:lang="en">Powertype. HermiT does not infer one facet from the other.</rdfs:comment>
+    <skos:definition xml:lang="en">A type of ruby elements. A specific type is an instance of this class and a subclass of the ruby element. Both facets are asserted.</skos:definition>
+    <rdfs:label xml:lang="en">ruby element type</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#ComplexRuby">
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">The other alternative of the maximal content model. More than two ruby text containers is forbidden.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="A6"/>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Ruby"/>
+    <cov:clauseNumber>fig1.8</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A8"/>
+    <rdfs:label xml:lang="en">complex ruby</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A9"/>
+    <skos:definition xml:lang="en">A ruby element whose content is one ruby base container and one or two ruby text containers, and no fallback delimiter.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#SimpleRuby"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#spanCount">
+    <skos:definition xml:lang="en">The positive integer that is the value of a ruby base span.</skos:definition>
+    <rdfs:label xml:lang="en">span count</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rbspan"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rbc"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#atMostTwoRtc">
+    <cov:clauseNumber>2-4-the-rtc-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">A ruby element contains at most two ruby text containers.</skos:definition>
+    <rdfs:label xml:lang="en">at most two ruby text containers</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyConstraint"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Ruby"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rb"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rt"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#Rbc">
+    <rdfs:subClassOf rdf:nodeID="A14"/>
+    <rdfs:subClassOf rdf:nodeID="A15"/>
+    <cov:clauseNumber>2-3-the-rbc-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">The container for one or more ruby base elements in complex ruby markup.</skos:definition>
+    <rdfs:label xml:lang="en">ruby base container</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#ElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#CommonAttribute">
+    <rdfs:comment xml:lang="en">The host attribute vocabulary is not declared here. XHTML modularization of 10 April 2001 is cited and not imported.</rdfs:comment>
+    <skos:definition xml:lang="en">An attribute the host language supplies on every ruby element, such as an identifier, a class token, or a language tag.</skos:definition>
+    <rdfs:label xml:lang="en">common attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#RubyText">
+    <rdfs:comment xml:lang="en">The associated run is this abstract text, not the rt element that spells it. The rt element aligns with an XML element and is not this class.</rdfs:comment>
+    <cov:clauseNumber>1-1-what-is-ruby</cov:clauseNumber>
+    <skos:definition xml:lang="en">Short text placed alongside base text, as a pronunciation guide or a brief annotation.</skos:definition>
+    <rdfs:label xml:lang="en">ruby text</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyElement"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#Rbspan">
+    <cov:clauseNumber>2-6-the-rt-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">The quality of a ruby text element that says how many ruby bases it spans. The number is an integer greater than zero. When the attribute is absent the span is one. Simple ruby markup does not use it.</skos:definition>
+    <rdfs:label xml:lang="en">ruby base span</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rb"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#elements">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby/2026-12-10/elements"/>
+    <rdfs:label xml:lang="en">Ruby annotation elements</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rp"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rb"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#hasChild">
+    <rdfs:comment xml:lang="en">Host-language inline elements are not declared here. XHTML 1.1 is a citation.</rdfs:comment>
+    <skos:definition xml:lang="en">Relates a ruby element to an element it directly contains.</skos:definition>
+    <rdfs:label xml:lang="en">has child</rdfs:label>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#Ruby">
+    <rdfs:comment xml:lang="en">Common attributes only. The host language supplies those attributes. XHTML 1.1 is cited and not imported.</rdfs:comment>
+    <cov:clauseNumber>rp-abstract</cov:clauseNumber>
+    <skos:definition xml:lang="en">The inline container for one ruby annotation, either simple markup or complex markup.</skos:definition>
+    <rdfs:label xml:lang="en">ruby</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#ElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:allValuesFrom rdf:nodeID="A18"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rb"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <owl:members rdf:nodeID="A11"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#Rtc">
+    <rdfs:subClassOf rdf:nodeID="A20"/>
+    <rdfs:subClassOf rdf:nodeID="A21"/>
+    <cov:clauseNumber>2-4-the-rtc-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">The container for ruby text elements in complex ruby markup. A ruby element has at most two of these containers.</skos:definition>
+    <rdfs:label xml:lang="en">ruby text container</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#ElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#atMostTwoRtc"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#violates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#rbspanInheresIn">
+    <skos:definition xml:lang="en">Relates a ruby base span to the ruby text element that carries it.</skos:definition>
+    <rdfs:label xml:lang="en">span inheres in</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rt"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rbspan"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#inheresInElement">
+    <skos:definition xml:lang="en">Relates a common attribute to the ruby element it qualifies.</skos:definition>
+    <rdfs:label xml:lang="en">inheres in element</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#CommonAttribute"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rtc"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rp"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rt"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rt"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Ruby"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rtc"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#RubyElement">
+    <rdfs:comment xml:lang="en">Not a subclass of an XML element. The cited XML edition is the Second Edition of 6 October 2000.</rdfs:comment>
+    <skos:definition xml:lang="en">An element of ruby markup. The six names are ruby, rbc, rtc, rb, rt, and rp.</skos:definition>
+    <rdfs:label xml:lang="en">ruby element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#Rb">
+    <rdfs:subClassOf rdf:nodeID="A25"/>
+    <cov:clauseNumber>2-5-the-rb-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">The element that marks base text. It does not contain a ruby element.</skos:definition>
+    <rdfs:label xml:lang="en">ruby base</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#RubyElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#ElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <owl:allValuesFrom rdf:nodeID="A26"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rt"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Ruby"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#BaseText">
+    <cov:clauseNumber>1-1-what-is-ruby</cov:clauseNumber>
+    <skos:definition xml:lang="en">Text that a ruby text annotates.</skos:definition>
+    <rdfs:label xml:lang="en">base text</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rt"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#MinimalContentModel">
+    <rdfs:comment xml:lang="en">Token order is not an OWL sequence. Simple ruby states the cardinalities.</rdfs:comment>
+    <cov:clauseNumber>2-1-abstract-definition-of-ruby-markup</cov:clauseNumber>
+    <skos:definition xml:lang="en">The content model of simple ruby markup: one ruby base followed by one ruby text, or one ruby base, a fallback delimiter, one ruby text, and another fallback delimiter.</skos:definition>
+    <rdfs:label xml:lang="en">minimal ruby content model</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#SimpleRuby">
+    <rdfs:subClassOf rdf:nodeID="A24"/>
+    <rdfs:comment xml:lang="en">The minimal content model. Sibling order is not an OWL sequence. The cardinalities are the part of that model OWL 2 DL can state.</rdfs:comment>
+    <rdfs:label xml:lang="en">simple ruby</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <skos:definition xml:lang="en">A ruby element whose content is one ruby base, one ruby text, and either no fallback delimiters or a pair of them.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A17"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Ruby"/>
+    <rdfs:subClassOf rdf:nodeID="A10"/>
+    <rdfs:subClassOf rdf:nodeID="A13"/>
+    <rdfs:subClassOf rdf:nodeID="A23"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>1-2-1-simple-ruby-markup</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#ExcessRtc">
+    <cov:clauseNumber>2-4-the-rtc-element</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which a ruby element contains more than two ruby text containers.</skos:definition>
+    <rdfs:label xml:lang="en">excess ruby text containers</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A22"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#RubyConstraint">
+    <skos:definition xml:lang="en">A rule of ruby markup. It is the same rule for every subject.</skos:definition>
+    <rdfs:label xml:lang="en">ruby constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rbc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#RubyMarkupLanguage">
+    <rdfs:comment xml:lang="en">Abstract individual. The recommendation that states the rules is an object. Section 2 is the normative definition of that rule-set.</rdfs:comment>
+    <cov:clauseNumber>2-formal-definition-of-ruby-markup</cov:clauseNumber>
+    <cov:clauseNumber>fig1.10</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set for ruby markup: the six elements, the simple and complex content models, and the conformance claims.</skos:definition>
+    <rdfs:label xml:lang="en">ruby markup language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#annotates">
+    <skos:definition xml:lang="en">Relates a ruby text element to the ruby base it annotates.</skos:definition>
+    <rdfs:label xml:lang="en">annotates</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rb"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rt"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#Rtc"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ruby#hasChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ruby#MaximalContentModel">
+    <cov:clauseNumber>2-1-abstract-definition-of-ruby-markup</cov:clauseNumber>
+    <skos:definition xml:lang="en">The content model that allows either simple ruby markup or one ruby base container followed by one or two ruby text containers.</skos:definition>
+    <rdfs:label xml:lang="en">maximal ruby content model</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
