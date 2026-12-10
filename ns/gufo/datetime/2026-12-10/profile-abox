@@ -1,0 +1,141 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:datetime="https://hiltonroscoe.com/ns/gufo/datetime#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#exampleUnqualified">
+    <rdfs:label xml:lang="en">missing offset</rdfs:label>
+    <datetime:lexicalForm>1985-04-12T23:20:50.52</datetime:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#UnqualifiedLocalTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#exampleFullTime">
+    <rdfs:label xml:lang="en">full time</rdfs:label>
+    <datetime:lexicalForm>23:20:50.52Z</datetime:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#FullTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#examplePlusZero">
+    <rdfs:label xml:lang="en">plus zero offset</rdfs:label>
+    <datetime:lexicalForm>1985-04-12T23:20:50.52+00:00</datetime:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#UtcPreferredOffset"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#DateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#exampleLeap1990">
+    <rdfs:label xml:lang="en">leap second in UTC</rdfs:label>
+    <datetime:lexicalForm>1990-12-31T23:59:60Z</datetime:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#UtcPreferredOffset"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#DateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#exampleUtc1985">
+    <rdfs:label xml:lang="en">1985-04-12T23:20:50.52Z</rdfs:label>
+    <datetime:lexicalForm>1985-04-12T23:20:50.52Z</datetime:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#UtcPreferredOffset"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#DateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#fourDigitYearRule">
+    <rdfs:label xml:lang="en">four-digit year rule</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#FourDigitYearRule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#exampleNetherlands">
+    <rdfs:label xml:lang="en">offset of twenty minutes</rdfs:label>
+    <datetime:lexicalForm>1937-01-01T12:00:27.87+00:20</datetime:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#DateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#sampleAmbiguousYear">
+    <rdfs:label xml:lang="en">sample two-digit year</rdfs:label>
+    <markup:violates rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#fourDigitYearRule"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#AmbiguousYearViolation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#exampleTwoDigitYear">
+    <rdfs:label xml:lang="en">two-digit year</rdfs:label>
+    <datetime:lexicalForm>85-04-12</datetime:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#TwoDigitYearExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#caseLimitation">
+    <rdfs:label xml:lang="en">case limitation</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#CaseLimitation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#exampleLeapPacific">
+    <rdfs:label xml:lang="en">leap second with an offset</rdfs:label>
+    <datetime:lexicalForm>1990-12-31T15:59:60-08:00</datetime:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#DateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#exampleSpaceSeparator">
+    <rdfs:label xml:lang="en">space separator</rdfs:label>
+    <datetime:lexicalForm>1985-04-12 23:20:50.52Z</datetime:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#SpaceSeparatorExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#profile-abox">
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdfs:comment xml:lang="en">Examples of the profile and of expressions the profile rejects. Lexical forms are original values, not a quotation of the memo.</rdfs:comment>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#profile"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dc:title xml:lang="en">gUFO-RFC 3339 Timestamps profile examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#requirement-levels"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime/2026-12-10/profile-abox"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#examplePartialTime">
+    <rdfs:label xml:lang="en">partial time</rdfs:label>
+    <datetime:lexicalForm>23:20:50.52</datetime:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#PartialTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#exampleLowerCase">
+    <rdfs:label xml:lang="en">lowercase t and z</rdfs:label>
+    <datetime:lexicalForm>1985-04-12t23:20:50.52z</datetime:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#UtcPreferredOffset"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#DateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#fullyQualifiedRule">
+    <rdfs:label xml:lang="en">fully qualified timestamp rule</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#FullyQualifiedRule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#exampleUnknown">
+    <rdfs:label xml:lang="en">unknown local offset</rdfs:label>
+    <datetime:lexicalForm>1985-04-12T23:20:50.52-00:00</datetime:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#UnknownLocalOffset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#unqualifiedTransmissionRule">
+    <rdfs:label xml:lang="en">unqualified-transmission rule</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#UnqualifiedTransmissionRule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#exampleOffset1996">
+    <rdfs:label xml:lang="en">numeric offset -08:00</rdfs:label>
+    <datetime:lexicalForm>1996-12-19T16:39:57-08:00</datetime:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#DateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#internetDateTimeFormat">
+    <rdfs:label xml:lang="en">Internet date/time format</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#InternetDateTimeFormat"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#rfc3339">
+    <rdfs:comment xml:lang="en">The Standards Track memo of July 2002 that states this profile. It does not import an ontology of ISO 8601 or of RFC 5234.</rdfs:comment>
+    <rdfs:label xml:lang="en">RFC 3339</rdfs:label>
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#internetDateTimeFormat"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#IetfRfc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#exampleHour24">
+    <rdfs:label xml:lang="en">hour 24</rdfs:label>
+    <datetime:lexicalForm>1985-04-12T24:00:00Z</datetime:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#Hour24Expression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#profileAdoption">
+    <rdfs:label xml:lang="en">profile adoption</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#ProfileAdoption"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#exampleFullDate">
+    <rdfs:label xml:lang="en">full date</rdfs:label>
+    <datetime:lexicalForm>1985-04-12</datetime:lexicalForm>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#FullDate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#upperCaseGeneration">
+    <rdfs:label xml:lang="en">uppercase generation</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#UpperCaseGeneration"/>
+  </rdf:Description>
+</rdf:RDF>

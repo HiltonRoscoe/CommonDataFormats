@@ -1,0 +1,319 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:datetime="https://hiltonroscoe.com/ns/gufo/datetime#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mayLevel"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#Hour24Expression">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">A character expression that uses 24 as the hour. The profile allows hours from 00 through 23 only.</skos:definition>
+    <rdfs:label xml:lang="en">hour-24 expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#ExcludedExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#PartialTime">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">An hour, a minute, and a second, with an optional fraction of a second, and with no offset.</skos:definition>
+    <rdfs:label xml:lang="en">partial time</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#FullTime"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#CharacterExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#InternetDateTimeFormat">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The rule-set, not a timestamp string.</rdfs:comment>
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set of the Internet timestamp profile. It is a subset of the ISO 8601 extended format in which the fields and the punctuation of a complete timestamp are mandatory. The publication that states the profile is a separate object.</skos:definition>
+    <rdfs:label xml:lang="en">Internet date/time format</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#UtcPreferredOffset">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A date-time whose offset is Z, z, or plus zero hours and zero minutes. UTC is the preferred reference point for that instant.</skos:definition>
+    <rdfs:label xml:lang="en">UTC-preferred offset</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#DateTime"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#FullyQualifiedRule">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Requirement level: absolute requirement.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A timestamp used by an Internet protocol states a full date, a time, and an offset from UTC.</skos:definition>
+    <rdfs:label xml:lang="en">fully qualified timestamp rule</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#ProfileConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#FullTime">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A partial time followed by an offset. It does not include a date.</skos:definition>
+    <rdfs:label xml:lang="en">full time</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#CharacterExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#UnknownLocalOffset">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A date-time whose numeric offset is minus zero hours and zero minutes. UTC is known and the local offset is not. It is not a UTC-preferred offset.</skos:definition>
+    <rdfs:label xml:lang="en">unknown local offset</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#UtcPreferredOffset"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#DateTime"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#AmbiguousYearViolation">
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which a two-digit year is offered where the profile requires a four-digit year.</skos:definition>
+    <rdfs:label xml:lang="en">ambiguous year violation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#NumericOffset">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An offset written as a sign, an hour, a colon, and a minute. The sign is the direction of local time minus UTC. Alphabetic zone labels are not this class.</skos:definition>
+    <rdfs:label xml:lang="en">numeric offset</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#CharacterExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#ProfileAdoption">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Requirement level: recommended.</rdfs:comment>
+    <cov:clauseNumber>5.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A new Internet protocol uses this profile when it needs a timestamp.</skos:definition>
+    <rdfs:label xml:lang="en">profile adoption</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#ProfileConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#profile">
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/legalcode"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime/2026-12-10/profile"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#requirement-levels"/>
+    <rdfs:label xml:lang="en">Internet timestamp profile</rdfs:label>
+    <rdfs:comment xml:lang="en">
+        Internet date/time profile of RFC 3339, July 2002, that OWL 2 DL can
+        state. The character syntax that OWL cannot count is the SHACL shape
+        datetime:DateTimeShape. Month lengths and announced leap-second instants
+        are not calculated here.
+    </rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#TwoDigitYearExpression">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A character expression whose year field has two digits. Internet protocols generate four-digit years.</skos:definition>
+    <rdfs:label xml:lang="en">two-digit year expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#ExcludedExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#SecondFraction">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">The optional fraction of a second. A decimal point and at least one digit. It is the one optional field of the profile.</skos:definition>
+    <rdfs:label xml:lang="en">second fraction</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#DateTime"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#CharacterExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#UpperCaseGeneration">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Requirement level: recommended.</rdfs:comment>
+    <cov:clauseNumber>5.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">An application that generates a timestamp uses uppercase T and Z. Lowercase t and z remain in the syntax.</skos:definition>
+    <rdfs:label xml:lang="en">uppercase generation</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#ProfileConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#CharacterExpression">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A finite character string that a reader might take for a date or a time. It is the string, not the instant the profile's timestamps denote.</skos:definition>
+    <rdfs:label xml:lang="en">character expression</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#InternetDateTimeFormat"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#ExcludedDayOfWeek">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A day-of-week field. The profile does not carry one, because a weekday can disagree with the date and the weekday can be computed from the date.</skos:definition>
+    <rdfs:label xml:lang="en">excluded day of week</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#ExcludedExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldLevel"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#ProfileConstraint">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A rule of the Internet timestamp profile. The same rule applies to every expression. The rule is not itself a character string.</skos:definition>
+    <rdfs:label xml:lang="en">profile constraint</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#InternetDateTimeFormat"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#CharacterExpression"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#lexicalForm">
+    <cov:clauseNumber>5.6</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#CharacterExpression"/>
+    <skos:definition xml:lang="en">The character string of an expression, with no added spaces.</skos:definition>
+    <rdfs:label xml:lang="en">lexical form</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#ExcludedExpression">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A character expression the profile does not accept as a timestamp. Hour 24, a two-digit year, a missing offset, a space in place of the date/time separator, and a day-of-week field are in this class.</skos:definition>
+    <rdfs:label xml:lang="en">excluded expression</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#TimestampExpression"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#CharacterExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#UnqualifiedLocalTime">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A date and a time of day with no offset from UTC. The profile does not accept it as a timestamp.</skos:definition>
+    <rdfs:label xml:lang="en">unqualified local time</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#ExcludedExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#CaseLimitation">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Requirement level: optional.</rdfs:comment>
+    <cov:clauseNumber>5.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A specification that uses the profile in a case-sensitive context may require uppercase T and Z.</skos:definition>
+    <rdfs:label xml:lang="en">case limitation</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#ProfileConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#FullDate">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A four-digit year, a hyphen, a month, a hyphen, and a day of the month. It does not by itself name an instant.</skos:definition>
+    <rdfs:label xml:lang="en">full date</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#FullTime"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#PartialTime"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#CharacterExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#DateTime">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#FullDate"/>
+    <skos:definition xml:lang="en">A full date, the separator T or t, and a full time. The full time ends with an offset. This is the timestamp production of the profile.</skos:definition>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#TimestampExpression"/>
+    <rdfs:label xml:lang="en">date-time</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#PartialTime"/>
+    <cov:clauseNumber>5.6</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#FullTime"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#UnqualifiedTransmissionRule">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Requirement level: absolute requirement.</rdfs:comment>
+    <cov:clauseNumber>4.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A host that transmits a time to another host and does not know the UTC offset does not send an unqualified local time. The profile's timestamp already requires an offset.</skos:definition>
+    <rdfs:label xml:lang="en">unqualified-transmission rule</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#ProfileConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#FourDigitYearRule">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Requirement level: absolute requirement, from the imported BCP 14 module.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Internet protocols generate four-digit years. A two-digit year is not a year field of this profile.</skos:definition>
+    <rdfs:label xml:lang="en">four-digit year rule</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#ProfileConstraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#SpaceSeparatorExpression">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Erratum 5783 holds the note for a document update and does not replace the production.</rdfs:comment>
+    <cov:clauseNumber>5.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A full date and a full time separated by a space. The profile's timestamp production separates them with T or t. A note that an application might choose a space is not a second production.</skos:definition>
+    <rdfs:label xml:lang="en">space-separator expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#ExcludedExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#TimestampExpression">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A date-time of the Internet profile. Each one names one instant and states an offset from UTC.</skos:definition>
+    <rdfs:label xml:lang="en">timestamp expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#CharacterExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldLevel"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+</rdf:RDF>
