@@ -1,0 +1,144 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlid#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlid#XmlIdProcessor">
+    <rdfs:label xml:lang="en">xml:id processor</rdfs:label>
+    <skos:definition xml:lang="en">A software module that works with an XML processor to provide access to the identifiers in a document.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlid#IdValueNormalization"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlid#IdTypeAssignment"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. No finer gUFO class applies: the recommendation names one software module and does not divide it into functional parts, member objects, or an amount of matter, so it is not a functional complex, a collection, or a quantity. The module is not the assignment event.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlid#AssignmentReport"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <cov:clauseNumber>2</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlid#XmlIdLanguage">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. The language is not the recommendation object and not an XML document grammar.</rdfs:comment>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set of this recommendation: the xml:id attribute, the processing steps, and the constraints. The publication that states the rules is an object.</skos:definition>
+    <rdfs:label xml:lang="en">xml:id language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlid#NcNameConstraint">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. The NCName grammar stays with the namespaces owner. This class is the rule, not a second attribute.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A rule that the normalized value of an xml:id attribute is an NCName of the Namespaces recommendation whose version matches the document. The normalized-value property stays with the infoset owner.</skos:definition>
+    <rdfs:label xml:lang="en">NCName constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlid#AssignmentReport">
+    <rdfs:comment xml:lang="en">Event, then gufo:EventType. One mechanism sets the infoset attribute-type property. Another sets a schema type definition. Neither property is declared here. The infoset property stays with the infoset owner.</rdfs:comment>
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A process that makes an application aware of the xml:id attributes that received ID type assignment. The reporting mechanism is implementation-dependent.</skos:definition>
+    <rdfs:label xml:lang="en">assignment report</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlid#XmlIdAttribute">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlid#DeclaredTypeConstraint"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlid#NoExtension"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlid#NcNameConstraint"/>
+    <rdfs:label xml:lang="en">xml:id attribute</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. No owner axiom of xml1:Attribute is false of this class. The edition test for XML 1.0 failed, so this class is not a subclass of that attribute. A Kind does not specialize a Kind. Uniqueness is not this class. This module does not declare xml1:Element. The bearer is an endurant. It is not redeclared as an element class.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlid#IdUniquenessConstraint"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <skos:definition xml:lang="en">An intrinsic mode whose name is xml:id and that inheres in one endurant. The mode is the attribute this recommendation defines.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlid#DeclaredTypeConstraint">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. A declaration of another type fails this rule. Validity under a DTD or a schema stays with that technology.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A rule that every declaration of an xml:id attribute specifies ID, and that a declared type of such an attribute, when one is present, is ID.</skos:definition>
+    <rdfs:label xml:lang="en">declared type constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlid#NoExtension">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. The fixed name is not a second attribute class.</rdfs:comment>
+    <cov:clauseNumber>8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A rule that fixes the attribute name, the values that count as IDs, and the places those attributes occur. The recommendation states no extension of those three.</skos:definition>
+    <rdfs:label xml:lang="en">no extension</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlid#XmlIdError">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlid#IdTypeAssignment"/>
+    <rdfs:comment xml:lang="en">Situation, then gufo:SituationType. An error in this ontology is a subclass of markup:Violation. The processor should report it. Silence is not a second error class.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlid#XmlIdConformance"/>
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <skos:definition xml:lang="en">A situation in which an xml:id constraint fails of an xml:id attribute. The failure is not fatal to XML processing.</skos:definition>
+    <rdfs:label xml:lang="en">xml:id error</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>6</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlid#IdTypeAssignment">
+    <rdfs:comment xml:lang="en">Event, then gufo:EventType. The assignment is not the processor and not the attribute. Setting an infoset attribute-type property is one reporting mechanism. That property stays with the infoset owner and is not declared here.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A process that causes an xml:id attribute value to be an ID. The assignment runs even when a constraint fails of that attribute.</skos:definition>
+    <rdfs:label xml:lang="en">ID type assignment</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlid#processing">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlid/2026-12-09/processing"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlid/2026-12-10/processing"/>
+    <rdfs:comment xml:lang="en">The xml:id attribute, the processor, the processing events, and the constraints. The spine imports gUFO and markup only.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-xml:id processing</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlid#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlid#IdValueNormalization">
+    <rdfs:comment xml:lang="en">Event, then gufo:EventType. The normalized-value property stays with the infoset owner. This class does not declare it.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A process that normalizes an xml:id attribute value by removing leading and trailing spaces and collapsing each remaining space sequence. The normalized result is written to the infoset normalized-value property.</skos:definition>
+    <rdfs:label xml:lang="en">ID value normalization</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlid#IdUniquenessConstraint">
+    <rdfs:comment xml:lang="en">Abstract individual, then gufo:AbstractIndividualType. Uniqueness is this constraint. It is not a second attribute class. xml:id processing does not require an element to carry only one ID-typed attribute.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A rule that the values of all ID-typed attributes in one document, including every xml:id attribute, are unique. The rule is not an attribute class.</skos:definition>
+    <rdfs:label xml:lang="en">ID uniqueness constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlid#XmlIdConformance">
+    <rdfs:comment xml:lang="en">Situation, then gufo:SituationType. Conformance is not the error situation. The document class stays in the XML ontology. This module does not declare xml1:Element and does not declare a document class.</rdfs:comment>
+    <cov:clauseNumber>7.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation that obtains when a document produces no xml:id error. An application that validates also follows its validation technology. An application that does not validate recognizes xml:id attributes and follows these constraints.</skos:definition>
+    <rdfs:label xml:lang="en">xml:id conformance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
