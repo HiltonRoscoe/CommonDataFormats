@@ -1,0 +1,660 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:xdm="https://hiltonroscoe.com/ns/gufo/xdm#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:ser31="https://hiltonroscoe.com/ns/gufo/serialization#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#replacement">
+    <cov:clauseNumber>11</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#CharacterMap"/>
+    <skos:definition xml:lang="en">The string that a character map writes in place of its source character.</skos:definition>
+    <rdfs:label xml:lang="en">replacement</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#MediaTypeParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#SerializationRecommendation">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The parent kind is the normative publication.</rdfs:comment>
+    <skos:definition xml:lang="en">The recommendation that states these serialization rules.</skos:definition>
+    <rdfs:label xml:lang="en">serialization recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SequenceNormalization"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#normalizedBy"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#MediaTypeParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The media type associated with the serialized result.</skos:definition>
+    <rdfs:label xml:lang="en">media-type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#XmlOutputMethod">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Type. This method is not the serialization event. The entity is not an XML document class. XML 1.0 and XML 1.1 are both allowed, so neither ontology is a superclass.</rdfs:comment>
+    <skos:definition xml:lang="en">The named method for writing one normalized sequence as an XML entity.</skos:definition>
+    <rdfs:label xml:lang="en">XML output method</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#OutputMethod"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#signals">
+    <cov:clauseNumber>12</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationError"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#Serializer"/>
+    <skos:definition xml:lang="en">Relates a serializer to a serialization error it signals.</skos:definition>
+    <rdfs:label xml:lang="en">signals</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#HtmlOutputMethod">
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Type. This method is not the serialization event. Element and attribute writing rules are recorded. They are not axioms of this class.</rdfs:comment>
+    <skos:definition xml:lang="en">The named method for writing one normalized sequence as HTML.</skos:definition>
+    <rdfs:label xml:lang="en">HTML output method</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#OutputMethod"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#EncodingParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#ByteOrderMarkParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">Whether a byte-order mark may precede the encoded octets.</skos:definition>
+    <rdfs:label xml:lang="en">byte-order-mark</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#appliesCharacterMap">
+    <cov:clauseNumber>11</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#CharacterMap"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#Serialization"/>
+    <skos:definition xml:lang="en">Relates a serialization to one character substitution it applies.</skos:definition>
+    <rdfs:label xml:lang="en">applies character map</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#TextOutputMethod">
+    <cov:clauseNumber>8</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Type. This method is not the serialization event.</rdfs:comment>
+    <skos:definition xml:lang="en">The named method for writing one normalized sequence as text.</skos:definition>
+    <rdfs:label xml:lang="en">text output method</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#OutputMethod"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#StandaloneParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#violatesConstraint">
+    <cov:clauseNumber>12</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationError"/>
+    <skos:definition xml:lang="en">Relates a serialization error to the constraint that fails.</skos:definition>
+    <rdfs:label xml:lang="en">violates constraint</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#violates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#IndentParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#CdataSectionElementsParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#SerializationError">
+    <cov:clauseNumber>12</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Situation, then SituationType. Error codes are individuals of this situation, not one class per code.</rdfs:comment>
+    <skos:definition xml:lang="en">A situation in which a serialization constraint fails.</skos:definition>
+    <rdfs:label xml:lang="en">serialization error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#EscapeUriAttributesParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">Whether URI attribute values are escaped.</skos:definition>
+    <rdfs:label xml:lang="en">escape-uri-attributes</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#SequenceNormalization">
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Event, then EventType. The result tree is an XDM document node and is not redeclared. Casting and array flattening stay with the function library and are not axioms.</rdfs:comment>
+    <skos:definition xml:lang="en">A process that builds the normalized sequence for a later serialization.</skos:definition>
+    <rdfs:label xml:lang="en">sequence normalization</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#Serialization"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#StandaloneParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The standalone value requested for an XML declaration.</skos:definition>
+    <rdfs:label xml:lang="en">standalone</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#UndeclarePrefixesParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#NormalizedSerialization">
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Event, then EventType. A JSON or adaptive run is not this class. An output method is not this event.</rdfs:comment>
+    <skos:definition xml:lang="en">A process that serializes a sequence after sequence normalization.</skos:definition>
+    <rdfs:label xml:lang="en">normalized serialization</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#Serialization"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#ImplementationDefinedOutputMethod">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Type. This method is not the serialization event. Whether sequence normalization takes place is not fixed.</rdfs:comment>
+    <skos:definition xml:lang="en">A named method supplied by one implementation.</skos:definition>
+    <rdfs:label xml:lang="en">implementation-defined output method</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#OutputMethod"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#DoctypeSystemParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The system identifier of a document type declaration.</skos:definition>
+    <rdfs:label xml:lang="en">doctype-system</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#AllowDuplicateNamesParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">Whether a JSON object may repeat a member name.</skos:definition>
+    <rdfs:label xml:lang="en">allow-duplicate-names</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#MethodParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#OutputMethod">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Type. The serialization run is the event. An output method is not that event.</rdfs:comment>
+    <skos:definition xml:lang="en">A named way of writing an XDM sequence.</skos:definition>
+    <rdfs:label xml:lang="en">output method</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#Serialization"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#UseCharacterMapsParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind. Each substitution is a character map, a different class.</rdfs:comment>
+    <skos:definition xml:lang="en">The character substitutions requested for one serialization.</skos:definition>
+    <rdfs:label xml:lang="en">use-character-maps</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#sourceCharacter">
+    <cov:clauseNumber>11</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#CharacterMap"/>
+    <skos:definition xml:lang="en">The character that a character map replaces.</skos:definition>
+    <rdfs:label xml:lang="en">source character</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#VersionParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The version token requested for the chosen output method.</skos:definition>
+    <rdfs:label xml:lang="en">version</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#NormalizationFormParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind. The Unicode normalization procedure is not an axiom of this setting.</rdfs:comment>
+    <skos:definition xml:lang="en">The Unicode normalization form requested for character expansion.</skos:definition>
+    <rdfs:label xml:lang="en">normalization-form</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#namespaceIri">
+    <cov:clauseNumber>1.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#ParameterNamespace"/>
+    <skos:definition xml:lang="en">The IRI of a parameter namespace.</skos:definition>
+    <rdfs:label xml:lang="en">namespace IRI</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#ImplementationDefinedOutputMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#IndentParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">Whether whitespace may be added for readability.</skos:definition>
+    <rdfs:label xml:lang="en">indent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#AdaptiveOutputMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#IncludeContentTypeParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">Whether an HTML or XHTML result carries a content-type meta element.</skos:definition>
+    <rdfs:label xml:lang="en">include-content-type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#WellFormedOutput">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The grammar of that version is not restated here.</rdfs:comment>
+    <skos:definition xml:lang="en">The requirement that an XML or XHTML result follow the well-formedness rules of the selected version.</skos:definition>
+    <rdfs:label xml:lang="en">well-formed output</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#JsonOutputMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#AllowDuplicateNamesParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#EncodingParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind. The encoding procedure that produces octets is not an axiom of this setting.</rdfs:comment>
+    <skos:definition xml:lang="en">The character-encoding name chosen for one serialization.</skos:definition>
+    <rdfs:label xml:lang="en">encoding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#OmitXmlDeclarationParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">Whether the XML declaration is omitted.</skos:definition>
+    <rdfs:label xml:lang="en">omit-xml-declaration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#JsonNodeOutputMethodParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#XmlOutputMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#CharacterMap">
+    <cov:clauseNumber>11</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Type. The substitution is applied before escaping. It is not the serialization event.</rdfs:comment>
+    <skos:definition xml:lang="en">One replacement of a single character by a string.</skos:definition>
+    <rdfs:label xml:lang="en">character map</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#CdataSectionElementsParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The expanded names of elements whose text is written as CDATA.</skos:definition>
+    <rdfs:label xml:lang="en">cdata-section-elements</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#parameterOf">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#Serialization"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <skos:definition xml:lang="en">Relates a parameter setting to the serialization that carries it.</skos:definition>
+    <rdfs:label xml:lang="en">parameter of</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#AdaptiveOutputMethod">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#NormalizedSerialization"/>
+    <cov:clauseNumber>10</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Type. This method is not the serialization event. Sequence normalization does not take place.</rdfs:comment>
+    <skos:definition xml:lang="en">The named method for writing one XDM sequence in the adaptive layout.</skos:definition>
+    <rdfs:label xml:lang="en">adaptive output method</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#OutputMethod"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <owl:members rdf:nodeID="A17"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#VersionParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <owl:members rdf:nodeID="A20"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#HostLanguage">
+    <cov:clauseNumber>12</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Role. The host states conformance for its own environment. It is not the serialization event.</rdfs:comment>
+    <skos:definition xml:lang="en">A publication that includes this specification by reference.</skos:definition>
+    <rdfs:label xml:lang="en">host language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#ItemSeparatorParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The string placed between adjacent items during sequence normalization.</skos:definition>
+    <rdfs:label xml:lang="en">item-separator</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#SerializationLanguage">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The publication that states the rules is an object.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule-set of this serialization specification.</skos:definition>
+    <rdfs:label xml:lang="en">serialization language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#JsonNodeOutputMethodParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The output method used when a node is written as JSON.</skos:definition>
+    <rdfs:label xml:lang="en">json-node-output-method</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#HtmlOutputMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#TextOutputMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#UseCharacterMapsParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#resultTree">
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#DocumentNode"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SequenceNormalization"/>
+    <skos:definition xml:lang="en">Relates a sequence normalization to the XDM document node it builds.</skos:definition>
+    <rdfs:label xml:lang="en">result tree</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#sourceSequence">
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SequenceNormalization"/>
+    <skos:definition xml:lang="en">Relates a sequence normalization to the XDM sequence it starts from.</skos:definition>
+    <rdfs:label xml:lang="en">source sequence</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#serialization">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization/2026-12-09/serialization"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization/2026-12-10/serialization"/>
+    <rdfs:comment xml:lang="en">
+        Output methods, parameters, sequence normalization, and character maps.
+        Particular, then stereotype, on every class.
+        Definitions are original wording. No specification quotation is copied.
+        This module does not redeclare an XDM class and does not declare a document.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO Serialization 3.1</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#ByteOrderMarkParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#normalizedBy">
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SequenceNormalization"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#NormalizedSerialization"/>
+    <skos:definition xml:lang="en">Relates a normalized serialization to the sequence normalization that prepared it.</skos:definition>
+    <rdfs:label xml:lang="en">normalized by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#DoctypeSystemParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#IncludeContentTypeParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then Kind. The value is a literal. The setting is not the serialization event.</rdfs:comment>
+    <skos:definition xml:lang="en">A named setting carried by one serialization.</skos:definition>
+    <rdfs:label xml:lang="en">serialization parameter</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#Serialization"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#parameterValue">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <skos:definition xml:lang="en">The literal value of one serialization parameter.</skos:definition>
+    <rdfs:label xml:lang="en">parameter value</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#ParameterNamespace">
+    <cov:clauseNumber>1.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Type. The namespace is not a parameter and not a document.</rdfs:comment>
+    <skos:definition xml:lang="en">The namespace in which serialization parameter names are defined.</skos:definition>
+    <rdfs:label xml:lang="en">parameter namespace</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#DoctypePublicParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The public identifier of a document type declaration.</skos:definition>
+    <rdfs:label xml:lang="en">doctype-public</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#Serializer">
+    <cov:clauseNumber>12</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Kind, under functional complex. The implementation is not the serialization event.</rdfs:comment>
+    <skos:definition xml:lang="en">An implementation that performs serialization.</skos:definition>
+    <rdfs:label xml:lang="en">serializer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#SuppressIndentationParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The expanded names of elements that are not indented.</skos:definition>
+    <rdfs:label xml:lang="en">suppress-indentation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#MethodParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind. The output method is a separate class. This setting is the name chosen for one serialization.</rdfs:comment>
+    <skos:definition xml:lang="en">The name of the output method chosen for one serialization.</skos:definition>
+    <rdfs:label xml:lang="en">method</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#XhtmlOutputMethod">
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Type. This method is not the serialization event and not a subclass of the XML output method. Empty-element and meta rules differ.</rdfs:comment>
+    <skos:definition xml:lang="en">The named method for writing one normalized sequence as XHTML.</skos:definition>
+    <rdfs:label xml:lang="en">XHTML output method</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#OutputMethod"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#UndeclarePrefixesParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">Whether unused namespace prefixes are undeclared.</skos:definition>
+    <rdfs:label xml:lang="en">undeclare-prefixes</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#OmitXmlDeclarationParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SuppressIndentationParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#ItemSeparatorParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#EscapeUriAttributesParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#usesOutputMethod">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#OutputMethod"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#Serialization"/>
+    <skos:definition xml:lang="en">Relates a serialization run to the output method it applies.</skos:definition>
+    <rdfs:label xml:lang="en">uses output method</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#HtmlVersionParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#NormalizationFormParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#DoctypePublicParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#XhtmlOutputMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#inputSequence">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#Serialization"/>
+    <skos:definition xml:lang="en">Relates a serialization to the XDM sequence it receives.</skos:definition>
+    <rdfs:label xml:lang="en">input sequence</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#HtmlVersionParameter">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The HTML version requested for an HTML or XHTML serialization.</skos:definition>
+    <rdfs:label xml:lang="en">html-version</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#JsonOutputMethod">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#NormalizedSerialization"/>
+    <cov:clauseNumber>9</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Type. This method is not the serialization event. Sequence normalization does not take place.</rdfs:comment>
+    <skos:definition xml:lang="en">The named method for writing one XDM sequence as JSON text.</skos:definition>
+    <rdfs:label xml:lang="en">JSON output method</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#OutputMethod"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#performs">
+    <cov:clauseNumber>12</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#Serialization"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#Serializer"/>
+    <skos:definition xml:lang="en">Relates a serializer to a serialization it performs.</skos:definition>
+    <rdfs:label xml:lang="en">performs</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#Serialization">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdfs:label xml:lang="en">serialization</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Item"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdfs:comment xml:lang="en">Event, then EventType. The input is an XDM sequence. The event is not that sequence and not a document node. The octet algorithm is not an axiom.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#DocumentNode"/>
+    <skos:definition xml:lang="en">A process that converts one XDM sequence into a serialized result.</skos:definition>
+  </rdf:Description>
+</rdf:RDF>

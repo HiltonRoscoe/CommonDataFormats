@@ -1,0 +1,96 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:xdm="https://hiltonroscoe.com/ns/gufo/xdm#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:ser31="https://hiltonroscoe.com/ns/gufo/serialization#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleSequence">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleResult">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#DocumentNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#serialization-abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization/2026-12-09/serialization-abox"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization/2026-12-10/serialization-abox"/>
+    <rdfs:comment xml:lang="en">One XML serialization, one JSON serialization, one parameter, one character map, and one error.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO Serialization 3.1 examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#serialization"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleEncoding">
+    <ser31:parameterOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#exampleRun"/>
+    <ser31:parameterValue>UTF-8</ser31:parameterValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#EncodingParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleWellFormed">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#WellFormedOutput"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleAllowDuplicates">
+    <ser31:parameterOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#exampleJsonRun"/>
+    <ser31:parameterValue>yes</ser31:parameterValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#AllowDuplicateNamesParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleJson">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#JsonOutputMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#outputNamespace">
+    <ser31:namespaceIri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/2010/xslt-xquery-serialization</ser31:namespaceIri>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#ParameterNamespace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleMethod">
+    <ser31:parameterOf rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#exampleRun"/>
+    <ser31:parameterValue>xml</ser31:parameterValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#MethodParameter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleRecommendation">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#exampleLanguage"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationRecommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleHost">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#HostLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleMap">
+    <ser31:replacement>E</ser31:replacement>
+    <ser31:sourceCharacter>e</ser31:sourceCharacter>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#CharacterMap"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleXml">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#XmlOutputMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleJsonRun">
+    <ser31:usesOutputMethod rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#exampleJson"/>
+    <ser31:inputSequence rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#exampleSequence"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#Serialization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleNormalization">
+    <ser31:resultTree rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#exampleResult"/>
+    <ser31:sourceSequence rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#exampleSequence"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SequenceNormalization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleLanguage">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleRun">
+    <ser31:appliesCharacterMap rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#exampleMap"/>
+    <ser31:usesOutputMethod rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#exampleXml"/>
+    <ser31:normalizedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#exampleNormalization"/>
+    <ser31:inputSequence rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#exampleSequence"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#NormalizedSerialization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleError">
+    <ser31:violatesConstraint rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#exampleWellFormed"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#SerializationError"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/serialization#exampleSerializer">
+    <ser31:signals rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#exampleError"/>
+    <ser31:performs rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#exampleRun"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/serialization#Serializer"/>
+  </rdf:Description>
+</rdf:RDF>
