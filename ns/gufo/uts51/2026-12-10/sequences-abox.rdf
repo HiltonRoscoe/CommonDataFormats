@@ -1,0 +1,85 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:uts51="https://hiltonroscoe.com/ns/gufo/uts51#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#sampleEmojiPresentationCharacter">
+    <rdfs:comment xml:lang="en">One character with Emoji_Presentation. Not a code point from the data file.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample default emoji presentation character</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#DefaultEmojiPresentationCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCharacter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#emojiLanguage">
+    <rdfs:comment xml:lang="en">The rule-set defined by the host publication.</rdfs:comment>
+    <rdfs:label xml:lang="en">Unicode Emoji language</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#sampleTextSequence">
+    <rdfs:comment xml:lang="en">An emoji character followed by U+FE0E. Not an emoji sequence.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample text presentation sequence</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#TextPresentationSequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#sequences-abox">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51/2026-12-10/sequences-abox"/>
+    <rdfs:comment xml:lang="en">Examples for the sequence module. No code points are enumerated. One individual shows a component that is an emoji character, and one shows a component that is not.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Unicode Emoji sequence examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#sequences"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#sampleFuturePictograph">
+    <rdf:type rdf:nodeID="A1"/>
+    <rdfs:comment xml:lang="en">ED-4 includes future and unassigned code points that are not emoji characters.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample extended pictographic that is not an emoji character</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#ExtendedPictographicCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:complementOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCharacter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#sampleComponentNonEmoji">
+    <rdf:type rdf:nodeID="A0"/>
+    <rdfs:comment xml:lang="en">Tag characters and ZWJ are components and are not emoji characters. This individual stands for that case.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample emoji component that is not an emoji character</rdfs:label>
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#sampleComponentEmoji"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#sampleInvalidDisplay">
+    <rdfs:comment xml:lang="en">A situation in which the sample implementation supports an invalid flag or tag sequence for display or input, other than a fallback depiction.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample invalid-sequence display</rdfs:label>
+    <markup:violationSubject rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#sampleImplementation"/>
+    <markup:violates rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#conformanceC3"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiViolation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#sampleRgiFlag">
+    <rdfs:comment xml:lang="en">A valid flag sequence recommended for general interchange. The region pair is not enumerated.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample RGI flag sequence</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#RgiFlagSequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#emojiStandard">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#emojiLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#sampleImplementation">
+    <rdfs:comment xml:lang="en">An implementation that claims conformance.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample emoji implementation</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiImplementation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#sampleNonRgiFlag">
+    <rdfs:comment xml:lang="en">A valid flag sequence outside the RGI subset.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample non-RGI valid flag sequence</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#NonRgiValidFlagSequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#sampleComponentEmoji">
+    <rdfs:comment xml:lang="en">ED-5 allows a component to be an emoji character.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample emoji component that is an emoji character</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCharacter"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiComponent"/>
+  </rdf:Description>
+</rdf:RDF>

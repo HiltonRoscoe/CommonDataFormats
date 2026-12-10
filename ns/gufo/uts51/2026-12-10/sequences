@@ -1,0 +1,581 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:uts51="https://hiltonroscoe.com/ns/gufo/uts51#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#TextPresentationSequence">
+    <cov:clauseNumber>1-4-3-emoji-and-text-presentation-sequences</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-8a. ED-15 and ED-17 do not include it, so it is not an emoji sequence. Valid pairs are listed in emoji-variation-sequences.txt.</rdfs:comment>
+    <skos:definition xml:lang="en">An emoji character followed by U+FE0E.</skos:definition>
+    <rdfs:label xml:lang="en">text presentation sequence</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiSequence"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#conformanceC3">
+    <rdfs:comment xml:lang="en">An implementation that claims conformance does not support an invalid flag sequence, or an invalid or ill-formed tag sequence, for display or input, except a fallback depiction of an invalid sequence.</rdfs:comment>
+    <rdfs:label xml:lang="en">C3</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiConstraint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#PresentationSelector">
+    <owl:equivalentClass rdf:nodeID="A0"/>
+    <cov:clauseNumber>1-4-3-emoji-and-text-presentation-sequences</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-8 and ED-9. Two selectors and no third.</rdfs:comment>
+    <skos:definition xml:lang="en">U+FE0E or U+FE0F.</skos:definition>
+    <rdfs:label xml:lang="en">presentation selector</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#DefaultTextPresentationCharacter">
+    <cov:clauseNumber>1-4-2-emoji-presentation</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-7. The complement includes characters that are not emoji, so this class is not a subclass of emoji character. It is disjoint from the default emoji presentation.</rdfs:comment>
+    <skos:definition xml:lang="en">A character whose Emoji_Presentation property is No.</skos:definition>
+    <rdfs:label xml:lang="en">default text presentation character</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#DefaultEmojiPresentationCharacter"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:oneOf rdf:nodeID="A1"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#ExtendedPictographicCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#textPresentationSelector"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#propEmojiModifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#propEmojiModifierBase">
+    <rdfs:comment xml:lang="en">Yes for an emoji modifier base. No when Emoji is No.</rdfs:comment>
+    <rdfs:label xml:lang="en">Emoji_Modifier_Base</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:members rdf:nodeID="A7"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiComponent">
+    <cov:clauseNumber>1-4-1-emoji-characters</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-5. Not a subclass of emoji character, and not disjoint from it: some components are emoji characters, and tag characters and ZWJ are not.</rdfs:comment>
+    <skos:definition xml:lang="en">A character with the Emoji_Component property.</skos:definition>
+    <rdfs:label xml:lang="en">emoji component</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiPresentationSequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#NonRgiValidFlagSequence">
+    <cov:clauseNumber>1-4-6-emoji-sets</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Annex B allows valid flag sequences outside the RGI subset, including deprecated regions that should not be generated. Disjoint from the RGI flag sequence.</rdfs:comment>
+    <skos:definition xml:lang="en">A valid emoji flag sequence that is not recommended for general interchange.</skos:definition>
+    <rdfs:label xml:lang="en">non-RGI valid flag sequence</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#RgiFlagSequence"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiFlagSequence"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#propEmojiModifier">
+    <rdfs:comment xml:lang="en">Yes for an emoji modifier. No when Emoji is No.</rdfs:comment>
+    <rdfs:label xml:lang="en">Emoji_Modifier</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:members rdf:nodeID="A11"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#propExtendedPictographic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#sequences">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51/2026-12-10/sequences"/>
+    <rdfs:comment xml:lang="en">Phase 2. Emoji characters, sequences, properties, qualifications, and the three conformance constraints. Code-point membership stays in the data files.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Unicode Emoji sequences</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:oneOf rdf:nodeID="A14"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiFlagSequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#propEmojiModifierBase"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiModifierSequence">
+    <cov:clauseNumber>1-4-4-emoji-modifiers</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-13. A core sequence, and not an emoji character.</rdfs:comment>
+    <skos:definition xml:lang="en">An emoji modifier base followed by an emoji modifier.</skos:definition>
+    <rdfs:label xml:lang="en">emoji modifier sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCoreSequence"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#conformanceC2">
+    <rdfs:comment xml:lang="en">An implementation that claims conformance identifies which capabilities it supports for which emoji sets, including at least display of the basic emoji set.</rdfs:comment>
+    <rdfs:label xml:lang="en">C2</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiConstraint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCoreSequence">
+    <owl:disjointUnionOf rdf:nodeID="A18"/>
+    <cov:clauseNumber>1-4-5-emoji-sequences</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-15. The five alternatives are exclusive.</rdfs:comment>
+    <skos:definition xml:lang="en">An emoji character, an emoji presentation sequence, a keycap sequence, a modifier sequence, or a flag sequence.</skos:definition>
+    <rdfs:label xml:lang="en">emoji core sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiSequence"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#qualificationMinimallyQualified"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#propEmojiComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#propEmojiPresentation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCharacter">
+    <cov:clauseNumber>1-4-1-emoji-characters</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-3. An emoji character is a core sequence. Every emoji character is an emoji component or extended pictographic, because extended pictographic contains every emoji character except some emoji components.</rdfs:comment>
+    <skos:definition xml:lang="en">A character with the Emoji property.</skos:definition>
+    <rdfs:label xml:lang="en">emoji character</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A24"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCoreSequence"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiPresentationSequence">
+    <cov:clauseNumber>1-4-3-emoji-and-text-presentation-sequences</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-9a. A core sequence, and not an emoji character. Valid pairs are listed in emoji-variation-sequences.txt.</rdfs:comment>
+    <skos:definition xml:lang="en">An emoji character followed by U+FE0F.</skos:definition>
+    <rdfs:label xml:lang="en">emoji presentation sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCoreSequence"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiImplementation">
+    <cov:clauseNumber>1-5-conformance</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. no finer gUFO class applies: an implementation is not a functional complex, not a collection, and not a quantity.</rdfs:comment>
+    <skos:definition xml:lang="en">A system that claims display, editing, or input of emoji.</skos:definition>
+    <rdfs:label xml:lang="en">emoji implementation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiZwjSequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiLanguage">
+    <cov:clauseNumber>1-5-conformance</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A subclass of the markup formal language. The host publication is an object and is not this language.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule-set of this standard: its sequence grammar and conformance constraints.</skos:definition>
+    <rdfs:label xml:lang="en">emoji language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#qualificationComponent">
+    <rdfs:comment xml:lang="en">The qualification value for an emoji component. Not the class of emoji components.</rdfs:comment>
+    <rdfs:label xml:lang="en">component</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#RgiEmojiQualification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiZwjSequence">
+    <cov:clauseNumber>1-4-5-emoji-sequences</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-16. A ZWJ element is a core sequence or a tag sequence. The recommended role order in section 2.11 is recorded, not a position axiom.</rdfs:comment>
+    <skos:definition xml:lang="en">An emoji sequence with at least one U+200D between ZWJ elements.</skos:definition>
+    <rdfs:label xml:lang="en">emoji ZWJ sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiSequence"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#propEmojiComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#textPresentationSelector">
+    <rdfs:comment xml:lang="en">Text presentation selector. ED-8.</rdfs:comment>
+    <rdfs:label xml:lang="en">U+FE0E</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#PresentationSelector"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#RgiEmojiQualification">
+    <owl:equivalentClass rdf:nodeID="A28"/>
+    <cov:clauseNumber>1-4-6-emoji-sets</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-28. Four values and no fifth. The component value is this individual, not the emoji-component class.</rdfs:comment>
+    <skos:definition xml:lang="en">One of the four RGI_Emoji_Qualification values.</skos:definition>
+    <rdfs:label xml:lang="en">RGI emoji qualification</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#FullyQualifiedEmoji">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#UnqualifiedEmoji"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#MinimallyQualifiedEmoji"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiComponent"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiSequence"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>1-4-5-emoji-sequences</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:label xml:lang="en">fully-qualified emoji</rdfs:label>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-18 and the fully-qualified value of ED-28. Disjoint from emoji component, and from the other two qualifications.</rdfs:comment>
+    <skos:definition xml:lang="en">A qualified emoji character, or an emoji sequence in which each emoji character is qualified, excluding emoji components.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiProperty">
+    <owl:equivalentClass rdf:nodeID="A13"/>
+    <cov:clauseNumber>annex-a-emoji-properties-and-data-files</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Annex A names six properties and no seventh.</rdfs:comment>
+    <skos:definition xml:lang="en">One of the six binary emoji character properties.</skos:definition>
+    <rdfs:label xml:lang="en">emoji property</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#DefaultEmojiPresentationCharacter">
+    <cov:clauseNumber>1-4-2-emoji-presentation</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-6. Annex A: Emoji_Presentation implies Emoji, so this class is a subclass of emoji character.</rdfs:comment>
+    <skos:definition xml:lang="en">A character with the Emoji_Presentation property.</skos:definition>
+    <rdfs:label xml:lang="en">default emoji presentation character</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#DefaultTextPresentationCharacter"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCharacter"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <owl:oneOf rdf:nodeID="A29"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiModifier">
+    <cov:clauseNumber>1-4-4-emoji-modifiers</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-11. Annex A: Emoji_Modifier implies Emoji.</rdfs:comment>
+    <skos:definition xml:lang="en">A character with the Emoji_Modifier property.</skos:definition>
+    <rdfs:label xml:lang="en">emoji modifier</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCharacter"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#qualificationMinimallyQualified">
+    <rdfs:comment xml:lang="en">The qualification value for a minimally-qualified emoji.</rdfs:comment>
+    <rdfs:label xml:lang="en">minimally-qualified</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#RgiEmojiQualification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#RgiEmoji">
+    <cov:clauseNumber>1-4-6-emoji-sets</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-27. A subset of valid emoji, not the whole set. Membership is the data files.</rdfs:comment>
+    <skos:definition xml:lang="en">An emoji character or emoji sequence in the set recommended for general interchange.</skos:definition>
+    <rdfs:label xml:lang="en">RGI emoji</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiSequence"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#qualificationComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#UnqualifiedEmoji">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiSequence"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-19. The qualification is of an encoded emoji sequence, including a single emoji character. An emoji image is not this class.</rdfs:comment>
+    <cov:clauseNumber>1-4-5-emoji-sequences</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#FullyQualifiedEmoji"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:label xml:lang="en">unqualified emoji</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#MinimallyQualifiedEmoji"/>
+    <skos:definition xml:lang="en">An encoded emoji that is neither fully qualified nor minimally qualified.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#conformanceC1">
+    <rdfs:comment xml:lang="en">An implementation that claims conformance identifies the version of this specification.</rdfs:comment>
+    <rdfs:label xml:lang="en">C1</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiConstraint"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#propEmojiModifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCoreSequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#qualificationUnqualified">
+    <rdfs:comment xml:lang="en">The qualification value for an unqualified emoji.</rdfs:comment>
+    <rdfs:label xml:lang="en">unqualified</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#RgiEmojiQualification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#qualificationFullyQualified">
+    <rdfs:comment xml:lang="en">The qualification value for a fully-qualified emoji, excluding emoji components.</rdfs:comment>
+    <rdfs:label xml:lang="en">fully-qualified</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#RgiEmojiQualification"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#qualificationComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <owl:unionOf rdf:nodeID="A34"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiConstraint">
+    <cov:clauseNumber>1-5-conformance</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. C1, C2, and C3 are individuals of this class.</rdfs:comment>
+    <skos:definition xml:lang="en">A conformance rule of this standard.</skos:definition>
+    <rdfs:label xml:lang="en">emoji constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A35"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#propEmoji"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A36">
+    <owl:members rdf:nodeID="A32"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#propEmojiPresentation">
+    <rdfs:comment xml:lang="en">Yes for a default emoji presentation character. No when Emoji is No.</rdfs:comment>
+    <rdfs:label xml:lang="en">Emoji_Presentation</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A37">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#emojiPresentationSelector"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiViolation">
+    <cov:clauseNumber>1-5-conformance</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The subject is an endurant, the implementation.</rdfs:comment>
+    <skos:definition xml:lang="en">A situation in which an implementation fails an emoji constraint.</skos:definition>
+    <rdfs:label xml:lang="en">emoji violation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A38"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiKeycapSequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiModifierSequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#propEmoji"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#emojiPresentationSelector"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#propEmojiComponent">
+    <rdfs:comment xml:lang="en">Yes for an emoji component. The property does not imply Emoji.</rdfs:comment>
+    <rdfs:label xml:lang="en">Emoji_Component</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiFlagSequence">
+    <cov:clauseNumber>1-4-5-emoji-sequences</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-14. A well-formed pair, not a singleton regional indicator, and not an emoji character. Which pairs are valid is the CLDR region-subtag list, recorded under Annex B.</rdfs:comment>
+    <skos:definition xml:lang="en">Two regional indicator characters.</skos:definition>
+    <rdfs:label xml:lang="en">emoji flag sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCoreSequence"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#RgiFlagSequence">
+    <rdfs:label xml:lang="en">RGI emoji flag sequence</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#RgiEmoji"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-23. A subclass of flag sequence and of RGI emoji.</rdfs:comment>
+    <skos:definition xml:lang="en">A valid emoji flag sequence recommended for general interchange.</skos:definition>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiFlagSequence"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#NonRgiValidFlagSequence"/>
+    <cov:clauseNumber>1-4-6-emoji-sets</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#MinimallyQualifiedEmoji">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-18a. Disjoint from fully-qualified and unqualified emoji.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#UnqualifiedEmoji"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiSequence"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#FullyQualifiedEmoji"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:label xml:lang="en">minimally-qualified emoji</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>1-4-5-emoji-sequences</cov:clauseNumber>
+    <skos:definition xml:lang="en">An emoji sequence whose first character is qualified and which is not fully qualified.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#propEmoji">
+    <rdfs:comment xml:lang="en">Yes for an emoji character.</rdfs:comment>
+    <rdfs:label xml:lang="en">Emoji</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#qualificationFullyQualified"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#qualificationUnqualified"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiTagSequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiModifierBase">
+    <cov:clauseNumber>1-4-4-emoji-modifiers</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-12. Annex A: Emoji_Modifier_Base implies Emoji.</rdfs:comment>
+    <skos:definition xml:lang="en">A character with the Emoji_Modifier_Base property.</skos:definition>
+    <rdfs:label xml:lang="en">emoji modifier base</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCharacter"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#emojiPresentationSelector">
+    <rdfs:comment xml:lang="en">Emoji presentation selector. ED-9.</rdfs:comment>
+    <rdfs:label xml:lang="en">U+FE0F</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#PresentationSelector"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#propEmojiModifierBase"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#propExtendedPictographic">
+    <rdfs:comment xml:lang="en">Yes for an extended pictographic character. The property is not Emoji.</rdfs:comment>
+    <rdfs:label xml:lang="en">Extended_Pictographic</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiSequence">
+    <owl:disjointUnionOf rdf:nodeID="A31"/>
+    <cov:clauseNumber>1-4-5-emoji-sequences</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-17. The three alternatives are exclusive. A note that each emoji sequence is one grapheme cluster cites UAX #29 and does not subclass a segmentation class.</rdfs:comment>
+    <skos:definition xml:lang="en">A core sequence, a ZWJ sequence, or a tag sequence.</skos:definition>
+    <rdfs:label xml:lang="en">emoji sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A39">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#qualificationUnqualified"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#qualificationFullyQualified"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A37"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#textPresentationSelector"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiTagSequence">
+    <cov:clauseNumber>1-4-5-emoji-sequences</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-14a. Tag characters alone are not a tag sequence. The 32-code-point limit is a numeric limit on Annex C, not a class axiom. The tag base is an emoji character, a modifier sequence, or an emoji presentation sequence.</rdfs:comment>
+    <skos:definition xml:lang="en">A tag base, a non-empty run of tag characters from U+E0020 through U+E007E, and the required U+E007F.</skos:definition>
+    <rdfs:label xml:lang="en">emoji tag sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiSequence"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#ExtendedPictographicCharacter">
+    <cov:clauseNumber>1-4-1-emoji-characters</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-4. Not a subclass of emoji character: the property includes future and unassigned code points, and it omits some emoji components. Not disjoint from emoji character.</rdfs:comment>
+    <skos:definition xml:lang="en">A character with the Extended_Pictographic property.</skos:definition>
+    <rdfs:label xml:lang="en">extended pictographic character</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#propExtendedPictographic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts51#EmojiKeycapSequence">
+    <cov:clauseNumber>1-4-5-emoji-sequences</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. ED-14c. A core sequence, and not an emoji character.</rdfs:comment>
+    <skos:definition xml:lang="en">One of 0-9, #, or *, followed by U+FE0F and U+20E3.</skos:definition>
+    <rdfs:label xml:lang="en">emoji keycap sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#EmojiCoreSequence"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:nodeID="A39"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#qualificationMinimallyQualified"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts51#propEmojiPresentation"/>
+  </rdf:Description>
+</rdf:RDF>
