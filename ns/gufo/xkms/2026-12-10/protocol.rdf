@@ -1,0 +1,1190 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xkms="https://hiltonroscoe.com/ns/gufo/xkms#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ReissueRequestElement">
+    <cov:clauseNumber>7-3-1-reissue-request-element-reissuerequest</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A request element that asks for a fresh binding of a key already known to the service.</skos:definition>
+    <rdfs:label xml:lang="en">ReissueRequestElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RequestElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RecoverResultElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_324</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A result element that returns recovered private-key material.</skos:definition>
+    <rdfs:label xml:lang="en">RecoverResultElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResultElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#MessageSignatureElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_87</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Kind. Not a subclass of the modeled signature element, because the cited signature is 12 February 2002 and the modeled edition is 11 April 2013. The class does not restate SignedInfo, Reference, or KeyInfo.</rdfs:comment>
+    <skos:definition xml:lang="en">The signature element carried on an XKMS message. It is the element defined by the cited 12 February 2002 signature, placed on the message.</skos:definition>
+    <rdfs:label xml:lang="en">message signature element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RecoverRequestElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#represent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RevocationCodeElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_304</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that carries the revocation authenticator for a later revoke request.</skos:definition>
+    <rdfs:label xml:lang="en">RevocationCodeElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ValidateRequestElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_223</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A request element that asks a validate operation to judge a key binding.</skos:definition>
+    <rdfs:label xml:lang="en">ValidateRequestElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RequestElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:members rdf:nodeID="A5"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#KeyBindingElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_198</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">The element that spells a key binding the service asserts.</skos:definition>
+    <rdfs:label xml:lang="en">KeyBindingElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#XkmsLanguage">
+    <cov:clauseNumber>1-introduction</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule-set of XKMS messages, services, and bindings stated by the 28 June 2005 recommendation. The recommendation is an object. This language is the abstract individual those rules define.</skos:definition>
+    <rdfs:label xml:lang="en">XKMS language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:oneOf rdf:nodeID="A7"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#NotBefore">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_190</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then Kind. The value is a literal on a subproperty of gufo:hasQualityValue.</rdfs:comment>
+    <skos:definition xml:lang="en">The time bound before which a key binding is not yet in force.</skos:definition>
+    <rdfs:label xml:lang="en">not before</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#NotOnOrAfter"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#usageSignature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#mechanismRequestSignatureValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#PrivateKeyElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RecoverResultElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ResponseMechanismValue">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_98</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A value naming how the requestor allows the service to answer.</skos:definition>
+    <rdfs:label xml:lang="en">response mechanism</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#CompoundRequestElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_127</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A request element that carries more than one inner request.</skos:definition>
+    <rdfs:label xml:lang="en">CompoundRequestElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RequestElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#XkmsService">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_14</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Kind. A separate kind from the application, because a service system is what performs the operations.</rdfs:comment>
+    <skos:definition xml:lang="en">A deployed service that answers XKMS requests. It is not the exchange in which it answers.</skos:definition>
+    <rdfs:label xml:lang="en">XKMS service</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#mechanismRepresent">
+    <rdfs:label xml:lang="en">Represent</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResponseMechanismValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ExclusiveCanonicalizationSupport">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_87</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The canonicalization event is not redeclared.</rdfs:comment>
+    <skos:definition xml:lang="en">The requirement that an implementation which signs XKMS messages supports exclusive canonicalization. The algorithm itself is a citation and is not computed here.</skos:definition>
+    <rdfs:label xml:lang="en">exclusive canonicalization support</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#NotBoundAuthenticationElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_295</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that carries authentication data not bound into the request signature.</skos:definition>
+    <rdfs:label xml:lang="en">NotBoundAuthenticationElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RevokeResultElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyUsageElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RevokeResultElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_320</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A result element that reports the outcome of revocation.</skos:definition>
+    <rdfs:label xml:lang="en">RevokeResultElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResultElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#PendingNotificationElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RegisterResultElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RequestSignatureValueElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_122</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that echoes the signature value of the request that this result answers.</skos:definition>
+    <rdfs:label xml:lang="en">RequestSignatureValueElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#hasNotBeforeValue">
+    <skos:definition xml:lang="en">The date-time literal of a not-before quality. Leap seconds and incomplete dates are a lexical limit and are not stated here.</skos:definition>
+    <rdfs:label xml:lang="en">not-before value</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#NotBefore"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#sender"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType">
+    <cov:clauseNumber>3-1-message-base</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Types, then Type. Uses gufo:categorizes. No local classifies property. Not an XSD element declaration from the 5 April 2012 structures edition.</rdfs:comment>
+    <skos:definition xml:lang="en">A type whose instances are the XKMS element classes. Each instance is a subclass of xkms:XkmsElement. The type is not an element.</skos:definition>
+    <rdfs:label xml:lang="en">XKMS element type</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#QueryKeyBindingElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RespondWithElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_101</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that names which key data the requestor wants in the result.</skos:definition>
+    <rdfs:label xml:lang="en">RespondWithElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#XkmsApplication">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_14</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">An application that can send or answer XKMS messages.</skos:definition>
+    <rdfs:label xml:lang="en">XKMS application</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#versionMismatch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#Revoke">
+    <cov:clauseNumber>I9a894fff4149d2351c24241886e3900e</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Event, then EventType.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which a registration service ends a key binding.</skos:definition>
+    <rdfs:label xml:lang="en">revoke</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#Recover"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ServiceExchange"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RegisterRequestElement">
+    <cov:clauseNumber>7-2-1-register-request-element-registerrequest</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A request element that asks a registration service to bind a key.</skos:definition>
+    <rdfs:label xml:lang="en">RegisterRequestElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RequestElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#AuthenticationElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_290</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that carries shared-secret authentication of a registration request.</skos:definition>
+    <rdfs:label xml:lang="en">AuthenticationElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#sender">
+    <rdfs:label xml:lang="en">Sender</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MajorResultCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#MessageExtensionElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_91</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An extension element that an implementation may attach to any XKMS message.</skos:definition>
+    <rdfs:label xml:lang="en">MessageExtensionElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#PendingRequestElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#KeyInformationService">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_135</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A service that locates key information and validates key bindings.</skos:definition>
+    <rdfs:label xml:lang="en">key information service</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsService"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ReissueResultElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#UnverifiedKeyBindingElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_187</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">The element that spells key information the service has not judged.</skos:definition>
+    <rdfs:label xml:lang="en">UnverifiedKeyBindingElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#CompoundRequestElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#protocol">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms/2026-12-09/protocol"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms/2026-12-10/protocol"/>
+    <rdfs:comment xml:lang="en">
+        Domain module for XKMS 2.0, 28 June 2005.
+        The service is an object. An exchange is an event. A message element is not that event.
+        A key binding is a relator. The element that spells it is not the relator.
+        A message signing is an event. It is not the signature element.
+        The cited signature is 12 February 2002 and the modeled signature is 11 April 2013.
+        No signature class is declared under a signature name, and none is subclassed.
+    </rdfs:comment>
+    <dc:title xml:lang="en">XKMS 2.0 protocol</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ConformingService">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_343</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Role.</rdfs:comment>
+    <skos:definition xml:lang="en">A service while it meets the XKMS conformance obligations for the operations it implements.</skos:definition>
+    <rdfs:label xml:lang="en">conforming service</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsService"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A32"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyBindingAuthenticationElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#TwoPhaseExchange">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_36</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Event, then EventType. Nonce construction is a byte procedure and is not this class.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which a service first asks the requestor to repeat the request and then answers the repeated request.</skos:definition>
+    <rdfs:label xml:lang="en">two-phase exchange</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ServiceExchange"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#LocateResultElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_220</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A result element that returns key information from a locate operation.</skos:definition>
+    <rdfs:label xml:lang="en">LocateResultElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResultElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:nodeID="A34"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#LocateResultElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RsaKeyPairElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_341</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that carries the parameters of an RSA key pair. It does not compute RSA.</skos:definition>
+    <rdfs:label xml:lang="en">RsaKeyPairElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#inheresIn">
+    <skos:definition xml:lang="en">Relates a validity quality to the one key binding it qualifies.</skos:definition>
+    <rdfs:label xml:lang="en">inheres in</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyBinding"/>
+    <rdfs:domain rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ProofOfPossessionElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A36">
+    <rdf:rest rdf:nodeID="A37"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#versionMismatch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#hasResponseMechanism">
+    <skos:definition xml:lang="en">Relates a request to a response mechanism it allows.</skos:definition>
+    <rdfs:label xml:lang="en">has response mechanism</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResponseMechanismValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RequestElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A38"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#UseKeyWithElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#Register">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#Reissue"/>
+    <rdfs:comment xml:lang="en">Event, then EventType.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which a registration service binds a key.</skos:definition>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ServiceExchange"/>
+    <cov:clauseNumber>XKMS_2_0_Paragraph_231</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#Revoke"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">register</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#Recover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ServiceExchange">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_36</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Event, then EventType. The message element is not this event.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which a service answers one XKMS request.</skos:definition>
+    <rdfs:label xml:lang="en">service exchange</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#receiver">
+    <rdfs:label xml:lang="en">Receiver</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MajorResultCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#KeyUsageElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_174</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that names a use, such as encryption or signature, for the bound key.</skos:definition>
+    <rdfs:label xml:lang="en">KeyUsageElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A39">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RespondWithElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MessageExtensionElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RsaKeyPairElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#represent">
+    <rdfs:label xml:lang="en">Represent</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MajorResultCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#Reissue">
+    <cov:clauseNumber>Ia500663f4e4e578447407a38b9049c8b</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Event, then EventType.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which a registration service issues a fresh binding for a key it already holds.</skos:definition>
+    <rdfs:label xml:lang="en">reissue</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#Recover"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#Revoke"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ServiceExchange"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#PayloadSecurity">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_14</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The signing is xkms:MessageSigning. The practice is not that event.</rdfs:comment>
+    <skos:definition xml:lang="en">End-to-end protection of an XKMS message by a signature on the message, independent of the transport.</skos:definition>
+    <rdfs:label xml:lang="en">payload security</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A36"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#success"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ReasonCode">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_207</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Agreement between the code and the status is a co-occurrence table.</rdfs:comment>
+    <skos:definition xml:lang="en">A code that explains a valid, invalid, or indeterminate status.</skos:definition>
+    <rdfs:label xml:lang="en">reason code</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A42"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RequestSignatureValueElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#PendingNotificationElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_106</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that tells the service how to notify the requestor that a result is ready.</skos:definition>
+    <rdfs:label xml:lang="en">PendingNotificationElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#receiver"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#Locate">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#Validate"/>
+    <skos:definition xml:lang="en">An event in which a key information service returns key information for a query.</skos:definition>
+    <cov:clauseNumber>Figure1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Event, then EventType.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ServiceExchange"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#Reissue"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#Recover"/>
+    <rdfs:label xml:lang="en">locate</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#Revoke"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#Register"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#TimeInstantElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_214</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that names the instant at which a query is to be judged.</skos:definition>
+    <rdfs:label xml:lang="en">TimeInstantElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RevokeRequestElement">
+    <cov:clauseNumber>7-4-1-revoke-request-element-revokerequest</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A request element that asks the service to end a key binding.</skos:definition>
+    <rdfs:label xml:lang="en">RevokeRequestElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RequestElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#PrototypeKeyBindingElement">
+    <cov:clauseNumber>7-1-1-element-prototypekeybinding</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">The element that spells a proposed binding in a registration request.</skos:definition>
+    <rdfs:label xml:lang="en">PrototypeKeyBindingElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#InvalidBinding">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_201</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Situation, then SituationType.</rdfs:comment>
+    <skos:definition xml:lang="en">The situation in which a service holds a key binding to be invalid.</skos:definition>
+    <rdfs:label xml:lang="en">invalid binding</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#IndeterminateBinding"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#KeyRegistrationService">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_227</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A service that registers, reissues, revokes, and recovers keys.</skos:definition>
+    <rdfs:label xml:lang="en">key registration service</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsService"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#QueryKeyBindingElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_210</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">The element that spells the key information a locate or validate request asks about.</skos:definition>
+    <rdfs:label xml:lang="en">QueryKeyBindingElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RegisterRequestElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#spells">
+    <skos:definition xml:lang="en">Relates a key-binding element to the one binding it spells.</skos:definition>
+    <rdfs:label xml:lang="en">spells</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyBinding"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyBindingElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A42">
+    <rdf:rest rdf:nodeID="A44"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyBindingElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A45">
+    <owl:members rdf:nodeID="A46"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#success"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#pending">
+    <rdfs:label xml:lang="en">Pending</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MajorResultCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#XkmsNamespace">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_20a</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of a namespace from the January 1999 Namespaces recommendation.</rdfs:comment>
+    <skos:definition xml:lang="en">The XML namespace in which this recommendation's element names are defined.</skos:definition>
+    <rdfs:label xml:lang="en">XKMS namespace</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A37">
+    <rdf:rest rdf:nodeID="A47"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#sender"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:nodeID="A48"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ValidityIntervalElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#namespaceIri">
+    <skos:definition xml:lang="en">The IRI literal that identifies an XKMS namespace.</skos:definition>
+    <rdfs:label xml:lang="en">namespace IRI</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsNamespace"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A49">
+    <rdf:rest rdf:nodeID="A50"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#StatusRequestElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ValidityIntervalElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_190</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that spells the time bounds of a key binding.</skos:definition>
+    <rdfs:label xml:lang="en">ValidityIntervalElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A49"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#CompoundResultElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ProofOfPossessionElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_299</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that carries a signature showing possession of the private key.</skos:definition>
+    <rdfs:label xml:lang="en">ProofOfPossessionElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A48">
+    <rdf:rest rdf:nodeID="A51"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#TimeInstantElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#performs">
+    <skos:definition xml:lang="en">Relates a service to an exchange it carries out.</skos:definition>
+    <rdfs:label xml:lang="en">performs</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ServiceExchange"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsService"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ResponseMechanismElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_98</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that names a response mechanism the requestor will accept.</skos:definition>
+    <rdfs:label xml:lang="en">ResponseMechanismElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#StatusRequestElement">
+    <cov:clauseNumber>3-5-1-element-statusrequest</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A request element that asks whether an earlier request has finished.</skos:definition>
+    <rdfs:label xml:lang="en">StatusRequestElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RequestElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#StatusResultElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_133</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A result element that reports the progress of an earlier request.</skos:definition>
+    <rdfs:label xml:lang="en">StatusResultElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResultElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#UseKeyWithElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_178</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that names an application and an identifier with which the key is used.</skos:definition>
+    <rdfs:label xml:lang="en">UseKeyWithElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement">
+    <cov:clauseNumber>3-1-message-base</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ServiceExchange"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#BoundKeyInformation"/>
+    <rdfs:comment xml:lang="en">Object, then Kind. Not a subclass of an XML element from the Fifth Edition, because the cited XML edition is the Second Edition of October 2000.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MessageSignatureElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <skos:definition xml:lang="en">An element in the XKMS namespace. It is not a service exchange and not a signature element.</skos:definition>
+    <rdfs:label xml:lang="en">XKMS element</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ReissueResultElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_316</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A result element that returns the binding issued again.</skos:definition>
+    <rdfs:label xml:lang="en">ReissueResultElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResultElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#usageExchange"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A50">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#StatusResultElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ReissueRequestElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#usageSignature">
+    <rdfs:label xml:lang="en">Signature</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyUsageValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A52">
+    <rdf:rest rdf:nodeID="A53"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#represent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A54">
+    <rdf:rest rdf:nodeID="A39"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResponseMechanismElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ValidBinding">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_201</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Situation, then SituationType.</rdfs:comment>
+    <skos:definition xml:lang="en">The situation in which a service holds a key binding to be valid.</skos:definition>
+    <rdfs:label xml:lang="en">valid binding</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#IndeterminateBinding"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#InvalidBinding"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#mechanismRequestSignatureValue">
+    <rdfs:label xml:lang="en">RequestSignatureValue</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResponseMechanismValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RevocationCodeIdentifierElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_283</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that carries a digest of the revocation authenticator.</skos:definition>
+    <rdfs:label xml:lang="en">RevocationCodeIdentifierElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A55">
+    <rdf:rest rdf:nodeID="A43"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ValidateResultElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#pending"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#Client">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_14</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Role, under xkms:XkmsApplication.</rdfs:comment>
+    <skos:definition xml:lang="en">An application in its role of making a request of a service. The same application need not be a client for every request.</skos:definition>
+    <rdfs:label xml:lang="en">client</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsApplication"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ValidateResultElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_225</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A result element that returns the status of a validated key binding.</skos:definition>
+    <rdfs:label xml:lang="en">ValidateResultElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResultElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#LocateRequestElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_218</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A request element that asks a locate operation for key information.</skos:definition>
+    <rdfs:label xml:lang="en">LocateRequestElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RequestElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#PrivateKeyElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_302</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that carries private-key parameters returned to the client.</skos:definition>
+    <rdfs:label xml:lang="en">PrivateKeyElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RecoverRequestElement">
+    <cov:clauseNumber>7-5-1-recover-request-element-recoverrequest</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A request element that asks the service to recover a previously escrowed private key.</skos:definition>
+    <rdfs:label xml:lang="en">RecoverRequestElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RequestElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#XkmsRecommendation">
+    <cov:clauseNumber>W3C-doctype</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind, under markup:Recommendation.</rdfs:comment>
+    <skos:definition xml:lang="en">The W3C Recommendation that states XKMS 2.0. The tracked edition is 28 June 2005.</skos:definition>
+    <rdfs:label xml:lang="en">XKMS recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#KeyBinding">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_168</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Relator, then Kind. The element that spells the relationship is not the relator.</rdfs:comment>
+    <skos:definition xml:lang="en">A relationship in which a service binds key information for a client.</skos:definition>
+    <rdfs:label xml:lang="en">key binding</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyBindingElement"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#Validate">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#Recover"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#Revoke"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#Reissue"/>
+    <rdfs:label xml:lang="en">validate</rdfs:label>
+    <skos:definition xml:lang="en">An event in which a key information service judges the status of a key binding.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>I012f61e1d7b7b9944fe8d954bcb2d946</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#Register"/>
+    <rdfs:comment xml:lang="en">Event, then EventType.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ServiceExchange"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A56">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#mechanismRepresent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#PrototypeKeyBindingElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A57">
+    <rdf:rest rdf:nodeID="A41"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RevocationCodeIdentifierElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A46">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#usageEncryption"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#CompoundResultElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_129</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A result element that carries the inner results of a compound request.</skos:definition>
+    <rdfs:label xml:lang="en">CompoundResultElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResultElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A35"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#NotBoundAuthenticationElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RevokeRequestElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#OpaqueClientDataElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_93</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that carries client data the service does not interpret.</skos:definition>
+    <rdfs:label xml:lang="en">OpaqueClientDataElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A53">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#pending"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <rdf:rest rdf:nodeID="A55"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ValidateRequestElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#MessageSigning">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_14</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Event, then EventType. Not a subclass of the modeled signing, because the cited signature is 12 February 2002 and the modeled edition is 11 April 2013. The signature element is not this event.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which a signature value is computed over an XKMS message.</skos:definition>
+    <rdfs:label xml:lang="en">message signing</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MessageSignatureElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ServiceExchange"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#KeyBindingAuthenticationElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_292</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">An element that authenticates a request by a signature over the binding.</skos:definition>
+    <rdfs:label xml:lang="en">KeyBindingAuthenticationElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#success">
+    <rdfs:label xml:lang="en">Success</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MajorResultCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RegisterResultElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_312</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A result element that returns the binding established by registration.</skos:definition>
+    <rdfs:label xml:lang="en">RegisterResultElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResultElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#IndeterminateBinding">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_201</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Situation, then SituationType.</rdfs:comment>
+    <skos:definition xml:lang="en">The situation in which a service cannot decide whether a key binding is valid.</skos:definition>
+    <rdfs:label xml:lang="en">indeterminate binding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A58">
+    <owl:members rdf:nodeID="A59"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:nodeID="A54"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#OpaqueClientDataElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#usageEncryption">
+    <rdfs:label xml:lang="en">Encryption</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyUsageValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#MessageElement">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#UseKeyWithElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#PrototypeKeyBindingElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#QueryKeyBindingElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#UnverifiedKeyBindingElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RequestSignatureValueElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RevocationCodeElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#AuthenticationElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ServiceExchange"/>
+    <skos:definition xml:lang="en">An XKMS message element, the common carrier of an identifier and an optional signature.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ValidityIntervalElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyBindingElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyUsageElement"/>
+    <rdfs:label xml:lang="en">MessageElement</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#PrivateKeyElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RevocationCodeIdentifierElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RespondWithElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MessageExtensionElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#TimeInstantElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RsaKeyPairElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyBindingAuthenticationElement"/>
+    <cov:clauseNumber>3-1-1-type-messageabstracttype</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResponseMechanismElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ProofOfPossessionElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#NotBoundAuthenticationElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#OpaqueClientDataElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#PendingNotificationElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#mechanismPending">
+    <rdfs:label xml:lang="en">Pending</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResponseMechanismValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#ResultElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_113</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A message element that reports the outcome of one request.</skos:definition>
+    <rdfs:label xml:lang="en">ResultElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MessageElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#PendingRequestElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_110</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <skos:definition xml:lang="en">A request element sent to collect a result that was not ready.</skos:definition>
+    <rdfs:label xml:lang="en">PendingRequestElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RequestElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A60">
+    <rdf:rest rdf:nodeID="A56"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#mechanismPending"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#KeyUsageValue">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_174</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The cryptographic algorithm is a citation.</rdfs:comment>
+    <skos:definition xml:lang="en">A named use of a bound key, such as encryption, signature, or exchange.</skos:definition>
+    <rdfs:label xml:lang="en">key usage value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A59">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#LocateRequestElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A51">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#AuthenticationElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#RequestElement">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_96</cov:clauseNumber>
+    <rdfs:label xml:lang="en">RequestElement</rdfs:label>
+    <skos:definition xml:lang="en">A message element that asks a service to perform one operation.</skos:definition>
+    <rdfs:comment xml:lang="en">Object, then SubKind. An instance of xkms:XkmsElementType, and a subclass of the categorized base type xkms:XkmsElement.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResultElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MessageElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#XkmsElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#hasNotOnOrAfterValue">
+    <skos:definition xml:lang="en">The date-time literal of a not-on-or-after quality.</skos:definition>
+    <rdfs:label xml:lang="en">not-on-or-after value</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#NotOnOrAfter"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#versionMismatch">
+    <rdfs:label xml:lang="en">VersionMismatch</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MajorResultCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A44">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#UnverifiedKeyBindingElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#MajorResultCode">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_118</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A closed code for the principal outcome of a request.</skos:definition>
+    <rdfs:label xml:lang="en">major result code</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A6"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A47">
+    <rdf:rest rdf:nodeID="A52"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#receiver"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#NotOnOrAfter">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_190</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Quality, then Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">The time bound at which a key binding stops being in force.</skos:definition>
+    <rdfs:label xml:lang="en">not on or after</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#usageExchange">
+    <rdfs:label xml:lang="en">Exchange</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#KeyUsageValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#BoundKeyInformation">
+    <cov:clauseNumber>XKMS_2_0_Paragraph_171</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Kind. Not a subclass of the modeled key-information element, because the cited signature is 12 February 2002 and the modeled edition is 11 April 2013. The signature ontology is not imported.</rdfs:comment>
+    <skos:definition xml:lang="en">The key information a key binding carries. It is the key-information element of the cited 12 February 2002 signature, not a second key class.</skos:definition>
+    <rdfs:label xml:lang="en">bound key information</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MessageSignatureElement"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#Recover">
+    <cov:clauseNumber>I252433a097631dca9a2775493f39c7d7</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Event, then EventType. The prior escrow is a history condition, not a cardinality.</rdfs:comment>
+    <skos:definition xml:lang="en">An event in which a registration service returns a private key that was escrowed earlier.</skos:definition>
+    <rdfs:label xml:lang="en">recover</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ServiceExchange"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A57"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#RevocationCodeElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A61">
+    <owl:members rdf:nodeID="A60"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xkms#hasMajorResult">
+    <skos:definition xml:lang="en">Relates a result element to its one major result code.</skos:definition>
+    <rdfs:label xml:lang="en">has major result</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#MajorResultCode"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xkms#ResultElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>
