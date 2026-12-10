@@ -1,0 +1,1139 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:mods="https://hiltonroscoe.com/ns/gufo/mods#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#bibliographicRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#physicalDescription"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#hasLeader">
+    <rdfs:comment xml:lang="en">The leader child. The pinned schema does not make it a minimum cardinality.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcLeader"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlRecord"/>
+    <rdfs:label xml:lang="en">has leader</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#hasMarcElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#qualifierInferred"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#extension"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#bibliographicRecord">
+    <rdfs:label xml:lang="en">bibliographicRecord</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcRecordType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#communityRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#XlinkHref">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: SubKind. The xlink:href attribute on an ordinary MODS element. It aligns with the XLink href attribute and is not a subclass of it. An xlink type is not required.</rdfs:comment>
+    <rdfs:label xml:lang="en">xlink:href</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#LinkingAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#hasModsElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#hasModsRecord">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsRecord"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsCollection"/>
+    <rdfs:label xml:lang="en">has MODS record</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#genre"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#language">
+    <rdfs:comment xml:lang="en">
+        Domain module for MODS 3.8 and MARCXML 1.2.
+        Reference decisions, before any domain axiom.
+
+        Import the spine only. The spine imports gUFO and markup.
+        Do not import XML, XSD structures, XSD datatypes, XLink, XSLT, URI, or BCP 47.
+        Do not subclass a class from those ontologies.
+        markup:alignsWith is used only in alignment.ttl. It is not redeclared here.
+        Citation records live in citations.ttl. This module does not import the citation vocabulary.
+
+        T2, citation only, because an ontology exists and the cited edition is not the modeled edition.
+        XML: the guidelines name XML and the W3C without dating XML 1.0 Fifth Edition of 26 November 2008.
+        XSD structures and datatypes: the guidelines name the W3C XML schema language without dating
+        the 5 April 2012 editions.
+        XLink: xlink:href is recommended for a direct content link, without an XLink 1.1 date
+        and without requiring an xlink type.
+        XSLT: a stylesheet may be written, without dating XSLT 3.0 of 8 June 2017.
+        A MODS record is a bibliographic record, and container elements avoid mixed content.
+        That is why a MODS element is not a subclass of the XML element class.
+
+        T4, referenced publications, no classes for the cited document.
+        MARC 21 bibliographic format. ISO 2709, whose directory lengths are dropped in the XML.
+        The IANA language-subtag registry. W3C NOTE-datetime, named for w3cdtf.
+        METS, an example host, not a requirement of a MODS record.
+        HTML is a contrast with XML in the guidelines, not a cited edition.
+
+        T1 shared owners do not apply. This specification is not a grove, an XDM, XPath functions,
+        or a serialization of those.
+        No class is named for a language tag, a date grammar, a MARC tag, or a URI.
+        Authority values are not an enumeration: MODS 3.8 removed controlled-list restrictions.
+        Schema order is not display order. Nested XSD particles are not OWL subclass axioms.
+        A closed token set that a pinned page states is an enumeration of abstract individuals.
+    </rdfs:comment>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/legalcode"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under language are not separate classes.</rdfs:comment>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/mods/2026-12-10/language"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <dc:title xml:lang="en">gUFO-MODS and MARCXML language</dc:title>
+    <rdfs:label xml:lang="en">language</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#UsageAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: SubKind. The usage attribute. Its value is a UsageValue. primaryDisplay remains legal and is deprecated.</rdfs:comment>
+    <rdfs:label xml:lang="en">usage attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MiscellaneousAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#originInfo">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under originInfo are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">originInfo</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#subject"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#MarcDataField">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A data field, with tag and indicator attributes and subfield children. Tags are not an OWL enumeration.</rdfs:comment>
+    <rdfs:label xml:lang="en">MARC data field</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#recordInfo"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#hasModsElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlElement">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: Kind. An element of a MARCXML record. This class is not a subclass of the XML element class.</rdfs:comment>
+    <rdfs:label xml:lang="en">MARCXML element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#name"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#pointStart"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#ModsRecord">
+    <rdfs:subClassOf rdf:nodeID="A14"/>
+    <rdfs:subClassOf rdf:nodeID="A19"/>
+    <rdfs:subClassOf rdf:nodeID="A9"/>
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. The mods root element, a bibliographic record. No particular child is required. At least one child element is required. recordInfo occurs at most once. Other top-level elements may repeat. Schema order is not display order.</rdfs:comment>
+    <rdfs:label xml:lang="en">MODS record</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#extension"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#typeOfResource">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under typeOfResource are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">typeOfResource</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#classificationRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#authorityRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#note"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#MarcValidationLevel">
+    <owl:equivalentClass rdf:nodeID="A26"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The three levels of the external validation tool: XML schema, MARC tagging, and record content. The tool is not a class. The check is the event SchemaValidation.</rdfs:comment>
+    <rdfs:label xml:lang="en">MARC validation level</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#location"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlRecord">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. The record element. The pinned schema makes the field sequence optional, so a leader is not required by a cardinality. When the type attribute is present, its value is a MarcRecordType.</rdfs:comment>
+    <rdfs:label xml:lang="en">MARCXML record</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsRecord"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <owl:oneOf rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#extension"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#part"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#QualifierAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: SubKind. The qualifier attribute. Its value is a DateQualifier.</rdfs:comment>
+    <rdfs:label xml:lang="en">qualifier attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#DateAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:nodeID="A34"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#encodingEdtf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#usagePrimary">
+    <rdfs:label xml:lang="en">usagePrimary</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#UsageValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
+    <rdf:rest rdf:nodeID="A36"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#encodingMarc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A37">
+    <rdf:rest rdf:nodeID="A38"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#tableOfContents"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A39">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#authorityRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#hasDataField">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcDataField"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlRecord"/>
+    <rdfs:label xml:lang="en">has data field</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#hasMarcElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#classificationRecord">
+    <rdfs:label xml:lang="en">classificationRecord</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcRecordType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <rdf:rest rdf:nodeID="A42"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#titleInfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#MarcSubfield">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A subfield. The code attribute is not a closed list in the pinned schema. The text is a FieldText quality.</rdfs:comment>
+    <rdfs:label xml:lang="en">MARC subfield</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <rdf:rest rdf:nodeID="A44"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#note"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#encodingEdtf">
+    <rdfs:label xml:lang="en">encodingEdtf</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#DateEncoding"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A45">
+    <owl:members rdf:nodeID="A46"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A47">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#part"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#communityRecord">
+    <rdfs:label xml:lang="en">communityRecord</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcRecordType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A48">
+    <owl:members rdf:nodeID="A17"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#extension">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under extension are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">extension</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#pointEnd">
+    <rdfs:label xml:lang="en">pointEnd</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#DatePoint"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A36">
+    <rdf:rest rdf:nodeID="A49"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#encodingEdtf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#encodingTemper"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:nodeID="A43"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#targetAudience"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#hasModsElement">
+    <rdfs:comment xml:lang="en">A child element of a MODS record. Top-level elements other than recordInfo may repeat.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsRecord"/>
+    <rdfs:label xml:lang="en">has MODS element</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#usagePrimaryDisplay">
+    <rdfs:label xml:lang="en">usagePrimaryDisplay</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#UsageValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A50">
+    <owl:members rdf:nodeID="A51"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A52">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#part"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#marcTaggingLevel">
+    <rdfs:label xml:lang="en">marcTaggingLevel</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcValidationLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A53">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#identifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#XmlLangAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: SubKind. The xml:lang attribute. Values follow the IANA language-subtag registry, which is not a class and not a dated edition.</rdfs:comment>
+    <rdfs:label xml:lang="en">xml:lang attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#LanguageAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#holdingsRecord">
+    <rdfs:label xml:lang="en">holdingsRecord</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcRecordType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A54">
+    <rdf:rest rdf:nodeID="A55"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#classificationRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A56">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#usagePrimaryDisplay"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#UsageValue">
+    <owl:equivalentClass rdf:nodeID="A57"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The closed set of usage tokens. primary is the value to use. primaryDisplay remains legal for older records.</rdfs:comment>
+    <rdfs:label xml:lang="en">usage value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#MarcLeader">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. The leader element. Its character data is a FieldText quality, not a literal on the element.</rdfs:comment>
+    <rdfs:label xml:lang="en">MARC leader</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A58">
+    <rdf:rest rdf:nodeID="A59"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#language"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A60">
+    <rdf:rest rdf:nodeID="A32"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#accessCondition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#tableOfContents">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under tableOfContents are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">tableOfContents</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#encodingW3cdtf">
+    <rdfs:label xml:lang="en">encodingW3cdtf</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#DateEncoding"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A61">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#usagePrimaryDisplay"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A62">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#note"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#ModsLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The rule-set of MODS 3.8: an XML schema for a bibliographic element set, derived from MARC 21, with language-based tags. A publication that states the rules is an object, and this language is not that publication.</rdfs:comment>
+    <rdfs:label xml:lang="en">MODS language</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlLanguage"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#recordInfo">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under recordInfo are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">recordInfo</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#hasSubfield">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcSubfield"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcDataField"/>
+    <rdfs:label xml:lang="en">has subfield</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#DateQualifier">
+    <owl:equivalentClass rdf:nodeID="A63"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The closed set of qualifier tokens: approximate, inferred, and questionable.</rdfs:comment>
+    <rdfs:label xml:lang="en">date qualifier</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#marcContentLevel">
+    <rdfs:label xml:lang="en">marcContentLevel</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcValidationLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A64">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#marcContentLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A57">
+    <owl:oneOf rdf:nodeID="A65"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlCollection">
+    <rdfs:comment xml:lang="en">Particular: object (collection). Stereotype: Kind. The collection element, a collection of MARCXML records.</rdfs:comment>
+    <rdfs:label xml:lang="en">MARCXML collection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Collection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A66">
+    <rdf:rest rdf:nodeID="A60"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#location"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A67">
+    <owl:members rdf:nodeID="A41"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#pointEnd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#xmlSchemaLevel">
+    <rdfs:label xml:lang="en">xmlSchemaLevel</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcValidationLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A68">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#language"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A69">
+    <owl:members rdf:nodeID="A70"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#ModsAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: Kind. An attribute on a MODS element. The attribute does not carry the literal. A closed value set is an abstract enumeration. An open value is not a class.</rdfs:comment>
+    <rdfs:label xml:lang="en">MODS attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A71">
+    <rdf:rest rdf:nodeID="A66"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#identifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A72">
+    <rdf:rest rdf:nodeID="A68"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#originInfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#PointAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: SubKind. The point attribute. Its value is a DatePoint. Absent point means a single date, so the attribute is optional.</rdfs:comment>
+    <rdfs:label xml:lang="en">point attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#DateAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#SuppliedAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: SubKind. The supplied attribute added in MODS 3.8. The only value is yes, so the mode is the flag.</rdfs:comment>
+    <rdfs:label xml:lang="en">supplied attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MiscellaneousAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#pointStart">
+    <rdfs:label xml:lang="en">pointStart</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#DatePoint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#hasMarcElement">
+    <rdfs:comment xml:lang="en">A child element of a MARCXML record.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlRecord"/>
+    <rdfs:label xml:lang="en">has MARCXML element</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <owl:oneOf rdf:nodeID="A73"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A74">
+    <owl:oneOf rdf:nodeID="A75"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A76">
+    <owl:members rdf:nodeID="A77"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A49">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#encodingTemper"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#targetAudience">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under targetAudience are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">targetAudience</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#qualifierQuestionable">
+    <rdfs:label xml:lang="en">qualifierQuestionable</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#DateQualifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#MarcControlField">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A control field. The tag attribute is not a closed list. The field text is a FieldText quality.</rdfs:comment>
+    <rdfs:label xml:lang="en">MARC control field</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A78">
+    <rdf:rest rdf:nodeID="A79"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#encodingIso8601"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A70">
+    <rdf:rest rdf:nodeID="A80"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#xmlSchemaLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A37"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#abstract"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A75">
+    <rdf:rest rdf:nodeID="A81"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#encodingW3cdtf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#AuthorityAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: SubKind. An authority, authorityURI, or valueURI attribute. MODS 3.8 does not close the authority values, so they are not an enumeration.</rdfs:comment>
+    <rdfs:label xml:lang="en">authority attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A82">
+    <rdf:rest rdf:nodeID="A83"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#pointStart"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#abstract">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under abstract are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">abstract</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A84">
+    <rdf:rest rdf:nodeID="A85"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#relatedItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A86">
+    <rdf:rest rdf:nodeID="A84"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A85">
+    <rdf:rest rdf:nodeID="A87"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#identifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A88">
+    <rdf:rest rdf:nodeID="A89"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#language"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#hasRecordType">
+    <rdfs:comment xml:lang="en">The optional type attribute.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcRecordType"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlRecord"/>
+    <rdfs:label xml:lang="en">has record type</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A63">
+    <owl:oneOf rdf:nodeID="A90"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#fieldText">
+    <rdfs:comment xml:lang="en">The literal of a field-text quality. It is not a property of the element.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#FieldText"/>
+    <rdfs:label xml:lang="en">field text</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#qualifierQuestionable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A81">
+    <rdf:rest rdf:nodeID="A35"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#encodingIso8601"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#location">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under location are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">location</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A91">
+    <rdf:rest rdf:nodeID="A92"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#typeOfResource"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A93">
+    <owl:members rdf:nodeID="A94"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A95">
+    <rdf:rest rdf:nodeID="A96"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#abstract"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A97">
+    <rdf:rest rdf:nodeID="A98"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#titleInfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#classification">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under classification are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">classification</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A99">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#marcContentLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:nodeID="A54"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#holdingsRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#encodingIso8601">
+    <rdfs:label xml:lang="en">encodingIso8601</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#DateEncoding"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#typeOfResource"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#hasRecordInfo"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A100"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A101">
+    <rdf:rest rdf:nodeID="A102"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A47"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#accessCondition"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A92">
+    <rdf:rest rdf:nodeID="A72"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#genre"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#MiscellaneousAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: SubKind. A display label, alternate format, usage, shareable flag, supplied flag, or type URI.</rdfs:comment>
+    <rdfs:label xml:lang="en">miscellaneous attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#DatePoint">
+    <owl:equivalentClass rdf:nodeID="A103"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The closed set of point tokens: start and end.</rdfs:comment>
+    <rdfs:label xml:lang="en">date point</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#LanguageAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: SubKind. A language-related attribute. Script and transliteration values are not closed lists.</rdfs:comment>
+    <rdfs:label xml:lang="en">language attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#EncodingAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: SubKind. The encoding attribute. Its value is a DateEncoding. The date grammars those tokens name are not imported.</rdfs:comment>
+    <rdfs:label xml:lang="en">encoding attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#DateAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A103">
+    <owl:oneOf rdf:nodeID="A82"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#note">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under note are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">note</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A104">
+    <rdf:rest rdf:nodeID="A62"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#targetAudience"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#KeyDateAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: SubKind. The keyDate attribute. The only value is yes, so the mode is the flag. Which date is key depends on the application.</rdfs:comment>
+    <rdfs:label xml:lang="en">key date attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#DateAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#authorityRecord">
+    <rdfs:label xml:lang="en">authorityRecord</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcRecordType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#Display">
+    <rdfs:comment xml:lang="en">An event in which a stylesheet arranges a MODS or MARCXML record for a reader. Schema order is not this event.</rdfs:comment>
+    <rdfs:label xml:lang="en">display</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#recordInfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A105">
+    <rdf:rest rdf:nodeID="A99"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#marcTaggingLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A106">
+    <rdf:rest rdf:nodeID="A107"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#typeOfResource"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A108">
+    <rdf:rest rdf:nodeID="A109"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#tableOfContents"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A59">
+    <rdf:rest rdf:nodeID="A95"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#physicalDescription"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#ModsCollection">
+    <rdfs:comment xml:lang="en">Particular: object (collection). Stereotype: Kind. The modsCollection element, a collection of MODS records. It is not a functional complex of bibliographic elements.</rdfs:comment>
+    <rdfs:label xml:lang="en">MODS collection</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlCollection"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Collection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A100">
+    <rdf:rest rdf:nodeID="A53"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#relatedItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A90">
+    <rdf:rest rdf:nodeID="A110"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#qualifierApproximate"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A109">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#targetAudience"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#part">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under part are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">part</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#DateAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: SubKind. An attribute on a date element. The calendar name is not a closed list.</rdfs:comment>
+    <rdfs:label xml:lang="en">date attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#qualifierApproximate">
+    <rdfs:label xml:lang="en">qualifierApproximate</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#DateQualifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#physicalDescription">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under physicalDescription are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">physicalDescription</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A58"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#originInfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A98">
+    <rdf:rest rdf:nodeID="A91"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#name"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A42">
+    <rdf:rest rdf:nodeID="A106"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#name"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#LinkingAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: SubKind. An attribute used to link elements. ID and IDREF uniqueness is not restated.</rdfs:comment>
+    <rdfs:label xml:lang="en">linking attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#MarcRecordType">
+    <owl:equivalentClass rdf:nodeID="A29"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The closed set of values of the MARCXML record type attribute.</rdfs:comment>
+    <rdfs:label xml:lang="en">MARC record type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A79">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#encodingMarc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#accessCondition">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under accessCondition are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">accessCondition</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#hasRecordInfo">
+    <rdfs:comment xml:lang="en">The recordInfo child. At most one.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#recordInfo"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsRecord"/>
+    <rdfs:label xml:lang="en">has record information</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#hasModsElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A110">
+    <rdf:rest rdf:nodeID="A111"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#qualifierInferred"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A46">
+    <rdf:rest rdf:nodeID="A78"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#encodingW3cdtf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#hasControlField">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcControlField"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlRecord"/>
+    <rdfs:label xml:lang="en">has control field</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#hasMarcElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#recordInfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A65">
+    <rdf:rest rdf:nodeID="A56"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#usagePrimary"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A112">
+    <rdf:rest rdf:nodeID="A39"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#bibliographicRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A55">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#communityRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The rule-set of the MARCXML schema. Leader and control-field text are data strings. A data field has tag and indicator attributes and subfield children. Directory lengths from ISO 2709 are not part of this language. The schema does not enumerate MARC tags.</rdfs:comment>
+    <rdfs:label xml:lang="en">MARCXML language</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A107">
+    <rdf:rest rdf:nodeID="A113"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#genre"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A113">
+    <rdf:rest rdf:nodeID="A88"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#originInfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#LangAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: SubKind. The MODS lang attribute. It is not xml:lang.</rdfs:comment>
+    <rdfs:label xml:lang="en">lang attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#LanguageAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#titleInfo">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under titleInfo are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">titleInfo</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#identifier">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under identifier are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">identifier</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#genre">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under genre are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">genre</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A87">
+    <rdf:rest rdf:nodeID="A114"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#location"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A51">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#titleInfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A77">
+    <rdf:rest rdf:nodeID="A61"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#usagePrimary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#hasMarcRecord">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlRecord"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlCollection"/>
+    <rdfs:label xml:lang="en">has MARCXML record</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#subject">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under subject are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">subject</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#name">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under name are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A94">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#qualifierApproximate"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A73">
+    <rdf:rest rdf:nodeID="A105"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#xmlSchemaLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A115">
+    <owl:oneOf rdf:nodeID="A97"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#encodingMarc">
+    <rdfs:label xml:lang="en">encodingMarc</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#DateEncoding"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A102">
+    <rdf:rest rdf:nodeID="A71"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#relatedItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#FieldText">
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: Kind. The character string of a leader, a control field, or a subfield. The element is not the value. mods:fieldText is a subproperty of gufo:hasQualityValue.</rdfs:comment>
+    <rdfs:label xml:lang="en">field text</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#MetadataConversion">
+    <rdfs:comment xml:lang="en">An event in which a record is transformed between MARCXML and MODS, or between ISO 2709 and MARCXML. A transform into MODS can drop data the target language does not name.</rdfs:comment>
+    <rdfs:label xml:lang="en">metadata conversion</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#ModsElement">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: Kind. An element of a MODS record. A container holds child elements and does not mix character data with those children. This class is not a subclass of the XML element class.</rdfs:comment>
+    <rdfs:label xml:lang="en">MODS element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcXmlElement"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#ShareableAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: SubKind. The shareable attribute. It is present with the value no when content may not be shared, and omitted otherwise.</rdfs:comment>
+    <rdfs:label xml:lang="en">shareable attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MiscellaneousAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#holdingsRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A80">
+    <rdf:rest rdf:nodeID="A64"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#marcTaggingLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#DateEncoding">
+    <owl:equivalentClass rdf:nodeID="A74"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The closed set of encoding tokens: w3cdtf, iso8601, marc, edtf, and temper. NOTE-datetime, ISO 8601, MARC 21, and the temper draft are not imported.</rdfs:comment>
+    <rdfs:label xml:lang="en">date encoding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A116">
+    <rdf:rest rdf:nodeID="A108"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#abstract"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A96">
+    <rdf:rest rdf:nodeID="A104"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#tableOfContents"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A89">
+    <rdf:rest rdf:nodeID="A116"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#physicalDescription"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType">
+    <owl:equivalentClass rdf:nodeID="A115"/>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdfs:comment xml:lang="en">Powertype. gufo:Type only, with no endurant stereotype. It categorizes ModsElement. Each specific type is an instance of this class and a subclass of ModsElement. The individuals are the twenty elements subordinate to mods. The mods and modsCollection roots are not in the set. gufo:partitions is not used, because a nested element is not one top-level type.</rdfs:comment>
+    <rdfs:label xml:lang="en">top-level element type</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A86"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#subject"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A111">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#qualifierQuestionable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A114">
+    <rdf:rest rdf:nodeID="A52"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#accessCondition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#encodingTemper">
+    <rdfs:label xml:lang="en">encodingTemper</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#DateEncoding"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A44">
+    <rdf:rest rdf:nodeID="A101"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#subject"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#relatedItem">
+    <rdfs:comment xml:lang="en">Particular: object (functional complex). Stereotype: SubKind. A top-level MODS element. Both punning facets are asserted: an instance of TopLevelElementType and a subclass of ModsElement. Nested particles under relatedItem are not separate classes.</rdfs:comment>
+    <rdfs:label xml:lang="en">relatedItem</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#ModsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#TopLevelElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#SchemaValidation">
+    <rdfs:comment xml:lang="en">An event in which a MARCXML document is checked at a MarcValidationLevel. The checker is external to the schema and is not itself a class.</rdfs:comment>
+    <rdfs:label xml:lang="en">schema validation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A83">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#pointEnd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#qualifierInferred">
+    <rdfs:label xml:lang="en">qualifierInferred</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#DateQualifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A117">
+    <owl:members rdf:nodeID="A112"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#recordInfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mods#atLevel">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#MarcValidationLevel"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mods#SchemaValidation"/>
+    <rdfs:label xml:lang="en">at level</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>
