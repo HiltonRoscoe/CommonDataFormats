@@ -1,0 +1,65 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:ascii="https://hiltonroscoe.com/ns/gufo/ascii#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#specQuote">
+    <rdfs:comment xml:lang="en">Local fidelity annotation. Committed files contain zero triples of this property.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quotation</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii/2026-12-10"/>
+    <rdfs:comment xml:lang="en">
+        Phase 1 spine. No domain class is declared in this file.
+        Modeled edition: RFC 20, 16 October 1969, copying the USAS X3.4-1968 code table.
+        The spine imports http://purl.org/nemo/gufo# and
+        https://hiltonroscoe.com/ns/gufo/markup# and no other ontology.
+        Those two imports are not reference-table rows.
+
+        USAS X3.4-1968. The RFC copies that table. No ontology models that edition.
+        T4 citation: markup:ReferencedPublication. No class of that document is
+        declared in this namespace. The code classes belong here because the RFC
+        states that table.
+
+        ANSI X3.4, undated. The family track identifier. It names neither the
+        1968 edition nor the 1986 edition. T4 citation. Not an import.
+
+        ANSI X3.4-1986. A later national edition named by the family, not the
+        edition this RFC copies. The bare name ASCII ordinarily meaning the
+        latest issue does not make the 1986 axioms hold, and the edition strings
+        do not match. T4 citation. Not an import. Not a subclass.
+
+        ECMA-6, the ISO 7-bit set. A different standard grouped in the family.
+        T4 citation. Not an import. No ECMA class is declared here.
+
+        The RFC info page is the same document as the modeled edition.
+        The appendixes named in the notes are not in the pinned text. T4 citation.
+        Their rules are not axioms. Grove, XDM, functions, serialization, XML,
+        SGML, and Unicode are not incorporated.
+        ascii:specQuote is declared for local fidelity checks and must stay unused.
+        Clause numbers use https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber.
+        Publication, formal language, constraint, violation, amends, and alignsWith
+        stay in https://hiltonroscoe.com/ns/gufo/markup#.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-ASCII spine</dc:title>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>

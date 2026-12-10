@@ -1,0 +1,99 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:ascii="https://hiltonroscoe.com/ns/gufo/ascii#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:cit="https://hiltonroscoe.com/ns/gufo/citation#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#usasAppendixes">
+    <skos:definition xml:lang="en">Appendixes of the 1968 USA standard. The pinned Internet Standard names them and does not contain them, so their rules are not axioms.</skos:definition>
+    <rdfs:label xml:lang="en">USAS X3.4-1968 appendixes</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#cites">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <skos:definition xml:lang="en">Relates this publication to another publication it names. This is not an amendment and not an import.</skos:definition>
+    <rdfs:label xml:lang="en">cites</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#usasX341968">
+    <ascii:hasUnreproducedPart rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#usasAppendixes"/>
+    <skos:definition xml:lang="en">The 1968 USA standard whose code table the modeled Internet Standard copies. No ontology models that edition.</skos:definition>
+    <rdfs:label xml:lang="en">USAS X3.4-1968</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#references">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii/2026-12-10/references"/>
+    <rdfs:comment xml:lang="en">
+        Modeled edition: RFC 20, 16 October 1969, copying the USAS X3.4-1968 code table.
+        The spine imports http://purl.org/nemo/gufo# and
+        https://hiltonroscoe.com/ns/gufo/markup# and no other ontology.
+        Those two imports are not reference-table rows.
+
+        USAS X3.4-1968. The RFC copies that table. No ontology models that edition.
+        T4 citation: markup:ReferencedPublication. No class of that document is
+        declared in this namespace. The code classes belong here because the RFC
+        states that table.
+
+        ANSI X3.4, undated. The family track identifier. It names neither the
+        1968 edition nor the 1986 edition. T4 citation. Not an import.
+
+        ANSI X3.4-1986. A later national edition named by the family, not the
+        edition this RFC copies. The bare name ASCII ordinarily meaning the
+        latest issue does not make the 1986 axioms hold, and the edition strings
+        do not match. T4 citation. Not an import. Not a subclass.
+
+        ECMA-6, the ISO 7-bit set. A different standard grouped in the family.
+        T4 citation. Not an import. No ECMA class is declared here.
+
+        The RFC info page is the same document as the modeled edition.
+        The appendixes named in the notes are not in the pinned text. T4 citation.
+        Their rules are not axioms. Grove, XDM, functions, serialization, XML,
+        SGML, and Unicode are not incorporated.
+    </rdfs:comment>
+    <rdfs:label xml:lang="en">gUFO-ASCII citation record</rdfs:label>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#ansiX34">
+    <skos:definition xml:lang="en">The undated national identifier recorded for this family. It is not a dated edition.</skos:definition>
+    <rdfs:label xml:lang="en">ANSI X3.4</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#ansiX341986">
+    <skos:definition xml:lang="en">The 1986 national edition. This ontology does not model it.</skos:definition>
+    <rdfs:label xml:lang="en">ANSI X3.4-1986</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#ecma6">
+    <skos:definition xml:lang="en">The ECMA edition of the ISO 7-bit coded character set. It is a different standard from the US-ASCII table stated here.</skos:definition>
+    <rdfs:label xml:lang="en">ECMA-6</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#rfc20">
+    <ascii:cites rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#ecma6"/>
+    <ascii:cites rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#ansiX341986"/>
+    <ascii:cites rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#ansiX34"/>
+    <ascii:cites rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#usasX341968"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#hasUnreproducedPart">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+    <skos:definition xml:lang="en">Relates a cited publication to a part the pinned text names and does not contain.</skos:definition>
+    <rdfs:label xml:lang="en">has unreproduced part</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,191 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:ascii="https://hiltonroscoe.com/ns/gufo/ascii#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:cit="https://hiltonroscoe.com/ns/gufo/citation#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#StandardTableInterpretation">
+    <cov:clauseNumber>5.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A reading of code combinations by the standard table.</skos:definition>
+    <rdfs:label xml:lang="en">standard-table interpretation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#interpretedUnder">
+    <cov:clauseNumber>5.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#ShiftedSpan"/>
+    <skos:definition xml:lang="en">The reading that applies to the characters of a span.</skos:definition>
+    <rdfs:label xml:lang="en">interpreted under</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#shiftOut"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#openedBy"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#OutsideStandardInterpretation">
+    <cov:clauseNumber>5.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A reading of code combinations that is outside the standard table.</skos:definition>
+    <rdfs:label xml:lang="en">outside-standard interpretation</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#StandardTableInterpretation"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#appliesToCharacter">
+    <cov:clauseNumber>5.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#Character"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#NewLineAgreement"/>
+    <skos:definition xml:lang="en">The character a new-line agreement rereads.</skos:definition>
+    <rdfs:label xml:lang="en">applies to character</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#openedBy">
+    <cov:clauseNumber>5.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#ControlCharacter"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#ShiftedSpan"/>
+    <skos:definition xml:lang="en">The control that opens a shifted span.</skos:definition>
+    <rdfs:label xml:lang="en">opened by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#lineFeed"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#appliesToCharacter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#Deviation">
+    <cov:clauseNumber>6.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A departure from the coded set. It is not a position of the set.</skos:definition>
+    <rdfs:label xml:lang="en">deviation</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#CodePosition"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#OutsideStandardInterpretation"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#interpretedUnder"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#NewLineAgreement">
+    <cov:clauseNumber>5.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The agreement is optional. Line feed remains a move to the next line when the parties have not agreed.</rdfs:comment>
+    <skos:definition xml:lang="en">A relationship in which sender and recipient agree to read line feed as a move to the first position of the next line.</skos:definition>
+    <rdfs:label xml:lang="en">new-line agreement</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#ApplicationStyling">
+    <cov:clauseNumber>6.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A display styling an application may add. It is not a character of the code, and the code does not prescribe it.</skos:definition>
+    <rdfs:label xml:lang="en">application styling</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#Character"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#constraints">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii/2026-12-10/constraints"/>
+    <rdfs:comment xml:lang="en">
+        Modeled edition: RFC 20, 16 October 1969, copying the USAS X3.4-1968 code table.
+        The spine imports http://purl.org/nemo/gufo# and
+        https://hiltonroscoe.com/ns/gufo/markup# and no other ontology.
+        Those two imports are not reference-table rows.
+
+        USAS X3.4-1968. The RFC copies that table. No ontology models that edition.
+        T4 citation: markup:ReferencedPublication. No class of that document is
+        declared in this namespace. The code classes belong here because the RFC
+        states that table.
+
+        ANSI X3.4, undated. The family track identifier. It names neither the
+        1968 edition nor the 1986 edition. T4 citation. Not an import.
+
+        ANSI X3.4-1986. A later national edition named by the family, not the
+        edition this RFC copies. The bare name ASCII ordinarily meaning the
+        latest issue does not make the 1986 axioms hold, and the edition strings
+        do not match. T4 citation. Not an import. Not a subclass.
+
+        ECMA-6, the ISO 7-bit set. A different standard grouped in the family.
+        T4 citation. Not an import. No ECMA class is declared here.
+
+        The RFC info page is the same document as the modeled edition.
+        The appendixes named in the notes are not in the pinned text. T4 citation.
+        Their rules are not axioms. Grove, XDM, functions, serialization, XML,
+        SGML, and Unicode are not incorporated.
+    </rdfs:comment>
+    <rdfs:label xml:lang="en">gUFO-ASCII constraints</rdfs:label>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#OutsideStandardInterpretation"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#interpretedUnder"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#OutOfScopeTopic">
+    <cov:clauseNumber>6.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A topic the coded set leaves undefined.</skos:definition>
+    <rdfs:label xml:lang="en">out-of-scope topic</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#CodePosition"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#moreInclusiveThan">
+    <cov:clauseNumber>5.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#InformationSeparator"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#InformationSeparator"/>
+    <skos:definition xml:lang="en">The required order of the information separators: file, then group, then record, then unit.</skos:definition>
+    <rdfs:label xml:lang="en">more inclusive than</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#shiftIn"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#closedBy"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#doesNotDefine">
+    <cov:clauseNumber>6.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#OutOfScopeTopic"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#CodedCharacterSet"/>
+    <skos:definition xml:lang="en">Relates the coded set to a topic it leaves undefined.</skos:definition>
+    <rdfs:label xml:lang="en">does not define</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#closedBy">
+    <cov:clauseNumber>5.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#ControlCharacter"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ascii#ShiftedSpan"/>
+    <skos:definition xml:lang="en">The control that closes a shifted span.</skos:definition>
+    <rdfs:label xml:lang="en">closed by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ascii#ShiftedSpan">
+    <cov:clauseNumber>5.2</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <skos:definition xml:lang="en">A situation that opens at shift out and closes at shift in, and whose characters are read outside the standard table.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdfs:label xml:lang="en">shifted span</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:nodeID="A2"/>
+  </rdf:Description>
+</rdf:RDF>
