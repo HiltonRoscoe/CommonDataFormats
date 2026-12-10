@@ -1,0 +1,82 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#reportingApp">
+    <rdfs:label xml:lang="en">application that receives the parse</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Application"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#foundational-abox">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dc:title xml:lang="en">gUFO-XML foundational example</dc:title>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xml/2026-12-10/foundational-abox"/>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-18</dct:created>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xml/2026-12-09/foundational-abox"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <rdfs:comment xml:lang="en">
+        A memo document with one element type, one root element, one attribute,
+        and a parse that brings about conformance. Both punning facets of the
+        memo document type and the memo element type are asserted.
+        The reporting application is not a processor.
+    </rdfs:comment>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#memoDoc">
+    <rdfs:label xml:lang="en">memo document</rdfs:label>
+    <j.0:hasDocumentElement rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#memoEl"/>
+    <j.0:hasDocumentType rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#memoDocType"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#memoDocType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#memoIdValue">
+    <rdfs:label xml:lang="en">value of the memo id attribute</rdfs:label>
+    <j.0:isValueOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#memoId"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#AttributeValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#memoDocType">
+    <rdfs:label xml:lang="en">memo document type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#DocumentType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#memoEl">
+    <rdfs:label xml:lang="en">memo root element</rdfs:label>
+    <j.0:hasElementType rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#memo"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#RootElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#memo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#memoId">
+    <rdfs:label xml:lang="en">id attribute of the memo element</rdfs:label>
+    <j.0:isAttributeOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#memoEl"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#memo">
+    <rdfs:label xml:lang="en">memo element type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#ElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#memoConformance">
+    <rdfs:label xml:lang="en">conformance situation of the memo parse</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Conformance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#memoDtd">
+    <rdfs:label xml:lang="en">memo DTD</rdfs:label>
+    <j.0:declares rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#memoDocType"/>
+    <j.0:declares rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#memo"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#DTD"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#memoParse">
+    <rdfs:label xml:lang="en">parse of the memo document</rdfs:label>
+    <gufo:broughtAbout rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#memoConformance"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Parse"/>
+  </rdf:Description>
+</rdf:RDF>

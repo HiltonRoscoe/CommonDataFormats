@@ -1,0 +1,72 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:sgml="https://hiltonroscoe.com/ns/gufo/sgml#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#MarkupDeclaration">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/sgml#MarkupDeclaration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Notation">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/sgml#Notation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#alignment-sgml">
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xml/2026-12-10/alignment-sgml"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <rdfs:comment xml:lang="en">
+        The only module that imports both ontologies. markup:alignsWith
+        relates an XML class to the SGML class of the same idea.
+        It has no domain or range that would copy SGML axioms onto XML
+        instances. Nothing here states that an XML document is an SGML
+        document. Omitted tags, CONCUR, rank, and the SGML declaration
+        are not introduced. Appendix C stays a design claim in the
+        appendices module.
+    </rdfs:comment>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xml/2026-12-09/alignment-sgml"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <dc:title xml:lang="en">gUFO-XML alignment to gUFO-SGML</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/sgml#"/>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-18</dct:created>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#ContentModel">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/sgml#ContentModel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#ElementType">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/sgml#ElementType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#DocumentType">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/sgml#DocumentType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Attribute">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/sgml#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#DTD">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/sgml#DTD"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Conformance">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/sgml#Conformance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Parse">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/sgml#Parse"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Document">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/sgml#SGMLDeclaration"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/sgml#SGMLDocument"/>
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/sgml#SGMLDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Entity">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/sgml#Entity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#Element">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/sgml#Element"/>
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/sgml#Element"/>
+  </rdf:Description>
+</rdf:RDF>
