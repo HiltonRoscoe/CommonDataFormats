@@ -1,0 +1,73 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:deflate="https://hiltonroscoe.com/ns/gufo/deflate#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#zlib">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate/2026-12-10/zlib"/>
+    <rdfs:comment xml:lang="en">
+        Phase 3. RFC 1950. The zlib language is not the deflate language.
+        A zlib stream has one deflate data set as its compressed payload.
+        CMF, FLG, FCHECK, CINFO, and Adler-32 are recorded integer functions.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-DEFLATE zlib wrapper</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#DataSet"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#hasCompressedData"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#ZlibFormat">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#ZlibStream"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipFormat"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not a subclass of deflate:DeflateFormat. The false owner axiom is in the module comment.</rdfs:comment>
+    <skos:definition xml:lang="en">The formal language whose rule-set is the zlib wrapper of RFC 1950. One individual is that language. When the method is the deflate method, the compressed payload is a deflate data set.</skos:definition>
+    <rdfs:label xml:lang="en">zlib format</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#ZlibCheck">
+    <cov:clauseNumber>1950-2.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The multiple-of-31 check and the Adler-32 sums are recorded. This class is the obligation to check them.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule that a compliant zlib decompressor rejects a stream whose method is not the deflate method, whose header check fails, or whose checksum does not match, and rejects an unknown preset dictionary when the dictionary flag is set. A compressor produces a correct header and checksum. A decompressor may ignore the compression-level flag.</skos:definition>
+    <rdfs:label xml:lang="en">zlib check</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#ZlibStream">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipFile"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipMember"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Direct parent gufo:FunctionalComplex. The stream is not the deflate data set it carries. Bit fields and the checksum recurrence are recorded under clause 1950-2.2.</rdfs:comment>
+    <skos:definition xml:lang="en">A concrete zlib wrapper: a header, an optional dictionary identifier, one deflate data set, and a trailing checksum. Bytes after the checksum are not part of the stream.</skos:definition>
+    <rdfs:label xml:lang="en">zlib stream</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#ZlibCheckViolation">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#ZlibStream"/>
+    <cov:clauseNumber>1950-2.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. A zlib stream is an endurant and is not this situation. Ignoring the compression-level flag is not this situation.</rdfs:comment>
+    <skos:definition xml:lang="en">A situation in which a zlib stream fails the header, method, dictionary, or checksum check.</skos:definition>
+    <rdfs:label xml:lang="en">zlib check violation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

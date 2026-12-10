@@ -1,0 +1,39 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:deflate="https://hiltonroscoe.com/ns/gufo/deflate#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#exampleZlib">
+    <deflate:hasCompressedData rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#exampleDataSet"/>
+    <rdfs:label xml:lang="en">example zlib stream</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#ZlibStream"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#rfc1950">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#zlibLanguage"/>
+    <rdfs:comment xml:lang="en">The Informational publication of May 1996, ZLIB Compressed Data Format Specification version 3.3. An object. It defines the zlib language and is not that language.</rdfs:comment>
+    <rdfs:label xml:lang="en">RFC 1950</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#zlibLanguage">
+    <deflate:usesMethod rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#deflateLanguage"/>
+    <rdfs:comment xml:lang="en">The formal language defined by RFC 1950. Method 8 uses the deflate language. The stream is not a subclass of a deflate data set.</rdfs:comment>
+    <rdfs:label xml:lang="en">zlib</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#ZlibFormat"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#zlib-abox">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate/2026-12-10/zlib-abox"/>
+    <rdfs:comment xml:lang="en">
+        The RFC 1950 publication defines the zlib language.
+        The example stream carries the example deflate data set and is not that data set.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-DEFLATE zlib examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>

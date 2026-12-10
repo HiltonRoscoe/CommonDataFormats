@@ -1,0 +1,45 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:deflate="https://hiltonroscoe.com/ns/gufo/deflate#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#exampleMember">
+    <deflate:hasCompressedData rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#exampleDataSet"/>
+    <rdfs:label xml:lang="en">example gzip member</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipMember"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#gzipLanguage">
+    <deflate:usesMethod rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#deflateLanguage"/>
+    <rdfs:comment xml:lang="en">The formal language defined by RFC 1952. Method 8 uses the deflate language. A member is not a zlib stream.</rdfs:comment>
+    <rdfs:label xml:lang="en">gzip</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipFormat"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#rfc1952">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#gzipLanguage"/>
+    <rdfs:comment xml:lang="en">The Informational publication of May 1996, GZIP file format specification version 4.3. An object. It defines the gzip language and is not that language.</rdfs:comment>
+    <rdfs:label xml:lang="en">RFC 1952</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#gzip-abox">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate/2026-12-10/gzip-abox"/>
+    <rdfs:comment xml:lang="en">
+        The RFC 1952 publication defines the gzip language.
+        The example file has one member. That member carries the same deflate
+        data set as the example zlib stream and is not a zlib stream.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-DEFLATE gzip examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#exampleGzip">
+    <deflate:hasMember rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#exampleMember"/>
+    <rdfs:label xml:lang="en">example gzip file</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipFile"/>
+  </rdf:Description>
+</rdf:RDF>

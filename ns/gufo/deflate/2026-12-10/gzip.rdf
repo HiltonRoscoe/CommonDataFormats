@@ -1,0 +1,95 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:deflate="https://hiltonroscoe.com/ns/gufo/deflate#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#hasMember">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipMember"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipFile"/>
+    <skos:definition xml:lang="en">Relates a gzip file to a member of that file.</skos:definition>
+    <rdfs:label xml:lang="en">has member</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#GzipMember">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#ZlibStream"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Direct parent gufo:FunctionalComplex. The member is not a zlib stream. Identification bytes, flag bits, CRC-32, and the size are recorded under clauses 1952-2.3 and 1952-2.3.1.</rdfs:comment>
+    <skos:definition xml:lang="en">One gzip member: a header, optional extra fields, one deflate data set, and a trailing checksum and size.</skos:definition>
+    <rdfs:label xml:lang="en">gzip member</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#gzip">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate/2026-12-10/gzip"/>
+    <rdfs:comment xml:lang="en">
+        Phase 4. RFC 1952. A gzip file is a sequence of members. A member
+        carries one deflate data set. It is not a zlib stream. Field widths,
+        CRC-32, and the size modulo 2^32 are recorded.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-DEFLATE gzip members</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#GzipCheck">
+    <cov:clauseNumber>1952-2.3.1.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The numeric identification bytes and the CRC-32 polynomial are recorded. Ignoring the text hint is not a violation.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule that a compliant compressor writes the two identification bytes, a defined method, a checksum, and a size, and clears reserved flag bits. A compliant decompressor rejects a bad identification or method and rejects a reserved flag bit. It may ignore the text hint and the operating-system byte.</skos:definition>
+    <rdfs:label xml:lang="en">gzip check</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#GzipFormat">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipMember"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipFile"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not a subclass of deflate:DeflateFormat or deflate:ZlibFormat. The false owner axioms are in the module comment.</rdfs:comment>
+    <skos:definition xml:lang="en">The formal language whose rule-set is the gzip member format of RFC 1952. One individual is that language. When the method is the deflate method, each member's compressed blocks are a deflate data set.</skos:definition>
+    <rdfs:label xml:lang="en">gzip format</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#DataSet"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#hasCompressedData"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#GzipFile">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipMember"/>
+    <cov:clauseNumber>1952-2.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Direct parent gufo:FunctionalComplex. A file is not itself one member.</rdfs:comment>
+    <skos:definition xml:lang="en">A sequence of gzip members with nothing before, between, or after them.</skos:definition>
+    <rdfs:label xml:lang="en">gzip file</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#GzipCheckViolation">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipMember"/>
+    <cov:clauseNumber>1952-2.3.1.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. A gzip member is an endurant and is not this situation.</rdfs:comment>
+    <skos:definition xml:lang="en">A situation in which a gzip member fails the identification, method, or reserved-flag check.</skos:definition>
+    <rdfs:label xml:lang="en">gzip check violation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#GzipMember"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#hasMember"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+</rdf:RDF>

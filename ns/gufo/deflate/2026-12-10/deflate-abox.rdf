@@ -1,0 +1,49 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:deflate="https://hiltonroscoe.com/ns/gufo/deflate#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#deflate-abox">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate/2026-12-10/deflate-abox"/>
+    <rdfs:comment xml:lang="en">
+        The RFC 1951 publication is not the deflate language.
+        One data set has a stored block that is final and a fixed Huffman
+        block that is not final. No bit string from the pinned edition is copied.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-DEFLATE block examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#deflateLanguage">
+    <rdfs:comment xml:lang="en">The formal language defined by RFC 1951. The zlib and gzip languages use this language when their method is the deflate method. They do not declare a second deflate language.</rdfs:comment>
+    <rdfs:label xml:lang="en">deflate</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#DeflateFormat"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#exampleStored">
+    <rdfs:label xml:lang="en">stored final block</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#FinalBlock"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#StoredBlock"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#exampleFixed">
+    <rdfs:label xml:lang="en">fixed Huffman block</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#FixedHuffmanBlock"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#exampleDataSet">
+    <deflate:hasBlock rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#exampleFixed"/>
+    <deflate:hasBlock rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#exampleStored"/>
+    <rdfs:label xml:lang="en">example data set</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#DataSet"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/deflate#rfc1951">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/deflate#deflateLanguage"/>
+    <rdfs:comment xml:lang="en">The Informational publication of May 1996, DEFLATE Compressed Data Format Specification version 1.3. An object. It defines the language and is not that language.</rdfs:comment>
+    <rdfs:label xml:lang="en">RFC 1951</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+  </rdf:Description>
+</rdf:RDF>
