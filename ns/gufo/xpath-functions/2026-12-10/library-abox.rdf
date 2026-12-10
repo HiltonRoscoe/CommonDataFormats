@@ -1,0 +1,210 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:fo31="https://hiltonroscoe.com/ns/gufo/xpath-functions#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:xdm="https://hiltonroscoe.com/ns/gufo/xdm#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xpath31="https://hiltonroscoe.com/ns/gufo/xpath31#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xpath="https://hiltonroscoe.com/ns/gufo/xpath10#"
+    xmlns:cit="https://hiltonroscoe.com/ns/gufo/citation#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#lexicalName">
+    <cov:clauseNumber>1.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a signature to the prefixed name written in the recommendation.</skos:definition>
+    <rdfs:label xml:lang="en">lexical name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleCast">
+    <fo31:castResult rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleResult"/>
+    <fo31:castSource rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleArgument"/>
+    <rdfs:comment xml:lang="en">An event in which a processor converts a sequence. The allowed pairs are not axioms.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample cast</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#Cast"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#castSource">
+    <cov:clauseNumber>19</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a cast to the sequence it converts.</skos:definition>
+    <rdfs:label xml:lang="en">cast source</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleContext">
+    <rdfs:comment xml:lang="en">A dynamic context supplied to a call. Its components stay in XPath 3.1.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample dynamic context</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicContext"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#fnRandomNumberGenerator">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#NondeterministicFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#usedByHost">
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates the library to a host language that makes the signatures available.</skos:definition>
+    <rdfs:label xml:lang="en">used by host</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#functionLibrary">
+    <fo31:usedByHost rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleHost"/>
+    <rdfs:comment xml:lang="en">The library stated by the recommendation of 21 March 2017.</rdfs:comment>
+    <rdfs:label xml:lang="en">function and operator library</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#FunctionAndOperatorLibrary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#usesDynamicContext">
+    <cov:clauseNumber>1.7.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an application event to the dynamic context supplied for that call.</skos:definition>
+    <rdfs:label xml:lang="en">uses dynamic context</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#library-abox">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <rdfs:comment xml:lang="en">Examples of the library, one call, one application, and one failure. No result is computed.</rdfs:comment>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions/2026-12-10/library-abox"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#"/>
+    <dc:title xml:lang="en">gUFO Functions and Operators 3.1 examples</dc:title>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions/2026-12-09/library-abox"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleApplication">
+    <fo31:usesDynamicContext rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleContext"/>
+    <fo31:appliedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleProcessor"/>
+    <fo31:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleResult"/>
+    <fo31:hasArgument rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleArgument"/>
+    <fo31:applies rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#fnAbs"/>
+    <rdfs:comment xml:lang="en">An event in which the sample processor applies fn:abs. The numeric table is not an axiom.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample application of fn:abs</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#FunctionApplication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleHost">
+    <rdfs:comment xml:lang="en">A host that embeds the library. It is not a signature.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample host language</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#HostLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleContract">
+    <rdfs:comment xml:lang="en">A rule about a signature. Applying the rule is a situation, not this rule.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample contract</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#FunctionContract"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleCall">
+    <xpath31:hasFunction rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#fnAbs"/>
+    <rdfs:comment xml:lang="en">A call. The call is not the function item.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample call of fn:abs</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#FunctionCall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleArgument">
+    <rdfs:comment xml:lang="en">An argument sequence. Its items are not fixed by this example.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample argument sequence</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#castResult">
+    <cov:clauseNumber>19</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a cast to the sequence it produces. The conversion table does not compute that sequence.</skos:definition>
+    <rdfs:label xml:lang="en">cast result</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleProcessor">
+    <rdfs:comment xml:lang="en">A processor that applies a signature. The processor is not the signature.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample processor</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#XPathProcessor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#fnPosition">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#FocusDependentFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#hasValue">
+    <cov:clauseNumber>1.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an application event to its result sequence. The sequence is not calculated by this property.</skos:definition>
+    <rdfs:label xml:lang="en">has value</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleFailure">
+    <markup:violates rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleContract"/>
+    <rdfs:comment xml:lang="en">A situation in which a call fails. Error codes are a registry, not this individual.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample function failure</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#FunctionFailure"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#prefix">
+    <cov:clauseNumber>1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a namespace binding to the conventional prefix written in this recommendation.</skos:definition>
+    <rdfs:label xml:lang="en">prefix</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#definesSignature">
+    <cov:clauseNumber>1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates the library to a signature it catalogues.</skos:definition>
+    <rdfs:label xml:lang="en">defines signature</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#fnAbs">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#ContextIndependentFunction"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#DeterministicFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#usesPrefix">
+    <cov:clauseNumber>1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a signature to the conventional prefix of its name.</skos:definition>
+    <rdfs:label xml:lang="en">uses prefix</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#sampleResult">
+    <rdfs:comment xml:lang="en">A result sequence. This example does not assert a numeric value of fn:abs.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample result sequence</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#fnLast">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#FocusDependentFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#namespaceUri">
+    <cov:clauseNumber>1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a namespace binding to the namespace URI assigned to that prefix, when one is assigned.</skos:definition>
+    <rdfs:label xml:lang="en">namespace URI</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#applies">
+    <cov:clauseNumber>1.7.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an application event to the signature it calls. The event does not compute the result.</skos:definition>
+    <rdfs:label xml:lang="en">applies</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#recommendation">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#functionLibrary"/>
+    <rdfs:comment xml:lang="en">The recommendation of 21 March 2017. It states the library and it is not a signature.</rdfs:comment>
+    <rdfs:label xml:lang="en">Functions and Operators 3.1 recommendation</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath-functions#FunctionsAndOperatorsRecommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#usesCollation">
+    <cov:clauseNumber>5.3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an application event to a collation used for that call, when the signature compares strings.</skos:definition>
+    <rdfs:label xml:lang="en">uses collation</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#collationUri">
+    <cov:clauseNumber>5.3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a named collation to the URI that identifies it.</skos:definition>
+    <rdfs:label xml:lang="en">collation URI</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#appliedBy">
+    <cov:clauseNumber>1.7.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an application event to the processor that performs it.</skos:definition>
+    <rdfs:label xml:lang="en">applied by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath-functions#hasArgument">
+    <cov:clauseNumber>1.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an application event to one argument sequence.</skos:definition>
+    <rdfs:label xml:lang="en">has argument</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>
