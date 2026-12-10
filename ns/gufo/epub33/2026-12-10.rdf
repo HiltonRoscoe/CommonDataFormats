@@ -16,29 +16,20 @@
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A0">
-    <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_x_dtbncx_xml"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_smil_xml"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_text_javascript"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A3">
     <rdf:rest rdf:nodeID="A4"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_audio_mpeg"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_text_javascript"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A7"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_webp"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_svg_xml"/>
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_ttf"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#AudioResource">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
@@ -57,8 +48,8 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustNotLevel"/>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
@@ -66,18 +57,13 @@
     <rdfs:label xml:lang="en">font/woff</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#encodingUtf16"/>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_jpeg"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:nodeID="A13"/>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A11"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_font_woff"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustNotLevel"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#hasViewport">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#Viewport"/>
@@ -86,6 +72,19 @@
     <rdfs:label xml:lang="en">has viewport</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustNotLevel"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_woff2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_gif"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaTypeResource">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#ForeignResource"/>
@@ -96,15 +95,27 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Mixin"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_svg_xml"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_smil_xml"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_woff2">
     <rdfs:label xml:lang="en">font/woff2</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_svg_xml"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#XIncludeBan">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Level: MUST NOT.</rdfs:comment>
     <skos:definition xml:lang="en">The prohibition on XInclude in an EPUB publication resource. The cited XInclude recommendation is not imported.</skos:definition>
     <rdfs:label xml:lang="en">XInclude ban</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A14"/>
+    <rdfs:subClassOf rdf:nodeID="A12"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#EpubConstraint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -117,13 +128,9 @@
     <rdfs:label xml:lang="en">UTF-8</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#XmlCharacterEncoding"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <owl:distinctMembers rdf:nodeID="A16"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <rdf:rest rdf:nodeID="A18"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_woff2"/>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_audio_ogg_opus"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#XmlPublicationResource">
     <cov:clauseNumber>confreq-xml-wellformed</cov:clauseNumber>
@@ -143,6 +150,14 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Mixin"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#encodingUtf8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_javascript"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#NonXmlPublicationResource">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#XmlPublicationResource"/>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Identity for resources that are not xml1:Document.</rdfs:comment>
@@ -153,9 +168,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A19"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_gif"/>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_woff2"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_png">
     <rdfs:label xml:lang="en">image/png</rdfs:label>
@@ -165,29 +180,21 @@
     <rdfs:label xml:lang="en">image/webp</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A21"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_png"/>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_audio_mp4"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:nodeID="A5"/>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#encodingUtf16"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A31"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_ecmascript"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdf:rest rdf:nodeID="A20"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_jpeg"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <owl:distinctMembers rdf:nodeID="A24"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:nodeID="A26"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_text_css"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <rdf:rest rdf:nodeID="A28"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_ttf"/>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_x_dtbncx_xml"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#SpineItem">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
@@ -196,10 +203,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#ManifestItem"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <rdf:rest rdf:nodeID="A17"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_font_woff"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_svg_xml">
     <rdfs:label xml:lang="en">image/svg+xml</rdfs:label>
@@ -217,10 +220,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#requirement-levels"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A30">
-    <rdf:rest rdf:nodeID="A31"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_vnd_ms_opentype"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#EpubContainer">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. The container is not the publication it carries.</rdfs:comment>
     <skos:definition xml:lang="en">The OCF ZIP archive that carries one EPUB publication, including the mimetype file and the META-INF directory.</skos:definition>
@@ -229,45 +228,33 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:nodeID="A32"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_xhtml_xml"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_text_css">
     <rdfs:label xml:lang="en">text/css</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A33">
-    <rdf:rest rdf:nodeID="A22"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_javascript"/>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A32"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_webp"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_vnd_ms_opentype">
     <rdfs:label xml:lang="en">application/vnd.ms-opentype</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A32">
-    <rdf:rest rdf:nodeID="A34"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_javascript"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType">
     <cov:clauseNumber>x3-2-core-media-types</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Closed set.</rdfs:comment>
     <skos:definition xml:lang="en">One of the media types in the EPUB 3.3 core media type table, including each alternate type the table lists beside a preferred type.</skos:definition>
     <rdfs:label xml:lang="en">core media type</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A35"/>
+    <owl:equivalentClass rdf:nodeID="A33"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#MediaType"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A36">
-    <rdf:rest rdf:nodeID="A37"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_gif"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#ExternalEntityBan">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Level: MUST NOT. Narrowing of XML, which still permits such declarations.</rdfs:comment>
     <skos:definition xml:lang="en">The prohibition on external entity declarations in an XML publication resource.</skos:definition>
     <rdfs:label xml:lang="en">external entity ban</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A38"/>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#EpubConstraint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -314,9 +301,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A39">
-    <rdf:rest rdf:nodeID="A40"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_audio_mp4"/>
+  <rdf:Description rdf:nodeID="A34">
+    <owl:distinctMembers rdf:nodeID="A35"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#ContentUrl">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
@@ -334,6 +321,14 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A36">
+    <owl:oneOf rdf:nodeID="A22"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A37">
+    <rdf:rest rdf:nodeID="A38"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_gif"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#MediaOverlay">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Not a subclass of smil:SmilDocument. That class is not an XML 1.0 document class, and an overlay is.</rdfs:comment>
     <skos:definition xml:lang="en">An XML publication resource, media type application/smil+xml, that synchronizes text and audio. It is not itself a content document.</skos:definition>
@@ -342,6 +337,10 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#XmlPublicationResource"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A39">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_font_sfnt"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#MediaType">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
@@ -352,16 +351,16 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A41">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#encodingUtf16"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
     <rdf:rest rdf:nodeID="A42"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_audio_mp4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_vnd_ms_opentype"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_gif">
     <rdfs:label xml:lang="en">image/gif</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <rdf:rest rdf:nodeID="A44"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_vnd_ms_opentype"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#XhtmlContentDocument">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#SvgContentDocument"/>
@@ -373,10 +372,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <rdf:rest rdf:nodeID="A43"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_ttf"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_audio_mpeg">
     <rdfs:label xml:lang="en">audio/mpeg</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType"/>
@@ -384,32 +379,12 @@
   <rdf:Description rdf:about="http://purl.org/dc/elements/1.1/title">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A44">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_smil_xml"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_font_woff">
     <rdfs:label xml:lang="en">application/font-woff</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:nodeID="A45"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_woff2"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_svg_xml"/>
-  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_webp"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_smil_xml"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#hasPackageDocument">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#PackageDocument"/>
@@ -419,16 +394,16 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A46">
-    <rdf:rest rdf:nodeID="A30"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_otf"/>
+  <rdf:Description rdf:nodeID="A45">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_png"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#XmlCharacterEncoding">
     <cov:clauseNumber>confreq-xml-enc</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Closed set.</rdfs:comment>
     <skos:definition xml:lang="en">The character encoding of an XML publication resource. The closed set is UTF-8 and UTF-16, with UTF-8 preferred.</skos:definition>
     <rdfs:label xml:lang="en">XML character encoding</rdfs:label>
-    <owl:equivalentClass rdf:nodeID="A47"/>
+    <owl:equivalentClass rdf:nodeID="A36"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -437,17 +412,21 @@
     <rdfs:label xml:lang="en">font/otf</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A46"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_font_sfnt"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_jpeg">
     <rdfs:label xml:lang="en">image/jpeg</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A47">
-    <owl:oneOf rdf:nodeID="A48"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_javascript"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A35">
-    <owl:oneOf rdf:nodeID="A36"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_ecmascript"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_smil_xml">
     <rdfs:label xml:lang="en">application/smil+xml</rdfs:label>
@@ -469,6 +448,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A44">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_woff"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#ScriptedContentDocument">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Role. Not a second kind of document.</rdfs:comment>
     <skos:definition xml:lang="en">A content document in its role of containing executable script. The same document is a content document when scripting is ignored.</skos:definition>
@@ -477,17 +460,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <rdf:rest rdf:nodeID="A46"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_font_sfnt"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A40">
-    <rdf:rest rdf:nodeID="A49"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_audio_ogg_opus"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A45">
-    <rdf:rest rdf:nodeID="A33"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_xhtml_xml"/>
+  <rdf:Description rdf:nodeID="A48">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#ReadingSystem">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#Playback"/>
@@ -507,6 +483,14 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#XmlPublicationResource"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:nodeID="A43"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_otf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A46">
+    <rdf:rest rdf:nodeID="A41"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_otf"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#FontResource">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
@@ -531,6 +515,14 @@
     <rdfs:label xml:lang="en">specification quotation</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A49">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_text_css"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A33">
+    <owl:oneOf rdf:nodeID="A37"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#Viewport">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind.</rdfs:comment>
     <skos:definition xml:lang="en">The region in which a reading system presents a rendition of an EPUB publication.</skos:definition>
@@ -547,13 +539,17 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A48">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#encodingUtf8"/>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_xhtml_xml"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_ttf">
     <rdfs:label xml:lang="en">font/ttf</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A50">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_x_dtbncx_xml"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_audio_ogg_opus">
     <rdfs:label xml:lang="en">audio/ogg; codecs=opus</rdfs:label>
@@ -562,9 +558,9 @@
   <rdf:Description rdf:about="http://purl.org/dc/terms/license">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A49">
-    <rdf:rest rdf:nodeID="A27"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_text_css"/>
+  <rdf:Description rdf:nodeID="A51">
+    <owl:distinctMembers rdf:nodeID="A14"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#EpubLanguage">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
@@ -595,29 +591,17 @@
     <rdfs:label xml:lang="en">clause number</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A31">
-    <rdf:rest rdf:nodeID="A29"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_woff"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A37">
-    <rdf:rest rdf:nodeID="A50"/>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:nodeID="A45"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_jpeg"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:nodeID="A41"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#encodingUtf8"/>
+  <rdf:Description rdf:nodeID="A42">
+    <rdf:rest rdf:nodeID="A52"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_woff"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_xhtml_xml">
     <rdfs:label xml:lang="en">application/xhtml+xml</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A50">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_png"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A51">
-    <rdf:rest rdf:nodeID="A52"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_vnd_ms_opentype"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#plays">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#MediaOverlay"/>
@@ -626,26 +610,27 @@
     <rdfs:label xml:lang="en">plays</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A53">
+    <rdf:rest rdf:nodeID="A49"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_audio_ogg_opus"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#XmlWellFormedness">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Level: MUST.</rdfs:comment>
     <skos:definition xml:lang="en">The requirement that an XML publication resource be a well-formed XML 1.0 document.</skos:definition>
     <rdfs:label xml:lang="en">XML well-formedness requirement</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A2"/>
+    <rdfs:subClassOf rdf:nodeID="A54"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#EpubConstraint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A53">
-    <rdf:rest rdf:nodeID="A54"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_text_javascript"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_javascript">
     <rdfs:label xml:lang="en">application/javascript</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A55">
-    <rdf:rest rdf:nodeID="A51"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_otf"/>
+  <rdf:Description rdf:nodeID="A54">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#packagedIn">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#EpubContainer"/>
@@ -654,13 +639,21 @@
     <rdfs:label xml:lang="en">packaged in</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A47"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_xhtml_xml"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_x_dtbncx_xml">
     <rdfs:label xml:lang="en">application/x-dtbncx+xml</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A54">
-    <rdf:rest rdf:nodeID="A44"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_x_dtbncx_xml"/>
+  <rdf:Description rdf:nodeID="A35">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#encodingUtf8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_png"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#hasCharacterEncoding">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#XmlCharacterEncoding"/>
@@ -674,18 +667,18 @@
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Level: MUST.</rdfs:comment>
     <skos:definition xml:lang="en">The requirement that an XML publication resource satisfy the namespace document rules. The owner class of that document is not subclassed in this spine.</skos:definition>
     <rdfs:label xml:lang="en">namespace well-formedness requirement</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A10"/>
+    <rdfs:subClassOf rdf:nodeID="A48"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#EpubConstraint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A42">
-    <rdf:rest rdf:nodeID="A25"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_audio_ogg_opus"/>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A50"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_text_javascript"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A52">
-    <rdf:rest rdf:nodeID="A12"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_woff"/>
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_font_woff"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#EpubPublication">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -698,10 +691,6 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#EpubContainer"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#ReadingSystem"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A43">
-    <rdf:rest rdf:nodeID="A55"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_font_sfnt"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#SvgContentDocument">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The cited SVG edition is not the SVG 2 Candidate Recommendation, and that ontology has no document class, so this class is not a subclass of an SVG class.</rdfs:comment>
@@ -720,26 +709,37 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Mixin"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A34">
-    <rdf:rest rdf:nodeID="A53"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_ecmascript"/>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_audio_mpeg"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#encodingUtf16"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A55"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_text_css"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#encodingUtf16">
     <rdfs:label xml:lang="en">UTF-16</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#XmlCharacterEncoding"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A38">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustNotLevel"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A53"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_audio_mp4"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_font_sfnt">
     <rdfs:label xml:lang="en">application/font-sfnt</rdfs:label>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#CoreMediaType"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
+  <rdf:Description rdf:nodeID="A55">
     <rdf:rest rdf:nodeID="A39"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_audio_mpeg"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_font_ttf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_image_webp"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#Playback">
     <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The reading system is the performer, not this event.</rdfs:comment>
