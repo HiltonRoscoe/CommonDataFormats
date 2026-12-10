@@ -1,0 +1,480 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:uri="https://hiltonroscoe.com/ns/gufo/uri#"
+    xmlns:iri="https://hiltonroscoe.com/ns/gufo/iri#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:linking="https://hiltonroscoe.com/ns/gufo/linking#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:bcp47="https://hiltonroscoe.com/ns/gufo/bcp47#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#hasTargetAttribute">
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A target attribute of the link. hreflang may repeat. media, title, title-star, and type occur at most once.</rdfs:comment>
+    <rdfs:label xml:lang="en">target attribute</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TargetAttribute"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#Link"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#specQuote">
+    <rdfs:comment xml:lang="en">Local fidelity annotation. Committed files contain zero triples of this property.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quotation</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TitleAttribute"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#hasTargetAttribute"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#hasTargetIri"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#MediaAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#contextResource">
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The resource in which the link is asserted. One link has one context resource.</rdfs:comment>
+    <rdfs:label xml:lang="en">context resource</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#WebResource"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#Link"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#MediaAttribute"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#hasTargetAttribute"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#HreflangAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#RegisteredRelationType">
+    <cov:clauseNumber>2.1.1</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#ExtensionRelationType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#URI"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The token grammar is reg-rel-type. Prefixing the token with a base URI is a different string and is not this type. Case folding is character-level and is not a datatype facet. The type does not constrain media types.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:label xml:lang="en">registered relation type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#LinkRelationType"/>
+    <skos:definition xml:lang="en">A link relation type whose name is a registered token. Comparison is character by character and ignores case. The type does not constrain the media type of the context or of the target representation.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#hintLiteral">
+    <cov:clauseNumber>3.4.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The string carried by a target attribute when the value is not a language tag. It is not a quality value.</rdfs:comment>
+    <rdfs:label xml:lang="en">hint literal</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TargetAttribute"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#Link">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:nodeID="A6"/>
+    <owl:disjointWith rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#LinkHeaderSyntax"/>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+    <skos:definition xml:lang="en">A typed connection between a context resource and a target resource, with one relation type and any number of target attributes.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A8"/>
+    <rdfs:subClassOf rdf:nodeID="A9"/>
+    <rdfs:comment xml:lang="en">Particular: relator. Stereotype: gufo:Kind. The link mediates its context resource and its target resource. A header field that yields no context does not form a link. Several relation tokens are several links. At most one media, title, title-star, or type attribute attaches to one link. hreflang may repeat. Case folding and quoted-string parsing are character-level and are not datatype facets.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#WebResource"/>
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#LinkRelationType"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:nodeID="A10"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#RevParameter"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TargetAttribute"/>
+    <rdfs:subClassOf rdf:nodeID="A11"/>
+    <rdfs:label xml:lang="en">link</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#ExtensionTargetAttribute">
+    <cov:clauseNumber>3.4.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind. An extension attribute may use the extended parameter encoding. A starred name and its unstarred pair are the same attribute for an application. That pairing is character-level and is not a second class.</rdfs:comment>
+    <skos:definition xml:lang="en">A target attribute whose name is not one of hreflang, media, title, title-star, or type.</skos:definition>
+    <rdfs:label xml:lang="en">extension target attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TargetAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#TitleAttribute">
+    <cov:clauseNumber>3.4.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind. At most one title attribute attaches to a link. When a title-star attribute is also present, applications use the title-star value. That preference is application behaviour and is not a cardinality.</rdfs:comment>
+    <skos:definition xml:lang="en">A target attribute that gives a human-readable label for the target.</skos:definition>
+    <rdfs:label xml:lang="en">title attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TargetAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#WebResource"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#contextResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#ExtensionTargetAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#MediaAttribute">
+    <cov:clauseNumber>3.4.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind. At most one media attribute attaches to a link. A value that contains a semicolon or a comma is quoted in the header. That quoting is character-level. This class is not a media type and not a media query.</rdfs:comment>
+    <skos:definition xml:lang="en">A target attribute that hints at a media type or media query for the target.</skos:definition>
+    <rdfs:label xml:lang="en">media attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TargetAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#referencesSpecification">
+    <cov:clauseNumber>2.1.1.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The specification a registration cites. The publication is freely available and stable. This property does not restate the expert-review procedure.</rdfs:comment>
+    <rdfs:label xml:lang="en">references specification</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#targetResource">
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The resource the link refers to. One link has one target resource.</rdfs:comment>
+    <rdfs:label xml:lang="en">target resource</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#WebResource"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#Link"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#LinkRelationType">
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:label xml:lang="en">link relation type</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#Link"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#LinkHeaderSyntax"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TargetAttribute"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. One link has one relation type. The type is not the link and not a target attribute.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">The type of a link. It names the relationship between the context and the target and does not take its meaning from some other relation type on the same context.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#WebResource"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#identifiedBy">
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">An IRI that identifies the web resource. The IRI is not the resource.</rdfs:comment>
+    <rdfs:label xml:lang="en">identified by</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#WebResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TypeAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#hasRelationType">
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The one relation type of the link. The rel parameter is present and is not repeated. A repeated token is a different link, not a second type of this link.</rdfs:comment>
+    <rdfs:label xml:lang="en">relation type</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#LinkRelationType"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#Link"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#WebResource"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#targetResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#">
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/legalcode"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/linking/2026-12-10"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#grammar"/>
+    <rdfs:comment xml:lang="en">
+        Phase 1 spine for RFC 8288, Web Linking, October 2017.
+        The spine imports http://purl.org/nemo/gufo# and
+        https://hiltonroscoe.com/ns/gufo/markup#. Those two imports are not
+        reference-table rows. Publication, formal language, constraint,
+        violation, amends, and alignsWith stay in the markup ontology.
+        This module also imports the IRI, URI, and language-tag ontologies
+        named in the rows below. It does not import
+        https://hiltonroscoe.com/ns/gufo/citation#. Cited editions match the
+        modeled editions of the imports, so there is no citation-record module.
+
+        Reference rows, before the axioms:
+
+        RFC 3986, January 2005, is the URI edition https://hiltonroscoe.com/ns/gufo/uri#
+        models. An extension relation type is an absolute URI. T5. Same construct.
+        linking:ExtensionRelationType is a subclass of uri:URI. This module does
+        not declare a second URI class. No owner axiom of uri:URI is false of an
+        extension relation type.
+
+        RFC 3987, January 2005, is the IRI edition https://hiltonroscoe.com/ns/gufo/iri#
+        models. A link context and a link target are IRIs. Only in the common
+        case is the context also a URI. T5. Same construct. This module imports
+        that ontology and uses iri:IRI for the context and target identifiers.
+        It does not subclass uri:URI for those identifiers, because the URI
+        repertoire is false of an IRI outside that repertoire. It does not
+        declare a second IRI class.
+
+        RFC 5646, September 2009, is the language-tag edition
+        https://hiltonroscoe.com/ns/gufo/bcp47#grammar models, together with
+        RFC 4647, September 2006. The hreflang value is a language tag. T5.
+        Same construct. linking:hasLanguageTag ranges over bcp47:LanguageTag.
+        The attribute that spells the tag is not that class. This module does
+        not declare a second language-tag class.
+
+        RFC 5234, January 2008, is the ABNF edition the ABNF ontology models.
+        That ontology says later specifications cite it and do not re-axiomatize
+        its rules. The Link header grammar is this specification's formal
+        language, written in ABNF. It is not the ABNF language. T4. Citation.
+        This module does not import https://hiltonroscoe.com/ns/gufo/abnf#.
+
+        RFC 2119 (March 1997) and RFC 8174 (May 2017) are BCP 14. RFC 3864
+        (September 2004) is BCP 90. RFC 6838 (January 2013) is BCP 13.
+        RFC 7230 and RFC 7231 (June 2014), RFC 8126 (June 2017), and RFC 8187
+        (September 2017) have no ontology of that edition to import. The CSS
+        Media Queries recommendation of 19 June 2012 has none either.
+        T4. Citation. This module does not declare media-type, media-query,
+        token, or HTTP classes.
+
+        HTML5, W3C Recommendation, 28 October 2014, is the edition
+        https://hiltonroscoe.com/ns/gufo/html# models. Appendix A is informative
+        and maps one serialisation onto this model. A web link is the
+        connection, not an HTML element. T4. Citation. This module does not
+        import that ontology and does not use markup:alignsWith.
+
+        RFC 4287 (December 2005), RFC 5988 (October 2010), RFC 2046, RFC 2818,
+        and RFC 6265 are informative citations. RFC 5988 is the obsoleted
+        predecessor. It is not a second link class, and markup:amends is only
+        for a corrigendum or an erratum of the same publication. T4. Citation.
+
+        No named shared model (grove, xdm, xpath-functions, serialization) is
+        incorporated. This module does not import those IRIs.
+
+        linking:LinkHeaderSyntax narrows markup:FormalLanguage. No owner axiom
+        is false of this class: a formal language is a rule-set, and this
+        grammar is that rule-set. Character-level recognition of token and
+        quoted-string forms stays in the comment. The grammar class is the
+        encoding.
+
+        A model link has one context IRI and one target IRI. A header field
+        that yields no context does not form a link. Several relation tokens
+        establish several links. The rel parameter is present once.
+
+        linking:specQuote is declared for local fidelity checks and stays
+        unused. Clause numbers use cov:clauseNumber, declared below.
+        Definitions are original wording. The ontology license is CC BY 4.0.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-RFC 8288 spine</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#hasTargetIri">
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The IRI of the link target. A relative reference is resolved before the link is formed. The resolution steps are the procedure RFC 3986 section 5 defines and are not restated here.</rdfs:comment>
+    <rdfs:label xml:lang="en">target IRI</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#Link"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#RevParameter">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:label xml:lang="en">rev parameter</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#Link"/>
+    <skos:definition xml:lang="en">A deprecated parameter that names a relation in the reverse direction. It does not set the link's relation type.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#LinkRelationType"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The parameter is not a target attribute and not a relation type. Assigning a relation type uses rel.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TargetAttribute"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#TitleStarAttribute">
+    <cov:clauseNumber>3.4.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind. At most one title-star attribute attaches to a link. The encoding is the one RFC 8187 defines. Character decoding is not a datatype facet. This class is not a second title.</rdfs:comment>
+    <skos:definition xml:lang="en">A target attribute that gives the human-readable label in the extended parameter encoding.</skos:definition>
+    <rdfs:label xml:lang="en">title-star attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TargetAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#hasRevParameter">
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A deprecated reverse-relation parameter on the link. It does not replace hasRelationType.</rdfs:comment>
+    <rdfs:label xml:lang="en">rev parameter</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#RevParameter"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#Link"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#HreflangAttribute">
+    <cov:clauseNumber>3.4.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind. The attribute is not the language tag. The tag is bcp47:LanguageTag. hreflang may occur more than once on one link.</rdfs:comment>
+    <skos:definition xml:lang="en">A target attribute that names a language of the target. The value is a language tag.</skos:definition>
+    <rdfs:label xml:lang="en">hreflang attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TargetAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TitleAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#LinkRelationType"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#hasRelationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#hasContextIri">
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The IRI of the link context. A relative anchor is resolved before the link is formed. A link application that has not applied the anchor does not carry this link. The resolution steps are the procedure RFC 3986 section 5 defines and are not restated here.</rdfs:comment>
+    <rdfs:label xml:lang="en">context IRI</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#Link"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TypeAttribute"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#hasTargetAttribute"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#TypeAttribute">
+    <cov:clauseNumber>3.4.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind. At most one type attribute attaches to a link. The hint is a string. This class is not a media type.</rdfs:comment>
+    <skos:definition xml:lang="en">A target attribute that hints at the media type of a representation of the target.</skos:definition>
+    <rdfs:label xml:lang="en">type attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TargetAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#hasLanguageTag">
+    <cov:clauseNumber>3.4.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The language tag that is the value of hreflang. The attribute that spells the tag is not this value.</rdfs:comment>
+    <rdfs:label xml:lang="en">language tag</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/bcp47#LanguageTag"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#HreflangAttribute"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#RelationRegistration">
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>2.1.1.2</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A15"/>
+    <rdfs:label xml:lang="en">relation registration</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>2.1.1.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The same entry is what expert review under the Specification Required policy accepts. The entry references a normative publication. It does not add a second relation-type class.</rdfs:comment>
+    <cov:clauseNumber>4.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A registry entry for a link relation type. The entry cites a freely available, stable specification of the relationship between the context and the target.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#ExtensionRelationType">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#URI"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <cov:clauseNumber>2.1.2</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IriBeyondUsAscii"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:label xml:lang="en">extension relation type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#LinkRelationType"/>
+    <skos:definition xml:lang="en">A link relation type whose name is an absolute URI.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#RegisteredRelationType"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. This class narrows uri:URI. An extension relation type is an absolute URI and therefore an IRI inside the URI repertoire. It is not a registered token and not an IRI outside that repertoire. Comparison is character by character and ignores case. That comparison is not a datatype facet. Clients are not required to dereference the URI.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TitleStarAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#LinkHeaderSyntax">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. This class narrows markup:FormalLanguage. The rule-set is written in ABNF and is not the ABNF language. Recipients accept both the token form and the quoted-string form of a parameter. That acceptance is a character-level parse and is not a second grammar class.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:label xml:lang="en">Link header syntax</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#LinkRelationType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#Link"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <skos:definition xml:lang="en">The formal language of a Link header field value.</skos:definition>
+    <cov:clauseNumber>4.1</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#URI"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#referencesSpecification"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#TitleStarAttribute"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#hasTargetAttribute"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#TargetAttribute">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#RevParameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <skos:definition xml:lang="en">A key and value that describes a link or its target.</skos:definition>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#LinkRelationType"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The attribute inheres in the link. It is not a quality and it carries no quality value. Names are compared without regard to case. That comparison is character-level. Serialisations coordinate names so that one name does not take two meanings.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#Link"/>
+    <rdfs:label xml:lang="en">target attribute</rdfs:label>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#hasContextIri"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <owl:members rdf:nodeID="A5"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/linking#WebResource">
+    <rdfs:label xml:lang="en">web resource</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#Link"/>
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/linking#LinkRelationType"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A functional complex is the finer object class. The resource is not the IRI and not the link.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">A resource on the Web that a link connects. The resource is the object an IRI identifies.</skos:definition>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+  </rdf:Description>
+</rdf:RDF>
