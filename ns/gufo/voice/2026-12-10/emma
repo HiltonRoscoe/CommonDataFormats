@@ -1,0 +1,247 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:voice="https://hiltonroscoe.com/ns/gufo/voice#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#EmmaProcessor">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Direct parent gufo:Object. No finer gUFO class applies: a program is not a functional complex, a collection, or a quantity.</rdfs:comment>
+    <cov:clauseNumber>s5.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A processor that produces or consumes EMMA documents.</skos:definition>
+    <rdfs:label xml:lang="en">EMMA processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#EmmaInfo">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType.</rdfs:comment>
+    <cov:clauseNumber>s4.1.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that carries application-specific annotation.</skos:definition>
+    <rdfs:label xml:lang="en">EMMA info</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#Lattice">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType.</rdfs:comment>
+    <cov:clauseNumber>s3.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that carries a lattice of tokens.</skos:definition>
+    <rdfs:label xml:lang="en">lattice</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#EmmaAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">An attribute that inheres in an EMMA element.</skos:definition>
+    <rdfs:label xml:lang="en">EMMA attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#GroupInfo">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType.</rdfs:comment>
+    <cov:clauseNumber>s3.3.2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that names the grouping criteria of a group.</skos:definition>
+    <rdfs:label xml:lang="en">group-info</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#EmmaArc">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType.</rdfs:comment>
+    <cov:clauseNumber>s3.4.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An arc element of a lattice.</skos:definition>
+    <rdfs:label xml:lang="en">EMMA arc</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#Group">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType.</rdfs:comment>
+    <cov:clauseNumber>s3.3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that groups interpretations that belong together.</skos:definition>
+    <rdfs:label xml:lang="en">group</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#EmmaLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>s1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set of the EMMA recommendation of 10 February 2009.</skos:definition>
+    <rdfs:label xml:lang="en">EMMA language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#EmmaNode">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType.</rdfs:comment>
+    <cov:clauseNumber>s3.4.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A node element of a lattice.</skos:definition>
+    <rdfs:label xml:lang="en">EMMA node</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#Confidence">
+    <rdfs:comment xml:lang="en">Particular: quality. Stereotype: gufo:Kind. The value is voice:hasConfidenceValue. The interpretation element is not this quality.</rdfs:comment>
+    <cov:clauseNumber>s4.2.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A quality, inhering in an interpretation, whose value is a confidence score.</skos:definition>
+    <rdfs:label xml:lang="en">confidence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#Literal">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType.</rdfs:comment>
+    <cov:clauseNumber>s3.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that carries literal semantics.</skos:definition>
+    <rdfs:label xml:lang="en">literal</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#OneOf">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType.</rdfs:comment>
+    <cov:clauseNumber>s3.3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that groups alternative interpretations.</skos:definition>
+    <rdfs:label xml:lang="en">one-of</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#EmmaLang">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind.</rdfs:comment>
+    <cov:clauseNumber>s4.2.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute that names the human language of input. The attribute is not a language-tag class.</skos:definition>
+    <rdfs:label xml:lang="en">EMMA language attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#EmmaModel">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType.</rdfs:comment>
+    <cov:clauseNumber>s4.1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that points at a data model. The element is not that model.</skos:definition>
+    <rdfs:label xml:lang="en">EMMA model</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#hasConfidenceValue">
+    <cov:clauseNumber>s4.2.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">The decimal confidence of an interpretation.</skos:definition>
+    <rdfs:label xml:lang="en">has confidence value</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#Confidence"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#EmmaElementType">
+    <rdfs:comment xml:lang="en">Particular: types. Stereotype: gufo:Type.</rdfs:comment>
+    <skos:definition xml:lang="en">A powertype whose instances are EMMA element types.</skos:definition>
+    <rdfs:label xml:lang="en">EMMA element type</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#EmmaElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">An element in the EMMA namespace.</skos:definition>
+    <rdfs:label xml:lang="en">EMMA element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#Interpretation">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType.</rdfs:comment>
+    <cov:clauseNumber>s3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that carries one interpretation of user input.</skos:definition>
+    <rdfs:label xml:lang="en">interpretation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#EmmaDocument">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#VoiceXmlDocument"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Not a subclass of the XML document class, and not a VoiceXML document.</rdfs:comment>
+    <cov:clauseNumber>s3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document whose root is an emma element.</skos:definition>
+    <rdfs:label xml:lang="en">EMMA document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#Uninterpreted">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind.</rdfs:comment>
+    <cov:clauseNumber>s4.2.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute that marks input the processor did not interpret.</skos:definition>
+    <rdfs:label xml:lang="en">uninterpreted</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#Sequence">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType.</rdfs:comment>
+    <cov:clauseNumber>s3.3.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that groups interpretations in order.</skos:definition>
+    <rdfs:label xml:lang="en">sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#NoInput">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind.</rdfs:comment>
+    <cov:clauseNumber>s4.2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute that marks an interpretation as the lack of input.</skos:definition>
+    <rdfs:label xml:lang="en">no-input</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaAttribute"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#emma">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/voice/2026-12-10/emma"/>
+    <rdfs:comment xml:lang="en">Phase 6. EMMA, 10 February 2009. This module imports the spine only. It does not import XML.</rdfs:comment>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dc:title xml:lang="en">EMMA constructs</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#DerivedFrom">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType.</rdfs:comment>
+    <cov:clauseNumber>s4.1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that records how one interpretation was derived from another.</skos:definition>
+    <rdfs:label xml:lang="en">derived-from</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#EmmaElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>

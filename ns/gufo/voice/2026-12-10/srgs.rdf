@@ -1,0 +1,91 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:voice="https://hiltonroscoe.com/ns/gufo/voice#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#SrgsAbnfDocument">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. An ABNF grammar is not an XML document. Disjoint with the XML form.</rdfs:comment>
+    <cov:clauseNumber>id-S4.2</cov:clauseNumber>
+    <cov:clauseNumber>id-S2.1-abnf</cov:clauseNumber>
+    <skos:definition xml:lang="en">A grammar document in the ABNF form.</skos:definition>
+    <rdfs:label xml:lang="en">SRGS ABNF grammar</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#SrgsGrammarDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#SrgsRule">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A named rule in a grammar. The rule is a rule-set fragment, not a document and not an element.</skos:definition>
+    <rdfs:label xml:lang="en">grammar rule</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#SrgsLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. VoiceXML 2.1 cites this recommendation. The Proposed Recommendation of 18 December 2003 is a citation, not this individual.</rdfs:comment>
+    <cov:clauseNumber>id-S1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set of the speech-recognition grammar recommendation of 16 March 2004.</skos:definition>
+    <rdfs:label xml:lang="en">SRGS language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#srgs">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/voice/2026-12-10/srgs"/>
+    <rdfs:comment xml:lang="en">Phase 4. SRGS 1.0, 16 March 2004. The grammar document is not the VoiceXML grammar element. This module imports the spine only.</rdfs:comment>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dc:title xml:lang="en">SRGS constructs</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#SrgsGrammarDocument">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#VoiceXmlDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#GrammarElement"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. The VoiceXML grammar element points at a document of this class and is not this document.</rdfs:comment>
+    <skos:definition xml:lang="en">A grammar document, either the XML form or the ABNF form.</skos:definition>
+    <rdfs:label xml:lang="en">SRGS grammar document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#SrgsProcessor">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Direct parent gufo:Object. No finer gUFO class applies: a program is not a functional complex, a collection, or a quantity.</rdfs:comment>
+    <cov:clauseNumber>id-S5.6</cov:clauseNumber>
+    <cov:clauseNumber>id-S5.4</cov:clauseNumber>
+    <cov:clauseNumber>id-S1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A processor that accepts SRGS grammar documents.</skos:definition>
+    <rdfs:label xml:lang="en">SRGS processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#SrgsXmlDocument">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <skos:definition xml:lang="en">A grammar document in the XML form.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">SRGS XML grammar</rdfs:label>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Not a subclass of the XML document class. Disjoint with the ABNF form.</rdfs:comment>
+    <cov:clauseNumber>id-S4.3</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#SrgsAbnfDocument"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#SrgsGrammarDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#VoiceXmlDocument"/>
+    <cov:clauseNumber>id-S2.1-xml</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>

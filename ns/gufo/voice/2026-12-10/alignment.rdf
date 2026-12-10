@@ -1,0 +1,57 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:voice="https://hiltonroscoe.com/ns/gufo/voice#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#VoiceXmlAttribute">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#alignment">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/voice/2026-12-10/alignment"/>
+    <rdfs:comment xml:lang="en">
+        Same idea, cited edition is not the modeled edition.
+        A VoiceXML, SSML, SRGS, PLS, or EMMA document aligns with the XML
+        document of the Fifth Edition and is not a subclass of it.
+        A VoiceXML document aligns with a namespace-well-formed document and
+        is not a subclass of it. The cited Namespaces edition is not the
+        Third Edition of 8 December 2009.
+    </rdfs:comment>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dc:title xml:lang="en">Voice Browser alignment</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#EmmaDocument">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#SsmlDocument">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#VoiceXmlElement">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceWellFormedElement"/>
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#SsmlElement">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#VoiceXmlDocument">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceWellFormedDocument"/>
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#SrgsXmlDocument">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#LexiconDocument">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#EmmaElement">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>

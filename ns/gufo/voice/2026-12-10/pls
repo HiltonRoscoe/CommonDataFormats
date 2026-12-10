@@ -1,0 +1,124 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:voice="https://hiltonroscoe.com/ns/gufo/voice#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#PlsLexiconRoot">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#LexiconElement"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. This is the PLS root, not the SSML lexicon element that references a lexicon.</rdfs:comment>
+    <cov:clauseNumber>S4.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The root element of a pronunciation lexicon.</skos:definition>
+    <rdfs:label xml:lang="en">lexicon root</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#PlsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#pls">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/voice/2026-12-10/pls"/>
+    <rdfs:comment xml:lang="en">Phase 5. PLS 1.0, 14 October 2008. This module imports the spine only. It does not declare a URI class.</rdfs:comment>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dc:title xml:lang="en">PLS constructs</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#PlsElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. The lexicon root and the lexeme children specialize this kind.</rdfs:comment>
+    <skos:definition xml:lang="en">An element of a pronunciation lexicon.</skos:definition>
+    <rdfs:label xml:lang="en">PLS element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#Grapheme">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <cov:clauseNumber>S4.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that carries the written form of a lexeme.</skos:definition>
+    <rdfs:label xml:lang="en">grapheme</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#PlsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#LexiconDocument">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#VoiceXmlDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#SsmlDocument"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Not a subclass of the XML document class. The SSML lexicon element points at this document and is not this document.</rdfs:comment>
+    <cov:clauseNumber>S3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document whose root is a lexicon element.</skos:definition>
+    <rdfs:label xml:lang="en">pronunciation lexicon document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#Alias">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <cov:clauseNumber>S4.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that carries an alternate written form.</skos:definition>
+    <rdfs:label xml:lang="en">alias</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#PlsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#PlsPhoneme">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#SsmlPhonemeElement"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <cov:clauseNumber>S4.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that carries a pronunciation of a lexeme. It is not an SSML phoneme element.</skos:definition>
+    <rdfs:label xml:lang="en">PLS phoneme</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#PlsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#PlsMetaElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <cov:clauseNumber>S4.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A meta element in a lexicon.</skos:definition>
+    <rdfs:label xml:lang="en">PLS meta</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#PlsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#ExampleElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <cov:clauseNumber>S4.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that carries an example of a lexeme.</skos:definition>
+    <rdfs:label xml:lang="en">example element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#PlsElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#PlsProcessor">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Direct parent gufo:Object. No finer gUFO class applies: a program is not a functional complex, a collection, or a quantity.</rdfs:comment>
+    <cov:clauseNumber>S3.2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A processor that reads pronunciation lexicons.</skos:definition>
+    <rdfs:label xml:lang="en">PLS processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#PlsLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>S1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set of the pronunciation-lexicon recommendation of 14 October 2008.</skos:definition>
+    <rdfs:label xml:lang="en">PLS language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
