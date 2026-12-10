@@ -20,34 +20,24 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A1">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#extendedClusterDefinition"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#permitsDefinition"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:oneOf rdf:nodeID="A2"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#leftDoubleQuotationMark"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#leftDoubleQuotationMark"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#transformedUpright"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#identifiedByValue"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <owl:members rdf:nodeID="A8"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#legacyClusterDefinition"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#rightDoubleQuotationMark"/>
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#leftSingleQuotationMark"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#rightSingleQuotationMark"/>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#leftSingleQuotationMark"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#fontVerticalAlternates"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#verticalGlyphChoice">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#FontGlyphChoice"/>
@@ -57,34 +47,30 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A10">
-    <owl:oneOf rdf:nodeID="A11"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#OrientationCluster">
-    <rdfs:subClassOf rdf:nodeID="A1"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <skos:definition xml:lang="en">The run of text to which one vo value is applied. A base and its combining marks do not take different orientations.</skos:definition>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#ExtendedOnlyDefault"/>
-    <owl:equivalentClass rdf:nodeID="A12"/>
+    <owl:equivalentClass rdf:nodeID="A9"/>
+    <rdfs:subClassOf rdf:nodeID="A10"/>
     <rdfs:label xml:lang="en">orientation cluster</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A13"/>
+    <rdfs:subClassOf rdf:nodeID="A11"/>
     <cov:clauseNumber>3-2-1-grapheme-clusters</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. This owner axiom is false of this class: the extended grapheme cluster is the default mechanism and the legacy grapheme cluster is only a declared profile. Either definition is permitted. The class is not a subclass of a grapheme-cluster variant.</rdfs:comment>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#extendedClusterDefinition"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#legacyClusterDefinition"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#permitsDefinition"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:members rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#fontVerticalAlternates"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#verticalGlyphChoice"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#clusterOrientation">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#VerticalOrientationValue"/>
@@ -93,11 +79,6 @@
     <rdfs:label xml:lang="en">cluster orientation</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#upright"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#clusterOrientation"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#scope">
     <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
@@ -113,17 +94,21 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <owl:oneOf rdf:nodeID="A16"/>
+  <rdf:Description rdf:nodeID="A14">
+    <owl:oneOf rdf:nodeID="A7"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#extendedClusterDefinition"/>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#rightSingleQuotationMark"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#fontVerticalAlternates"/>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#legacyClusterDefinition"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#leftDoubleQuotationMark"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#SquaredWord">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#VerticalOrientationValue"/>
@@ -131,21 +116,34 @@
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Tu identifies the compatibility characters that need both arrangements. A squared word is not itself a vo value, and not every Tu character is a squared word.</rdfs:comment>
     <skos:definition xml:lang="en">A katakana word or ideographic sequence set as one glyph inside the em-box, with a different arrangement in vertical text.</skos:definition>
     <rdfs:label xml:lang="en">squared word</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A6"/>
+    <rdfs:subClassOf rdf:nodeID="A20"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <owl:oneOf rdf:nodeID="A19"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A21">
+    <owl:members rdf:nodeID="A5"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#leftSingleQuotationMark"/>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#EnclosingMarkCluster"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#extendedClusterDefinition"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#extendedClusterDefinition"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#permitsDefinition"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#rightSingleQuotationMark"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#FontGlyphChoice">
-    <owl:equivalentClass rdf:nodeID="A10"/>
+    <owl:equivalentClass rdf:nodeID="A1"/>
     <cov:clauseNumber>3-2-4-quotation-marks</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The annex leaves this choice to the font.</rdfs:comment>
     <skos:definition xml:lang="en">A font table, such as a vertical-alternates feature, that decides whether a glyph is rotated or replaced.</skos:definition>
@@ -155,7 +153,7 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#ClusterDefinition">
-    <owl:equivalentClass rdf:nodeID="A18"/>
+    <owl:equivalentClass rdf:nodeID="A23"/>
     <cov:clauseNumber>3-2-1-grapheme-clusters</cov:clauseNumber>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Legacy and extended are both allowed. Neither is ranked as the default orientation unit.</rdfs:comment>
     <skos:definition xml:lang="en">One of the two grapheme-cluster definitions this annex allows an implementation to apply.</skos:definition>
@@ -175,17 +173,14 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A21"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#FirstCharacterCluster"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
+  <rdf:Description rdf:nodeID="A4">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#EnclosingMarkCluster"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#extendedClusterDefinition"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdf:rest rdf:nodeID="A17"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#legacyClusterDefinition"/>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#upright"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#clusterOrientation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#extendedClusterDefinition">
     <rdfs:comment xml:lang="en">The extended grapheme cluster, allowed here as a possible orientation unit. This annex does not call it the default orientation unit.</rdfs:comment>
@@ -193,26 +188,34 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#ClusterDefinition"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#FirstCharacterCluster"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#rightDoubleQuotationMark"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#FullwidthQuotationMark">
-    <rdfs:subClassOf rdf:nodeID="A22"/>
     <rdfs:label xml:lang="en">fullwidth quotation mark</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A14"/>
     <cov:clauseNumber>3-2-4-quotation-marks</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A13"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#VerticalOrientationValue"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <skos:definition xml:lang="en">One of the four quotation marks whose fullwidth vertical glyph is chosen by the font.</skos:definition>
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The annex names four marks. It does not fix the vertical glyph. A mark is not a vo value.</rdfs:comment>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
-    <owl:equivalentClass rdf:nodeID="A15"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#fontVerticalAlternates"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#verticalGlyphChoice"/>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#legacyClusterDefinition"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#permitsDefinition"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A14"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#legacyClusterDefinition"/>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#leftDoubleQuotationMark"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#FirstCharacterCluster">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#EnclosingMarkCluster"/>
@@ -225,6 +228,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:unionOf rdf:nodeID="A24"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#permitsDefinition">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#ClusterDefinition"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#OrientationCluster"/>
@@ -232,9 +239,13 @@
     <rdfs:label xml:lang="en">permits definition</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
+  <rdf:Description rdf:nodeID="A19">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#rightDoubleQuotationMark"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <owl:oneOf rdf:nodeID="A16"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#RightToLeftLayout">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#VerticalOrientationValue"/>
@@ -252,19 +263,11 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#FullwidthQuotationMark"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <owl:members rdf:nodeID="A24"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#fontVerticalAlternates">
     <rdfs:comment xml:lang="en">The font's vertical-alternates substitution, which decides the fullwidth quotation glyph.</rdfs:comment>
     <rdfs:label xml:lang="en">font vertical alternates</rdfs:label>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#FontGlyphChoice"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <owl:unionOf rdf:nodeID="A20"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#ExtendedOnlyDefault">
     <cov:clauseNumber>3-2-1-grapheme-clusters</cov:clauseNumber>
@@ -293,18 +296,15 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#ClusterDefinition"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:nodeID="A25"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#leftSingleQuotationMark"/>
+  <rdf:Description rdf:nodeID="A20">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#transformedUpright"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#identifiedByValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#rightDoubleQuotationMark">
     <rdfs:comment xml:lang="en">U+201D. When a fullwidth glyph is used, the vertical glyph is the font's choice.</rdfs:comment>
     <rdfs:label xml:lang="en">right double quotation mark</rdfs:label>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#FullwidthQuotationMark"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#rightSingleQuotationMark"/>
   </rdf:Description>
 </rdf:RDF>
