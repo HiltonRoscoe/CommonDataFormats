@@ -1,0 +1,236 @@
+<rdf:RDF
+    xmlns:uts17="https://hiltonroscoe.com/ns/gufo/uts17#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#otherCodedCharacterSet">
+    <rdfs:label xml:lang="en">example second coded character set</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodedCharacterSet"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#sevenBitCodespace">
+    <uts17:upperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">127</uts17:upperBound>
+    <uts17:lowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</uts17:lowerBound>
+    <rdfs:label xml:lang="en">7-bit codespace</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#Codespace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#sampleSimpleMap">
+    <uts17:usesEncodingScheme rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#utf8Scheme"/>
+    <uts17:usesEncodingForm rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#utf8Form"/>
+    <uts17:usesCodedCharacterSet rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#unicodeCodedCharacterSet"/>
+    <rdfs:label xml:lang="en">sample simple character map</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#SimpleCharacterMap"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#transientString">
+    <rdfs:comment xml:lang="en">The report says a string may be in a transient state that is not well-formed UTF-16. This individual is a string and an ill-formed sequence.</rdfs:comment>
+    <rdfs:label xml:lang="en">transient ill-formed string</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#IllFormedCodeUnitSequence"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#String"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#bigEndian">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#littleEndian"/>
+    <rdfs:label xml:lang="en">big-endian</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#ByteOrder"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#javaBinding">
+    <rdfs:comment xml:lang="en">The report says the Java char type uses 16-bit code units, defined as UTF-16 code units. A Java string is still not necessarily well-formed UTF-16.</rdfs:comment>
+    <uts17:fixesCodeUnitWidth rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">16</uts17:fixesCodeUnitWidth>
+    <rdfs:label xml:lang="en">Java character binding</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#ProgrammingLanguageBinding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#sampleNormativeName">
+    <rdfs:label xml:lang="en">sample normative name</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#NormativeCharacterName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#unicodeCodedCharacterSet">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#otherCodedCharacterSet"/>
+    <rdfs:label xml:lang="en">Unicode coded character set</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodedCharacterSet"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#legacyFixedRepertoire">
+    <rdfs:comment xml:lang="en">A closed repertoire, as the report describes for most encodings. Not a catalogue number from the report.</rdfs:comment>
+    <rdfs:label xml:lang="en">example fixed repertoire</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#FixedRepertoire"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#unicodeCodespace">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#sevenBitCodespace"/>
+    <rdfs:comment xml:lang="en">The report writes this bound as 0..10FFFF.</rdfs:comment>
+    <uts17:upperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1114111</uts17:upperBound>
+    <uts17:lowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</uts17:lowerBound>
+    <rdfs:label xml:lang="en">Unicode codespace</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#Codespace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#exampleShiftLow">
+    <rdfs:label xml:lang="en">example low simple scheme</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#SimpleCharacterEncodingScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#sampleAnnotativeName">
+    <rdfs:label xml:lang="en">sample annotative name</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AnnotativeCharacterName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#utf32BeScheme">
+    <uts17:byteOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#bigEndian"/>
+    <rdfs:label xml:lang="en">UTF-32BE encoding scheme</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#SimpleCharacterEncodingScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#utf32LeScheme">
+    <uts17:byteOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#littleEndian"/>
+    <rdfs:label xml:lang="en">UTF-32LE encoding scheme</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#SimpleCharacterEncodingScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#utf8CodeUnit">
+    <rdfs:label xml:lang="en">UTF-8 code unit</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#EightBitCodeUnit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#littleEndian">
+    <rdfs:label xml:lang="en">little-endian</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#ByteOrder"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#ligatureGlyph">
+    <rdfs:comment xml:lang="en">A single visual unit that can depict a sequence of characters. It is not itself an abstract character.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample ligature glyph</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#Glyph"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#ucs2Form">
+    <rdfs:comment xml:lang="en">A fixed-width form in the report's table. Not asserted to be one of UTF-8, UTF-16, or UTF-32.</rdfs:comment>
+    <rdfs:label xml:lang="en">UCS-2 encoding form</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#FixedWidthEncodingForm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#sampleGlyph">
+    <rdfs:comment xml:lang="en">One visual unit for the sample character. The report's letter-a figure shows that more than one glyph can depict one character.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample glyph</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#Glyph"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#sampleCompatibilityCharacter">
+    <rdfs:label xml:lang="en">sample compatibility character</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CompatibilityCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#utf8Form">
+    <uts17:usesCodeUnit rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#utf8CodeUnit"/>
+    <rdfs:label xml:lang="en">UTF-8 encoding form</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#UnicodeEncodingForm"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#VariableWidthEncodingForm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#sampleCompoundMap">
+    <uts17:usesEncodingScheme rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#exampleShiftScheme"/>
+    <uts17:usesCodedCharacterSet rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#otherCodedCharacterSet"/>
+    <uts17:usesCodedCharacterSet rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#unicodeCodedCharacterSet"/>
+    <rdfs:label xml:lang="en">sample compound character map</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CompoundCharacterMap"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#utf16Form">
+    <uts17:usesCodeUnit rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#utf16CodeUnit"/>
+    <rdfs:label xml:lang="en">UTF-16 encoding form</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#UnicodeEncodingForm"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#VariableWidthEncodingForm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#utr17">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#unicodeCharacterEncodingModel"/>
+    <rdfs:comment xml:lang="en">The pinned report of 2022-11-11. Informative for Unicode conformance, and citable as a normative reference by other specifications. Not a host specification: it does not state an implementation conformance clause.</rdfs:comment>
+    <rdfs:label xml:lang="en">Unicode Technical Report #17, revision 9</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#unicodeRepertoire">
+    <uts17:additiveSince>2.0</uts17:additiveSince>
+    <rdfs:label xml:lang="en">Unicode repertoire</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#OpenRepertoire"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#cBinding">
+    <rdfs:comment xml:lang="en">The report leaves the width of char and wchar_t implementation-defined. This individual states no width.</rdfs:comment>
+    <rdfs:label xml:lang="en">C character binding</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#ProgrammingLanguageBinding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#utf32Scheme">
+    <rdfs:label xml:lang="en">UTF-32 encoding scheme</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#BomPrefixedScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#unicodeRepertoireVersion2">
+    <uts17:versionOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#unicodeRepertoire"/>
+    <rdfs:label xml:lang="en">Unicode repertoire from version 2.0</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#RepertoireVersion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#utf8Scheme">
+    <rdfs:comment xml:lang="en">A simple scheme, distinct from the UTF-8 encoding form. The report says the scheme is trivially derived from the form and that the shared name is still two levels.</rdfs:comment>
+    <rdfs:label xml:lang="en">UTF-8 encoding scheme</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#SimpleCharacterEncodingScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#utf32Form">
+    <uts17:usesCodeUnit rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#utf32CodeUnit"/>
+    <rdfs:label xml:lang="en">UTF-32 encoding form</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#UnicodeEncodingForm"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#FixedWidthEncodingForm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#utf16LeScheme">
+    <uts17:byteOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#littleEndian"/>
+    <rdfs:label xml:lang="en">UTF-16LE encoding scheme</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#SimpleCharacterEncodingScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#utf16CodeUnit">
+    <rdfs:label xml:lang="en">UTF-16 code unit</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#SixteenBitCodeUnit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#utf16Scheme">
+    <rdfs:comment xml:lang="en">The report calls this a compound scheme: an optional byte order mark, then a simple scheme.</rdfs:comment>
+    <rdfs:label xml:lang="en">UTF-16 encoding scheme</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#BomPrefixedScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#exampleShiftHigh">
+    <rdfs:label xml:lang="en">example high simple scheme</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#SimpleCharacterEncodingScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#sampleEncodedCharacter">
+    <rdfs:comment xml:lang="en">The integer shows a single assignment. The report does not state that this integer is that character.</rdfs:comment>
+    <uts17:codePointValue rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">65</uts17:codePointValue>
+    <uts17:inCodedCharacterSet rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#unicodeCodedCharacterSet"/>
+    <rdfs:label xml:lang="en">sample encoded character</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#EncodedCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#implementationSubset">
+    <uts17:subsetOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#unicodeRepertoire"/>
+    <rdfs:label xml:lang="en">implementation subset</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#RepertoireSubset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#utf16BeScheme">
+    <uts17:byteOrder rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#bigEndian"/>
+    <rdfs:label xml:lang="en">UTF-16BE encoding scheme</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#SimpleCharacterEncodingScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#unicodeCharacterEncodingModel">
+    <rdfs:label xml:lang="en">Unicode character encoding model</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingModel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#exampleShiftScheme">
+    <rdfs:comment xml:lang="en">Shows two simple schemes under one shift. Not an ISO 2022 registration.</rdfs:comment>
+    <uts17:shiftsAmong rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#exampleShiftLow"/>
+    <uts17:shiftsAmong rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#exampleShiftHigh"/>
+    <rdfs:label xml:lang="en">example shift compound scheme</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#ShiftCompoundScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#utf32CodeUnit">
+    <rdfs:label xml:lang="en">UTF-32 code unit</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#ThirtyTwoBitCodeUnit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#base64">
+    <rdfs:comment xml:lang="en">One transfer encoding syntax named in the report. Not a character encoding scheme.</rdfs:comment>
+    <rdfs:label xml:lang="en">base64</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#TransferEncodingSyntax"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#sampleCharacter">
+    <uts17:hasCharacterName rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#sampleAnnotativeName"/>
+    <rdfs:label xml:lang="en">sample abstract character</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AbstractCharacter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#model-abox">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17/2026-12-10/model-abox"/>
+    <rdfs:comment xml:lang="en">A-box for the encoding model. Not a copy of the Unicode code charts.</rdfs:comment>
+    <rdfs:label xml:lang="en">Unicode character encoding model examples</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>

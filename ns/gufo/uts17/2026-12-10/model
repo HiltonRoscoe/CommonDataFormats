@@ -1,0 +1,691 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:uts17="https://hiltonroscoe.com/ns/gufo/uts17#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#IllFormedCodeUnitSequence">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AssignedCodeUnitSequence"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#UnassignedCodeUnitSequence"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A code unit sequence that is incomplete or that fails to match the encoding form.</skos:definition>
+    <rdfs:label xml:lang="en">ill-formed code unit sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodeUnitSequence"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingForm">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingScheme"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#ByteOrderMark"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <owl:equivalentClass rdf:nodeID="A0"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. This owner axiom is false: a character encoding form is a quality value. Not a subclass of charmod:CharacterEncodingForm. The byte-level well-formedness rules are section 3.9 of the Unicode Standard, which this report cites and does not copy.</rdfs:comment>
+    <skos:definition xml:lang="en">A mapping from the integers of a coded character set to sequences of code units of a stated width.</skos:definition>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:label xml:lang="en">character encoding form</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#ProgrammingLanguageBinding">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. C and C++ leave the width implementation-defined. No single width is an axiom of every binding.</rdfs:comment>
+    <cov:clauseNumber>8</cov:clauseNumber>
+    <skos:definition xml:lang="en">A choice, made by a programming language, of the code unit width used for character data. The report does not fix that width for every language.</skos:definition>
+    <rdfs:label xml:lang="en">programming language binding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingScheme"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#usesEncodingScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingScheme">
+    <owl:equivalentClass rdf:nodeID="A2"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A scheme is not an encoding form. The report says the unqualified names UTF-8, UTF-16, and UTF-32 are ambiguous between the two, so each name is two individuals.</rdfs:comment>
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A reversible transformation from sequences of code units to sequences of bytes.</skos:definition>
+    <rdfs:label xml:lang="en">character encoding scheme</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#FixedWidthEncodingForm"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">16</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#codeUnitWidth"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#ByteOrderMark">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The report says a BOM is never used when UTF-16 or UTF-32 is an encoding form.</rdfs:comment>
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional mark at the start of a BOM-prefixed scheme. An encoding form does not use one.</skos:definition>
+    <rdfs:label xml:lang="en">byte order mark</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#NormativeCharacterName">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AnnotativeCharacterName"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The report does not require this name of every proprietary coded character set.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A unique name that an SC2 coded character set assigns to an abstract character so the character can be identified across repertoires.</skos:definition>
+    <rdfs:label xml:lang="en">normative character name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#EncodedCharacter">
+    <rdfs:subClassOf rdf:nodeID="A6"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The same abstract character may be encoded in more than one coded character set, as more than one encoded character.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An abstract character that one coded character set maps to one code point.</skos:definition>
+    <rdfs:label xml:lang="en">encoded character</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AbstractCharacter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#inCodedCharacterSet">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodedCharacterSet"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#EncodedCharacter"/>
+    <skos:definition xml:lang="en">Relates an encoded character to the one coded character set that assigns it.</skos:definition>
+    <rdfs:label xml:lang="en">in coded character set</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#UnicodeEncodingForm">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The Character Model closes its Unicode encoding form as exactly three individuals. That closure is not an axiom here.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A character encoding form the report restricts to the Unicode and ISO/IEC 10646 repertoires. UTF-8, UTF-16, and UTF-32 are examples. The class is not closed by those three names, because the same section also describes UCS-2 and UCS-4.</skos:definition>
+    <rdfs:label xml:lang="en">Unicode encoding form</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingForm"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#AnnotativeCharacterName">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A name attached to a character as a note. It may change, and it is not part of the encoding.</skos:definition>
+    <rdfs:label xml:lang="en">annotative character name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#SimpleCharacterMap">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CompoundCharacterMap"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">A character map that uses one coded character set, one encoding form, and one encoding scheme.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterMap"/>
+    <rdfs:label xml:lang="en">simple character map</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A8"/>
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CompoundCharacterEncodingScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#SixteenBitCodeUnit">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#ThirtyTwoBitCodeUnit"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A code unit whose width is sixteen bits.</skos:definition>
+    <rdfs:label xml:lang="en">16-bit code unit</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodeUnit"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#UserDefinedCharacter">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">An assigned encoded character whose meaning is an agreement among parties, outside the standard.</skos:definition>
+    <rdfs:label xml:lang="en">user-defined character</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#EncodedCharacter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#AssignedCodeUnitSequence">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A code unit sequence that denotes an encoded character.</skos:definition>
+    <rdfs:label xml:lang="en">assigned code unit sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodeUnitSequence"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#byteOrder">
+    <cov:clauseNumber>5.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#ByteOrder"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#SimpleCharacterEncodingScheme"/>
+    <skos:definition xml:lang="en">Relates a simple scheme that serializes units wider than a byte to the byte order it uses.</skos:definition>
+    <rdfs:label xml:lang="en">byte order</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodedCharacterSet"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#inCodedCharacterSet"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#RepertoireSubset">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The formal subset syntax of ISO/IEC 10646 is cited, not restated.</rdfs:comment>
+    <cov:clauseNumber>2.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A repertoire limited to some of the abstract characters of a wider repertoire. An implementation may support a subset rather than the whole universal repertoire.</skos:definition>
+    <rdfs:label xml:lang="en">repertoire subset</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AbstractCharacterRepertoire"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#usesEncodingScheme">
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingScheme"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterMap"/>
+    <skos:definition xml:lang="en">Relates a character map to an encoding scheme it includes.</skos:definition>
+    <rdfs:label xml:lang="en">uses encoding scheme</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingForm"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#usesEncodingForm"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">8</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#codeUnitWidth"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#shiftsAmong">
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#SimpleCharacterEncodingScheme"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#ShiftCompoundScheme"/>
+    <skos:definition xml:lang="en">Relates a shift compound scheme to a simple scheme it alternates with another.</skos:definition>
+    <rdfs:label xml:lang="en">shifts among</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:unionOf rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#codeUnitWidth">
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodeUnit"/>
+    <skos:definition xml:lang="en">The binary width of a code unit, in bits.</skos:definition>
+    <rdfs:label xml:lang="en">code unit width</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#CodeUnit">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodePoint"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AbstractCharacter"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A code unit is not an abstract character.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">An integer of a stated binary width. It is the minimal unit of encoded text for processing or interchange in an encoding form.</skos:definition>
+    <rdfs:label xml:lang="en">code unit</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#versionOf">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#OpenRepertoire"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#RepertoireVersion"/>
+    <skos:definition xml:lang="en">Relates a repertoire version to the open repertoire it enumerates.</skos:definition>
+    <rdfs:label xml:lang="en">version of</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CompoundCharacterEncodingScheme"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#usesEncodingScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#usesCodeUnit">
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodeUnit"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingForm"/>
+    <skos:definition xml:lang="en">Relates an encoding form to the code unit width it sequences.</skos:definition>
+    <rdfs:label xml:lang="en">uses code unit</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#CompressingCharacterEncodingScheme">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CompoundCharacterEncodingScheme"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#SimpleCharacterEncodingScheme"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. Compression protocols that sit outside a character encoding scheme are not this class.</rdfs:comment>
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A character encoding scheme that maps a code unit sequence to a shorter byte sequence. Some of these maps are unique, and some are only reversible.</skos:definition>
+    <rdfs:label xml:lang="en">compressing character encoding scheme</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingScheme"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#ByteOrder">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Which end of a multi-byte integer is stored at the lower address. The report names big-endian and little-endian.</skos:definition>
+    <rdfs:label xml:lang="en">byte order</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#CodeUnitSequence">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. Member order inside the sequence is not a further class. The three interpretations below are the report's reading of a sequence.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A sequence of code units produced or consumed by a character encoding form.</skos:definition>
+    <rdfs:label xml:lang="en">code unit sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingModel">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A subclass of markup:FormalLanguage. The publication that states it is an object, not this class.</rdfs:comment>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set that places a character encoding in four levels, and names a character map and a transfer encoding syntax beside those levels.</skos:definition>
+    <rdfs:label xml:lang="en">character encoding model</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#BomPrefixedScheme">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The report describes UTF-16 and UTF-32 schemes this way. The mark is optional, so this class does not require one.</rdfs:comment>
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A compound scheme made of one optional byte order mark and then one simple scheme. The mark selects the byte order of that simple scheme.</skos:definition>
+    <rdfs:label xml:lang="en">BOM-prefixed scheme</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CompoundCharacterEncodingScheme"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#CompatibilityCharacter">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#Glyph"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The report says there is no definitive list. This class is not an enumeration. This owner axiom of the Character Model is false: the character is a Unicode code point.</rdfs:comment>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An abstract character kept so that data from an earlier encoding can be mapped without loss, including characters that would not have been admitted by the Unicode encoding principles.</skos:definition>
+    <rdfs:label xml:lang="en">compatibility character</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AbstractCharacter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#String">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AbstractCharacter"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. This owner axiom of charmod:CharacterString is false: a string is a sequence of characters. The report's string aligns with a sequence of code units.</rdfs:comment>
+    <cov:clauseNumber>8.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A sequence of code units. A string need not be a well-formed sequence of the encoding form the binding names.</skos:definition>
+    <rdfs:label xml:lang="en">string</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodeUnitSequence"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#codePointValue">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#EncodedCharacter"/>
+    <skos:definition xml:lang="en">The nonnegative integer a coded character set assigns to an encoded character. One encoded character has one such integer.</skos:definition>
+    <rdfs:label xml:lang="en">code point value</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#ShiftCompoundScheme">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#BomPrefixedScheme"/>
+    <rdfs:subClassOf rdf:nodeID="A13"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A compound scheme that uses two or more simple schemes and a shift, such as an escape, that is not itself one of those simple schemes.</skos:definition>
+    <rdfs:label xml:lang="en">shift compound scheme</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CompoundCharacterEncodingScheme"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#lowerBound">
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#Codespace"/>
+    <skos:definition xml:lang="en">The least integer of a codespace.</skos:definition>
+    <rdfs:label xml:lang="en">lower bound</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#Noncharacter">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The report calls this a kind of internal-use user-defined character.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A user-defined character reserved for internal use and not intended for public interchange.</skos:definition>
+    <rdfs:label xml:lang="en">noncharacter</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#UserDefinedCharacter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#AbstractCharacter">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodePoint"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#Glyph"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. This owner axiom of the Character Model is false of this class: a character is a Unicode code point. Not a subclass of charmod:Character.</rdfs:comment>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element of a character repertoire, identified by convention. Identity is not a picture and is not an integer.</skos:definition>
+    <rdfs:label xml:lang="en">abstract character</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#NormativeCharacterName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#FixedRepertoire">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#OpenRepertoire"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The addition is a difference of identity between repertoires, not a happening this module reifies.</rdfs:comment>
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A repertoire that is closed once chosen. A later addition is a different repertoire, not a growth of this one.</skos:definition>
+    <rdfs:label xml:lang="en">fixed repertoire</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AbstractCharacterRepertoire"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#UnassignedCodeUnitSequence">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AssignedCodeUnitSequence"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. An example in the report that names Unicode 5.0 is not a claim about a later version.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A code unit sequence that denotes a code point the coded character set has not assigned.</skos:definition>
+    <rdfs:label xml:lang="en">unassigned code unit sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodeUnitSequence"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AnnotativeCharacterName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#CharacterMap">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. UTR #22 is the XML syntax for writing a character map. That syntax is cited, not axiomatized.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:label xml:lang="en">character map</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodedCharacterSet"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingForm"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AbstractCharacterRepertoire"/>
+    <skos:definition xml:lang="en">A mapping from a sequence of abstract characters to a serialized sequence of bytes, across the levels of the model, in one step.</skos:definition>
+    <cov:clauseNumber>6</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#ThirtyTwoBitCodeUnit">
+    <rdfs:subClassOf rdf:nodeID="A16"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A code unit whose width is thirty-two bits.</skos:definition>
+    <rdfs:label xml:lang="en">32-bit code unit</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodeUnit"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CompressingCharacterEncodingScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#EightBitCodeUnit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#ThirtyTwoBitCodeUnit"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#SixteenBitCodeUnit"/>
+    <rdfs:subClassOf rdf:nodeID="A11"/>
+    <skos:definition xml:lang="en">A code unit whose width is eight bits.</skos:definition>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodeUnit"/>
+    <rdfs:label xml:lang="en">8-bit code unit</rdfs:label>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#CodePoint">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A code point is not an abstract character.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A nonnegative integer that a coded character set assigns to an abstract character.</skos:definition>
+    <rdfs:label xml:lang="en">code point</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodedCharacterSet"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#usesCodedCharacterSet"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#SimpleCharacterEncodingScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#CompoundCharacterEncodingScheme">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The two-or-more-schemes sentence is not an axiom of the byte-order-mark schemes. Those schemes are the other subclass.</rdfs:comment>
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A character encoding scheme that is not a one-to-one serialization of each code unit. The report uses this for a shift among simple schemes and, separately, for an optional byte order mark in front of one simple scheme.</skos:definition>
+    <rdfs:label xml:lang="en">compound character encoding scheme</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingScheme"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#upperBound">
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#Codespace"/>
+    <skos:definition xml:lang="en">The greatest integer of a codespace.</skos:definition>
+    <rdfs:label xml:lang="en">upper bound</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#Glyph">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A unit of visual rendering, not a physical ink mark and not a character.</rdfs:comment>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A visual unit that depicts a character or part of a character. One character may have many shapes, and one shape may stand for more than one character.</skos:definition>
+    <rdfs:label xml:lang="en">glyph</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#FixedWidthEncodingForm">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#VariableWidthEncodingForm"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A character encoding form whose code-unit sequences all have the same length.</skos:definition>
+    <rdfs:label xml:lang="en">fixed-width encoding form</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingForm"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#Codespace">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The numerical space spanned by the nonnegative integers of a coded character set. The integers need not all be available for assignment.</skos:definition>
+    <rdfs:label xml:lang="en">codespace</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#model">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17/2026-12-10/model"/>
+    <rdfs:comment xml:lang="en">Domain module for UTR #17 revision 9. Definitions are original wording.</rdfs:comment>
+    <rdfs:label xml:lang="en">Unicode character encoding model</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#additiveSince">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#OpenRepertoire"/>
+    <skos:definition xml:lang="en">The version from which the report says the Unicode repertoire no longer removes a character.</skos:definition>
+    <rdfs:label xml:lang="en">additive since</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#CodedCharacterSet">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingScheme"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingForm"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The Unicode scalar value is definition D76 of the Unicode Standard. This module does not restate that definition.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A mapping from a set of abstract characters to nonnegative integers. The integers need not form a contiguous range.</skos:definition>
+    <rdfs:label xml:lang="en">coded character set</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#hasCharacterName">
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <rdfs:range rdf:nodeID="A18"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AbstractCharacter"/>
+    <skos:definition xml:lang="en">Relates an abstract character to a name. The name may be normative or only annotative.</skos:definition>
+    <rdfs:label xml:lang="en">has character name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#SimpleCharacterEncodingScheme">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CompoundCharacterEncodingScheme"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. Uniqueness of the byte sequence is the axiom. A list of those bytes is not a second class.</rdfs:comment>
+    <cov:clauseNumber>5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A character encoding scheme that maps each code unit to one unique byte sequence, in code-unit order.</skos:definition>
+    <rdfs:label xml:lang="en">simple character encoding scheme</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingScheme"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#fixesCodeUnitWidth">
+    <cov:clauseNumber>8</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#ProgrammingLanguageBinding"/>
+    <skos:definition xml:lang="en">The code unit width, in bits, when a programming language binding fixes one. Absent when the report leaves the width implementation-defined.</skos:definition>
+    <rdfs:label xml:lang="en">fixes code unit width</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">32</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#codeUnitWidth"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:unionOf rdf:nodeID="A17"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <owl:unionOf rdf:nodeID="A14"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#TransferEncodingSyntax">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:label xml:lang="en">transfer encoding syntax</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingScheme"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterMap"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingForm"/>
+    <skos:definition xml:lang="en">A reversible transform of encoded data, which may include text. It sits outside the four levels. It is not a compression protocol.</skos:definition>
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodedCharacterSet"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The IAB model folds this in as a third level. This report keeps it outside the four-level model. RFC 2130 is cited, not imported.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AbstractCharacterRepertoire"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#RepertoireVersion">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The report's note of discontinuities in the earliest Unicode versions is history of those editions. It is not an axiom that every version removes a character.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A published edition of an open repertoire, identified by the abstract characters enumerated for that edition.</skos:definition>
+    <rdfs:label xml:lang="en">repertoire version</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#CompoundCharacterMap">
+    <rdfs:subClassOf rdf:nodeID="A12"/>
+    <rdfs:subClassOf rdf:nodeID="A19"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A character map whose encoding scheme is compound, so more than one coded character set contributes to the repertoire.</skos:definition>
+    <rdfs:label xml:lang="en">compound character map</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterMap"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#OpenRepertoire">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A repertoire that is designed to gain abstract characters across published versions.</skos:definition>
+    <rdfs:label xml:lang="en">open repertoire</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AbstractCharacterRepertoire"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodedCharacterSet"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#usesCodedCharacterSet"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#SimpleCharacterEncodingScheme"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#shiftsAmong"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#VariableWidthEncodingForm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#VariableWidthEncodingForm">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A character encoding form whose code-unit sequences are not all the same length.</skos:definition>
+    <rdfs:label xml:lang="en">variable-width encoding form</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingForm"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#usesEncodingForm">
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingForm"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterMap"/>
+    <skos:definition xml:lang="en">Relates a character map to an encoding form it includes.</skos:definition>
+    <rdfs:label xml:lang="en">uses encoding form</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#AbstractCharacterRepertoire">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:label xml:lang="en">abstract character repertoire</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">An unordered set of abstract characters chosen for encoding.</skos:definition>
+    <cov:clauseNumber>2</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingScheme"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterEncodingForm"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodedCharacterSet"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#usesCodedCharacterSet">
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CodedCharacterSet"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#CharacterMap"/>
+    <skos:definition xml:lang="en">Relates a character map to a coded character set it includes.</skos:definition>
+    <rdfs:label xml:lang="en">uses coded character set</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts17#subsetOf">
+    <cov:clauseNumber>2.4</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#AbstractCharacterRepertoire"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts17#RepertoireSubset"/>
+    <skos:definition xml:lang="en">Relates a repertoire subset to the wider repertoire it limits.</skos:definition>
+    <rdfs:label xml:lang="en">subset of</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>
