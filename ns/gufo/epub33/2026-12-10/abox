@@ -1,0 +1,75 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:epub="https://hiltonroscoe.com/ns/gufo/epub33#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#epubLanguage">
+    <rdfs:label xml:lang="en">EPUB 3.3 language</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#EpubLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#samplePublication">
+    <epub:hasPackageDocument rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#samplePackage"/>
+    <epub:packagedIn rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#sampleContainer"/>
+    <rdfs:label xml:lang="en">sample publication</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#EpubPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#EpubRs33">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#epubLanguage"/>
+    <rdfs:comment xml:lang="en">W3C Recommendation, 17 October 2024.</rdfs:comment>
+    <rdfs:label xml:lang="en">EPUB Reading Systems 3.3</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#sampleViewport">
+    <rdfs:label xml:lang="en">sample viewport</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#Viewport"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#samplePlayback">
+    <epub:performedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#sampleReadingSystem"/>
+    <rdfs:label xml:lang="en">sample playback</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#Playback"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#Epub33">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#epubLanguage"/>
+    <rdfs:comment xml:lang="en">W3C Recommendation, 13 January 2026.</rdfs:comment>
+    <rdfs:label xml:lang="en">EPUB 3.3</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#sampleReadingSystem">
+    <epub:hasViewport rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#sampleViewport"/>
+    <rdfs:label xml:lang="en">sample reading system</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#ReadingSystem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#abox">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33/2026-12-10/abox"/>
+    <rdfs:comment xml:lang="en">One consistent publication, its container, package, content document, and a reading system. The recommendations are not the publication.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-EPUB 3.3 examples</dc:title>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#samplePackage">
+    <epub:hasMediaType rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_package"/>
+    <epub:hasCharacterEncoding rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#encodingUtf8"/>
+    <rdfs:label xml:lang="en">sample package document</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#PackageDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#mt_package">
+    <rdfs:label xml:lang="en">application/oebps-package+xml</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#MediaType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#sampleContent">
+    <epub:hasMediaType rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#mt_application_xhtml_xml"/>
+    <epub:hasCharacterEncoding rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#encodingUtf8"/>
+    <rdfs:label xml:lang="en">sample content document</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#XhtmlContentDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/epub33#sampleContainer">
+    <rdfs:label xml:lang="en">sample container</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/epub33#EpubContainer"/>
+  </rdf:Description>
+</rdf:RDF>
