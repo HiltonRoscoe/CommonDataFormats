@@ -1,0 +1,308 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlns11#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:j.2="https://hiltonroscoe.com/ns/gufo/xml11#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#usesNamespaceName">
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceWellFormedDocument"/>
+    <skos:definition xml:lang="en">Relates a namespace-well-formed document to a namespace name that occurs in it. A document may use more than one, and a name need not be a URI.</skos:definition>
+    <rdfs:label xml:lang="en">uses namespace name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#ExpandedName">
+    <rdfs:label xml:lang="en">expanded name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a subclass of an element type. The element keeps its element type. The expanded name is a second object.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <skos:definition xml:lang="en">A pair of one namespace slot and one local name. Applications compare this pair. It is not an element type. A DTD still constrains the uninterpreted name of the tags.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#ElementType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#hasExpandedName">
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#ExpandedName"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceWellFormedElement"/>
+    <skos:definition xml:lang="en">The expanded name of a namespace-well-formed element. The element also has its one element type.</skos:definition>
+    <rdfs:label xml:lang="en">has expanded name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#XMLNamespace">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a document and not an element type.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A vocabulary of names identified by one IRI reference. The reference is not the empty string.</skos:definition>
+    <rdfs:label xml:lang="en">XML namespace</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#NonUriIriNamespaceName">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Witness that a namespace name of this edition need not be a URI. Not a subclass of a Namespaces in XML 1.0 class.</rdfs:comment>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A namespace name that is an IRI and is not a URI. This edition admits such a name. The Namespaces in XML 1.0 language does not.</skos:definition>
+    <rdfs:label xml:lang="en">non-URI IRI namespace name</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#UriNamespaceName"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#Namespaces11Recommendation">
+    <rdfs:comment xml:lang="en">Object, then SubKind. Not a second publication kind. The publication is not the formal language.</rdfs:comment>
+    <skos:definition xml:lang="en">The W3C Recommendation that states Namespaces in XML 1.1. The Second Edition of 16 August 2006 is the tracked edition. The First Edition of 4 February 2004 is an earlier edition, cited and not modeled here.</skos:definition>
+    <rdfs:label xml:lang="en">Namespaces in XML 1.1 recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#ScopeNamespace">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Either a namespace name or the explicit absence of one.</skos:definition>
+    <rdfs:label xml:lang="en">namespace slot</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#PrefixedNamespaceBinding">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not an XML attribute class. This edition's XML 1.1 module does not declare an attribute class, so this association is not a subclass of one.</rdfs:comment>
+    <cov:clauseNumber>6.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An association of one prefix with one namespace name. The name is an IRI reference and is not the empty string.</skos:definition>
+    <rdfs:label xml:lang="en">prefixed namespace binding</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A6"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#identifiedBy">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#XMLNamespace"/>
+    <skos:definition xml:lang="en">Relates a namespace to the one namespace name that identifies it.</skos:definition>
+    <rdfs:label xml:lang="en">identified by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#names">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11/2026-12-10/names"/>
+    <dc:title xml:lang="en">gUFO-Namespaces in XML 1.1 names</dc:title>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11/2026-12-09/names"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#documents"/>
+    <rdfs:comment xml:lang="en">Namespace, expanded name, prefix undeclaration, and namespace-well-formed document and element for Namespaces in XML 1.1 (Second Edition), 16 August 2006. Imports the XML 1.1 documents module. Does not import Namespaces in XML 1.0 or XML 1.0.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#DeclarationRecognition">
+    <rdfs:comment xml:lang="en">Event, then EventType. The processor is not this event.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a namespace declaration is recognized and its binding is applied. The processor that recognizes the declaration is not this event.</skos:definition>
+    <rdfs:label xml:lang="en">declaration recognition</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#RelativeNamespaceName">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Deprecation is not a prohibition.</rdfs:comment>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A namespace name written as a relative IRI reference. That spelling is deprecated, and the reference remains a namespace name.</skos:definition>
+    <rdfs:label xml:lang="en">relative namespace name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#ExpandedName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#hasExpandedName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#AbsentNamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#ScopeNamespace"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#hasNamespaceName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#hasDeclaredNamespaceName">
+    <cov:clauseNumber>6.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#PrefixedNamespaceBinding"/>
+    <skos:definition xml:lang="en">The namespace name a prefixed binding associates with a prefix. The name is not the empty string.</skos:definition>
+    <rdfs:label xml:lang="en">has declared namespace name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#Namespaces11Language">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a document and not a kind of object.</rdfs:comment>
+    <skos:definition xml:lang="en">The formal language this recommendation defines: qualified names, namespace bindings, and the namespace constraints. Namespaces in XML 1.0 is a different language.</skos:definition>
+    <rdfs:label xml:lang="en">Namespaces in XML 1.1 language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#hasLocalName">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#LocalName"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#ExpandedName"/>
+    <skos:definition xml:lang="en">The local-name part of an expanded name.</skos:definition>
+    <rdfs:label xml:lang="en">has local name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#AbsentNamespaceName">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The state in which a name is not in a namespace, so the namespace slot has no name. This state is not the empty string.</skos:definition>
+    <rdfs:label xml:lang="en">absent namespace name</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#LocalName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#hasLocalName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#EmptyString">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. The empty value of a prefix declaration is this sequence, and that declaration is a prefix undeclaration rather than a namespace name.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#AbsentNamespaceName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <rdfs:label xml:lang="en">empty string</rdfs:label>
+    <skos:definition xml:lang="en">The character sequence of length zero. It may occur as an IRI reference, and a namespace name is never this sequence.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceWellFormedDocument">
+    <rdfs:comment xml:lang="en">Object, then SubKind. The parent kind is the XML 1.1 document, a functional complex. A namespace-well-formed document is an XML 1.1 document, so it has one root element and it obeys the XML 1.1 character rules. It is not a subclass of the Namespaces in XML 1.0 document: that edition's namespace names are URI references, and it has no prefix undeclaration.</rdfs:comment>
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XML 1.1 document whose element and attribute names are qualified names, whose other name tokens are NCNames, and which satisfies the namespace constraints. It may contain a prefix undeclaration. A namespace name in it may be an IRI that is not a URI.</skos:definition>
+    <rdfs:label xml:lang="en">namespace-well-formed document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#Document"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#hasDeclaredNamespaceName"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#PrefixUndeclaration">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a namespace name and not a prefixed binding. Not every document has one. Namespaces in XML 1.0 has no class for this removal.</rdfs:comment>
+    <cov:clauseNumber>6.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The removal of a prefix's namespace association by a declaration whose value is the empty string. Within that scope the prefix has no namespace name. A later declaration may bind the prefix again.</skos:definition>
+    <rdfs:label xml:lang="en">prefix undeclaration</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#PrefixedNamespaceBinding"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#hasNamespaceName">
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#ScopeNamespace"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#ExpandedName"/>
+    <skos:definition xml:lang="en">The namespace slot of an expanded name: one namespace name, or the absence of one.</skos:definition>
+    <rdfs:label xml:lang="en">has namespace name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#LocalName">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The local part of a name, whether or not the name is in a namespace.</skos:definition>
+    <rdfs:label xml:lang="en">local name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#identifiedBy"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:unionOf rdf:nodeID="A2"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a second URI class. RFC 3986 and RFC 3987 are cited and not imported.</rdfs:comment>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The IRI reference that identifies a namespace. A relative IRI reference may still be a namespace name. The empty character sequence is never a namespace name.</skos:definition>
+    <rdfs:label xml:lang="en">namespace name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#UriNamespaceName">
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Not a second URI class and not an import of a URI ontology.</rdfs:comment>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A namespace name whose characters are a URI. Not every namespace name of this edition is in this class.</skos:definition>
+    <rdfs:label xml:lang="en">URI namespace name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceName"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns11#NamespaceWellFormedElement">
+    <rdfs:comment xml:lang="en">Object, then SubKind. The parent kind is the XML 1.1 element, a functional complex with exactly one element type. That axiom still holds. The expanded name is additional. The qualified-name grammar is a later production and is not a leaf of this claim.</rdfs:comment>
+    <cov:clauseNumber>7</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XML 1.1 element in a namespace-well-formed document. It has one element type, the uninterpreted name of its tags, and one expanded name. The expanded name is not that element type.</skos:definition>
+    <rdfs:label xml:lang="en">namespace-well-formed element</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xml11#Element"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
