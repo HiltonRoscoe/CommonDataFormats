@@ -1,0 +1,180 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:ttml2="https://hiltonroscoe.com/ns/gufo/ttml2#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#TtElement">
+    <cov:clauseNumber>8.1.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. The parent is ttml2:ContentElement.</rdfs:comment>
+    <skos:definition xml:lang="en">The tt element, the root element of a content document instance.</skos:definition>
+    <rdfs:label xml:lang="en">tt element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#ContentElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#ContentDocumentType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#IntermediateDocumentType">
+    <cov:clauseNumber>4.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. Also an instance of the document-type powertype. The ISD vocabulary is not a second language and is not a leaf of this claim.</rdfs:comment>
+    <skos:definition xml:lang="en">A document instance in the intermediate synchronic form. Its root is not the tt element of a content document.</skos:definition>
+    <rdfs:label xml:lang="en">intermediate document type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#DocumentInstance"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#AbstractDocumentType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#IntermediateDocumentType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#hasRootElement">
+    <cov:clauseNumber>8.1.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#ContentElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#DocumentInstance"/>
+    <skos:definition xml:lang="en">Relates a document instance to its root content element.</skos:definition>
+    <rdfs:label xml:lang="en">has root element</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:members rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#hasConcreteEncoding">
+    <cov:clauseNumber>A</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Not a relator. Not every element is the XML 1.0 encoding.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#ConcreteEncoding"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#ContentElement"/>
+    <skos:definition xml:lang="en">Relates a content element to the one concrete encoding of its document, when an encoding is given.</skos:definition>
+    <rdfs:label xml:lang="en">has concrete encoding</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#DocumentInstance">
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Kind. A functional complex. Not a subclass of xml1:Document. The XML document requires a document type and well-formedness that an infoset-only instance does not have.</rdfs:comment>
+    <skos:definition xml:lang="en">A TTML document instance: a collection of content elements that satisfies the reduced XML infoset of this Recommendation. A concrete XML 1.0 encoding is permitted and is not required.</skos:definition>
+    <rdfs:label xml:lang="en">document instance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#documents">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2/2026-12-09/documents"/>
+    <dc:title xml:lang="en">gUFO-Timed Text Markup Language 2 documents</dc:title>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2/2026-12-10/documents"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <rdfs:comment xml:lang="en">Document instances, content elements, document types, and concrete encodings. Not subclasses of the XML 1.0 element or document.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#infosetEncoding">
+    <rdfs:label xml:lang="en">infoset encoding</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#InfosetConcreteEncoding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#ProfileDocumentType">
+    <cov:clauseNumber>4.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then SubKind. Also an instance of the document-type powertype.</rdfs:comment>
+    <skos:definition xml:lang="en">A document instance that defines a processor profile. It is not a content document.</skos:definition>
+    <rdfs:label xml:lang="en">profile document type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#DocumentInstance"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#AbstractDocumentType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#ContentDocumentType">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#DocumentInstance"/>
+    <skos:definition xml:lang="en">A document instance whose root is a tt element and whose vocabulary is the content profile of this Recommendation.</skos:definition>
+    <cov:clauseNumber>4.1</cov:clauseNumber>
+    <rdfs:label xml:lang="en">content document type</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#AbstractDocumentType"/>
+    <rdfs:comment xml:lang="en">Object, then SubKind. Also an instance of the document-type powertype.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#AbstractDocumentType">
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Types, then Type. Not an endurant. Both punning facets are asserted on each specific type.</rdfs:comment>
+    <skos:definition xml:lang="en">A type of TTML document instances. A specific document type is an instance of this class and a subclass of document instance.</skos:definition>
+    <rdfs:label xml:lang="en">abstract document type</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#DocumentInstance"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#ContentElement">
+    <cov:clauseNumber>B.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Object, then Kind. A functional complex. Not a subclass of xml1:Element. The XML element axiom, exactly one element type and delimiting tags, is false for an infoset-only instance.</rdfs:comment>
+    <skos:definition xml:lang="en">An element information item of a TTML document instance. It is a node of the reduced infoset. It is not, by that fact, a tag-delimited XML 1.0 element.</skos:definition>
+    <rdfs:label xml:lang="en">content element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TtElement"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#hasRootElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#Xml10ConcreteEncoding">
+    <cov:clauseNumber>A</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A concrete encoding that is a well-formed XML 1.0 document. Appendix A recommends this encoding. It does not require it.</skos:definition>
+    <rdfs:label xml:lang="en">XML 1.0 concrete encoding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#ConcreteEncoding"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#ConcreteEncoding">
+    <cov:clauseNumber>A</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A way a document instance is serialized. The reduced infoset does not by itself choose an encoding.</skos:definition>
+    <rdfs:label xml:lang="en">concrete encoding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#xml10Encoding">
+    <owl:differentFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#infosetEncoding"/>
+    <rdfs:label xml:lang="en">XML 1.0 encoding</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#Xml10ConcreteEncoding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#InfosetConcreteEncoding">
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Abstract individual, then AbstractIndividualType. Disjoint with the XML 1.0 encoding.</rdfs:comment>
+    <skos:definition xml:lang="en">A concrete encoding that supplies the reduced infoset and is not a well-formed XML 1.0 document.</skos:definition>
+    <rdfs:label xml:lang="en">infoset concrete encoding</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#Xml10ConcreteEncoding"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#ConcreteEncoding"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#ProfileDocumentType"/>
+  </rdf:Description>
+</rdf:RDF>

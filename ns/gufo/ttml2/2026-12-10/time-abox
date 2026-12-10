@@ -1,0 +1,53 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:ttml2="https://hiltonroscoe.com/ns/gufo/ttml2#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xsddt="https://hiltonroscoe.com/ns/gufo/xsddt#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#sampleClock">
+    <xsddt:hasDatatype rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#duration"/>
+    <rdfs:label xml:lang="en">sample clock coordinate</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#ClockCoordinate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#sampleTiming">
+    <ttml2:measuresCoordinate rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#sampleOffset"/>
+    <ttml2:hasTimeLexical>1s</ttml2:hasTimeLexical>
+    <ttml2:inheresInTimed rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#sampleTt"/>
+    <rdfs:label xml:lang="en">sample timing magnitude</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#TimingMagnitude"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#sampleWallclockExpression">
+    <ttml2:denotesCoordinate rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#sampleWallclock"/>
+    <ttml2:hasTimeBase rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#clockTimeBase"/>
+    <rdfs:label xml:lang="en">sample wallclock expression</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#WallclockTimeExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#sampleOffsetExpression">
+    <ttml2:denotesCoordinate rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#sampleOffset"/>
+    <ttml2:hasTimeBase rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#mediaTimeBase"/>
+    <rdfs:label xml:lang="en">sample offset expression</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#OffsetTimeExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#sampleOffset">
+    <xsddt:hasDatatype rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#duration"/>
+    <rdfs:label xml:lang="en">sample offset coordinate</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#OffsetCoordinate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#time-abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2/2026-12-09/time-abox"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2/2026-12-10/time-abox"/>
+    <rdfs:comment xml:lang="en">An offset expression denotes a duration coordinate. The timing magnitude of the sample element carries the lexical form.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Timed Text Markup Language 2 time examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#time"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/ttml2#sampleWallclock">
+    <xsddt:hasDatatype rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#dateTime"/>
+    <rdfs:label xml:lang="en">sample wallclock coordinate</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/ttml2#WallclockCoordinate"/>
+  </rdf:Description>
+</rdf:RDF>
