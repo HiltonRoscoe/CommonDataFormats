@@ -1,0 +1,774 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:xlink="https://hiltonroscoe.com/ns/gufo/xlink#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:iri="https://hiltonroscoe.com/ns/gufo/iri#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlbase#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#showNew"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#linking">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink/2026-12-09/linking"/>
+    <rdfs:comment xml:lang="en">
+        Phase 2. Particular, then stereotype, for every class in this module.
+        XLinkLanguage, XLinkNamespace, Arc and its three directions, and the
+        keyword classes: abstract individual, then gufo:AbstractIndividualType.
+        MarkupConformance, FullConformance, SimpleConformance: abstract
+        individual, then gufo:AbstractIndividualType, under markup:Constraint.
+        Link: relator, then gufo:Kind. SimpleLink and ExtendedLink: relator,
+        then gufo:SubKind. Hyperlink: relator, then gufo:Role.
+        ParticipatingResource, XLinkElement, XLinkAttribute: object or mode,
+        then gufo:Category. The particulars are the kinds below them.
+        LinkingElement, ResourceElement, LocatorElement, ArcElement,
+        TitleElement, and XLinkDocument: object, then gufo:SubKind, under
+        the imported XML Base element or document. SimpleLinkingElement and
+        ExtendedLinkingElement: object, then gufo:SubKind.
+        Linkbase: object, then gufo:Role.
+        RemoteResource and XLinkApplication: object, then gufo:Kind, directly
+        under gufo:Object, because no finer gUFO class applies.
+        The attribute classes: intrinsic mode, then gufo:Kind, under
+        gufo:IntrinsicMode. Traversal: event, then gufo:EventType.
+        No class in this module is a quality.
+    </rdfs:comment>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink/2026-12-10/linking"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">XLink constructs</rdfs:label>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#base-uri"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#XLinkAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode, from the kinds that specialize this category. Stereotype: gufo:Category. Not a subclass of the XML attribute class. ontology/alignment.ttl states markup:alignsWith. This category is not a quality and not a URI.</rdfs:comment>
+    <cov:clauseNumber>5.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An attribute in the XLink namespace. The kinds of attribute are below.</skos:definition>
+    <rdfs:label xml:lang="en">XLink attribute</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Category"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#actuateOnRequest"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#actuateNone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#hasRole">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#RoleAttribute"/>
+    <skos:definition xml:lang="en">Relates a role attribute to the IRI that is its value.</skos:definition>
+    <rdfs:label xml:lang="en">has role</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ParticipatingResource"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#typeSimple"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#ExtendedLinkingElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind.</rdfs:comment>
+    <cov:clauseNumber>5.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that spells an extended link. Local resources of that link are child elements, not this element.</skos:definition>
+    <rdfs:label xml:lang="en">extended linking element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#LinkingElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:oneOf rdf:nodeID="A9"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#startsFrom">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ParticipatingResource"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Traversal"/>
+    <skos:definition xml:lang="en">Relates a traversal to its starting resource.</skos:definition>
+    <rdfs:label xml:lang="en">starts from</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#LabelAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>5.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute that names a resource so an arc can refer to it.</skos:definition>
+    <rdfs:label xml:lang="en">label attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkAttribute"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#OutboundArc">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A simple link has only this direction.</rdfs:comment>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An arc from a local resource to a remote resource.</skos:definition>
+    <rdfs:label xml:lang="en">outbound arc</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ThirdPartyArc"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#InboundArc"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Arc"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#MarkupConformance">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The constraint a document meets when its XLink attributes and elements follow this recommendation.</skos:definition>
+    <rdfs:label xml:lang="en">markup conformance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#ActuateKeyword">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5.6.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">One of the four values of the actuate attribute.</skos:definition>
+    <rdfs:label xml:lang="en">actuate keyword</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A10"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#actuateOnLoad"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#FromAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>5.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute that names the starting resource of an arc.</skos:definition>
+    <rdfs:label xml:lang="en">from attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkAttribute"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#actuateOther">
+    <rdfs:label xml:lang="en">other</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ActuateKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#typeExtended">
+    <rdfs:label xml:lang="en">extended</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#TypeKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#typeResource"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#TypeKeyword">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>5.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">One of the seven values of the type attribute.</skos:definition>
+    <rdfs:label xml:lang="en">type keyword</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A15"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#showOther">
+    <rdfs:label xml:lang="en">other</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ShowKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#typeNone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#ThirdPartyArc">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An arc whose starting resource and ending resource are both remote.</skos:definition>
+    <rdfs:label xml:lang="en">third-party arc</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Arc"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ParticipatingResource"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#actuateNone">
+    <rdfs:label xml:lang="en">none</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ActuateKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#actuateNone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#typeLocator">
+    <rdfs:label xml:lang="en">locator</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#TypeKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#RoleAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. When the value is an IRI, it is an individual of iri:IRI. This class is not a URI class.</rdfs:comment>
+    <cov:clauseNumber>5.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute that states the property of a resource.</skos:definition>
+    <rdfs:label xml:lang="en">role attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkAttribute"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#linkbaseArcRole">
+    <rdfs:comment xml:lang="en">The arc-role IRI used to locate a linkbase. The individual is iri:IRI. This ontology does not declare an IRI class.</rdfs:comment>
+    <rdfs:label xml:lang="en">linkbase arc role</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#LinkingElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The kind is xmlbase:XmlElement. xlink:spells relates the element to the relator. gufo:mediates runs from the relator to the resources, not from the element.</rdfs:comment>
+    <cov:clauseNumber>5.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that spells a link. The element is not the link.</skos:definition>
+    <rdfs:label xml:lang="en">linking element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Link"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#showEmbed"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#typeResource"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#Arc">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The information that states how to traverse one pair of resources. It is not the traversal.</skos:definition>
+    <rdfs:label xml:lang="en">arc</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Traversal"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <owl:distinctMembers rdf:nodeID="A24"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#follows">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Arc"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Traversal"/>
+    <skos:definition xml:lang="en">Relates a traversal to the arc that states it.</skos:definition>
+    <rdfs:label xml:lang="en">follows</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#typeExtended"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#RemoteResource"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#showReplace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#Traversal">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The arc is not this event. The cited HyTime edition is not ISO/IEC 10744:1997, so this class is not a subclass of the HyTime traversal. ontology/alignment.ttl states markup:alignsWith.</rdfs:comment>
+    <cov:clauseNumber>2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a starting resource is followed to an ending resource along an arc.</skos:definition>
+    <rdfs:label xml:lang="en">traversal</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#showEmbed">
+    <rdfs:label xml:lang="en">embed</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ShowKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#showEmbed"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#SimpleLinkingElement"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#actuateOnRequest"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#ToAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>5.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute that names the ending resource of an arc.</skos:definition>
+    <rdfs:label xml:lang="en">to attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkAttribute"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#showNone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#FullConformance">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>3.3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The constraint an application meets when it handles extended links as well as simple links.</skos:definition>
+    <rdfs:label xml:lang="en">full conformance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#MarkupConformance"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#showNone">
+    <rdfs:label xml:lang="en">none</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ShowKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#ExtendedLink">
+    <rdfs:comment xml:lang="en">Particular: relator. Stereotype: gufo:SubKind.</rdfs:comment>
+    <cov:clauseNumber>5.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A link among any number of participating resources, at least two. It is not a simple link.</skos:definition>
+    <rdfs:label xml:lang="en">extended link</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Link"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#XLinkApplication">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. No finer gUFO class applies: an application is not a functional complex, a collection, or a quantity. Traversal is a separate event.</rdfs:comment>
+    <cov:clauseNumber>3.3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A processor that recognizes XLink markup.</skos:definition>
+    <rdfs:label xml:lang="en">XLink application</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#XLinkDocument">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The kind is xmlbase:XmlDocument. The cited XML edition is not 26 November 2008, so this class is not a subclass of the XML document class. ontology/alignment.ttl states markup:alignsWith for that edition. The base URI quality is xmlbase:BaseUri. This class is not that quality.</rdfs:comment>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document that contains XLink elements.</skos:definition>
+    <rdfs:label xml:lang="en">XLink document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#spells">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Link"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#LinkingElement"/>
+    <skos:definition xml:lang="en">Relates a linking element to the link relator that element spells.</skos:definition>
+    <rdfs:label xml:lang="en">spells</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#RemoteResource">
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ParticipatingResource"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#SimpleLinkingElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ResourceElement"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. No finer gUFO class applies: a remote resource may be a service, a query result, or a program, so it is not always a functional complex, a collection, or a quantity. The address is an IRI reference. This class is not a URI.</rdfs:comment>
+    <skos:definition xml:lang="en">A participating resource addressed by an IRI reference, including a resource in the same document as the link.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#LocatorElement"/>
+    <rdfs:label xml:lang="en">remote resource</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#typeTitle">
+    <rdfs:label xml:lang="en">title</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#TypeKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:nodeID="A32"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#showOther"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#LocatorElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The kind is xmlbase:XmlElement.</rdfs:comment>
+    <cov:clauseNumber>5.1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that addresses one remote resource. The element is not that resource.</skos:definition>
+    <rdfs:label xml:lang="en">locator element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#typeLocator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#XLinkNamespace">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. This class is not a URI and not a base URI. The cited Namespaces edition is not the modeled Third Edition of 8 December 2009, so this class is not a subclass of the namespace class. ontology/alignment.ttl states markup:alignsWith.</rdfs:comment>
+    <cov:clauseNumber>5.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">The namespace whose local names are the XLink attributes. The namespace name is the characters http://www.w3.org/1999/xlink.</skos:definition>
+    <rdfs:label xml:lang="en">XLink namespace</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#hasHref">
+    <rdfs:comment xml:lang="en">The value is an individual of iri:IRI. This property does not declare an IRI class or a URI class.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#HrefAttribute"/>
+    <skos:definition xml:lang="en">Relates an href attribute to the IRI that is its value.</skos:definition>
+    <rdfs:label xml:lang="en">has href</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#OutboundArc"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#hasArc"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#actuateOther"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#OutboundArc"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#hasArc"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#showReplace">
+    <rdfs:label xml:lang="en">replace</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ShowKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#endsAt">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ParticipatingResource"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Traversal"/>
+    <skos:definition xml:lang="en">Relates a traversal to its ending resource.</skos:definition>
+    <rdfs:label xml:lang="en">ends at</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A36">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#showNone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#ShowKeyword">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. show none is not type none.</rdfs:comment>
+    <cov:clauseNumber>5.6.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">One of the five values of the show attribute.</skos:definition>
+    <rdfs:label xml:lang="en">show keyword</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="A8"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A37"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#typeTitle"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#ResourceElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The kind is xmlbase:XmlElement. It is not the extended linking element and not a remote resource.</rdfs:comment>
+    <cov:clauseNumber>5.1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A local resource of an extended link, written as a child element.</skos:definition>
+    <rdfs:label xml:lang="en">resource element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ParticipatingResource"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#TitleElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The kind is xmlbase:XmlElement. It is not a participating resource.</rdfs:comment>
+    <cov:clauseNumber>5.1.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that gives a title for an extended link, a locator, or an arc.</skos:definition>
+    <rdfs:label xml:lang="en">title element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#SimpleLinkingElement">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The kind is xmlbase:XmlElement. Being a participating resource is the category, not a second kind.</rdfs:comment>
+    <cov:clauseNumber>5.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The local resource of a simple link. The element itself is that resource, and it spells the simple link.</skos:definition>
+    <rdfs:label xml:lang="en">simple linking element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ResourceElement"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ParticipatingResource"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#LinkingElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#Linkbase">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Role. The document plays the role. The special arc-role value is xlink:linkbaseArcRole, an individual of iri:IRI, not a class and not this role.</rdfs:comment>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document whose purpose is to hold inbound and third-party links.</skos:definition>
+    <rdfs:label xml:lang="en">linkbase</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#ArcroleAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. When the value is an IRI, it is an individual of iri:IRI. This class is not a URI class.</rdfs:comment>
+    <cov:clauseNumber>5.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute that states the property of an arc.</skos:definition>
+    <rdfs:label xml:lang="en">arcrole attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkAttribute"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#typeTitle"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#InboundArc">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An arc from a remote resource to a local resource.</skos:definition>
+    <rdfs:label xml:lang="en">inbound arc</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ThirdPartyArc"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Arc"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A36"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#showOther"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#XLinkLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The recommendation that states the rules is an object. This class is the rule-set.</rdfs:comment>
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set that recognizes linking elements, their attributes, and the links those elements spell.</skos:definition>
+    <rdfs:label xml:lang="en">XLink language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#showReplace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#typeNone">
+    <rdfs:label xml:lang="en">none</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#TypeKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#actuateOnLoad">
+    <rdfs:label xml:lang="en">onLoad</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ActuateKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#typeSimple">
+    <rdfs:label xml:lang="en">simple</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#TypeKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#typeArc">
+    <rdfs:label xml:lang="en">arc</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#TypeKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#ActuateAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The traversal itself is xlink:Traversal.</rdfs:comment>
+    <cov:clauseNumber>5.6.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute that states when a traversal happens.</skos:definition>
+    <rdfs:label xml:lang="en">actuate attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkAttribute"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A39">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#actuateOnLoad"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#actuateOther"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#typeSimple"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#TitleAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>5.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute that gives a human-readable title.</skos:definition>
+    <rdfs:label xml:lang="en">title attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkAttribute"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#hasArcrole">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/iri#IRI"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ArcroleAttribute"/>
+    <skos:definition xml:lang="en">Relates an arcrole attribute to the IRI that is its value.</skos:definition>
+    <rdfs:label xml:lang="en">has arcrole</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#Hyperlink">
+    <rdfs:comment xml:lang="en">Particular: relator. Stereotype: gufo:Role. The role is the link. It is not the element.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A link intended primarily for a human user.</skos:definition>
+    <rdfs:label xml:lang="en">hyperlink</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Link"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A37">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#typeNone"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:nodeID="A41"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#typeLocator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#ParticipatingResource">
+    <rdfs:comment xml:lang="en">Particular: object, from the kinds that specialize this category. Stereotype: gufo:Category.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A resource that takes part in a link. The kinds of participating resource are below. This class supplies no identity of its own.</skos:definition>
+    <rdfs:label xml:lang="en">participating resource</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Category"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:oneOf rdf:nodeID="A39"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#typeExtended"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#typeResource">
+    <rdfs:label xml:lang="en">resource</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#TypeKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#hasKeyword">
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkAttribute"/>
+    <skos:definition xml:lang="en">Relates an XLink attribute to a keyword that is its value.</skos:definition>
+    <rdfs:label xml:lang="en">has keyword</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#XLinkElement">
+    <rdfs:comment xml:lang="en">Particular: object, from the kinds that specialize this category. Stereotype: gufo:Category. The cited XML edition is the undated latest Fifth Edition of 2008, not 26 November 2008, so this class is not a subclass of the XML element class. ontology/alignment.ttl states markup:alignsWith.</rdfs:comment>
+    <cov:clauseNumber>5.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element that carries XLink attributes. The kinds of element are below.</skos:definition>
+    <rdfs:label xml:lang="en">XLink element</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Category"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#typeArc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A38"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#showNew"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <owl:oneOf rdf:nodeID="A6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#ArcElement">
+    <cov:clauseNumber>5.1.3</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <skos:definition xml:lang="en">An element that indicates one arc. The element is not the arc and not the traversal.</skos:definition>
+    <rdfs:label xml:lang="en">arc element</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Traversal"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The kind is xmlbase:XmlElement.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlbase#XmlElement"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Arc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#ShowAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>5.6.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute that states how to present an ending resource.</skos:definition>
+    <rdfs:label xml:lang="en">show attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkAttribute"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#TypeAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>5.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute that states which XLink element type an element has.</skos:definition>
+    <rdfs:label xml:lang="en">type attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkAttribute"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#showNew">
+    <rdfs:label xml:lang="en">new</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ShowKeyword"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#hasArc">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Arc"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Link"/>
+    <skos:definition xml:lang="en">Relates a link to an arc that states one traversal of that link.</skos:definition>
+    <rdfs:label xml:lang="en">has arc</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#HrefAttribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. When the value is an IRI, it is an individual of iri:IRI. This class is not that individual and is not a URI class. The base URI used to resolve a reference is xmlbase:BaseUri, which this ontology does not redeclare.</rdfs:comment>
+    <cov:clauseNumber>5.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">The attribute that carries the IRI reference of a remote resource.</skos:definition>
+    <rdfs:label xml:lang="en">href attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#XLinkAttribute"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#SimpleConformance">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Simple conformance is not full conformance.</rdfs:comment>
+    <cov:clauseNumber>3.3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The constraint an application meets when it handles simple links and need not handle extended links.</skos:definition>
+    <rdfs:label xml:lang="en">simple conformance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#MarkupConformance"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#SimpleLink">
+    <rdfs:subClassOf rdf:nodeID="A35"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Link"/>
+    <rdfs:label xml:lang="en">simple link</rdfs:label>
+    <skos:definition xml:lang="en">A link of exactly two participating resources, one the simple linking element and one remote, with only an outbound arc. It is shorthand for one extended link and is not the same class.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A27"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ExtendedLink"/>
+    <rdfs:subClassOf rdf:nodeID="A34"/>
+    <rdfs:comment xml:lang="en">Particular: relator. Stereotype: gufo:SubKind.</rdfs:comment>
+    <cov:clauseNumber>5.2</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:nodeID="A30"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#typeArc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#indicatesArc">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#Arc"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ArcElement"/>
+    <skos:definition xml:lang="en">Relates an arc element to the arc that element indicates.</skos:definition>
+    <rdfs:label xml:lang="en">indicates arc</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#Link">
+    <rdfs:comment xml:lang="en">Particular: relator. Stereotype: gufo:Kind. It mediates two or more participating resources. As in HyTime, the link element is an object that has this relator. The cited HyTime edition is 1992, not ISO/IEC 10744:1997, so this class is not a subclass of the HyTime relator. ontology/alignment.ttl states markup:alignsWith.</rdfs:comment>
+    <cov:clauseNumber>2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An explicit relationship between resources. The linking element spells the relationship and is not the relationship.</skos:definition>
+    <rdfs:label xml:lang="en">link</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A17"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xlink#actuateOnRequest">
+    <rdfs:label xml:lang="en">onRequest</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xlink#ActuateKeyword"/>
+  </rdf:Description>
+</rdf:RDF>
