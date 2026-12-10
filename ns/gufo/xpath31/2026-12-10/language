@@ -1,0 +1,1227 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:xdm="https://hiltonroscoe.com/ns/gufo/xdm#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xpath31="https://hiltonroscoe.com/ns/gufo/xpath31#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xsddt="https://hiltonroscoe.com/ns/gufo/xsddt#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#ForExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticAnalysis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#StaticTypingFeature">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The feature inheres in the processor. It may be in effect together with compatibility mode. It is not a language.</rdfs:comment>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor reports type errors during static analysis.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#XPath31Language"/>
+    <rdfs:label xml:lang="en">static typing feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <cov:clauseNumber>4.1</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#childAxis">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Axis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#XPath31Recommendation">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. A recommendation is a normative publication. It is not the evaluation of an expression.</rdfs:comment>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The W3C Recommendation that states XPath 3.1, dated 21 March 2017.</skos:definition>
+    <rdfs:label xml:lang="en">XPath 3.1 recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#StaticContext">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Focus"/>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:label xml:lang="en">static context</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#CompatibilityMode"/>
+    <skos:definition xml:lang="en">The information available while an expression is analyzed, before it is evaluated.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticBaseUri"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicContext"/>
+    <cov:clauseNumber>2.1.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Components include compatibility mode, in-scope names, the static base URI, and known function signatures. This class was not a class of the data model.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The sequence is xdm:Sequence. Comma and range do not declare a second sequence class.</rdfs:comment>
+    <cov:clauseNumber>3.4.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that builds a sequence by concatenation or by the range operator.</skos:definition>
+    <rdfs:label xml:lang="en">sequence expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PathExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#QuantifiedExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#descendantAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#Atomization">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The typed value of a node stays the XDM accessor. A function item has no typed value, and atomizing one raises a type error.</rdfs:comment>
+    <cov:clauseNumber>2.4.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a processor replaces each item of a sequence by the atomic values of its typed value.</skos:definition>
+    <rdfs:label xml:lang="en">atomization</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#hasAnalysisContext">
+    <cov:clauseNumber>2.1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a static analysis to the static context it uses.</skos:definition>
+    <rdfs:label xml:lang="en">has analysis context</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticContext"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticAnalysis"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#XPathProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#FunctionCall">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The callable body stays with the function library. This class is the call, not the function item.</rdfs:comment>
+    <cov:clauseNumber>3.1.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A primary expression that names a function and supplies an argument sequence.</skos:definition>
+    <rdfs:label xml:lang="en">static function call</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PrimaryExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#CastableExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The target type stays in the datatype ontology.</rdfs:comment>
+    <cov:clauseNumber>3.14.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that is true when a cast to a target atomic type would succeed.</skos:definition>
+    <rdfs:label xml:lang="en">castable expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceTypeExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#followingSiblingAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#GeneralComparison">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Existential quantification over the pairs is not a second quantifier class.</rdfs:comment>
+    <cov:clauseNumber>3.7.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A comparison that is true when any pair of atomic values from the two operand sequences satisfies the corresponding value comparison.</skos:definition>
+    <rdfs:label xml:lang="en">general comparison</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#ComparisonExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#precedingAxis">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Axis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#ConditionalExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#NamedFunctionReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#precedingSiblingAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#InstanceOfExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Matching is a judgement. It is not an rdfs:subClassOf axiom.</rdfs:comment>
+    <cov:clauseNumber>3.14.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that is true when a value matches a sequence type.</skos:definition>
+    <rdfs:label xml:lang="en">instance of expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceTypeExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#contextSize">
+    <cov:clauseNumber>2.1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a focus to the number of items in the sequence being processed.</skos:definition>
+    <rdfs:label xml:lang="en">context size</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Focus"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#hasFunction">
+    <cov:clauseNumber>3.1.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a call or a function reference to the function item it uses. The call is not the function item.</skos:definition>
+    <rdfs:label xml:lang="en">has function</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#FunctionItem"/>
+    <rdfs:domain rdf:nodeID="A17"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#namespaceAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#CastExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The cast table is not an OWL axiom. The target type stays in the datatype ontology.</rdfs:comment>
+    <cov:clauseNumber>3.14.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that converts an atomic value to a target atomic type.</skos:definition>
+    <rdfs:label xml:lang="en">cast expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceTypeExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#InlineFunctionExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#absoluteUri">
+    <cov:clauseNumber>2.4.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a static base URI component to the absolute URI literal it carries. This is not a second URI class.</skos:definition>
+    <rdfs:label xml:lang="en">absolute URI</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticBaseUri"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticError"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Step"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#CompatibilityMode">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicContext"/>
+    <cov:clauseNumber>2.1.1</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The mode inheres in the processor. The static context refers to the mode and is not its bearer. The mode is not a language and not a subclass of the 1999 language.</rdfs:comment>
+    <rdfs:label xml:lang="en">XPath 1.0 compatibility mode</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticContext"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:nodeID="A23"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#XPath31Language"/>
+    <skos:definition xml:lang="en">An intrinsic mode of a processor. It is in effect when the processor applies the backward-compatibility rules.</skos:definition>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#StaticBaseUri">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. It is a component of an abstract static context. It is not a quality, and it does not inhere in a document or an element. Alignment with the XML Base quality is in the alignment module.</rdfs:comment>
+    <cov:clauseNumber>2.1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The absolute URI a static context uses to resolve a relative URI reference.</skos:definition>
+    <rdfs:label xml:lang="en">static base URI</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#LetExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:nodeID="A25"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#attributeAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#ArrowExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The function call is a separate expression.</rdfs:comment>
+    <cov:clauseNumber>3.16</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that supplies a left-hand sequence as the first argument of a following function.</skos:definition>
+    <rdfs:label xml:lang="en">arrow expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PostfixExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#StaticAnalysis">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The expression is not the event. A static error is a situation, not this event.</rdfs:comment>
+    <cov:clauseNumber>2.2.3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a processor analyzes one expression against one static context.</skos:definition>
+    <rdfs:label xml:lang="en">static analysis</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#analyzes">
+    <cov:clauseNumber>2.2.3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a static analysis to the expression it analyzes.</skos:definition>
+    <rdfs:label xml:lang="en">analyzes</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticAnalysis"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#followingAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SimpleMapExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#ContextItemExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The context item is an XDM item. A missing focus is a dynamic error.</rdfs:comment>
+    <cov:clauseNumber>3.1.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">The primary expression written as a dot. It yields the context item of the focus.</skos:definition>
+    <rdfs:label xml:lang="en">context item expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PrimaryExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#ComparisonExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The three comparison forms are subclasses and are not one operator.</rdfs:comment>
+    <cov:clauseNumber>3.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that compares values, general sequences, or nodes.</skos:definition>
+    <rdfs:label xml:lang="en">comparison expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#SimpleMapExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The operator is not a path step and not an XDM map.</rdfs:comment>
+    <cov:clauseNumber>3.15</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that evaluates a right-hand expression once for each item of a left-hand sequence and concatenates the results.</skos:definition>
+    <rdfs:label xml:lang="en">simple map expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#NodeTest">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The node is an XDM node. The test is not the node.</rdfs:comment>
+    <cov:clauseNumber>3.3.2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A test that a step applies to a node. It is a name test or a kind test.</skos:definition>
+    <rdfs:label xml:lang="en">node test</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Atomization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#hasNodeTest">
+    <cov:clauseNumber>3.3.2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an axis step to the node test it applies.</skos:definition>
+    <rdfs:label xml:lang="en">has node test</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#NodeTest"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Step"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#precedingSiblingAxis">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Axis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicError"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#LogicalExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The effective boolean value table is not a class hierarchy.</rdfs:comment>
+    <cov:clauseNumber>3.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that applies and or or to the effective boolean values of its operands.</skos:definition>
+    <rdfs:label xml:lang="en">logical expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#Expression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The value is an XDM sequence, which may contain nodes, atomic values, function items, maps, and arrays. This class is not an element and not a node-set.</rdfs:comment>
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">An XPath 3.1 expression. Its value is one sequence.</skos:definition>
+    <rdfs:label xml:lang="en">expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#TypeError">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. Under the static typing feature, a type error may be reported during static analysis. The error situation is still a dynamic error.</rdfs:comment>
+    <cov:clauseNumber>2.3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A dynamic error raised when the type of a value is not the type the expression requires.</skos:definition>
+    <rdfs:label xml:lang="en">type error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicError"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#hasBinding">
+    <cov:clauseNumber>3.9</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a for expression or a let expression to a variable binding.</skos:definition>
+    <rdfs:label xml:lang="en">has binding</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#VariableBinding"/>
+    <rdfs:domain rdf:nodeID="A32"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#PostfixExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The left-hand expression is a separate individual.</rdfs:comment>
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that applies a predicate or a dynamic call to a left-hand expression.</skos:definition>
+    <rdfs:label xml:lang="en">postfix expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#KindTest">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Schema element tests and schema attribute tests are this class. They do not import a structures ontology.</rdfs:comment>
+    <cov:clauseNumber>3.3.2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A node test that matches a node by kind, including element, attribute, document, text, comment, and processing-instruction tests.</skos:definition>
+    <rdfs:label xml:lang="en">kind test</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#NodeTest"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Evaluation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#StaticError">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicError"/>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. A static error is a violation. Error codes are a registry, not one class per code.</rdfs:comment>
+    <cov:clauseNumber>2.3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which static analysis of an expression fails.</skos:definition>
+    <rdfs:label xml:lang="en">static error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#UriLiteral">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The characters are a literal. Resolution against a base URI is a separate event.</rdfs:comment>
+    <cov:clauseNumber>2.4.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">A literal that denotes a URI reference, including a braced URI literal.</skos:definition>
+    <rdfs:label xml:lang="en">URI literal</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Literal"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#attributeAxis">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Axis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#ancestorAxis">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Axis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A34"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#selfAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#Axis">
+    <owl:equivalentClass rdf:nodeID="A35"/>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A host may implement a subset. The subset is not a second class. The namespace axis is one of the thirteen.</rdfs:comment>
+    <cov:clauseNumber>3.3.2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">One of the thirteen axes the recommendation defines for walking from a context node.</skos:definition>
+    <rdfs:label xml:lang="en">axis</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A36">
+    <rdf:rest rdf:nodeID="A37"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticAnalysis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#StringConcatenationExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Atomization of the operands is a separate event.</rdfs:comment>
+    <cov:clauseNumber>3.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that concatenates the string values of its operands.</skos:definition>
+    <rdfs:label xml:lang="en">string concatenation expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <owl:unionOf rdf:nodeID="A38"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#raisedFor">
+    <cov:clauseNumber>2.3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a static error or a dynamic error to the expression it concerns. The expression is an abstract individual, so this property is not markup:violationSubject, whose range is an endurant.</skos:definition>
+    <rdfs:label xml:lang="en">raised for</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdfs:domain rdf:nodeID="A39"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceTypeExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#RelativeUriResolution"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#resolvesAgainst">
+    <cov:clauseNumber>2.4.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a relative URI resolution to the static base URI it expands against.</skos:definition>
+    <rdfs:label xml:lang="en">resolves against</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticBaseUri"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#RelativeUriResolution"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <rdf:rest rdf:nodeID="A41"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#descendantOrSelfAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#HostLanguage">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The host is not XPath 3.1.</rdfs:comment>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A formal language that embeds XPath 3.1 and supplies the static context and the dynamic context.</skos:definition>
+    <rdfs:label xml:lang="en">host language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#NodeCombination">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The operands and the result are XDM sequences of nodes. Duplicates are removed by node identity, which is not a node-set class.</rdfs:comment>
+    <cov:clauseNumber>3.4.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that combines two node sequences by union, intersection, or difference.</skos:definition>
+    <rdfs:label xml:lang="en">node combination</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#language">
+    <dc:title xml:lang="en">gUFO XPath 3.1 language</dc:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31/2026-12-09/language"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#values"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31/2026-12-10/language"/>
+    <rdfs:comment xml:lang="en">Expressions, the static context, the dynamic context, compatibility mode, and evaluation. Sequences and nodes are the XDM classes. Datatypes and atomic values stay in the values module.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#hasStaticContext">
+    <cov:clauseNumber>2.1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a dynamic context to the static context whose components it includes.</skos:definition>
+    <rdfs:label xml:lang="en">has static context</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticContext"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#NameTest">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#KindTest"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The expanded name is xdm:ExpandedQName.</rdfs:comment>
+    <cov:clauseNumber>3.3.2.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A node test that matches a node by its expanded name or by a wildcard.</skos:definition>
+    <rdfs:label xml:lang="en">name test</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#NodeTest"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A39">
+    <owl:unionOf rdf:nodeID="A20"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceType">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Stereotype: gufo:Type. item tests, function tests, map tests, and array tests are sequence types and are not schema datatypes. This class is not a datatype class. xs:untyped and xs:untypedAtomic stay in the data model.</rdfs:comment>
+    <cov:clauseNumber>2.5.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A type of sequence. It categorizes sequences. It is not itself a sequence.</skos:definition>
+    <rdfs:label xml:lang="en">sequence type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#ArrayConstructor">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The array is xdm:ArrayItem. This class is the constructor, not the array.</rdfs:comment>
+    <cov:clauseNumber>3.11.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A primary expression that builds an array from members.</skos:definition>
+    <rdfs:label xml:lang="en">array constructor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PrimaryExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Atomization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#selfAxis">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Axis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#followingAxis">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Axis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicFunctionCall">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The function item is xdm:FunctionItem.</rdfs:comment>
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A postfix expression that calls the function item yielded by its left-hand expression.</skos:definition>
+    <rdfs:label xml:lang="en">dynamic function call</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PostfixExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#FilterExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The predicate is not the filtered sequence.</rdfs:comment>
+    <cov:clauseNumber>3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A postfix expression that keeps the items of a sequence for which a predicate holds.</skos:definition>
+    <rdfs:label xml:lang="en">filter expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PostfixExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#followingSiblingAxis">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Axis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#ValueComparison">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Each operand is atomized. The comparison function stays in the function library.</rdfs:comment>
+    <cov:clauseNumber>3.7.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A comparison of two singleton atomic values.</skos:definition>
+    <rdfs:label xml:lang="en">value comparison</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#ComparisonExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#ancestorOrSelfAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#boundNamespace">
+    <cov:clauseNumber>2.1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a statically known namespace to the namespace name it binds.</skos:definition>
+    <rdfs:label xml:lang="en">bound namespace</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticallyKnownNamespace"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#hasDynamicContext">
+    <cov:clauseNumber>2.1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an evaluation to the dynamic context it uses.</skos:definition>
+    <rdfs:label xml:lang="en">has dynamic context</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicContext"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Evaluation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#hasPredicate">
+    <cov:clauseNumber>3.3.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an axis step to a predicate attached to it.</skos:definition>
+    <rdfs:label xml:lang="en">has predicate</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Predicate"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Step"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A42">
+    <owl:members rdf:nodeID="A36"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#RelativeUriResolution">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. During analysis the base is the static base URI. During evaluation the base depends on the expression. The expansion is not a second URI class.</rdfs:comment>
+    <cov:clauseNumber>2.4.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a processor expands a relative URI reference against a base URI.</skos:definition>
+    <rdfs:label xml:lang="en">relative URI resolution</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#Focus">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The context item is an XDM item. When that item is a node it is the context node, which is not a second class.</rdfs:comment>
+    <cov:clauseNumber>2.1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The context item, the context position, and the context size of an evaluation.</skos:definition>
+    <rdfs:label xml:lang="en">focus</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#XPathProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#LetExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The binding is a variable binding.</rdfs:comment>
+    <cov:clauseNumber>3.10</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that binds a variable to one sequence and evaluates a return expression once.</skos:definition>
+    <rdfs:label xml:lang="en">let expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <owl:unionOf rdf:nodeID="A2"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceTypeExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The sequence type is a powertype. It is not a schema datatype.</rdfs:comment>
+    <cov:clauseNumber>3.14</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that tests, casts, or treats a value against a sequence type.</skos:definition>
+    <rdfs:label xml:lang="en">sequence type expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#Literal">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The atomic value is xsddt:AtomicValue. This class does not declare a datatype.</rdfs:comment>
+    <cov:clauseNumber>3.1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A primary expression whose value is a constant atomic value or a constant sequence of atomic values.</skos:definition>
+    <rdfs:label xml:lang="en">literal</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PrimaryExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#StaticallyKnownNamespace">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The cited Namespaces editions are not the modeled editions, so this class is not a subclass of a Namespaces class.</rdfs:comment>
+    <cov:clauseNumber>2.1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A prefix binding that is known while an expression is analyzed.</skos:definition>
+    <rdfs:label xml:lang="en">statically known namespace</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicError">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. A type error raised while evaluating is a dynamic error.</rdfs:comment>
+    <cov:clauseNumber>2.3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which dynamic evaluation of an expression fails.</skos:definition>
+    <rdfs:label xml:lang="en">dynamic error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A44">
+    <owl:members rdf:nodeID="A45"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#hasStaticTypingFeature">
+    <cov:clauseNumber>4.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a static context to the static typing feature it refers to.</skos:definition>
+    <rdfs:label xml:lang="en">has static typing feature</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticTypingFeature"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A46">
+    <rdf:rest rdf:nodeID="A47"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StringConcatenationExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#boundSequence">
+    <cov:clauseNumber>3.9</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a variable binding to the sequence it binds.</skos:definition>
+    <rdfs:label xml:lang="en">bound sequence</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#VariableBinding"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#MapConstructor">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The map is xdm:MapItem. This class is the constructor, not the map.</rdfs:comment>
+    <cov:clauseNumber>3.11.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A primary expression that builds a map from entries.</skos:definition>
+    <rdfs:label xml:lang="en">map constructor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PrimaryExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#ForExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The binding is a variable binding. The return clause is an expression.</rdfs:comment>
+    <cov:clauseNumber>3.9</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that binds a variable to each item of a sequence and evaluates a return expression once per item.</skos:definition>
+    <rdfs:label xml:lang="en">for expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#bindsName">
+    <cov:clauseNumber>3.9</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a variable binding to the variable name it binds.</skos:definition>
+    <rdfs:label xml:lang="en">binds name</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#VariableBinding"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicFunctionCall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#Step">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. An axis step is not a primary expression and not the path that contains it.</rdfs:comment>
+    <cov:clauseNumber>3.3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that applies one axis and one node test, then zero or more predicates.</skos:definition>
+    <rdfs:label xml:lang="en">axis step</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A48">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#LetExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#hasKnownNamespace">
+    <cov:clauseNumber>2.1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a static context to a prefix binding known during analysis.</skos:definition>
+    <rdfs:label xml:lang="en">has known namespace</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticallyKnownNamespace"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#hasResult">
+    <cov:clauseNumber>2.2.3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an evaluation to the one sequence that is its result.</skos:definition>
+    <rdfs:label xml:lang="en">has result</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Evaluation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#hasOperand">
+    <cov:clauseNumber>3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an expression to an expression that is its operand.</skos:definition>
+    <rdfs:label xml:lang="en">has operand</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A49"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#parentAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#XPath31Language">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#HostLanguage"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A different edition is a different language. This class is not the 1999 language.</rdfs:comment>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The formal language defined by the XPath 3.1 recommendation of 21 March 2017.</skos:definition>
+    <rdfs:label xml:lang="en">XPath 3.1</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#atomizes">
+    <cov:clauseNumber>2.4.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an atomization to the sequence it atomizes.</skos:definition>
+    <rdfs:label xml:lang="en">atomizes</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Atomization"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#predicateCondition">
+    <cov:clauseNumber>3.3.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a predicate to the expression that is its condition.</skos:definition>
+    <rdfs:label xml:lang="en">predicate condition</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Predicate"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A50"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#indicatesSequenceType">
+    <cov:clauseNumber>3.14</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a sequence type expression to the sequence type it names.</skos:definition>
+    <rdfs:label xml:lang="en">indicates sequence type</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceType"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceTypeExpression"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A51">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#FunctionCall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#contextPosition">
+    <cov:clauseNumber>2.1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a focus to the 1-based position of the context item.</skos:definition>
+    <rdfs:label xml:lang="en">context position</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Focus"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#usesAxis">
+    <cov:clauseNumber>3.3.2.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an axis step to the axis it applies.</skos:definition>
+    <rdfs:label xml:lang="en">uses axis</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Axis"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Step"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#hasStep">
+    <cov:clauseNumber>3.3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a path expression to an axis step it applies.</skos:definition>
+    <rdfs:label xml:lang="en">has step</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Step"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PathExpression"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A37">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Evaluation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#ancestorOrSelfAxis">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Axis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A49">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#ancestorAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#ConditionalExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The test and the two branches are expressions.</rdfs:comment>
+    <cov:clauseNumber>3.12</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that evaluates one of two branches according to the effective boolean value of a test.</skos:definition>
+    <rdfs:label xml:lang="en">conditional expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#hasFocus">
+    <cov:clauseNumber>2.1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a dynamic context to its focus.</skos:definition>
+    <rdfs:label xml:lang="en">has focus</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Focus"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
+    <owl:oneOf rdf:nodeID="A52"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:nodeID="A48"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#ForExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#descendantAxis">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Axis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#DynamicContext">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Focus"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. This class was not a class of the data model. It is not a subclass of the static context: the two are different individuals, and the dynamic context refers to the static context.</rdfs:comment>
+    <cov:clauseNumber>2.1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The information available while an expression is evaluated, including every static-context component and the focus.</skos:definition>
+    <rdfs:label xml:lang="en">dynamic context</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A45">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PrimaryExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#LookupExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Unary lookup and postfix lookup are this class. The map and the array stay in XDM.</rdfs:comment>
+    <cov:clauseNumber>3.11.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A postfix expression that looks up a key in a map or a position in an array.</skos:definition>
+    <rdfs:label xml:lang="en">lookup expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PostfixExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A47">
+    <rdf:rest rdf:nodeID="A53"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#ComparisonExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#ArrowExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#EnclosedExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The braces are the enclosure. The content is an expression.</rdfs:comment>
+    <cov:clauseNumber>3.1.8</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression written in curly braces whose content expression is optional and defaults to the empty sequence.</skos:definition>
+    <rdfs:label xml:lang="en">enclosed expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PrimaryExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#VariableBinding">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A for expression or a let expression uses a binding. The binding is not the variable reference.</rdfs:comment>
+    <cov:clauseNumber>3.9</cov:clauseNumber>
+    <skos:definition xml:lang="en">The binding of a variable name to one sequence.</skos:definition>
+    <rdfs:label xml:lang="en">variable binding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#performedBy">
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an analysis, an evaluation, an atomization, or a URI resolution to the processor that performs it.</skos:definition>
+    <rdfs:label xml:lang="en">performed by</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#XPathProcessor"/>
+    <rdfs:domain rdf:nodeID="A43"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#TreatExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Treat does not build a new value.</rdfs:comment>
+    <cov:clauseNumber>3.14.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that checks a value against a sequence type and yields the same value, or raises a type error.</skos:definition>
+    <rdfs:label xml:lang="en">treat expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceTypeExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#ArithmeticExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The operator mapping names a function in the function library. This class does not axiomatize that function.</rdfs:comment>
+    <cov:clauseNumber>3.5</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that applies a numeric operator to two operands, or a unary plus or minus.</skos:definition>
+    <rdfs:label xml:lang="en">arithmetic expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#contextItem">
+    <cov:clauseNumber>2.1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a focus to the XDM item that is the context item.</skos:definition>
+    <rdfs:label xml:lang="en">context item</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Item"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Focus"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#VariableReference">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The binding is a variable binding. The reference is not the binding.</rdfs:comment>
+    <cov:clauseNumber>3.1.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A primary expression that names an in-scope variable and yields the sequence bound to that variable.</skos:definition>
+    <rdfs:label xml:lang="en">variable reference</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PrimaryExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#Evaluation">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The result is an XDM sequence. The expression is not the event.</rdfs:comment>
+    <cov:clauseNumber>2.2.3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a processor evaluates one expression against one dynamic context and obtains one sequence.</skos:definition>
+    <rdfs:label xml:lang="en">dynamic evaluation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#PrimaryExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A primary expression is not a path.</rdfs:comment>
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that does not apply an operator outside its own token, including a literal, a variable reference, a function call, and a constructor.</skos:definition>
+    <rdfs:label xml:lang="en">primary expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#RelativeUriResolution"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#prefix">
+    <cov:clauseNumber>2.1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a statically known namespace to its prefix.</skos:definition>
+    <rdfs:label xml:lang="en">prefix</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticallyKnownNamespace"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#Predicate">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The condition is an expression. The predicate individual is the attachment of that condition.</rdfs:comment>
+    <cov:clauseNumber>3.3.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A condition attached to a step or a filter. It is evaluated once per candidate item.</skos:definition>
+    <rdfs:label xml:lang="en">predicate</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A50">
+    <rdf:rest rdf:nodeID="A46"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#ArithmeticExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#PathExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The step is not the path. The nodes it selects are XDM nodes.</rdfs:comment>
+    <cov:clauseNumber>3.3.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that walks from a left-hand sequence along a step.</skos:definition>
+    <rdfs:label xml:lang="en">path expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A52">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#childAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#hasCompatibilityMode">
+    <cov:clauseNumber>2.1.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a static context to the compatibility mode it refers to. The context is not the bearer of the mode.</skos:definition>
+    <rdfs:label xml:lang="en">has compatibility mode</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#CompatibilityMode"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#hasAtomicResult">
+    <cov:clauseNumber>2.4.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an atomization to an atomic value in its result. The atomic value is xsddt:AtomicValue.</skos:definition>
+    <rdfs:label xml:lang="en">has atomic result</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xsddt#AtomicValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Atomization"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#parentAxis">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Axis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#namespaceAxis">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Axis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#precedingAxis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:unionOf rdf:nodeID="A51"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#evaluates">
+    <cov:clauseNumber>2.2.3.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates an evaluation to the expression it evaluates.</skos:definition>
+    <rdfs:label xml:lang="en">evaluates</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Evaluation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#NodeComparison">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Document order is xdm:precedes. The nodes are XDM nodes.</rdfs:comment>
+    <cov:clauseNumber>3.7.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A comparison of two nodes by identity or by document order.</skos:definition>
+    <rdfs:label xml:lang="en">node comparison</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#ComparisonExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#hasStaticBaseUri">
+    <cov:clauseNumber>2.4.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a static context to the static base URI component it carries.</skos:definition>
+    <rdfs:label xml:lang="en">has static base URI</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticBaseUri"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#StaticContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#XPathProcessor">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A functional complex. The processor is not the evaluation event and not the language.</rdfs:comment>
+    <cov:clauseNumber>4</cov:clauseNumber>
+    <skos:definition xml:lang="en">A processor that analyzes and evaluates XPath 3.1 expressions for a host language.</skos:definition>
+    <rdfs:label xml:lang="en">XPath processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#QuantifiedExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Some and every are this class. The condition is an expression.</rdfs:comment>
+    <cov:clauseNumber>3.13</cov:clauseNumber>
+    <skos:definition xml:lang="en">An expression that tests whether some or every binding of a variable satisfies a condition.</skos:definition>
+    <rdfs:label xml:lang="en">quantified expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Expression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#matchesSequence">
+    <cov:clauseNumber>2.5.4</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a sequence type to a sequence that matches it. The type is not the sequence.</skos:definition>
+    <rdfs:label xml:lang="en">matches sequence</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xdm#Sequence"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#SequenceType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A53">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#LogicalExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#NamedFunctionReference">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The function item is xdm:FunctionItem. The reference is not that item.</rdfs:comment>
+    <cov:clauseNumber>3.1.6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A primary expression that refers to a named function of a given arity and yields a function item.</skos:definition>
+    <rdfs:label xml:lang="en">named function reference</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PrimaryExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#InlineFunctionExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The body is an expression. The yielded item is xdm:FunctionItem.</rdfs:comment>
+    <cov:clauseNumber>3.1.7</cov:clauseNumber>
+    <skos:definition xml:lang="en">A primary expression that writes a function body and yields a function item.</skos:definition>
+    <rdfs:label xml:lang="en">inline function expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#PrimaryExpression"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath31#descendantOrSelfAxis">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath31#Axis"/>
+  </rdf:Description>
+</rdf:RDF>
