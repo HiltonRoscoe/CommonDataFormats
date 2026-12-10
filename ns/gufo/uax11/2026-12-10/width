@@ -11,11 +11,7 @@
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
   <rdf:Description rdf:nodeID="A0">
     <rdf:rest rdf:nodeID="A1"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveFullwidthEast"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#halfwidth"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#ambiguous"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#normative">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
@@ -25,9 +21,9 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:oneOf rdf:nodeID="A5"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#narrowValue"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#Recommendation">
     <owl:equivalentClass rdf:nodeID="A4"/>
@@ -39,21 +35,41 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <owl:oneOf rdf:nodeID="A7"/>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:oneOf rdf:nodeID="A6"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:nodeID="A8"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#narrowValue"/>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#nonEastAsianContext"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A9">
-    <rdf:rest rdf:nodeID="A10"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#legacyHalfwidth"/>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#ambiguous"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A10">
-    <rdf:rest rdf:nodeID="A11"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#legacyRegular"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#eastAsianWidth"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveFullwidthEast"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:oneOf rdf:nodeID="A8"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolvedWide"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveWideEast"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#legacySetTailoring"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#coversRange">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#UnassignedWideRange"/>
@@ -62,21 +78,29 @@
     <rdfs:label xml:lang="en">covers range</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A12">
-    <rdf:rest rdf:nodeID="A13"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveNeutralNonEast"/>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveNarrowNonEast"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A14">
-    <rdf:rest rdf:nodeID="A15"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recNonEastNarrowNeutralToRegular"/>
+  <rdf:Description rdf:nodeID="A20">
+    <owl:oneOf rdf:nodeID="A21"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A16">
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recEastWideToFullwidth"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolvedWide"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#unassignedOtherDefault"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A17">
-    <rdf:rest rdf:nodeID="A18"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recNonEastAmbiguousToRegular"/>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:oneOf rdf:nodeID="A22"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <owl:oneOf rdf:nodeID="A15"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#defaultValue">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#EastAsianWidthValue"/>
@@ -85,29 +109,17 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A19">
-    <rdf:rest rdf:nodeID="A9"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#legacyFullwidth"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A20">
-    <rdf:rest rdf:nodeID="A21"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#eastAsianContext"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A21">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#nonEastAsianContext"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A22">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#rangeTertiaryIdeographicPlane"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A23">
-    <owl:oneOf rdf:nodeID="A20"/>
+  <rdf:Description rdf:nodeID="A26">
+    <owl:oneOf rdf:nodeID="A27"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A24">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recDisplayAmbiguous"/>
+  <rdf:Description rdf:nodeID="A28">
+    <owl:distinctMembers rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:nodeID="A30"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recNonEastAmbiguousToRegular"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#width">
     <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
@@ -118,9 +130,13 @@
     <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A25">
-    <rdf:rest rdf:nodeID="A26"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recEastHalfwidthToHalfwidth"/>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolvedWide"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:nodeID="A32"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#legacyFullwidth"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#AdvanceWidth">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#EastAsianWidthValue"/>
@@ -131,16 +147,12 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <rdf:rest rdf:nodeID="A27"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolvedNarrow"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A28">
-    <rdf:rest rdf:nodeID="A16"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolvedNarrow"/>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#wideValue"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#WidthResolution">
-    <owl:equivalentClass rdf:nodeID="A29"/>
+    <owl:equivalentClass rdf:nodeID="A25"/>
     <cov:clauseNumber>4-2-ambiguous-characters</cov:clauseNumber>
     <rdfs:comment xml:lang="en">One default value, in one context, included in one resolved width. In a broad sense, wide characters include Wide, Fullwidth, and Ambiguous in an East Asian context. Narrow characters include Neutral, Narrow, Halfwidth, and Ambiguous outside an East Asian context.</rdfs:comment>
     <rdfs:label xml:lang="en">width resolution</rdfs:label>
@@ -148,36 +160,16 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A30">
-    <rdf:rest rdf:nodeID="A31"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveHalfwidthNonEast"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A31">
-    <rdf:rest rdf:nodeID="A32"/>
+  <rdf:Description rdf:nodeID="A34">
+    <rdf:rest rdf:nodeID="A18"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveNarrowEast"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A33"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recEastWideToFullwidth"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A34">
-    <owl:oneOf rdf:nodeID="A19"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="A35">
-    <owl:oneOf rdf:nodeID="A36"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A37">
-    <rdf:rest rdf:nodeID="A38"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#halfwidth"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A39"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveFullwidthNonEast"/>
+    <rdf:rest rdf:nodeID="A36"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recDisplayHalfwidth"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#WidthContext">
-    <owl:equivalentClass rdf:nodeID="A23"/>
+    <owl:equivalentClass rdf:nodeID="A37"/>
     <cov:clauseNumber>4-2-ambiguous-characters</cov:clauseNumber>
     <rdfs:comment xml:lang="en">East Asian context or a context that is not East Asian. Ambiguous width uses the context. The other five default values do not.</rdfs:comment>
     <rdfs:label xml:lang="en">width context</rdfs:label>
@@ -185,13 +177,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A32">
-    <rdf:rest rdf:nodeID="A40"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveNarrowNonEast"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A39">
-    <rdf:rest rdf:nodeID="A30"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveHalfwidthEast"/>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveAmbiguousNonEast"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#concernsValue">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#EastAsianWidthValue"/>
@@ -205,7 +193,7 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#ResolvedWidth"/>
     <rdfs:label xml:lang="en">character property</rdfs:label>
     <rdfs:comment xml:lang="en">The East Asian Width property this annex defines. One property. It is a normative classification of characters, not a formal language and not a publication.</rdfs:comment>
-    <owl:equivalentClass rdf:nodeID="A35"/>
+    <owl:equivalentClass rdf:nodeID="A39"/>
     <cov:clauseNumber>2-scope</cov:clauseNumber>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#EastAsianWidthValue"/>
@@ -213,76 +201,56 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#Recommendation"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A41">
-    <owl:oneOf rdf:nodeID="A42"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:nodeID="A41"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#halfwidth"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A26">
-    <rdf:rest rdf:nodeID="A43"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recEastAmbiguousToFullwidth"/>
+  <rdf:Description rdf:nodeID="A42">
+    <owl:distinctMembers rdf:nodeID="A43"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A44">
     <rdf:rest rdf:nodeID="A45"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#rangeCjkCompatibilityIdeographs"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A11">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#doesNotMap"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A46">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#unassignedOtherDefault"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A47">
-    <rdf:rest rdf:nodeID="A46"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#unassignedIdeographDefault"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A43">
-    <rdf:rest rdf:nodeID="A14"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recNonEastWideUnmapped"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A46">
+    <owl:oneOf rdf:nodeID="A47"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
   <rdf:Description rdf:nodeID="A48">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveAmbiguousNonEast"/>
+    <rdf:rest rdf:nodeID="A34"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveHalfwidthNonEast"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A49">
-    <owl:distinctMembers rdf:nodeID="A50"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#halfwidth"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A40">
-    <rdf:rest rdf:nodeID="A12"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveNeutralEast"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A51">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#neutral"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A8">
-    <rdf:rest rdf:nodeID="A51"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#wideValue"/>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A50"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#legacyHalfwidth"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A36">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#eastAsianWidth"/>
+    <rdf:rest rdf:nodeID="A51"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recDisplayNarrow"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A52">
-    <owl:distinctMembers rdf:nodeID="A28"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A52"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#privateUseDefault"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A53"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveNeutralEast"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A45">
+    <rdf:rest rdf:nodeID="A54"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recNonEastNarrowNeutralToRegular"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A53">
-    <owl:oneOf rdf:nodeID="A44"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A54">
-    <owl:oneOf rdf:nodeID="A55"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A38">
+  <rdf:Description rdf:nodeID="A55">
     <rdf:rest rdf:nodeID="A56"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#narrowValue"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#rangeSupplementaryIdeographicPlane"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#rangeEnd">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
@@ -291,16 +259,24 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A18">
-    <rdf:rest rdf:nodeID="A57"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recDisplayWide"/>
+  <rdf:Description rdf:nodeID="A57">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#eastAsianContext"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A27">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolvedWide"/>
+  <rdf:Description rdf:nodeID="A43">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolvedNarrow"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A58"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recEastNarrowNeutralToHalfwidth"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveWideNonEast"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#ResolvedWidth">
-    <owl:equivalentClass rdf:nodeID="A6"/>
+    <owl:equivalentClass rdf:nodeID="A5"/>
     <cov:clauseNumber>4-definitions</cov:clauseNumber>
     <cov:clauseNumber>1-overview</cov:clauseNumber>
     <rdfs:comment xml:lang="en">One of the two abstract widths, narrow or wide. A resolved width is not a default property value. Wide and Fullwidth are default values that resolve to wide. Neutral is a default value that is treated as narrow. It is not itself the abstract width narrow.</rdfs:comment>
@@ -308,6 +284,10 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <rdf:rest rdf:nodeID="A35"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recDisplayWide"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#WidthCompatibilityPair">
     <cov:clauseNumber>4-1-relation-to-the-terms-x201c-fullwidth-x201d-and-x201c-halfwidth-x201d</cov:clauseNumber>
@@ -317,20 +297,8 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A45">
-    <rdf:rest rdf:nodeID="A22"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#rangeSupplementaryIdeographicPlane"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A58">
-    <owl:oneOf rdf:nodeID="A59"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A57">
-    <rdf:rest rdf:nodeID="A60"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recDisplayHalfwidth"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#UnassignedWideRange">
-    <owl:equivalentClass rdf:nodeID="A53"/>
+    <owl:equivalentClass rdf:nodeID="A46"/>
     <cov:clauseNumber>6-1-unassigned-and-private-use-characters</cov:clauseNumber>
     <rdfs:comment xml:lang="en">One of the three unassigned ranges the annex classifies as Wide: the CJK Compatibility Ideographs block, the Supplementary Ideographic Plane, and the Tertiary Ideographic Plane.</rdfs:comment>
     <rdfs:label xml:lang="en">unassigned wide range</rdfs:label>
@@ -339,12 +307,20 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#Tailoring">
-    <owl:equivalentClass rdf:nodeID="A41"/>
+    <owl:equivalentClass rdf:nodeID="A59"/>
     <cov:clauseNumber>6-classifications</cov:clauseNumber>
     <rdfs:comment xml:lang="en">The permission to shrink or enlarge the ambiguous category when the legacy sets in use are not the sets this annex used. The annex does not choose one set.</rdfs:comment>
     <rdfs:label xml:lang="en">legacy-set tailoring</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A60"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveFullwidthNonEast"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A39">
+    <owl:oneOf rdf:nodeID="A10"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#mappingOutcome">
@@ -355,6 +331,26 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A47">
+    <rdf:rest rdf:nodeID="A55"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#rangeCjkCompatibilityIdeographs"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A60">
+    <rdf:rest rdf:nodeID="A48"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveHalfwidthEast"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A59">
+    <owl:oneOf rdf:nodeID="A17"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A50">
+    <rdf:rest rdf:nodeID="A61"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#legacyRegular"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A62">
+    <rdf:rest rdf:nodeID="A63"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#wideValue"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#hasDefaultValue">
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#EastAsianWidthValue"/>
     <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#WidthResolution"/>
@@ -362,33 +358,29 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A42">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#legacySetTailoring"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A29">
-    <owl:oneOf rdf:nodeID="A61"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A61">
-    <rdf:rest rdf:nodeID="A62"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveWideEast"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A55">
-    <rdf:rest rdf:nodeID="A63"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#ambiguous"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#LegacyMappingOutcome">
-    <owl:equivalentClass rdf:nodeID="A34"/>
+    <owl:equivalentClass rdf:nodeID="A20"/>
     <rdfs:comment xml:lang="en">Where a mapping recommendation sends a default value: a fullwidth legacy character, a halfwidth legacy character, a regular narrow character, or no mapping.</rdfs:comment>
     <rdfs:label xml:lang="en">legacy mapping outcome</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A63">
-    <rdf:rest rdf:nodeID="A37"/>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A49"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#fullwidth"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A54">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recNonEastHalfwidthUnmapped"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A63">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#neutral"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A52">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#unassignedIdeographDefault"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#EastAsianWidthValue">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#UnassignedWideRange"/>
@@ -398,7 +390,7 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="en">East Asian Width value</rdfs:label>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
-    <owl:equivalentClass rdf:nodeID="A54"/>
+    <owl:equivalentClass rdf:nodeID="A13"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#Tailoring"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#DefaultAssignment"/>
@@ -411,20 +403,12 @@
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#LegacyMappingOutcome"/>
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A64">
-    <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#fullwidth"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A15">
-    <rdf:rest rdf:nodeID="A17"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recNonEastHalfwidthUnmapped"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A59">
-    <rdf:rest rdf:nodeID="A47"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#privateUseDefault"/>
+  <rdf:Description rdf:nodeID="A41">
+    <rdf:rest rdf:nodeID="A62"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#narrowValue"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#DefaultAssignment">
-    <owl:equivalentClass rdf:nodeID="A58"/>
+    <owl:equivalentClass rdf:nodeID="A26"/>
     <cov:clauseNumber>6-1-unassigned-and-private-use-characters</cov:clauseNumber>
     <rdfs:comment xml:lang="en">A default value for private-use characters, for unassigned code points in the ideographic ranges the annex names, or for every other unassigned code point. The assignment is not a character.</rdfs:comment>
     <rdfs:label xml:lang="en">default assignment</rdfs:label>
@@ -432,17 +416,29 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A62">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveWideNonEast"/>
+  <rdf:Description rdf:nodeID="A58">
+    <rdf:rest rdf:nodeID="A64"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recEastHalfwidthToHalfwidth"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A13">
-    <rdf:rest rdf:nodeID="A48"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveAmbiguousEast"/>
+  <rdf:Description rdf:nodeID="A53">
+    <rdf:rest rdf:nodeID="A65"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveNeutralNonEast"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A61">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#doesNotMap"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A56">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#rangeTertiaryIdeographicPlane"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A37">
+    <owl:oneOf rdf:nodeID="A57"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="A65">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#neutral"/>
+    <rdf:rest rdf:nodeID="A38"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolveAmbiguousEast"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#rangeStart">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
@@ -465,17 +461,13 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A60">
-    <rdf:rest rdf:nodeID="A24"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recDisplayNarrow"/>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#resolvedNarrow"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A56">
-    <rdf:rest rdf:nodeID="A65"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#wideValue"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A33">
-    <rdf:rest rdf:nodeID="A25"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recEastNarrowNeutralToHalfwidth"/>
+  <rdf:Description rdf:nodeID="A64">
+    <rdf:rest rdf:nodeID="A44"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recEastAmbiguousToFullwidth"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax11#designator">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
@@ -485,8 +477,16 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A50">
-    <rdf:rest rdf:nodeID="A64"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#ambiguous"/>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#neutral"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A51">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#recDisplayAmbiguous"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A40"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uax11#fullwidth"/>
   </rdf:Description>
 </rdf:RDF>
