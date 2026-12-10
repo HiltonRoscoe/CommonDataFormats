@@ -1,0 +1,43 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlns#"
+    xmlns:xptr="https://hiltonroscoe.com/ns/gufo/xptr#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:infoset="https://hiltonroscoe.com/ns/gufo/infoset#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.2="https://hiltonroscoe.com/ns/gufo/xml#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#ElementAddress">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#ElementInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#NamespaceBinding">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#PrefixBinding"/>
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#NamespaceInformationItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#alignment">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr/2026-12-09/alignment"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr/2026-12-10/alignment"/>
+    <rdfs:comment xml:lang="en">
+        Same idea, different edition, so markup:alignsWith and not rdfs:subClassOf.
+        Subresource aligns with the information item.
+        Element address aligns with the element information item, not with xml1:Element.
+        Namespace binding aligns with the namespace information item and with
+        xmlns:PrefixBinding. That class is not declared in this ontology.
+        The document resource aligns with the XML document.
+        An external parsed entity is not aligned with the XML document.
+    </rdfs:comment>
+    <dc:title xml:lang="en">XPointer alignment</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xptr#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#XmlDocumentResource">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xptr#Subresource">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/infoset#InformationItem"/>
+  </rdf:Description>
+</rdf:RDF>
