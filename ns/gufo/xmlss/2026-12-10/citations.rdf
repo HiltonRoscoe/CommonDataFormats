@@ -1,0 +1,103 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:cit="https://hiltonroscoe.com/ns/gufo/citation#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:j.1="https://hiltonroscoe.com/ns/gufo/xmlss#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#citedFirstEdition">
+    <rdfs:comment xml:lang="en">The first edition. This ontology models the Second Edition of 28 October 2010. The strings differ. This module does not import the spine.</rdfs:comment>
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#"/>
+    <cit:citedEdition>Associating Style Sheets with XML documents, W3C Recommendation 29 June 1999.</cit:citedEdition>
+    <rdfs:label xml:lang="en">Associating Style Sheets with XML documents, 29 June 1999</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#citedCharsets">
+    <rdfs:comment xml:lang="en">Citation only. The preferred MIME name lookup is recorded.</rdfs:comment>
+    <cit:citedEdition>Character Sets. IANA, May 2007. (See http://www.iana.org/assignments/character-sets.)</cit:citedEdition>
+    <rdfs:label xml:lang="en">IANA character sets</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#citations">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss/2026-12-09/citations"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss/2026-12-10/citations"/>
+    <rdfs:comment xml:lang="en">
+        Edition strings for Associating Style Sheets with XML documents
+        Version 1.0 (Second Edition), 28 October 2010.
+        XML differs, so that ontology is not imported.
+        RFC 3987 is the same document as https://hiltonroscoe.com/ns/gufo/iri#.
+        The spine imports that ontology. This module does not, and it does not
+        declare an IRI class. modeledBy is omitted for RFC 3987 so the
+        bibliographic sentence is not compared with the modeled edition string.
+    </rdfs:comment>
+    <dc:title xml:lang="en">xml-stylesheet citation record</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/citation#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#citedErrata">
+    <rdfs:comment xml:lang="en">Errata of the first edition. The Second Edition incorporates them. They are not a second language. amends relates the erratum to the first edition, not one edition to the other.</rdfs:comment>
+    <markup:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlss#citedFirstEdition"/>
+    <cit:citedEdition>Errata for Associating Style Sheets with XML documents, at http://www.w3.org/1999/06/REC-xml-stylesheet-19990629/errata.</cit:citedEdition>
+    <rdfs:label xml:lang="en">errata of the first edition</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Erratum"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#citedMediaQueries">
+    <rdfs:comment xml:lang="en">Citation only. The media_query_list grammar is recorded, not imported.</rdfs:comment>
+    <cit:citedEdition>Media Queries, H. Lie, T. Çelik, D. Glazman, A. van Kesteren. W3C, April 2009. (See http://www.w3.org/TR/css3-mediaqueries/.)</cit:citedEdition>
+    <rdfs:label xml:lang="en">Media Queries</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#citedRfc2616">
+    <rdfs:comment xml:lang="en">Citation only. The media-type production is recorded.</rdfs:comment>
+    <cit:citedEdition>Hypertext Transfer Protocol — HTTP/1.1, R. Fielding and others. IETF, June 1999. (See http://www.ietf.org/rfc/rfc2616.txt.)</cit:citedEdition>
+    <rdfs:label xml:lang="en">RFC 2616</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#citedRfc2119">
+    <cit:citedEdition>Key words for use in RFCs to Indicate Requirement Levels, S. Bradner. IETF, March 1997. (See http://www.ietf.org/rfc/rfc2119.txt.)</cit:citedEdition>
+    <rdfs:label xml:lang="en">RFC 2119</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#citedIri">
+    <rdfs:comment xml:lang="en">The bibliographic entry names RFC 3987, January 2005. https://hiltonroscoe.com/ns/gufo/iri# models that same RFC, January 2005. The spine imports it. uri:URI is a subclass of iri:IRI there. iri:IRI is not a subclass of uri:URI. This module does not import it and does not declare an IRI class.</rdfs:comment>
+    <cit:citedEdition>Internationalized Resource Identifiers (IRIs), M. Dürst, M. Suignard. IETF, January 2005. (See http://www.ietf.org/rfc/rfc3987.txt.)</cit:citedEdition>
+    <rdfs:label xml:lang="en">RFC 3987</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#citedInfoset">
+    <rdfs:comment xml:lang="en">February 2004 at the undated latest-version IRI. Not a queue edge of the spine. Citation only. Information items are not redeclared here.</rdfs:comment>
+    <cit:citedEdition>XML Information Set, J. Cowan, R. Tobin. W3C, February 2004. (See http://www.w3.org/TR/xml-infoset/.)</cit:citedEdition>
+    <rdfs:label xml:lang="en">XML Information Set</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#citedRfc2068">
+    <rdfs:comment xml:lang="en">Non-normative citation of external links. Not an import.</rdfs:comment>
+    <cit:citedEdition>Hypertext Transfer Protocol — HTTP/1.1, R. Fielding and others. IETF, June 1997. (See http://www.ietf.org/rfc/rfc2068.txt.) Non-normative.</cit:citedEdition>
+    <rdfs:label xml:lang="en">RFC 2068</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#">
+    <cit:modeledEdition>Associating Style Sheets with XML documents Version 1.0 (Second Edition), 28 October 2010</cit:modeledEdition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#citedXml">
+    <rdfs:comment xml:lang="en">The bibliographic entry does not say Fifth Edition or 26 November 2008. The URL is the undated latest version. Not an import. Not a subclass. This module does not declare an element class.</rdfs:comment>
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#"/>
+    <cit:citedEdition>Extensible Markup Language, T. Bray, J. Paoli, C. Sperberg-McQueen, E. Maler, F. Yergeau. W3C, November 2008. (See http://www.w3.org/TR/xml/.)</cit:citedEdition>
+    <rdfs:label xml:lang="en">XML as cited by this recommendation</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#">
+    <cit:modeledEdition>XML 1.0 Fifth Edition, 26 November 2008</cit:modeledEdition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlss#citedXslt">
+    <rdfs:comment xml:lang="en">Non-normative. The processing instruction is not an XSLT template. No template class is declared.</rdfs:comment>
+    <cit:citedEdition>XSL Transformations (XSLT) Version 2.0, M. Kay. W3C, January 2007. (See http://www.w3.org/TR/xslt20/.) Non-normative.</cit:citedEdition>
+    <rdfs:label xml:lang="en">XSLT 2.0</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+</rdf:RDF>
