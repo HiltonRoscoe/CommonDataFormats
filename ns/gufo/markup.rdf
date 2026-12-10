@@ -9,10 +9,18 @@
     xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#TechnicalCorrigendum"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#specQuote">
     <rdfs:comment xml:lang="en">Local fidelity annotation. Committed files contain zero triples of this property.</rdfs:comment>
     <rdfs:label xml:lang="en">specification quotation</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Erratum"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#violates">
     <cov:clauseNumber>11</cov:clauseNumber>
@@ -35,7 +43,7 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
+  <rdf:Description rdf:nodeID="A2">
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
     <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Erratum"/>
   </rdf:Description>
@@ -45,10 +53,6 @@
     <rdfs:label xml:lang="en">recommendation</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <owl:unionOf rdf:nodeID="A2"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#violationSubject">
@@ -67,6 +71,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:members rdf:nodeID="A4"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication">
     <rdfs:comment xml:lang="en">One identity for ISO standards, W3C Recommendations, technical corrigenda, and errata. Being cited, or being a host specification, is a role of this Kind. No finer gUFO class applies: gUFO has no social object, and a publication is not a functional complex, a collection, or a quantity.</rdfs:comment>
     <cov:clauseNumber>1</cov:clauseNumber>
@@ -79,6 +87,10 @@
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#InternationalStandard"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#InternationalStandard">
     <cov:clauseNumber>2</cov:clauseNumber>
     <skos:definition xml:lang="en">A normative publication approved and published by an international standards body.</skos:definition>
@@ -87,17 +99,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Erratum"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <rdf:rest rdf:nodeID="A5"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#InternationalStandard"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A0"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#TechnicalCorrigendum"/>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:unionOf rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#Erratum">
     <cov:clauseNumber>5</cov:clauseNumber>
@@ -115,18 +119,14 @@
     <rdfs:label xml:lang="en">defines</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#TechnicalCorrigendum"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#alignsWith">
     <skos:definition xml:lang="en">Relates a class to a class in another ontology that names the same idea under different constraints. The property does not imply subclass. It has no domain and no range.</skos:definition>
     <rdfs:label xml:lang="en">aligns with</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A6">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#TechnicalCorrigendum"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <rdf:rest rdf:nodeID="A6"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication">
     <rdfs:comment xml:lang="en">A role. Not a second Kind, and not a SubKind. The citing ontology types the shared individual with this role.</rdfs:comment>
@@ -138,10 +138,10 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#">
-    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/markup/2026-12-05"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/markup/2026-12-09"/>
     <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionInfo>2026-12-09</owl:versionInfo>
-    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/markup/2026-12-09"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/markup/2026-12-10"/>
     <rdfs:comment xml:lang="en">
         Shared model for published norms and the formal languages they define.
         Reference decision, before any axiom: this ontology owns the one Kind
@@ -190,15 +190,15 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A7">
-    <owl:members rdf:nodeID="A4"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#amends">
     <cov:clauseNumber>5</cov:clauseNumber>
     <cov:clauseNumber>4</cov:clauseNumber>
     <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
-    <rdfs:domain rdf:nodeID="A1"/>
+    <rdfs:domain rdf:nodeID="A6"/>
     <skos:definition xml:lang="en">Relates a technical corrigendum or an erratum to the publication it corrects.</skos:definition>
     <rdfs:label xml:lang="en">amends</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
