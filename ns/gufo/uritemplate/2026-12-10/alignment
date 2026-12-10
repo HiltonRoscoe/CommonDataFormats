@@ -1,0 +1,40 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:uri="https://hiltonroscoe.com/ns/gufo/uri#"
+    xmlns:uritemplate="https://hiltonroscoe.com/ns/gufo/uritemplate#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uritemplate#UriTemplate">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#URI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uritemplate#alignment">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/uritemplate/2026-12-10/alignment"/>
+    <rdfs:comment xml:lang="en">
+        Alignment module. Editions match: RFC 6570 cites RFC 3986, STD 66,
+        January 2005, which is the modeled edition of
+        https://hiltonroscoe.com/ns/gufo/uri#.
+        This URI axiom is false of uritemplate:UriTemplate: a URI identifies
+        one resource and is parsed as a URI. A template describes a range of
+        URI references and is not parsed as a URI.
+        This URI axiom is false of uritemplate:UriTemplateSyntax: the rule-set
+        is the generic identifier grammar. The template rule-set is literals
+        and brace-delimited expressions.
+        Related, different identity. Not a subclass. The classes are disjoint
+        in the spine.
+        The property is https://hiltonroscoe.com/ns/gufo/markup#alignsWith,
+        declared in the markup ontology. This module does not declare it
+        and does not declare a class.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-URI Template alignment</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uritemplate#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uritemplate#UriTemplateSyntax">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#UriSyntax"/>
+  </rdf:Description>
+</rdf:RDF>

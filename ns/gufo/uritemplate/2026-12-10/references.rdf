@@ -1,0 +1,44 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:uritemplate="https://hiltonroscoe.com/ns/gufo/uritemplate#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:cit="https://hiltonroscoe.com/ns/gufo/citation#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uritemplate#uax15">
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/uax15#"/>
+    <cit:citedEdition>Unicode Standard Annex #15, April 2003</cit:citedEdition>
+    <rdfs:comment xml:lang="en">Cited from RFC 6570 as the normalization annex of April 2003. The ontology that models a later revision is not imported.</rdfs:comment>
+    <rdfs:label xml:lang="en">UAX #15</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uritemplate#references">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/uritemplate/2026-12-10/references"/>
+    <rdfs:comment xml:lang="en">
+        T2 records only. Bookkeeping, outside the domain T-box.
+        Same-edition citations and citations with no ontology stay in the
+        spine A-box as markup:ReferencedPublication, without these predicates.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-URI Template citation records</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uritemplate#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/citation#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uritemplate#rfc2119">
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#requirement-levels"/>
+    <cit:citedEdition>RFC 2119, March 1997</cit:citedEdition>
+    <rdfs:comment xml:lang="en">Cited as BCP 14, RFC 2119, March 1997. The requirement-level module adds the RFC 8174 clarification, so the spine does not import it. The graph's BCP 14 entry is this document.</rdfs:comment>
+    <rdfs:label xml:lang="en">RFC 2119</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/markup#requirement-levels">
+    <cit:modeledEdition>BCP 14 (RFC 2119 as clarified by RFC 8174)</cit:modeledEdition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uax15#">
+    <cit:modeledEdition>UAX #15 revision 58, 2026-08-12, Unicode 18.0.0</cit:modeledEdition>
+  </rdf:Description>
+</rdf:RDF>
