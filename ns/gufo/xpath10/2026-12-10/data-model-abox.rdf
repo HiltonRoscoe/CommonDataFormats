@@ -1,0 +1,262 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xpath="https://hiltonroscoe.com/ns/gufo/xpath10#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exDocLang">
+    <rdfs:label xml:lang="en">xml:lang on doc</rdfs:label>
+    <xpath:qualifierOwner rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exDoc"/>
+    <xpath:hasExpandedName rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#nameLang"/>
+    <xpath:documentOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</xpath:documentOrder>
+    <xpath:stringValue>en</xpath:stringValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#AttributeNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exSource">
+    <rdfs:label xml:lang="en">example source document</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#SourceDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exParaNs"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:distinctMembers rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#data-model-abox">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-09/data-model-abox"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-10/data-model-abox"/>
+    <rdfs:comment xml:lang="en">
+        A tree: root, a comment, a document element doc with xml:lang en,
+        a para with text Hi and a type attribute, an item with unique id
+        i1 and text X, and a trailing processing instruction. Each element
+        has its own xml namespace node. Whitespace outside the document
+        element is not a text node. The document element has a tree parent.
+    </rdfs:comment>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <dc:title xml:lang="en">gUFO-XPath 1.0 data-model example</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#data-model"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exItem">
+    <rdfs:label xml:lang="en">item element</rdfs:label>
+    <xpath:treeChild rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exTextX"/>
+    <xpath:inScopeLanguage>en</xpath:inScopeLanguage>
+    <xpath:uniqueId>i1</xpath:uniqueId>
+    <xpath:hasExpandedName rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#nameItem"/>
+    <xpath:documentOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</xpath:documentOrder>
+    <xpath:stringValue>X</xpath:stringValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ElementNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A5"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exPi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exComment">
+    <rdfs:label xml:lang="en">example comment</rdfs:label>
+    <xpath:documentOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</xpath:documentOrder>
+    <xpath:stringValue>note</xpath:stringValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#CommentNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#nameType">
+    <xpath:localPart>type</xpath:localPart>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A7"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exComment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exRoot">
+    <rdfs:label xml:lang="en">example root</rdfs:label>
+    <xpath:treeChild rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exPi"/>
+    <xpath:treeChild rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exDoc"/>
+    <xpath:treeChild rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exComment"/>
+    <xpath:documentOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xpath:documentOrder>
+    <xpath:stringValue>HiX</xpath:stringValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#RootNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#namePi">
+    <xpath:localPart>xml-stylesheet</xpath:localPart>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exTextHi">
+    <xpath:documentOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</xpath:documentOrder>
+    <xpath:stringValue>Hi</xpath:stringValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TextNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exRelativeName">
+    <rdfs:label xml:lang="en">expanded-name from a relative namespace name</rdfs:label>
+    <xpath:localPart>rel</xpath:localPart>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#RelativeNamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exDoc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exDocLang"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exRoot"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exPara"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#namePara">
+    <xpath:localPart>para</xpath:localPart>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exExterior"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exTextHi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exExterior">
+    <rdfs:label xml:lang="en">whitespace outside the document element</rdfs:label>
+    <xpath:stringValue> </xpath:stringValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExteriorCharacterData"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A4"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exTextX"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exItemNs"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exDoc">
+    <rdfs:label xml:lang="en">document element</rdfs:label>
+    <xpath:treeChild rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exItem"/>
+    <xpath:treeChild rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exPara"/>
+    <xpath:inScopeLanguage>en</xpath:inScopeLanguage>
+    <xpath:hasExpandedName rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#nameDoc"/>
+    <xpath:documentOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</xpath:documentOrder>
+    <xpath:stringValue>HiX</xpath:stringValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ElementNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A16"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exItemId"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#nameLang">
+    <xpath:namespaceUri>http://www.w3.org/XML/1998/namespace</xpath:namespaceUri>
+    <xpath:localPart>lang</xpath:localPart>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exParaNs">
+    <xpath:qualifierOwner rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exPara"/>
+    <xpath:hasExpandedName rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#nameParaNs"/>
+    <xpath:documentOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</xpath:documentOrder>
+    <xpath:stringValue>http://www.w3.org/XML/1998/namespace</xpath:stringValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NamespaceNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exItemNs">
+    <xpath:qualifierOwner rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exItem"/>
+    <xpath:hasExpandedName rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#nameItemNs"/>
+    <xpath:documentOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</xpath:documentOrder>
+    <xpath:stringValue>http://www.w3.org/XML/1998/namespace</xpath:stringValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NamespaceNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exDocNs">
+    <xpath:qualifierOwner rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exDoc"/>
+    <xpath:hasExpandedName rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#nameDocNs"/>
+    <xpath:documentOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</xpath:documentOrder>
+    <xpath:stringValue>http://www.w3.org/XML/1998/namespace</xpath:stringValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NamespaceNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#nameItemNs">
+    <xpath:localPart>xml</xpath:localPart>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exUndeclare">
+    <rdfs:label xml:lang="en">prefix undeclaration under Namespaces 1.1</rdfs:label>
+    <xpath:admittedUnder rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#regimeXml11"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#PrefixUndeclaration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#nameItem">
+    <xpath:localPart>item</xpath:localPart>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exTextX">
+    <xpath:documentOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</xpath:documentOrder>
+    <xpath:stringValue>X</xpath:stringValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TextNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exParaAttr"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#nameDocNs">
+    <xpath:localPart>xml</xpath:localPart>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exDmImpl">
+    <rdfs:label xml:lang="en">implementation on the XML 1.0 regime</rdfs:label>
+    <xpath:lexicalRegime rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#regimeXml10"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#XPathImplementation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#nameDoc">
+    <xpath:localPart>doc</xpath:localPart>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#nameParaNs">
+    <xpath:localPart>xml</xpath:localPart>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exParaAttr">
+    <xpath:qualifierOwner rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exPara"/>
+    <xpath:hasExpandedName rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#nameType"/>
+    <xpath:documentOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</xpath:documentOrder>
+    <xpath:stringValue>warning</xpath:stringValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#AttributeNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exPi">
+    <xpath:hasExpandedName rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#namePi"/>
+    <xpath:documentOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</xpath:documentOrder>
+    <xpath:stringValue>href='a.css'</xpath:stringValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ProcessingInstructionNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exPara">
+    <rdfs:label xml:lang="en">para element</rdfs:label>
+    <xpath:treeChild rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exTextHi"/>
+    <xpath:inScopeLanguage>en</xpath:inScopeLanguage>
+    <xpath:hasExpandedName rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#namePara"/>
+    <xpath:documentOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</xpath:documentOrder>
+    <xpath:stringValue>Hi</xpath:stringValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ElementNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#exItemId">
+    <xpath:qualifierOwner rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exItem"/>
+    <xpath:hasExpandedName rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#nameId"/>
+    <xpath:documentOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</xpath:documentOrder>
+    <xpath:stringValue>i1</xpath:stringValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#AttributeNode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#nameId">
+    <xpath:localPart>id</xpath:localPart>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exDocNs"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#exSource"/>
+  </rdf:Description>
+</rdf:RDF>

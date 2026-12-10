@@ -1,0 +1,89 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xpath="https://hiltonroscoe.com/ns/gufo/xpath10#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:cit="https://hiltonroscoe.com/ns/gufo/citation#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#ExprWhitespace">
+    <rdf:type rdf:nodeID="A0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/citation#citedEdition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/citation#modeledBy"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refXmlns11">
+    <rdfs:comment xml:lang="en">The 2 November 2005 erratum names Namespaces in XML 1.1 and does not date it. The same ontology document models the 1.0 Third Edition, not 1.1.</rdfs:comment>
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#"/>
+    <cit:citedEdition>1.1</cit:citedEdition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refXml1998">
+    <rdfs:comment xml:lang="en">Appendix A cites the 10 February 1998 XML recommendation. gUFO-XML models the Fifth Edition. The pointer is not a subclass and not an import. Expression whitespace follows the S production of that same recommendation, so the class does not carry the pointer.</rdfs:comment>
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#"/>
+    <cit:citedEdition>10 February 1998</cit:citedEdition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#NCName">
+    <rdf:type rdf:nodeID="A2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refXmlns1999">
+    <rdfs:comment xml:lang="en">Appendix A cites Namespaces in XML of 14 January 1999. gUFO-XMLNS models the Third Edition of 8 December 2009. Expanded-name, QName, and NCName are local classes and do not carry this pointer.</rdfs:comment>
+    <cit:modeledBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlns#"/>
+    <cit:citedEdition>14 January 1999</cit:citedEdition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#QName">
+    <rdf:type rdf:nodeID="A3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName">
+    <rdf:type rdf:nodeID="A1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xmlns#">
+    <rdfs:comment xml:lang="en">The ontology document that models Namespaces in XML 1.0 Third Edition (8 December 2009). Cited, not imported.</rdfs:comment>
+    <rdfs:label xml:lang="en">gUFO-XMLNS</rdfs:label>
+    <cit:modeledEdition>Third Edition</cit:modeledEdition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#citations">
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#conformance"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-09/citations"/>
+    <dc:title xml:lang="en">gUFO-XPath 1.0 citation records</dc:title>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/citation#"/>
+    <rdfs:comment xml:lang="en">
+        Bookkeeping for publications this recommendation cites when another
+        ontology models a different edition of that publication. The
+        referenced-publication individuals are declared in the conformance
+        module. The edition strings are recorded here. A class does not
+        carry the pointer. The reasoned modules do not import this file
+        and do not import the citation vocabulary.
+    </rdfs:comment>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-10/citations"/>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-25</dct:created>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/citation#modeledBy"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/citation#modeledBy"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xml#">
+    <rdfs:comment xml:lang="en">The ontology document that models XML 1.0 Fifth Edition (26 November 2008). Cited, not imported.</rdfs:comment>
+    <rdfs:label xml:lang="en">gUFO-XML</rdfs:label>
+    <cit:modeledEdition>Fifth Edition</cit:modeledEdition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/citation#modeledBy"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+</rdf:RDF>

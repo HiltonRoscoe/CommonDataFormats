@@ -1,0 +1,364 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xpath="https://hiltonroscoe.com/ns/gufo/xpath10#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#">
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-10"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-09"/>
+    <rdfs:comment xml:lang="en">
+        Phase 1 spine for XPath 1.0, W3C Recommendation 16 November 1999.
+        Errata through 2 November 2005 amend this recommendation.
+        The October 2016 status note ends maintenance and does not amend
+        the language. Definitions are original wording.
+
+        REFERENCE DECISIONS, fixed before the axioms below.
+        This module imports gUFO and the markup middle ontology.
+        It does not import XML, XMLNS, or SGML.
+
+        1. XML document (appendix A cites the 10 February 1998 XML 1.0
+           recommendation; gUFO-XML models the Fifth Edition).
+           Related, different identity. xpath:SourceDocument is a new IRI.
+           It is not a subclass of xml1:Document. The 2 November 2005
+           erratum lets a host follow XML 1.1 lexical rules, and an XML 1.1
+           document is not a Fifth Edition document. Alignment is
+           markup:alignsWith in ontology/alignment-xml.ttl.
+
+        2. Element, attribute, comment, processing instruction, text.
+           Related, different identity. XPath nodes are the data-model
+           tree, not surface syntax. The document element node has a
+           parent (the root node). xml1:RootElement has no parent, so
+           an element node is not a subclass of xml1:Element. Namespace
+           declarations are not attribute nodes. CDATA sections are not
+           a node kind. Alignment only, in ontology/alignment-xml.ttl.
+
+        3. Expanded-name, QName, NCName (appendix A cites Namespaces in
+           XML, 14 January 1999). gUFO-XMLNS models the Third Edition of
+           8 December 2009 and publishes xmlns:ExpandedName, xmlns:QName,
+           and xmlns:NCName. Related, different identity. New IRIs here.
+           Not a subclass and not an import. The xmlns QName and NCName
+           classes specialize xml1:Name, and the 2 November 2005 erratum
+           lets a host use Namespaces in XML 1.1 lexical rules, so an
+           XPath name is not a Fifth Edition XML name. The xmlns
+           expanded-name requires one namespace-slot individual and one
+           local-name individual. Here the local part is a string, and a
+           null namespace URI is the absence of xpath:namespaceUri.
+           Unprefixed name tests do not use the default namespace. The
+           29 September 2000 erratum makes a relative namespace name
+           implementation-dependent. The citation record is
+           ontology/citations.ttl: the 14 January 1999 publication,
+           its cited edition, a pointer to the XMLNS ontology document,
+           and the edition that document models. These classes do not
+           carry the pointer. Namespace nodes are not namespace
+           declarations and are not shared between elements.
+
+        4. The XPath data model is owned here (section 5). XSLT and
+           XPointer cite it; they are not imported. The XML Information
+           Set is a non-normative mapping in appendix B. This ontology
+           does not own infoset item classes.
+
+        5. gUFO 1.0.0 has no UFO-C categories. The XPath language is an
+           abstract individual type under markup:FormalLanguage. The
+           recommendation is a SubKind of markup:Recommendation and defines
+           that language. A host specification is the publication role
+           markup:HostSpecification. An implementation is software, a Kind
+           of object, because no finer gUFO class applies. A source
+           document is a functional complex. The implementation is not a
+           host specification.
+
+        TYPE/TOKEN. There is no schema powertype. An expanded-name is a
+        pair, not an element type. Node is a gufo:Category because tree
+        nodes are objects and qualifier nodes (attributes, namespaces)
+        are aspects: one rigid non-sortal over two kinds. Those two kinds
+        are named in this module. The seven node kinds are declared in
+        the data-model module.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-XPath 1.0 foundational alignment</dc:title>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdfs:comment xml:lang="en">Factual reference to a section, production, function, or erratum of XPath 1.0.</rdfs:comment>
+    <rdfs:label xml:lang="en">clause number</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#hasBinding">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpressionNamespaceBinding"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#EvaluationContext"/>
+    <rdfs:label xml:lang="en">has binding</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#tokenName">
+    <rdfs:comment xml:lang="en">Factual grammar-symbol or function name.</rdfs:comment>
+    <rdfs:label xml:lang="en">token name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Expression">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The primary syntactic construct. Evaluating an expression yields a node-set, a boolean, a number, or a string, relative to an evaluation context.</skos:definition>
+    <rdfs:label xml:lang="en">Expression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#EvaluationContext">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The context node, a context position and a context size, the variable bindings, the function library, and the namespace bindings in scope for the expression. The position is a positive integer and is at most the size.</skos:definition>
+    <rdfs:label xml:lang="en">Evaluation context</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#SourceDocument">
+    <rdfs:comment xml:lang="en">A document is a functional complex. Aligned with xml1:Document in the alignment module. Not a subclass of that class.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Node"/>
+    <cov:clauseNumber>5.0</cov:clauseNumber>
+    <skos:definition xml:lang="en">The XML document a tree is built from. It must be namespace-conformant under the lexical regime the implementation chose. It is not itself the root node.</skos:definition>
+    <rdfs:label xml:lang="en">Source document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#contextPosition">
+    <cov:clauseNumber>2.4</cov:clauseNumber>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#EvaluationContext"/>
+    <rdfs:label xml:lang="en">context position</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#OrderedSequence">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A rejected reading of a node-set in which members have a sequence position. XPath 1.0 node-sets are unordered. Document order is a property of nodes in a tree, not of membership in a node-set.</skos:definition>
+    <rdfs:label xml:lang="en">Ordered sequence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName">
+    <rdfs:comment xml:lang="en">Not a subclass of xmlns:ExpandedName. The citation of the 14 January 1999 recommendation is the publication individual in ontology/citations.ttl.</rdfs:comment>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A pair of a local part and a namespace URI. The namespace URI may be null. This is not a Fifth Edition element type and not a namespace declaration.</skos:definition>
+    <rdfs:label xml:lang="en">Expanded-name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#contextNode">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Node"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#EvaluationContext"/>
+    <rdfs:label xml:lang="en">context node</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#XPathLanguage">
+    <rdfs:comment xml:lang="en">Abstract individual type under markup:FormalLanguage. Not a Kind of object. The recommendation defines an instance of this class; the class itself is not that instance.</rdfs:comment>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The language that addresses parts of an XML document by expressions over a tree of nodes, and that also computes booleans, numbers, and strings. A host specification supplies the conformance criteria for an implementation.</skos:definition>
+    <rdfs:label xml:lang="en">XPath language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#localPart">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
+    <skos:definition xml:lang="en">The local part of an expanded-name.</skos:definition>
+    <rdfs:label xml:lang="en">local part</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#hasMember">
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Node"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NodeSet"/>
+    <skos:definition xml:lang="en">Membership of a node in a node-set. Membership is unordered.</skos:definition>
+    <rdfs:label xml:lang="en">has member</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#VariableBinding">
+    <cov:clauseNumber>3.1</cov:clauseNumber>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A mapping from a variable name to a value. The value is one of the four types, or a host-defined type.</skos:definition>
+    <rdfs:label xml:lang="en">Variable binding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#NumberValue">
+    <cov:clauseNumber>3.5</cov:clauseNumber>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An IEEE 754 double-precision value, including NaN, the infinities, and the signed zeros.</skos:definition>
+    <rdfs:label xml:lang="en">Number</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#BooleanValue"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NodeSet"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#EvaluationError">
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which expression evaluation has no result defined by this recommendation, such as a prefixed name with no binding in the expression context.</skos:definition>
+    <rdfs:label xml:lang="en">Evaluation error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#ExpressionNamespaceBinding">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Node"/>
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A prefix-to-namespace-URI pair in the expression context. It is not a namespace node of an element. An unprefixed name test does not use the default binding.</skos:definition>
+    <rdfs:label xml:lang="en">Expression namespace binding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#QualifierNode">
+    <rdfs:comment xml:lang="en">Kind under the node category. The disjoint union of the two qualifier subkinds is in the data-model module.</rdfs:comment>
+    <skos:definition xml:lang="en">An attribute node or a namespace node. It inheres in one element and is not a child of that element.</skos:definition>
+    <rdfs:label xml:lang="en">Qualifier node</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Node"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#specQuote">
+    <rdfs:comment xml:lang="en">Development-only quote slot. Never used in committed files.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quote</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#TreeNode">
+    <rdfs:comment xml:lang="en">Kind under the node category. The disjoint union of the five tree-node subkinds is in the data-model module.</rdfs:comment>
+    <skos:definition xml:lang="en">A node that participates in the child axis: the root, an element, text, a comment, or a processing instruction.</skos:definition>
+    <rdfs:label xml:lang="en">Tree node</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Node"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#StringValue">
+    <skos:definition xml:lang="en">A sequence of UCS characters.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#BooleanValue"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NodeSet"/>
+    <cov:clauseNumber>3.6</cov:clauseNumber>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NumberValue"/>
+    <rdfs:label xml:lang="en">String</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:complementOf rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#BooleanValue">
+    <cov:clauseNumber>3.4</cov:clauseNumber>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">One of the two truth values, true or false.</skos:definition>
+    <rdfs:label xml:lang="en">Boolean</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NodeSet"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Node">
+    <rdf:type rdf:nodeID="A0"/>
+    <rdfs:comment xml:lang="en">Spec-specific. Not a subclass of xml1:Element. The two kinds are named below. The seven subkinds are in the data-model module.</rdfs:comment>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A rigid category of the seven data-model node kinds. Tree nodes are objects. Attribute nodes and namespace nodes are aspects of an element. The category does not import an XML element class.</skos:definition>
+    <rdfs:label xml:lang="en">Node</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Category"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#FunctionLibrary">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A mapping from function names to functions. Every implementation supports the core library. A host may add functions.</skos:definition>
+    <rdfs:label xml:lang="en">Function library</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#namespaceUri">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpandedName"/>
+    <skos:definition xml:lang="en">The namespace URI of an expanded-name, when it is not null. Absence of this property is the null namespace URI.</skos:definition>
+    <rdfs:label xml:lang="en">namespace URI</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#contextSize">
+    <cov:clauseNumber>2.4</cov:clauseNumber>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#EvaluationContext"/>
+    <rdfs:label xml:lang="en">context size</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#numericEqual">
+    <cov:clauseNumber>3.5</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NumberValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NumberValue"/>
+    <skos:definition xml:lang="en">IEEE equality of two numbers. It does not hold between NaN and itself.</skos:definition>
+    <rdfs:label xml:lang="en">numerically equal</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#XPathImplementation">
+    <rdfs:comment xml:lang="en">Software, not a whole of parts with different roles, not a collection of uniform members, and not a quantity of matter. No finer gUFO class applies.</rdfs:comment>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Software that evaluates expressions. Section 1 requires it to support the core function library. Section 6 does not turn that requirement into an independent conformance test.</skos:definition>
+    <rdfs:label xml:lang="en">XPath implementation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#UnboundPrefix">
+    <cov:clauseNumber>2.3</cov:clauseNumber>
+    <skos:definition xml:lang="en">The error of expanding a QName whose prefix has no namespace binding in the expression context.</skos:definition>
+    <rdfs:label xml:lang="en">Unbound prefix</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#EvaluationError"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#NodeSet">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#OrderedSequence"/>
+    <cov:clauseNumber>3.3</cov:clauseNumber>
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An unordered collection of nodes with no duplicates. It is not an ordered sequence.</skos:definition>
+    <rdfs:label xml:lang="en">Node-set</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#bindingUri">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpressionNamespaceBinding"/>
+    <rdfs:label xml:lang="en">binding URI</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#bindingPrefix">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ExpressionNamespaceBinding"/>
+    <rdfs:label xml:lang="en">binding prefix</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>

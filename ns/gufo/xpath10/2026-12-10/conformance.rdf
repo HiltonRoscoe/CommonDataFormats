@@ -1,0 +1,344 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xpath="https://hiltonroscoe.com/ns/gufo/xpath10#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#StatusUpdate">
+    <rdfs:comment xml:lang="en">A status banner is not a functional complex of document parts, not a collection of uniform members, and not a quantity of matter. No finer gUFO class applies.</rdfs:comment>
+    <cov:clauseNumber>STATUS-2016</cov:clauseNumber>
+    <skos:definition xml:lang="en">A status banner on the technical report page. It is not an erratum and it does not amend the language.</skos:definition>
+    <rdfs:label xml:lang="en">Status update</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Status_2016">
+    <cov:clauseNumber>STATUS-2016</cov:clauseNumber>
+    <skos:definition xml:lang="en">Maintenance of this recommendation has stopped. Reported errors will not be corrected further. This banner does not amend the language.</skos:definition>
+    <rdfs:label xml:lang="en">Status update of October 2016</rdfs:label>
+    <xpath:updatesStatusOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#StatusUpdate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20000929_5">
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <xpath:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#conformance">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-09/conformance"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <rdfs:comment xml:lang="en">
+        Phase 6. Section 6 and appendix A. Does not import gUFO-XML or
+        gUFO-XMLNS. Section 6 defines no conformance criteria for an
+        implementation by itself. XSLT and XPointer are host specifications.
+        Errata through 2 November 2005 amend the 16 November 1999
+        recommendation. The October 2016 status update ends maintenance
+        and does not amend the language. The 1998 XML recommendation and
+        the 1999 Namespaces recommendation are citations. gUFO-XML models
+        the Fifth Edition and gUFO-XMLNS models the Third Edition of
+        8 December 2009, so those citations are not subclasses. The
+        edition strings and the pointers to the ontology documents are
+        in ontology/citations.ttl. This module does not import the
+        citation vocabulary. Erratum and Recommendation are declared in
+        the data-model module and are not redeclared here.
+    </rdfs:comment>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <dc:title xml:lang="en">gUFO-XPath 1.0 conformance and references</dc:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#data-model"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-10/conformance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refCharmod">
+    <cov:clauseNumber>A.2</cov:clauseNumber>
+    <rdfs:label xml:lang="en">Character Model</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#OtherReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refJls">
+    <cov:clauseNumber>A.2</cov:clauseNumber>
+    <rdfs:label xml:lang="en">Java Language Specification</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#OtherReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#OtherReference">
+    <rdfs:comment xml:lang="en">A role of the publication Kind. Direct superclass is not another role.</rdfs:comment>
+    <cov:clauseNumber>A.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A non-normative reference.</skos:definition>
+    <rdfs:label xml:lang="en">Other reference</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NormativeReference"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20000929_2_5">
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <xpath:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#xsltConformance">
+    <rdfs:label xml:lang="en">XSLT conformance</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#HostSpecifiedConformance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refXptr">
+    <cov:clauseNumber>A.2</cov:clauseNumber>
+    <rdfs:label xml:lang="en">XPointer</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#OtherReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10Language">
+    <cov:clauseNumber>1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set stated by the XPath 1.0 recommendation. A change of rules would be a different abstract individual.</skos:definition>
+    <rdfs:label xml:lang="en">XPath 1.0 language</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#XPathLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#xpointerHost">
+    <xpath:specifiesHost rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpointerConformance"/>
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <rdfs:label xml:lang="en">XPointer</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#HostSpecification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#citationUri">
+    <cov:clauseNumber>A.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ReferencedDocument"/>
+    <rdfs:label xml:lang="en">citation URI</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#ReferencedDocument">
+    <rdfs:comment xml:lang="en">The cited-publication role. Not a Kind. The asserted superclass is the publication Kind.</rdfs:comment>
+    <cov:clauseNumber>A.0</cov:clauseNumber>
+    <skos:definition xml:lang="en">A document cited by the recommendation or by an erratum.</skos:definition>
+    <rdfs:label xml:lang="en">Referenced document</rdfs:label>
+    <owl:equivalentClass rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#ReferencedPublication"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refUnicode">
+    <cov:clauseNumber>A.2</cov:clauseNumber>
+    <rdfs:label xml:lang="en">Unicode</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#OtherReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20051102_1">
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <xpath:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refXmlns1999">
+    <cov:clauseNumber>A.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The Namespaces recommendation cited by XPath 1.0. A later edition, when published as gUFO-XMLNS, is not imported.</skos:definition>
+    <rdfs:label xml:lang="en">Namespaces in XML, 14 January 1999</rdfs:label>
+    <xpath:citationUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/TR/REC-xml-names</xpath:citationUri>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NormativeReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refIso10646">
+    <cov:clauseNumber>A.2</cov:clauseNumber>
+    <rdfs:label xml:lang="en">ISO/IEC 10646-1:1993</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#OtherReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20000929_2_2">
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <xpath:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#definesIndependentConformance">
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Recommendation"/>
+    <skos:definition xml:lang="en">True when this recommendation states conformance criteria for an implementation that has no host. XPath 1.0 does not.</skos:definition>
+    <rdfs:label xml:lang="en">defines independent conformance</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20000929_4_4">
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <xpath:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20000929_3_7">
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <xpath:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20000929_5_7">
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <xpath:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20051102_5_4">
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <xpath:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refDom">
+    <cov:clauseNumber>A.2</cov:clauseNumber>
+    <rdfs:label xml:lang="en">DOM Level 1</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#OtherReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refXmlns11">
+    <cov:clauseNumber>ERR-20051102-A.1</cov:clauseNumber>
+    <rdfs:label xml:lang="en">Namespaces in XML 1.1</rdfs:label>
+    <xpath:chosenUnder rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#regimeXml11"/>
+    <xpath:citationUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/TR/xml-names11/</xpath:citationUri>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NormativeReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refXml1998">
+    <cov:clauseNumber>ERR-20051102-1</cov:clauseNumber>
+    <cov:clauseNumber>A.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">The XML recommendation cited by XPath 1.0. gUFO-XML models the Fifth Edition, which is a different edition, so this citation is not a subclass.</skos:definition>
+    <rdfs:label xml:lang="en">XML 1.0, 10 February 1998</rdfs:label>
+    <xpath:citationUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/TR/1998/REC-xml-19980210</xpath:citationUri>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NormativeReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10">
+    <cov:clauseNumber>A.0</cov:clauseNumber>
+    <skos:definition xml:lang="en">The W3C Recommendation of 16 November 1999. Errata through 2 November 2005 amend it. The October 2016 status update does not.</skos:definition>
+    <rdfs:label xml:lang="en">XPath 1.0, 16 November 1999</rdfs:label>
+    <xpath:definesIndependentConformance rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</xpath:definesIndependentConformance>
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10Language"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#xsltHost">
+    <xpath:specifiesHost rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xsltConformance"/>
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <rdfs:label xml:lang="en">XSLT</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#HostSpecification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refXslt">
+    <cov:clauseNumber>A.2</cov:clauseNumber>
+    <rdfs:label xml:lang="en">XSLT</rdfs:label>
+    <xpath:citationUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/TR/xslt</xpath:citationUri>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#OtherReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20011101_A_2">
+    <xpath:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+    <cov:clauseNumber>ERR-20011101-A.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The information-set citation points at the recommendation rather than the working draft.</skos:definition>
+    <rdfs:label xml:lang="en">Erratum 1 November 2001, appendix A.2</rdfs:label>
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refTei">
+    <cov:clauseNumber>A.2</cov:clauseNumber>
+    <rdfs:label xml:lang="en">TEI Guidelines</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#OtherReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#xpointerConformance">
+    <rdfs:label xml:lang="en">XPointer conformance</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#HostSpecifiedConformance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#chosenUnder">
+    <cov:clauseNumber>ERR-20051102-A.1</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#LexicalRegime"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ReferencedDocument"/>
+    <skos:definition xml:lang="en">The lexical regime in which a reference is the one the host follows.</skos:definition>
+    <rdfs:label xml:lang="en">chosen under</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#HostSpecification">
+    <rdfs:comment xml:lang="en">The host-specification role of a publication. Not a Kind. Disjoint from an implementation, which is software.</rdfs:comment>
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <skos:definition xml:lang="en">A specification that uses XPath and states how an implementation conforms. XSLT and XPointer are host specifications.</skos:definition>
+    <rdfs:label xml:lang="en">Host specification</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#XPathImplementation"/>
+    <owl:equivalentClass rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#NormativeReference">
+    <rdfs:comment xml:lang="en">A role of the publication Kind. Not a SubKind of the referenced-publication role.</rdfs:comment>
+    <cov:clauseNumber>A.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">A reference the recommendation requires. The 1.1 lexical documents are normative only when the host chooses that regime.</skos:definition>
+    <rdfs:label xml:lang="en">Normative reference</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20011101_B">
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <xpath:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refXinfo">
+    <cov:clauseNumber>ERR-20011101-A.2</cov:clauseNumber>
+    <cov:clauseNumber>A.2</cov:clauseNumber>
+    <skos:definition xml:lang="en">The 1 November 2001 erratum cites the Information Set recommendation in place of the earlier working draft. This ontology does not own infoset item classes.</skos:definition>
+    <rdfs:label xml:lang="en">XML Information Set</rdfs:label>
+    <xpath:citationUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/TR/xml-infoset</xpath:citationUri>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#OtherReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20051102_3_7">
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <xpath:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refXml11">
+    <cov:clauseNumber>ERR-20051102-A.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional lexical reference. The host may follow it instead of the 1998 XML recommendation.</skos:definition>
+    <rdfs:label xml:lang="en">XML 1.1</rdfs:label>
+    <xpath:chosenUnder rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#regimeXml11"/>
+    <xpath:citationUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/TR/xml11/</xpath:citationUri>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NormativeReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:targetIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+    <owl:assertionProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#amends"/>
+    <owl:sourceIndividual rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Status_2016"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NegativePropertyAssertion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#updatesStatusOf">
+    <cov:clauseNumber>STATUS-2016</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Recommendation"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#StatusUpdate"/>
+    <rdfs:label xml:lang="en">updates status of</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20051102_A_1">
+    <xpath:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+    <cov:clauseNumber>ERR-20051102-A.1</cov:clauseNumber>
+    <skos:definition xml:lang="en">Adds XML 1.1 and Namespaces in XML 1.1 as the references used when the host chooses that lexical regime.</skos:definition>
+    <rdfs:label xml:lang="en">Erratum 2 November 2005, appendix A.1</rdfs:label>
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refXql">
+    <cov:clauseNumber>A.2</cov:clauseNumber>
+    <rdfs:label xml:lang="en">XQL</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#OtherReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refIeee754">
+    <cov:clauseNumber>A.1</cov:clauseNumber>
+    <rdfs:label xml:lang="en">IEEE 754-1985</rdfs:label>
+    <xpath:citationUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://standards.ieee.org/standard/754-1985.html</xpath:citationUri>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NormativeReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#specifiesHost">
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#HostSpecifiedConformance"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#HostSpecification"/>
+    <rdfs:label xml:lang="en">specifies host conformance</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20000929_4_2">
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <xpath:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20000929_3_5">
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <xpath:amends rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#xpath10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#refRfc2396">
+    <cov:clauseNumber>A.1</cov:clauseNumber>
+    <rdfs:label xml:lang="en">RFC 2396</rdfs:label>
+    <xpath:citationUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.rfc-editor.org/rfc/rfc2396</xpath:citationUri>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NormativeReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#HostSpecifiedConformance">
+    <cov:clauseNumber>6</cov:clauseNumber>
+    <skos:definition xml:lang="en">Conformance criteria given by a host specification. This recommendation does not turn an XPath implementation into such a situation by itself.</skos:definition>
+    <rdfs:label xml:lang="en">Host-specified conformance</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#XPathImplementation"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Situation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

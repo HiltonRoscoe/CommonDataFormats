@@ -1,0 +1,132 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:xpath="https://hiltonroscoe.com/ns/gufo/xpath10#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#corrDtd">
+    <cov:clauseNumber>ERR-20011101-B</cov:clauseNumber>
+    <skos:definition xml:lang="en">DTD information items and the other properties the mapping does not list are ignored. They do not produce nodes.</skos:definition>
+    <rdfs:label xml:lang="en">DTD information item is ignored</rdfs:label>
+    <xpath:producesNode rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</xpath:producesNode>
+    <xpath:itemKind>DTD information item</xpath:itemKind>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#InfosetCorrespondence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#InfosetCorrespondence">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <skos:definition xml:lang="en">A non-normative pairing of an XPath node kind with an information-item kind. It does not make the node an information item.</skos:definition>
+    <rdfs:label xml:lang="en">Infoset correspondence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#corrPi">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <skos:definition xml:lang="en">A processing-instruction node corresponds to a processing instruction information item that is not a child of a DTD information item. The expanded-name's local part is the target and its namespace URI is null.</skos:definition>
+    <xpath:producesNode rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:producesNode>
+    <xpath:itemKind>processing instruction information item</xpath:itemKind>
+    <xpath:forNodeKind rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ProcessingInstructionNode"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#InfosetCorrespondence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#corrRoot">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <skos:definition xml:lang="en">The root node corresponds to the document information item. A child that is a DTD information item is not a node.</skos:definition>
+    <rdfs:label xml:lang="en">root node</rdfs:label>
+    <xpath:producesNode rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:producesNode>
+    <xpath:itemKind>document information item</xpath:itemKind>
+    <xpath:forNodeKind rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#RootNode"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#InfosetCorrespondence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#corrComment">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <skos:definition xml:lang="en">A comment node corresponds to a comment information item.</skos:definition>
+    <xpath:producesNode rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:producesNode>
+    <xpath:itemKind>comment information item</xpath:itemKind>
+    <xpath:forNodeKind rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#CommentNode"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#InfosetCorrespondence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#producesNode">
+    <cov:clauseNumber>ERR-20011101-B</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#InfosetCorrespondence"/>
+    <skos:definition xml:lang="en">False when an information item is ignored by the XPath data model.</skos:definition>
+    <rdfs:label xml:lang="en">produces a node</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#forNodeKind">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#InfosetCorrespondence"/>
+    <skos:definition xml:lang="en">The XPath node class this correspondence talks about. No domain or range that would import an infoset ontology.</skos:definition>
+    <rdfs:label xml:lang="en">for node kind</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#corrElement">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element node corresponds to an element information item. Consecutive character information items are one text node. Unexpanded entity references are not nodes.</skos:definition>
+    <xpath:producesNode rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:producesNode>
+    <xpath:itemKind>element information item</xpath:itemKind>
+    <xpath:forNodeKind rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#ElementNode"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#InfosetCorrespondence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#appendices">
+    <rdfs:comment xml:lang="en">
+        Phase 7. Appendix B, as replaced on 1 November 2001. The mapping
+        to the XML Information Set is non-normative. This module does not
+        own infoset item classes and does not import gUFO-XML or gUFO-XMLNS.
+        Correspondence individuals name the item kind in a string.
+    </rdfs:comment>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <dc:title xml:lang="en">gUFO-XPath 1.0 appendix B</dc:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-09/appendices"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#data-model"/>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10/2026-12-10/appendices"/>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-19</dct:created>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#corrNamespace">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <skos:definition xml:lang="en">Namespace nodes come from in-scope namespaces. The expanded-name's local part is the prefix, the namespace URI is null, and the string-value is the namespace name.</skos:definition>
+    <xpath:producesNode rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:producesNode>
+    <xpath:itemKind>namespace information item</xpath:itemKind>
+    <xpath:forNodeKind rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#NamespaceNode"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#InfosetCorrespondence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#itemKind">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#InfosetCorrespondence"/>
+    <rdfs:label xml:lang="en">item kind</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#corrAttribute">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <skos:definition xml:lang="en">Attribute nodes come from the attributes property. The string-value is the normalized value. Namespace declarations are not attribute nodes. The unique id is the normalized value of the attribute whose type is ID.</skos:definition>
+    <xpath:producesNode rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:producesNode>
+    <xpath:itemKind>attribute information item</xpath:itemKind>
+    <xpath:forNodeKind rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#AttributeNode"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#InfosetCorrespondence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#corrText">
+    <cov:clauseNumber>B</cov:clauseNumber>
+    <skos:definition xml:lang="en">A text node corresponds to one or more consecutive character information items.</skos:definition>
+    <xpath:producesNode rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:producesNode>
+    <xpath:itemKind>character information item</xpath:itemKind>
+    <xpath:forNodeKind rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#TextNode"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#InfosetCorrespondence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum_20011101_B">
+    <cov:clauseNumber>ERR-20011101-B</cov:clauseNumber>
+    <skos:definition xml:lang="en">Replaces appendix B with the mapping from root, element, attribute, text, processing instruction, comment, and namespace nodes onto information items, and lists what an implementation must expose. Anything else is ignored.</skos:definition>
+    <rdfs:label xml:lang="en">Erratum 1 November 2001, appendix B</rdfs:label>
+    <xpath:inForce rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</xpath:inForce>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xpath10#Erratum"/>
+  </rdf:Description>
+</rdf:RDF>
