@@ -1,0 +1,127 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:aria="https://hiltonroscoe.com/ns/gufo/aria#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#WaiAria">
+    <cov:clauseNumber>x1-introduction</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The rule-set stated by the recommendation of 6 June 2023. No owner axiom of markup:FormalLanguage is false of this class.</rdfs:comment>
+    <rdfs:label xml:lang="en">WAI-ARIA</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#HostSemanticConflict">
+    <cov:clauseNumber>x8-5-conflicts-with-host-language-semantics</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: SituationType. A situation in which a WAI-ARIA feature conflicts with the host language's own semantics. No owner axiom of markup:Violation is false of this class.</rdfs:comment>
+    <rdfs:label xml:lang="en">host semantic conflict</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#DomExposure">
+    <cov:clauseNumber>x3-2-all-wai-aria-in-dom</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. Every WAI-ARIA feature a host exposes is available through the DOM. This is a constraint of this recommendation. It does not import the DOM ontology. No owner axiom of markup:Constraint is false of this class.</rdfs:comment>
+    <rdfs:label xml:lang="en">DOM exposure</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#waiAria12">
+    <rdfs:label xml:lang="en">WAI-ARIA</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#WaiAria"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#language">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/aria/2026-12-10/language"/>
+    <rdfs:comment xml:lang="en">Language, conformance, and violation module. Imports the spine only. No owner axiom of markup:FormalLanguage, markup:Recommendation, markup:Constraint, or markup:Violation is false of the subclasses here. DOM exposure is a constraint of this recommendation. It does not import https://hiltonroscoe.com/ns/gufo/dom#.</rdfs:comment>
+    <dc:title xml:lang="en">WAI-ARIA 1.2 language</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#WaiAriaRecommendation">
+    <cov:clauseNumber>x3-conformance</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object, via markup:Recommendation. Stereotype: SubKind. The W3C Recommendation of 6 June 2023. No owner axiom of markup:Recommendation is false of this class.</rdfs:comment>
+    <rdfs:label xml:lang="en">WAI-ARIA recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#AtNotification">
+    <cov:clauseNumber>x3-3-assistive-technology-notifications-communicated-to-web-applications</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">An event in which an assistive technology notifies an application of a change. Particular: event. Stereotype: EventType.</rdfs:comment>
+    <rdfs:label xml:lang="en">assistive technology notification</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#AuthorRoleError">
+    <cov:clauseNumber>x9-1-roles</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: SituationType. A situation in which an author uses a role token against the role rules. The user agent may still build an accessible object. The situation is not an unsatisfiable class. No owner axiom of markup:Violation is false of this class.</rdfs:comment>
+    <rdfs:label xml:lang="en">author role error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#NonInterference">
+    <cov:clauseNumber>x3-1-non-interference-with-the-host-language</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. Using a WAI-ARIA feature leaves host-language behavior unchanged except where this recommendation states a change. No owner axiom of markup:Constraint is false of this class.</rdfs:comment>
+    <rdfs:label xml:lang="en">non-interference</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#ConformanceChecker">
+    <cov:clauseNumber>x3-4-conformance-checkers</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A program that checks host-language content against this recommendation. Particular: object, via FunctionalComplex. Stereotype: Kind.</rdfs:comment>
+    <rdfs:label xml:lang="en">conformance checker</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#PresentationalConflict">
+    <cov:clauseNumber>presentational-roles-conflict-resolution</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: SituationType. A situation in which a presentational role is defeated by a global state or property. The none role and the presentation role remain taxonomic classes. No owner axiom of markup:Violation is false of this class.</rdfs:comment>
+    <rdfs:label xml:lang="en">presentational conflict</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#Conformance">
+    <cov:clauseNumber>x3-conformance</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. The conformance rule for authors, user agents, and checkers. No owner axiom of markup:Constraint is false of this class.</rdfs:comment>
+    <rdfs:label xml:lang="en">conformance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#rec20230606">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#waiAria12"/>
+    <rdfs:label xml:lang="en">WAI-ARIA 1.2, 6 June 2023</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#WaiAriaRecommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#DeprecatedRequirement">
+    <cov:clauseNumber>x3-5-deprecated-requirements</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A requirement this edition retires. The retired feature is not a second class of role. No owner axiom of markup:Constraint is false of this class.</rdfs:comment>
+    <rdfs:label xml:lang="en">deprecated requirement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#AuthorStateError">
+    <cov:clauseNumber>x9-2-states-and-properties</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: SituationType. A situation in which an author uses a state or property against its value rules. No owner axiom of markup:Violation is false of this class.</rdfs:comment>
+    <rdfs:label xml:lang="en">author state error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

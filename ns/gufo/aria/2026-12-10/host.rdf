@@ -1,0 +1,44 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:aria="https://hiltonroscoe.com/ns/gufo/aria#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#ImplicitHostSemantics">
+    <cov:clauseNumber>x8-4-implicit-wai-aria-semantics</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A host language may give an element an implicit role. The implicit role is still a role individual of this ontology. No owner axiom of markup:Constraint is false of this class.</rdfs:comment>
+    <rdfs:label xml:lang="en">implicit host semantics</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#AttributeSelectorSupport">
+    <aria:selectableBy rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#AttributeSelector"/>
+    <cov:clauseNumber>x8-7-css-selectors</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. No owner axiom of selectors:AttributeSelector is false of this constraint. An attribute selector still matches an attribute, including a WAI-ARIA attribute. This is not a new selector class. No owner axiom of markup:Constraint is false of this class.</rdfs:comment>
+    <rdfs:label xml:lang="en">attribute selector support</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#selectableBy">
+    <rdfs:comment xml:lang="en">Points at selectors:AttributeSelector. The property is an annotation so this module does not redeclare that class.</rdfs:comment>
+    <rdfs:label xml:lang="en">selectable by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#host">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/aria/2026-12-10/host"/>
+    <rdfs:comment xml:lang="en">No owner axiom of selectors:AttributeSelector is false of the selector support constraint. An attribute selector still matches an attribute, including a WAI-ARIA attribute. This module does not declare a selector class. It imports https://hiltonroscoe.com/ns/gufo/selectors#language and uses selectors:AttributeSelector.</rdfs:comment>
+    <dc:title xml:lang="en">WAI-ARIA 1.2 host language</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/selectors#language"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>

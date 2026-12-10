@@ -1,0 +1,123 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:aria="https://hiltonroscoe.com/ns/gufo/aria#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#modeInheresIn">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#HostElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#HostAttributeMode"/>
+    <rdfs:comment xml:lang="en">Relates a host attribute mode to the one host element it inheres in.</rdfs:comment>
+    <rdfs:label xml:lang="en">mode inheres in</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#UserAgent">
+    <cov:clauseNumber>x1-3-user-agent-support</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A program that builds an accessibility tree from host-language content. Particular: object, via FunctionalComplex. Stereotype: Kind.</rdfs:comment>
+    <rdfs:label xml:lang="en">user agent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#HostAttributeMode">
+    <cov:clauseNumber>x8-1-role-attribute</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A mode that inheres in a host element and carries a WAI-ARIA attribute. Particular: mode. Stereotype: Kind. The mode does not carry a literal.</rdfs:comment>
+    <rdfs:label xml:lang="en">host attribute mode</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#tree">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/aria/2026-12-10/tree"/>
+    <rdfs:comment xml:lang="en">Accessible object, host element, and focus. Imports the spine only. An accessible object is a node of the accessibility tree. A host element is the host-language element for which a user agent may provide that object. Some host elements are excluded from the accessibility tree. The two classes are disjoint. Neither is a subclass of a DOM element or an HTML element.</rdfs:comment>
+    <dc:title xml:lang="en">WAI-ARIA 1.2 accessibility tree</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#exposes">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#HostElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#AccessibleObject"/>
+    <rdfs:comment xml:lang="en">Relates an accessible object to the host element it is provided for.</rdfs:comment>
+    <rdfs:label xml:lang="en">exposes</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#memberOf">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#AccessibilityTree"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#AccessibleObject"/>
+    <rdfs:comment xml:lang="en">Relates an accessible object to the accessibility tree that contains it.</rdfs:comment>
+    <rdfs:label xml:lang="en">member of</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#HostElement">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#AccessibleObject"/>
+    <cov:clauseNumber>x8-1-role-attribute</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The host-language element for which a user agent may provide an accessible object. Particular: object, via FunctionalComplex. Stereotype: Kind. The host may be HTML, SVG, or MathML.</rdfs:comment>
+    <rdfs:label xml:lang="en">host element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#FocusMove">
+    <cov:clauseNumber>x8-3-focus-navigation</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">An event in which keyboard focus arrives at an accessible object. Particular: event. Stereotype: EventType.</rdfs:comment>
+    <rdfs:label xml:lang="en">focus move</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#TreeExclusion">
+    <cov:clauseNumber>x7-1-excluding-elements-from-the-accessibility-tree</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: AbstractIndividualType. A host element may be kept out of the accessibility tree. No owner axiom of markup:Constraint is false of this class.</rdfs:comment>
+    <rdfs:label xml:lang="en">tree exclusion</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#AccessibleObject">
+    <cov:clauseNumber>x7-2-including-elements-in-the-accessibility-tree</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">A node of the accessibility tree. Particular: object, via FunctionalComplex. Stereotype: Kind. The host element is a different object.</rdfs:comment>
+    <rdfs:label xml:lang="en">accessible object</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#StateAttribute">
+    <cov:clauseNumber>x8-2-state-and-property-attributes</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The host-language attribute that reflects a state or a property of an accessible object. Particular: mode, via HostAttributeMode. Stereotype: SubKind.</rdfs:comment>
+    <rdfs:label xml:lang="en">state and property attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#HostAttributeMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#RoleAttribute">
+    <cov:clauseNumber>x8-1-role-attribute</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The host-language attribute whose token list names a role. Particular: mode, via HostAttributeMode. Stereotype: SubKind. The attribute links to a role individual. It does not carry a literal.</rdfs:comment>
+    <rdfs:label xml:lang="en">role attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#HostAttributeMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#AccessibilityTree">
+    <cov:clauseNumber>x7-2-including-elements-in-the-accessibility-tree</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">The tree of accessible objects a user agent exposes. Particular: object, via FunctionalComplex. Stereotype: Kind.</rdfs:comment>
+    <rdfs:label xml:lang="en">accessibility tree</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/aria#namesRole">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#Role"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/aria#RoleAttribute"/>
+    <rdfs:comment xml:lang="en">Relates a role attribute to the role individual its token names. The mode does not carry a literal.</rdfs:comment>
+    <rdfs:label xml:lang="en">names role</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>
