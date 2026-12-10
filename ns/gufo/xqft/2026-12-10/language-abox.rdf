@@ -1,0 +1,77 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xqft="https://hiltonroscoe.com/ns/gufo/xqft#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#sampleParagraph">
+    <xqft:endPosition rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</xqft:endPosition>
+    <xqft:startPosition rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</xqft:startPosition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Paragraph"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#sampleToken">
+    <xqft:containedInParagraph rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#sampleParagraph"/>
+    <xqft:containedInSentence rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#sampleSentence"/>
+    <xqft:endPosition rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</xqft:endPosition>
+    <xqft:startPosition rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</xqft:startPosition>
+    <xqft:tokenText>cat</xqft:tokenText>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Token"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#sampleEvaluation">
+    <xqft:evaluatesSelection rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#sampleWords"/>
+    <xqft:performedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#sampleProcessor"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextEvaluation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#sampleLanguageId">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#LanguageIdentifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#sampleProcessor">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#sampleContains">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextContainsExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#sampleLanguage">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#sampleRecommendation">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#sampleLanguage"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextRecommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#sampleWords">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WordsSelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#language-abox">
+    <dc:title xml:lang="en">gUFO XPath Full Text 3.0 examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft/2026-12-09/language-abox"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:comment xml:lang="en">One recommendation, one language, one processor, one tokenization, one token, one contains expression, and one evaluation.</rdfs:comment>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft/2026-12-10/language-abox"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#sampleSentence">
+    <xqft:sentenceInParagraph rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#sampleParagraph"/>
+    <xqft:endPosition rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</xqft:endPosition>
+    <xqft:startPosition rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</xqft:startPosition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Sentence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#sampleScore">
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ScoreVariable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#sampleTokenization">
+    <xqft:performedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#sampleProcessor"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Tokenization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#sampleWeight">
+    <xqft:absoluteValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</xqft:absoluteValue>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DefaultWeight"/>
+  </rdf:Description>
+</rdf:RDF>

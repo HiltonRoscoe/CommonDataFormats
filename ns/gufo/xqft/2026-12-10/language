@@ -1,0 +1,1506 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xqft="https://hiltonroscoe.com/ns/gufo/xqft#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#MildNotSelection">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The section titled 3.5.3 Mild-Not Selection carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>dt-and-selection</cov:clauseNumber>
+    <skos:definition xml:lang="en">A selection that matches the first nested selection except where the second matches the same tokens.</skos:definition>
+    <rdfs:label xml:lang="en">mild-not selection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#uppercase">
+    <rdfs:label xml:lang="en">uppercase</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CaseOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#CardinalitySelection">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The section titled 3.3 Cardinality Selection carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>doc-xquery30-FTAnyallOption</cov:clauseNumber>
+    <skos:definition xml:lang="en">A primary selection that constrains how many times a nested selection matches, by at least, at most, exactly, or a range.</skos:definition>
+    <rdfs:label xml:lang="en">cardinality selection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#PrimaryFullTextSelection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#ExtensionOption">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted. The section titled 3.4.8 Extension Option carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>dt-ftstopwordoption</cov:clauseNumber>
+    <skos:definition xml:lang="en">A match option whose meaning is given by an implementation under a pragma name. It does not create a second language.</skos:definition>
+    <rdfs:label xml:lang="en">extension option</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOptionGroup"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#startPosition">
+    <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TokenizedSpan"/>
+    <skos:definition xml:lang="en">The integer position at which a tokenized span starts.</skos:definition>
+    <rdfs:label xml:lang="en">start position</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A3"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ScoringFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#Scoring">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The score variable is not this event.</rdfs:comment>
+    <cov:clauseNumber>5-2-14-scoring</cov:clauseNumber>
+    <cov:clauseNumber>4-4-scoring</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a processor assigns a relevance to the result of a full-text selection. The numeric score stays with the cited XDM 3.0 edition and is not a class in this ontology.</skos:definition>
+    <rdfs:label xml:lang="en">scoring</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:members rdf:nodeID="A6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#AnyMode">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted.</rdfs:comment>
+    <cov:clauseNumber>doc-xquery30-FTWeight</cov:clauseNumber>
+    <skos:definition xml:lang="en">A words selection that matches when any query token matches.</skos:definition>
+    <rdfs:label xml:lang="en">any</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WordsSelection"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AnyAllMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#FullTextRecommendation">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. A recommendation is a normative publication. It is not the language and not an evaluation.</rdfs:comment>
+    <cov:clauseNumber>w3c-recommendation-24-november-2015</cov:clauseNumber>
+    <skos:definition xml:lang="en">The W3C Recommendation that states XQuery and XPath Full Text 3.0, dated 24 November 2015.</skos:definition>
+    <rdfs:label xml:lang="en">XPath Full Text 3.0 recommendation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#absoluteValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#evaluatesSelection">
+    <cov:clauseNumber>2-1-processing-model</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextEvaluation"/>
+    <skos:definition xml:lang="en">Relates a full-text evaluation to the selection it evaluates.</skos:definition>
+    <rdfs:label xml:lang="en">evaluates selection</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#AllWordsMode">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted.</rdfs:comment>
+    <cov:clauseNumber>doc-xquery30-FTWeight</cov:clauseNumber>
+    <skos:definition xml:lang="en">A words selection that matches when every word of a phrase matches, in any order.</skos:definition>
+    <rdfs:label xml:lang="en">all words</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WordsSelection"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AnyAllMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A9"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DistanceFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#uppercase"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ThesaurusOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#AnchoringSelection">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The section titled 3.6.5 Anchoring Selection carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>dt-scope-selection</cov:clauseNumber>
+    <skos:definition xml:lang="en">A positional filter that keeps matches anchored at the start, at the end, or over the entire content.</skos:definition>
+    <rdfs:label xml:lang="en">anchoring selection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#caseSensitive"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#AndSelection">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The section titled 3.5.2 And-Selection carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>dt-or-selection</cov:clauseNumber>
+    <skos:definition xml:lang="en">A selection that matches when both nested selections match.</skos:definition>
+    <rdfs:label xml:lang="en">and selection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#FullTextEvaluation">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The result is an AllMatches value. Alignment names the owner axioms of xpath31:Evaluation and xquery31:QueryRun, both of which obtain one sequence.</rdfs:comment>
+    <cov:clauseNumber>TokenInfoDef</cov:clauseNumber>
+    <cov:clauseNumber>2-1-processing-model</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a processor evaluates one full-text selection and obtains the matches of that selection.</skos:definition>
+    <rdfs:label xml:lang="en">full-text evaluation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#IgnoreFeature">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The section titled 5.2.13 FTIgnoreOption carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>id-Single-Language-Restriction</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements the ignore option.</skos:definition>
+    <rdfs:label xml:lang="en">ignore feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A17"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#PhraseMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#Phrase">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not an instance of full-text unit.</rdfs:comment>
+    <cov:clauseNumber>doc-xquery30-FTWeight</cov:clauseNumber>
+    <skos:definition xml:lang="en">A tokenized span of successive tokens in a query or in a match. It is not a full-text unit.</skos:definition>
+    <rdfs:label xml:lang="en">phrase</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TokenizedSpan"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#UnitFeature">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The section titled 5.2.3 FTUnit and FTBigUnit carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>id-Negation-Restriction-2</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements a choice of full-text unit or big unit.</skos:definition>
+    <rdfs:label xml:lang="en">unit feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A13"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#withStemming">
+    <rdfs:label xml:lang="en">with stemming</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StemOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <rdf:rest rdf:nodeID="A20"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Scoring"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <xsd:minLength rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</xsd:minLength>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#containedInParagraph">
+    <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Paragraph"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Token"/>
+    <skos:definition xml:lang="en">Relates a token to the at most one paragraph that contains it.</skos:definition>
+    <rdfs:label xml:lang="en">contained in paragraph</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <owl:members rdf:nodeID="A23"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#diacriticsInsensitive"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#WindowSelection">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The section titled 3.6.2 Window Selection carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>dt-ordered-selection</cov:clauseNumber>
+    <skos:definition xml:lang="en">A positional filter that keeps matches whose tokens lie inside one window of a given number of units.</skos:definition>
+    <rdfs:label xml:lang="en">window selection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#caseSensitive">
+    <rdfs:label xml:lang="en">case sensitive</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CaseOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#tokenText">
+    <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Token"/>
+    <skos:definition xml:lang="en">The characters of a token. There is at least one.</skos:definition>
+    <rdfs:label xml:lang="en">token text</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A21"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A29"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#ExtensionSelection">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The section titled 3.8 Extension Selections carries this extractor id. The pragma does not create a second language.</rdfs:comment>
+    <cov:clauseNumber>IgnoredNodesDef</cov:clauseNumber>
+    <skos:definition xml:lang="en">A primary selection whose meaning is given by an implementation under a pragma name.</skos:definition>
+    <rdfs:label xml:lang="en">extension selection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#PrimaryFullTextSelection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A32"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AnyMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#MildNotFeature">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The mode inheres in the processor.</rdfs:comment>
+    <cov:clauseNumber>5-2-1-ftmildnot-operator</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements mild-not. Without it, a mild-not selection raises a static full-text error.</skos:definition>
+    <rdfs:label xml:lang="en">mild-not feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A33"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#Weight">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:subClassOf rdf:nodeID="A34"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A weight is not a quality, because a quality would inhere in an endurant and a selection is abstract.</rdfs:comment>
+    <cov:clauseNumber>dt-ftprimary</cov:clauseNumber>
+    <skos:definition xml:lang="en">A magnitude applied to a selection or a score variable. Its absolute value is a decimal from 0.0 through 1000.0.</skos:definition>
+    <rdfs:label xml:lang="en">weight</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#performedBy">
+    <cov:clauseNumber>2-1-processing-model</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <rdfs:domain rdf:nodeID="A35"/>
+    <skos:definition xml:lang="en">Relates a tokenization, a full-text evaluation, or a scoring event to the processor that carries it out.</skos:definition>
+    <rdfs:label xml:lang="en">performed by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#WeightMagnitudeConstraint">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The constraint is not the weight.</rdfs:comment>
+    <cov:clauseNumber>dt-ftprimary</cov:clauseNumber>
+    <skos:definition xml:lang="en">The constraint that a weight has an absolute value between 0.0 and 1000.0 inclusive.</skos:definition>
+    <rdfs:label xml:lang="en">weight magnitude constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#FullTextBigUnit">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Stereotype: gufo:Type. It categorizes tokenized span. A token is not an instance of this type.</rdfs:comment>
+    <cov:clauseNumber>id-Negation-Restriction-2</cov:clauseNumber>
+    <skos:definition xml:lang="en">A type of tokenized span used as a large unit. The instances are the sentence and the paragraph.</skos:definition>
+    <rdfs:label xml:lang="en">full-text big unit</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TokenizedSpan"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextUnit"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#WeightFeature">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>5-2-15-weights</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor accepts a weight. A negative weight, when rejected, raises a dynamic full-text error.</skos:definition>
+    <rdfs:label xml:lang="en">weight feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A36"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WeightFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#diacriticsSensitive">
+    <rdfs:label xml:lang="en">diacritics sensitive</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DiacriticsOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A37">
+    <rdf:rest rdf:nodeID="A38"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#UnitFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A39">
+    <rdf:rest rdf:nodeID="A24"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#diacriticsSensitive"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A functional complex. Alignment names the owner axiom that forbids a subclass of an XPath 3.1 processor.</rdfs:comment>
+    <cov:clauseNumber>5-conformance</cov:clauseNumber>
+    <cov:clauseNumber>2-1-processing-model</cov:clauseNumber>
+    <skos:definition xml:lang="en">A processor that tokenizes text and evaluates full-text selections for XQuery 3.0 or XPath 3.0.</skos:definition>
+    <rdfs:label xml:lang="en">full-text processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#AllMode">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted.</rdfs:comment>
+    <cov:clauseNumber>doc-xquery30-FTWeight</cov:clauseNumber>
+    <skos:definition xml:lang="en">A words selection that matches when every query token matches.</skos:definition>
+    <rdfs:label xml:lang="en">all</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WordsSelection"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AnyAllMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A40">
+    <rdf:rest rdf:nodeID="A41"/>
+    <rdf:first rdf:nodeID="A42"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:nodeID="A43"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A44">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withoutStemming"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A45">
+    <owl:oneOf rdf:nodeID="A14"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A46"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AllMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A47">
+    <rdf:rest rdf:nodeID="A48"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#OrderedSelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#NotSelection">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The section titled 3.5.4 Not-Selection carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>dt-mild-not-selection</cov:clauseNumber>
+    <skos:definition xml:lang="en">A selection that matches where the nested selection does not match.</skos:definition>
+    <rdfs:label xml:lang="en">not selection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A49">
+    <rdf:rest rdf:nodeID="A50"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DistanceSelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A51">
+    <rdf:rest rdf:nodeID="A52"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextEvaluation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#DistanceFeature">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The section titled 5.2.7 FTDistance Operator carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>id-Window-Operator-Restriction</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements distance selection.</skos:definition>
+    <rdfs:label xml:lang="en">distance feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A53">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withoutWildcards"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#FullTextUnit">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <cov:clauseNumber>id-Negation-Restriction-2</cov:clauseNumber>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TokenizedSpan"/>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <skos:definition xml:lang="en">A type of tokenized span. The instances are the token, the sentence, and the paragraph. Each instance is also a subclass of tokenized span.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Stereotype: gufo:Type. It categorizes tokenized span. No local classifies property. A phrase is not an instance of this type.</rdfs:comment>
+    <rdfs:label xml:lang="en">full-text unit</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A36">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A54">
+    <rdf:rest rdf:nodeID="A19"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextEvaluation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#Token">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">token</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted: subclass of tokenized span, and instance of full-text unit.</rdfs:comment>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A55"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TokenizedSpan"/>
+    <skos:definition xml:lang="en">A tokenized span of one or more characters derived from the string value of one item. It sits in at most one sentence and at most one paragraph.</skos:definition>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextUnit"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A56">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ExtensionSelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A57">
+    <rdf:rest rdf:nodeID="A58"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#LanguageFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#language">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft/2026-12-09/language"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft/2026-12-10/language"/>
+    <rdfs:comment xml:lang="en">Full-text selections, match options, tokenization, and evaluation. Sequences, nodes, and numeric scores stay with the cited XDM 3.0 edition, which is not the modeled XDM 3.1 edition, so those classes are not declared here.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO XPath Full Text 3.0 language</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#ScoreVariable">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>doc-xquery30-LetBinding</cov:clauseNumber>
+    <skos:definition xml:lang="en">A variable bound to the relevance of a full-text contains expression. The variable is not the scoring event, and the numeric value is not a class in this ontology.</skos:definition>
+    <rdfs:label xml:lang="en">score variable</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#ScopeFeature">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The section titled 5.2.5 FTScope Operator carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>id-Order-Operator-Restriction</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements scope selection.</skos:definition>
+    <rdfs:label xml:lang="en">scope feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A59"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A60">
+    <rdf:rest rdf:nodeID="A61"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DiacriticsOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#absoluteValue">
+    <cov:clauseNumber>dt-ftprimary</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Weight"/>
+    <skos:definition xml:lang="en">The absolute magnitude of a weight, a decimal from 0.0 through 1000.0.</skos:definition>
+    <rdfs:label xml:lang="en">absolute value</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#lowercase">
+    <rdfs:label xml:lang="en">lowercase</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CaseOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A62">
+    <owl:members rdf:nodeID="A25"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A61">
+    <rdf:rest rdf:nodeID="A63"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StopWordOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A64">
+    <rdf:rest rdf:nodeID="A44"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withStemming"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A33">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A65">
+    <rdf:rest rdf:nodeID="A60"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CaseOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A66">
+    <owl:members rdf:nodeID="A67"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#StopWordFeature">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>5-2-11-ftstopwordoption</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements the stop-word option.</skos:definition>
+    <rdfs:label xml:lang="en">stop-word feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A68"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A38">
+    <rdf:rest rdf:nodeID="A69"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#OrderFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A70">
+    <rdf:rest rdf:nodeID="A56"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#IgnoreOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#ScoringFeature">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The mode is not the scoring event.</rdfs:comment>
+    <cov:clauseNumber>5-2-14-scoring</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements scoring.</skos:definition>
+    <rdfs:label xml:lang="en">scoring feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A16"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <rdf:rest rdf:nodeID="A71"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TokenizedSpan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A72">
+    <rdf:rest rdf:nodeID="A73"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Paragraph"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A73">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Phrase"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A42">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#StopWordOption">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted. The section titled 3.4.7 Stop Word Option carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>dt-ftdiacriticsoption</cov:clauseNumber>
+    <skos:definition xml:lang="en">A match option that names the stop words ignored during matching. The list of stop words is not a closed enumeration.</skos:definition>
+    <rdfs:label xml:lang="en">stop-word option</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOptionGroup"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The selection is not the contains expression and not the evaluation event.</rdfs:comment>
+    <cov:clauseNumber>doc-xquery30-FTSelection</cov:clauseNumber>
+    <skos:definition xml:lang="en">A full-text condition evaluated against tokenized text. Its result is the set of matches, not a sequence.</skos:definition>
+    <rdfs:label xml:lang="en">full-text selection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#DiacriticsOption">
+    <rdfs:label xml:lang="en">diacritics option</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">A match option that chooses diacritics sensitive or diacritics insensitive matching.</skos:definition>
+    <owl:equivalentClass rdf:nodeID="A74"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted. The section titled 3.4.6 Diacritics Option carries this extractor id.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOptionGroup"/>
+    <cov:clauseNumber>dt-ftcaseoption</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#IgnoreOption">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The section titled 3.7 Ignore Option carries this extractor id. The ignored node is not redeclared.</rdfs:comment>
+    <cov:clauseNumber>dt-anchoring-selection</cov:clauseNumber>
+    <skos:definition xml:lang="en">A selection that ignores the nodes named by its operand while matching the nested selection.</skos:definition>
+    <rdfs:label xml:lang="en">ignore option</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A75">
+    <owl:members rdf:nodeID="A76"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A69">
+    <rdf:rest rdf:nodeID="A77"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ScopeFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A78">
+    <rdf:rest rdf:nodeID="A79"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#caseSensitive"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A80">
+    <owl:members rdf:nodeID="A81"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A82">
+    <rdf:rest rdf:nodeID="A51"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Tokenization"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A83">
+    <owl:members rdf:nodeID="A31"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#hasLanguage">
+    <cov:clauseNumber>dt-match-option-order</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#LanguageIdentifier"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#LanguageOption"/>
+    <skos:definition xml:lang="en">Relates a language option to the language identifier it names.</skos:definition>
+    <rdfs:label xml:lang="en">has language</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#DefaultWeight">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>doc-xquery30-LetBinding</cov:clauseNumber>
+    <skos:definition xml:lang="en">The weight a scoring algorithm uses when a score variable states no explicit weight. That magnitude is 1.0.</skos:definition>
+    <rdfs:label xml:lang="en">default weight</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Weight"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:nodeID="A84"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TimesFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#Tokenization">
+    <rdfs:label xml:lang="en">tokenization</rdfs:label>
+    <cov:clauseNumber>2-1-processing-model</cov:clauseNumber>
+    <skos:definition xml:lang="en">An event in which a processor converts the string value of one item into tokens, sentences, and paragraphs.</skos:definition>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <cov:clauseNumber>1-1-full-text-search-and-xml</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The token is not the event. Character boundaries follow Unicode Standard Annex #29, revision 11, 2006, which has no ontology in this closure.</rdfs:comment>
+    <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A84">
+    <rdf:rest rdf:nodeID="A85"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ContentFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A52">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Scoring"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#ContentFeature">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>5-2-9-ftcontent-operator</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements anchoring selection.</skos:definition>
+    <rdfs:label xml:lang="en">content feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A86"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A87">
+    <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000.0</xsd:maxInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A88">
+    <rdf:rest rdf:nodeID="A89"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StringInclude"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A90">
+    <owl:withRestrictions rdf:nodeID="A27"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A91">
+    <rdf:rest rdf:nodeID="A70"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AnchoringSelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#StringInclude">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4-2-1-1-formal-model</cov:clauseNumber>
+    <skos:definition xml:lang="en">A token span that a match includes.</skos:definition>
+    <rdfs:label xml:lang="en">string include</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TokenizedSpan"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A63">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ExtensionOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#StemOption">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">stem option</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOptionGroup"/>
+    <cov:clauseNumber>dt-ftthesaurusoption</cov:clauseNumber>
+    <owl:equivalentClass rdf:nodeID="A92"/>
+    <skos:definition xml:lang="en">A match option that turns stemming of tokens on or off.</skos:definition>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted. The section titled 3.4.4 Stemming Option carries this extractor id.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#Match">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A match is not the AllMatches value that contains it.</rdfs:comment>
+    <cov:clauseNumber>4-2-1-1-formal-model</cov:clauseNumber>
+    <skos:definition xml:lang="en">One result of a full-text selection, made of included and excluded token spans.</skos:definition>
+    <rdfs:label xml:lang="en">match</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A93">
+    <rdf:rest rdf:nodeID="A72"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Sentence"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A94">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#uppercase"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ScoreVariable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#OrSelection">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The section titled 3.5.1 Or-Selection carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>doc-xquery30-FTUnaryNot</cov:clauseNumber>
+    <skos:definition xml:lang="en">A selection that matches when either nested selection matches.</skos:definition>
+    <rdfs:label xml:lang="en">or selection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A95">
+    <owl:members rdf:nodeID="A96"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#WindowFeature">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>5-2-6-ftwindow-operator</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements window selection.</skos:definition>
+    <rdfs:label xml:lang="en">window feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A97"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A98">
+    <owl:members rdf:nodeID="A88"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#TimesFeature">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. The section titled 5.2.8 FTTimes Operator carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>id-Distance-Operator-Restriction</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements cardinality selection.</skos:definition>
+    <rdfs:label xml:lang="en">times feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A99"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#FullTextContainsExpression">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <cov:clauseNumber>4-3-ftcontainsexpr</cov:clauseNumber>
+    <cov:clauseNumber>noid_d3e686.doc-xquery30-ComparisonExpr</cov:clauseNumber>
+    <skos:definition xml:lang="en">A comparison of one search context with one full-text selection. The comparison holds when the selection matches the string value of that context.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>ERRXQST0079</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The comparison is not the evaluation event. Alignment names the owner axioms that forbid a subclass of xpath31:Expression and of xml1:Element.</rdfs:comment>
+    <rdfs:label xml:lang="en">full-text contains expression</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A100">
+    <owl:oneOf rdf:nodeID="A101"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A87"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A92">
+    <owl:oneOf rdf:nodeID="A64"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A97">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#PredeclaredPrefix">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The binding is not a namespace node. Namespace nodes stay with the cited XDM 3.0 edition.</rdfs:comment>
+    <cov:clauseNumber>1-3-a-word-about-namespaces</cov:clauseNumber>
+    <skos:definition xml:lang="en">A prefix binding the full-text recommendation takes from XQuery 3.0, or the fts prefix of the semantic-description namespace. The err prefix is not a normative binding.</skos:definition>
+    <rdfs:label xml:lang="en">predeclared prefix</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A68">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A96">
+    <rdf:rest rdf:nodeID="A102"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MildNotFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
+    <owl:unionOf rdf:nodeID="A82"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A103">
+    <rdf:rest rdf:nodeID="A18"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AllWordsMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A104">
+    <owl:withRestrictions rdf:nodeID="A40"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A101">
+    <rdf:rest rdf:nodeID="A105"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withWildcards"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A106">
+    <rdf:rest rdf:nodeID="A10"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#lowercase"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#LanguageFeature">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>5-2-12-ftlanguageoption</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements the language option.</skos:definition>
+    <rdfs:label xml:lang="en">language feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A1"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#endPosition">
+    <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TokenizedSpan"/>
+    <skos:definition xml:lang="en">The integer position at which a tokenized span ends.</skos:definition>
+    <rdfs:label xml:lang="en">end position</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A50">
+    <rdf:rest rdf:nodeID="A91"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#ScopeSelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A67">
+    <rdf:rest rdf:nodeID="A53"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withWildcards"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#LanguageIdentifier">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Alignment records the edition mismatch with the modeled language-tag ontology. This class is not a subclass of that language tag.</rdfs:comment>
+    <cov:clauseNumber>dt-match-option-order</cov:clauseNumber>
+    <skos:definition xml:lang="en">An identifier that names a language for a language option. Identifiers that the cited BCP 47 defines as equivalent name one language.</skos:definition>
+    <rdfs:label xml:lang="en">language identifier</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A85">
+    <rdf:rest rdf:nodeID="A107"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CaseFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#StringExclude">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>4-2-1-1-formal-model</cov:clauseNumber>
+    <skos:definition xml:lang="en">A token span that a match excludes.</skos:definition>
+    <rdfs:label xml:lang="en">string exclude</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TokenizedSpan"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#withoutWildcards">
+    <rdfs:label xml:lang="en">without wildcards</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WildcardOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A108">
+    <rdf:rest rdf:nodeID="A47"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#NotSelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#WildcardOption">
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <owl:equivalentClass rdf:nodeID="A100"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption"/>
+    <cov:clauseNumber>dt-ftlanguageoption</cov:clauseNumber>
+    <rdfs:label xml:lang="en">wildcard option</rdfs:label>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted. The section titled 3.4.2 Wildcard Option carries this extractor id.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOptionGroup"/>
+    <skos:definition xml:lang="en">A match option that turns wildcard interpretation of query tokens on or off.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#TokenizedSpan">
+    <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The base categorized by full-text unit.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:subClassOf rdf:nodeID="A109"/>
+    <rdfs:subClassOf rdf:nodeID="A110"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:label xml:lang="en">tokenized span</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">A span of tokenized text with an integer start position and an integer end position. The start is not after the end.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A77">
+    <rdf:rest rdf:nodeID="A8"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WindowFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#MatchOptionGroup">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Stereotype: gufo:Type. It categorizes match option. No local classifies property.</rdfs:comment>
+    <cov:clauseNumber>dt-cardinality-selection</cov:clauseNumber>
+    <skos:definition xml:lang="en">A type of match option. Each instance is also a subclass of match option.</skos:definition>
+    <rdfs:label xml:lang="en">match option group</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A65"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StemOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#OrderedSelection">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The section titled 3.6.1 Ordered Selection carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>dt-ftposfilter</cov:clauseNumber>
+    <skos:definition xml:lang="en">A positional filter that keeps matches whose tokens occur in order.</skos:definition>
+    <rdfs:label xml:lang="en">ordered selection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A111">
+    <rdf:rest rdf:nodeID="A112"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CardinalitySelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A113">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#WordsSelection">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The section titled 3.2 Search Tokens and Phrases carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>doc-xquery30-FTWeight</cov:clauseNumber>
+    <skos:definition xml:lang="en">A primary selection that matches query tokens or phrases under one any-all mode.</skos:definition>
+    <rdfs:label xml:lang="en">words selection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#PrimaryFullTextSelection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#ThesaurusOption">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted. The section titled 3.4.3 Thesaurus Option carries this extractor id. The relationship set is not a closed enumeration.</rdfs:comment>
+    <cov:clauseNumber>dt-ftwildcardoption</cov:clauseNumber>
+    <skos:definition xml:lang="en">A match option that expands query tokens by a thesaurus relationship. The relationships named by ISO 2788, 2nd edition, 1986, are a citation, not a class of this ontology.</skos:definition>
+    <rdfs:label xml:lang="en">thesaurus option</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOptionGroup"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A114">
+    <rdf:rest rdf:nodeID="A94"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#lowercase"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#AllMatches">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The value is not a sequence.</rdfs:comment>
+    <cov:clauseNumber>4-2-1-1-formal-model</cov:clauseNumber>
+    <skos:definition xml:lang="en">The set of matches that a full-text selection can produce.</skos:definition>
+    <rdfs:label xml:lang="en">all matches</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A48">
+    <rdf:rest rdf:nodeID="A49"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WindowSelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A115">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#diacriticsInsensitive"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#OrderFeature">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>5-2-4-ftorder-operator</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements ordered selection.</skos:definition>
+    <rdfs:label xml:lang="en">order feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A113"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A116">
+    <owl:members rdf:nodeID="A78"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#AnyAllMode">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Stereotype: gufo:Type. It categorizes words selection. No local classifies property.</rdfs:comment>
+    <cov:clauseNumber>doc-xquery30-FTWeight</cov:clauseNumber>
+    <skos:definition xml:lang="en">A type of words selection. Each instance is also a subclass of words selection. The closed set is any, all, any word, all words, and phrase.</skos:definition>
+    <rdfs:label xml:lang="en">any-all mode</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WordsSelection"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#StaticFullTextError">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. One class per error code would not state the condition.</rdfs:comment>
+    <cov:clauseNumber>d-error-conditions</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which a static full-text constraint fails of a query. Unsupported optional operators and match options raise this situation.</skos:definition>
+    <rdfs:label xml:lang="en">static full-text error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#FullTextLanguage">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Alignment names the owner axioms that forbid a subclass of the 21 March 2017 XPath 3.1 language, of a host of that language, or of the XQuery 3.1 language.</rdfs:comment>
+    <cov:clauseNumber>1-introduction</cov:clauseNumber>
+    <skos:definition xml:lang="en">The formal language defined by the XQuery and XPath Full Text 3.0 recommendation of 24 November 2015. It extends XQuery 3.0 and XPath 3.0 of 08 April 2014 with full-text selections.</skos:definition>
+    <rdfs:label xml:lang="en">XPath Full Text 3.0</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <rdf:rest rdf:nodeID="A117"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextContainsExpression"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A117">
+    <rdf:rest rdf:nodeID="A118"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A59">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A102">
+    <rdf:rest rdf:nodeID="A37"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#UnaryNotFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:nodeID="A115"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#diacriticsSensitive"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A119">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DynamicFullTextError"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A120">
+    <owl:members rdf:nodeID="A121"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A107">
+    <rdf:rest rdf:nodeID="A57"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StopWordFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#withoutStemming">
+    <rdfs:label xml:lang="en">without stemming</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StemOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#Sentence">
+    <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:label xml:lang="en">sentence</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TokenizedSpan"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextUnit"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextBigUnit"/>
+    <skos:definition xml:lang="en">A tokenized span that contains tokens and sits in at most one paragraph.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A86">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A58">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#IgnoreFeature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A71">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Weight"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#sentenceInParagraph">
+    <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Paragraph"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Sentence"/>
+    <skos:definition xml:lang="en">Relates a sentence to the at most one paragraph that contains it.</skos:definition>
+    <rdfs:label xml:lang="en">sentence in paragraph</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <owl:someValuesFrom rdf:nodeID="A104"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#absoluteValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A122">
+    <rdf:rest rdf:nodeID="A11"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WildcardOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A93"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Token"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#UnaryNotFeature">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>5-2-2-ftunarynot-operator</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements unary not beyond the restrictions it enforces.</skos:definition>
+    <rdfs:label xml:lang="en">unary-not feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A30"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A123">
+    <rdf:rest rdf:nodeID="A111"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WordsSelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A124">
+    <owl:members rdf:nodeID="A123"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#MinimalConformance">
+    <cov:clauseNumber>h-glossary-non-normative</cov:clauseNumber>
+    <rdfs:label xml:lang="en">minimal conformance</rdfs:label>
+    <cov:clauseNumber>should</cov:clauseNumber>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <cov:clauseNumber>5-conformance</cov:clauseNumber>
+    <skos:definition xml:lang="en">The constraint that a processor implements the language except the features the recommendation marks as optional, and that it states a claim of minimal conformance.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Minimal support is for XQuery 3.0 or XPath 3.0 of 08 April 2014, not for the 21 March 2017 editions.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#FullTextStaticContext">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Alignment names the owner axiom of xquery31:XQueryStaticContext. The cited XPath static context is the 08 April 2014 edition, not the modeled 21 March 2017 edition.</rdfs:comment>
+    <cov:clauseNumber>prod-xpath30-CommentContents</cov:clauseNumber>
+    <cov:clauseNumber>WeightDeclarationsDef</cov:clauseNumber>
+    <skos:definition xml:lang="en">The static information a processor uses while analyzing a full-text selection, including the default match options.</skos:definition>
+    <rdfs:label xml:lang="en">full-text static context</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A105">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withoutWildcards"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A46">
+    <rdf:rest rdf:nodeID="A103"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AnyWordMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A89">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StringExclude"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A110">
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#endPosition"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A79">
+    <rdf:rest rdf:nodeID="A106"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#caseInsensitive"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A81">
+    <rdf:rest rdf:nodeID="A119"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#StaticFullTextError"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#CaseOption">
+    <owl:equivalentClass rdf:nodeID="A45"/>
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption"/>
+    <rdfs:label xml:lang="en">case option</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="en">A match option that chooses case sensitive, case insensitive, lowercase, or uppercase matching.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>dt-ftstemoption</cov:clauseNumber>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOptionGroup"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted. The section titled 3.4.5 Case Option carries this extractor id.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The section titled 3.4 Match Options carries this extractor id. An option is not a selection.</rdfs:comment>
+    <cov:clauseNumber>dt-cardinality-selection</cov:clauseNumber>
+    <skos:definition xml:lang="en">A setting that changes how query tokens match search tokens, such as case, diacritics, stemming, or language.</skos:definition>
+    <rdfs:label xml:lang="en">match option</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A109">
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#startPosition"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#DistanceSelection">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The section titled 3.6.3 Distance Selection carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>dt-window-selection</cov:clauseNumber>
+    <skos:definition xml:lang="en">A positional filter that keeps matches whose tokens stand at a stated distance in words, sentences, or paragraphs.</skos:definition>
+    <rdfs:label xml:lang="en">distance selection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A74">
+    <owl:oneOf rdf:nodeID="A39"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A125">
+    <rdf:rest rdf:nodeID="A108"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MildNotSelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#containedInSentence">
+    <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Sentence"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Token"/>
+    <skos:definition xml:lang="en">Relates a token to the at most one sentence that contains it.</skos:definition>
+    <rdfs:label xml:lang="en">contained in sentence</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A118">
+    <rdf:rest rdf:nodeID="A54"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Tokenization"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A99">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextProcessor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A112">
+    <rdf:rest rdf:nodeID="A126"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#OrSelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A121">
+    <rdf:rest rdf:nodeID="A127"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withStemming"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A126">
+    <rdf:rest rdf:nodeID="A125"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AndSelection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#withWildcards">
+    <rdfs:label xml:lang="en">with wildcards</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WildcardOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#diacriticsInsensitive">
+    <rdfs:label xml:lang="en">diacritics insensitive</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#DiacriticsOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#DynamicFullTextError">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType.</rdfs:comment>
+    <cov:clauseNumber>5-2-15-weights</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which a dynamic full-text constraint fails of a query. A negative weight, when the implementation rejects one, raises this situation.</skos:definition>
+    <rdfs:label xml:lang="en">dynamic full-text error</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#CaseFeature">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind.</rdfs:comment>
+    <cov:clauseNumber>5-2-10-ftcaseoption</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional intrinsic mode of a processor. It is in effect when the processor implements the case choices.</skos:definition>
+    <rdfs:label xml:lang="en">case feature</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#LanguageOption">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted. The section titled 3.4.1 Language Option carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>dt-match-option-order</cov:clauseNumber>
+    <skos:definition xml:lang="en">A match option that names the language of the tokens being matched. Equivalent language identifiers name one language.</skos:definition>
+    <rdfs:label xml:lang="en">language option</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOption"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#MatchOptionGroup"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#ScopeSelection">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The section titled 3.6.4 Scope Selection carries this extractor id.</rdfs:comment>
+    <cov:clauseNumber>dt-distance-selection</cov:clauseNumber>
+    <skos:definition xml:lang="en">A positional filter that keeps matches whose tokens are in the same sentence or paragraph, or in different ones.</skos:definition>
+    <rdfs:label xml:lang="en">scope selection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#QueryToken">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A subclass of token, so it is a tokenized span. It is not itself asserted as a full-text unit.</rdfs:comment>
+    <cov:clauseNumber>doc-xquery30-FTWeight</cov:clauseNumber>
+    <skos:definition xml:lang="en">A token derived from the query string rather than from the searched item.</skos:definition>
+    <rdfs:label xml:lang="en">query token</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#Token"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#PrimaryFullTextSelection">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <cov:clauseNumber>doc-xquery30-FTSelection</cov:clauseNumber>
+    <skos:definition xml:lang="en">A full-text selection that is words, a cardinality, or an extension, before logical operators and positional filters are applied.</skos:definition>
+    <rdfs:label xml:lang="en">primary full-text selection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextSelection"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A127">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#withoutStemming"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A76">
+    <rdf:rest rdf:nodeID="A122"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#LanguageOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A114"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#caseInsensitive"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#PhraseMode">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted. The phrase span is a different class.</rdfs:comment>
+    <cov:clauseNumber>doc-xquery30-FTWeight</cov:clauseNumber>
+    <skos:definition xml:lang="en">A words selection that matches a phrase as a sequence of query tokens.</skos:definition>
+    <rdfs:label xml:lang="en">phrase mode</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WordsSelection"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AnyAllMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A55">
+    <owl:someValuesFrom rdf:nodeID="A90"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#tokenText"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#Paragraph">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <skos:definition xml:lang="en">A tokenized span that contains sentences.</skos:definition>
+    <cov:clauseNumber>4-1-tokenization</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextUnit"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#FullTextBigUnit"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#TokenizedSpan"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted.</rdfs:comment>
+    <rdfs:label xml:lang="en">paragraph</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#caseInsensitive">
+    <rdfs:label xml:lang="en">case insensitive</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#CaseOption"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xqft#AnyWordMode">
+    <rdfs:isDefinedBy rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#language"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Both facets are asserted.</rdfs:comment>
+    <cov:clauseNumber>doc-xquery30-FTWeight</cov:clauseNumber>
+    <skos:definition xml:lang="en">A words selection that matches when any word of a phrase matches.</skos:definition>
+    <rdfs:label xml:lang="en">any word</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#WordsSelection"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/xqft#AnyAllMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
