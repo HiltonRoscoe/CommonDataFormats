@@ -1,0 +1,37 @@
+<rdf:RDF
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="https://hiltonroscoe.com/ns/gufo/xmlmedia#"
+    xmlns:mime="https://hiltonroscoe.com/ns/gufo/mime#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:uri="https://hiltonroscoe.com/ns/gufo/uri#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#StructuredSyntaxSuffix">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#StructuredSyntaxSuffix"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#FragmentIdentifier">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uri#URI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#MediaType">
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xmlmedia#MediaType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#alignment">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/mime/2026-12-10/alignment"/>
+    <rdfs:comment xml:lang="en">
+        Phase 2 alignment. markup:alignsWith is the only alignment property,
+        declared in https://hiltonroscoe.com/ns/gufo/markup#. These triples are
+        not subclass axioms and not imports.
+        xmlmedia:MediaType is the RFC 7303 media-type class. mime:MediaType is
+        the RFC 2046 class. The edition test fails.
+        A fragment identifier is not a URI. uri:URI matches the generic URI
+        syntax as a whole identifier, and that axiom is false of a fragment.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-MIME alignment</dc:title>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#language"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>

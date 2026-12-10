@@ -1,0 +1,400 @@
+<rdf:RDF
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:mime="https://hiltonroscoe.com/ns/gufo/mime#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#ConformanceFailure">
+    <cov:clauseNumber>2049-2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: situation. Stereotype: gufo:SituationType. The subject is an endurant entity. No owner axiom is false of this class.</rdfs:comment>
+    <skos:definition xml:lang="en">A situation in which a MIME conformance criterion fails of an entity.</skos:definition>
+    <rdfs:label xml:lang="en">MIME conformance failure</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#Multipart">
+    <cov:clauseNumber>2046-5.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. A message may be multipart. A body part may be multipart. Those classes are not disjoint.</rdfs:comment>
+    <skos:definition xml:lang="en">A MIME entity whose body is a sequence of body parts. The boundary that separates those parts is a character sequence, and the order of the parts is not an OWL axiom.</skos:definition>
+    <rdfs:label xml:lang="en">multipart entity</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Entity"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#namesMediaType">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#ContentTypeField"/>
+    <skos:definition xml:lang="en">Relates a Content-Type field to the media type it names.</skos:definition>
+    <rdfs:label xml:lang="en">names media type</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#hasBodyPart">
+    <rdfs:comment xml:lang="en">The boundary scan that orders body parts is a byte sequence. OWL 2 DL does not state that sequence.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#BodyPart"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Multipart"/>
+    <skos:definition xml:lang="en">Relates a multipart entity to a body part in its body. The property does not order the parts.</skos:definition>
+    <rdfs:label xml:lang="en">has body part</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#hasTopLevel">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#TopLevelType"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+    <skos:definition xml:lang="en">Relates a media type to the top-level type named by its type name.</skos:definition>
+    <rdfs:label xml:lang="en">has top-level type</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#Entity">
+    <rdfs:label xml:lang="en">MIME entity</rdfs:label>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Direct parent gufo:FunctionalComplex. An entity is not a media type and not the formal language.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#TopLevelType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+    <cov:clauseNumber>2045-2.4</cov:clauseNumber>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#ContentTransferEncoding"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Charset"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <skos:definition xml:lang="en">A message or a body part, taken as one complex of header fields and a body. The headers play different roles in that complex.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#CompositeTopLevelType">
+    <cov:clauseNumber>2046-5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">A top-level type whose body combines entities: multipart or message, as RFC 2046 defines them.</skos:definition>
+    <rdfs:label xml:lang="en">composite top-level type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#TopLevelType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#namesCharset">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Charset"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#CharsetParameter"/>
+    <skos:definition xml:lang="en">Relates a charset parameter to the charset individual it names.</skos:definition>
+    <rdfs:label xml:lang="en">names charset</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#ContentTransferEncodingField">
+    <cov:clauseNumber>2045-6</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The header field that names the content-transfer-encoding of an entity.</skos:definition>
+    <rdfs:label xml:lang="en">Content-Transfer-Encoding field</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#HeaderField"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#EncodedWordEncoding">
+    <cov:clauseNumber>2047-4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">The B or Q encoding used inside an encoded-word. Neither is a content-transfer-encoding.</skos:definition>
+    <rdfs:label xml:lang="en">encoded-word encoding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#MimeVersionField">
+    <cov:clauseNumber>2045-4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The header field that states which version of MIME an entity uses.</skos:definition>
+    <rdfs:label xml:lang="en">MIME-Version field</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#HeaderField"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#CharsetParameter">
+    <cov:clauseNumber>6657-3</cov:clauseNumber>
+    <cov:clauseNumber>2046-4.1.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind. The value is a mime:Charset individual, not a gufo:Quality.</rdfs:comment>
+    <skos:definition xml:lang="en">The parameter that points at the charset of a text entity. Absence of the parameter is not itself a charset. RFC 6657 leaves the default to the text subtype, and this class does not assert one default for every text type.</skos:definition>
+    <rdfs:label xml:lang="en">charset parameter</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Parameter"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#Charset">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+    <cov:clauseNumber>2978-1.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. RFC 2978 states how a charset is registered. The registration steps are recorded.</rdfs:comment>
+    <skos:definition xml:lang="en">A named character encoding that a text entity may use, such as US-ASCII. The code chart is not this individual.</skos:definition>
+    <rdfs:label xml:lang="en">charset</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#ContentTypeField">
+    <cov:clauseNumber>2045-5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The header field that names the media type of an entity and may carry parameters.</skos:definition>
+    <rdfs:label xml:lang="en">Content-Type field</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#HeaderField"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#typeName">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+    <skos:definition xml:lang="en">The top-level registration name of a media type, such as text or application.</skos:definition>
+    <rdfs:label xml:lang="en">type name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#StructuredSyntaxSuffix">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#TopLevelType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+    <cov:clauseNumber>6838-4.2.8</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not a subclass of xmlmedia:StructuredSyntaxSuffix. Not a media type.</rdfs:comment>
+    <skos:definition xml:lang="en">A suffix, beginning with a plus sign, that marks a family of media types. +json is one. +xml is the individual in the RFC 7303 ontology and is not redeclared here.</skos:definition>
+    <rdfs:label xml:lang="en">structured syntax suffix</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#fragmentIdentifier">
+    <rdfs:comment xml:lang="en">The fragment grammar stays recorded. This property does not restate it and does not use a URI class.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#FragmentIdentifier"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+    <skos:definition xml:lang="en">Relates a media type to a fragment identifier its registration names.</skos:definition>
+    <rdfs:label xml:lang="en">fragment identifier</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#ContentIdField">
+    <cov:clauseNumber>2045-7</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The header field that carries an identifier for one entity.</skos:definition>
+    <rdfs:label xml:lang="en">Content-ID field</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#HeaderField"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#language">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/mime/2026-12-10/language"/>
+    <rdfs:comment xml:lang="en">
+        Phase 2. MIME is a formal language. An entity is a functional complex.
+        A media type is an abstract individual. The spine imports gUFO and
+        markup only. Particular, then stereotype, is named on each class below.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-MIME language</dc:title>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#DiscreteTopLevelType">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#CompositeTopLevelType"/>
+    <cov:clauseNumber>2046-4</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not a gufo:SubKind. The parent is an abstract individual.</rdfs:comment>
+    <skos:definition xml:lang="en">A top-level type whose body is one object: text, image, audio, video, or application, as RFC 2046 defines them.</skos:definition>
+    <rdfs:label xml:lang="en">discrete top-level type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#TopLevelType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#Message">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#BodyPart"/>
+    <cov:clauseNumber>2045-2.3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. The identity comes from mime:Entity.</rdfs:comment>
+    <skos:definition xml:lang="en">A MIME entity that is a whole message. It is not a body part of another entity.</skos:definition>
+    <rdfs:label xml:lang="en">MIME message</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Entity"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#EncodedWord">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#HeaderField"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#ContentTransferEncoding"/>
+    <cov:clauseNumber>2047-2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
+    <skos:definition xml:lang="en">An encoded-word in a message header: a charset, an encoding, and an encoded text. The decode transform is not an OWL axiom.</skos:definition>
+    <rdfs:label xml:lang="en">encoded-word</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#absentCharset">
+    <rdfs:comment xml:lang="en">RFC 6657. text/plain uses US-ASCII. This property is not asserted of every text type.</rdfs:comment>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Charset"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+    <skos:definition xml:lang="en">Relates a media type to the charset that applies when a text entity of that type carries no charset parameter. Only the types whose registration states a default use this property.</skos:definition>
+    <rdfs:label xml:lang="en">absent charset</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#AccessType">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#ContentTransferEncoding"/>
+    <cov:clauseNumber>4289-2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. RFC 4289 allows further registrations.</rdfs:comment>
+    <skos:definition xml:lang="en">A named way for a message/external-body entity to name where its body is fetched, such as ftp or local-file. The fetch steps are not an OWL axiom.</skos:definition>
+    <rdfs:label xml:lang="en">access type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#hasParameter">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Parameter"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#ContentTypeField"/>
+    <skos:definition xml:lang="en">Relates a Content-Type field to one of its parameters.</skos:definition>
+    <rdfs:label xml:lang="en">has parameter</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#RegistrationTree">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+    <cov:clauseNumber>6838-3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The procedure that registers a type in a tree is recorded.</rdfs:comment>
+    <skos:definition xml:lang="en">A tree of media-type subtype names, such as the standards tree or the vendor tree. Further trees may be created.</skos:definition>
+    <rdfs:label xml:lang="en">registration tree</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#ContentTransferEncoding">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#EncodedWordEncoding"/>
+    <cov:clauseNumber>2045-6.2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The five names in RFC 2045 are individuals. RFC 4289 allows further registrations, so the class is not an enumeration.</rdfs:comment>
+    <skos:definition xml:lang="en">A named encoding of an entity body for transport, such as base64 or 7bit. The transform itself is a byte mapping and is not an OWL axiom.</skos:definition>
+    <rdfs:label xml:lang="en">content transfer encoding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#HeaderField">
+    <cov:clauseNumber>2045-3</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. Direct parent gufo:IntrinsicMode. Five header fields below are subkinds.</rdfs:comment>
+    <skos:definition xml:lang="en">A named header that inheres in a MIME entity. The field is a mode of that entity, not a quality measured by a number.</skos:definition>
+    <rdfs:label xml:lang="en">MIME header field</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#hasBody">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Body"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Entity"/>
+    <skos:definition xml:lang="en">Relates a MIME entity to its body.</skos:definition>
+    <rdfs:label xml:lang="en">has body</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#subtypeName">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+    <skos:definition xml:lang="en">The subtype name of a media type, such as plain or mixed.</skos:definition>
+    <rdfs:label xml:lang="en">subtype name</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#BodyPart">
+    <cov:clauseNumber>2045-2.5</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. A body part is not the message that contains it.</rdfs:comment>
+    <skos:definition xml:lang="en">A MIME entity that is one part inside a multipart entity. A nested multipart is a body part of the outer entity and still a multipart.</skos:definition>
+    <rdfs:label xml:lang="en">body part</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Entity"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#TopLevelType">
+    <cov:clauseNumber>2046-2</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:label xml:lang="en">top-level type</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#FragmentIdentifier"/>
+    <skos:definition xml:lang="en">A top-level media type name, such as text or multipart. It is not a type/subtype pair. Further names can be registered.</skos:definition>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>9694-2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Discrete and composite partition the types RFC 2046 defines. They do not close the set of future top-level types. font is a top-level type and is not forced into that partition.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#Mime">
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Entity"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. A specification language subclasses markup:FormalLanguage. The publication is not the language.</rdfs:comment>
+    <skos:definition xml:lang="en">The formal language of MIME entities, header fields, and media types. One individual is that language. Each publication that states it is a different individual.</skos:definition>
+    <rdfs:label xml:lang="en">MIME</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+    <cov:clauseNumber>2045-1</cov:clauseNumber>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#namesTransferEncoding">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#ContentTransferEncoding"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#ContentTransferEncodingField"/>
+    <skos:definition xml:lang="en">Relates a Content-Transfer-Encoding field to the encoding it names.</skos:definition>
+    <rdfs:label xml:lang="en">names transfer encoding</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#MediaType">
+    <owl:disjointWith rdf:resource="http://purl.org/nemo/gufo#Object"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. RFC 2046, November 1996, defines this construct. https://hiltonroscoe.com/ns/gufo/xmlmedia# models RFC 7303, July 2014. The edition test fails. This class is not a subclass of xmlmedia:MediaType. text/html and application/xhtml+xml are not redeclared here.</rdfs:comment>
+    <rdfs:label xml:lang="en">media type</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#FragmentIdentifier"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+    <cov:clauseNumber>2046-4.1.3</cov:clauseNumber>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#TopLevelType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <skos:definition xml:lang="en">One type/subtype pair, such as text/plain. The individual is that pair. It is not an entity, not a top-level type name, and not the publication that registers it.</skos:definition>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Entity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#borneBy">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#Entity"/>
+    <skos:definition xml:lang="en">Relates a header field or a parameter to the entity in which it inheres.</skos:definition>
+    <rdfs:label xml:lang="en">borne by</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#FragmentIdentifier">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#TopLevelType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+    <cov:clauseNumber>6838-4.11</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. This owner axiom is false: uri:URI matches the generic URI syntax as a whole identifier. A fragment is only the fragment component. Not a subclass of uri:URI. This module does not declare a URI class.</rdfs:comment>
+    <skos:definition xml:lang="en">The fragment component a media-type registration names. It is not an identifier that matches the generic URI syntax as a whole.</skos:definition>
+    <rdfs:label xml:lang="en">fragment identifier</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#ContentDescriptionField">
+    <cov:clauseNumber>2045-8</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">The header field that carries a human-readable description of an entity.</skos:definition>
+    <rdfs:label xml:lang="en">Content-Description field</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#HeaderField"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#ConformanceCriterion">
+    <cov:clauseNumber>2049-2</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom is false of this class. Applying the criterion is not a class.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraint on what a MIME implementation handles. The criterion is the same rule for every subject. A failure of the criterion is a separate situation.</skos:definition>
+    <rdfs:label xml:lang="en">MIME conformance criterion</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#Body">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#MediaType"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/mime#HeaderField"/>
+    <cov:clauseNumber>2045-2.6</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Direct parent gufo:FunctionalComplex. A body is not a header field.</rdfs:comment>
+    <skos:definition xml:lang="en">The content of a MIME entity, apart from that entity's header fields. A multipart body is composed of body parts.</skos:definition>
+    <rdfs:label xml:lang="en">MIME body</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/mime#Parameter">
+    <cov:clauseNumber>2045-5.1</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. Direct parent gufo:IntrinsicMode.</rdfs:comment>
+    <skos:definition xml:lang="en">A named parameter of a Content-Type field. It inheres in the entity. It is a mode, not a quality.</skos:definition>
+    <rdfs:label xml:lang="en">MIME parameter</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
