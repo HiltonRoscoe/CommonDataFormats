@@ -1,0 +1,1405 @@
+<rdf:RDF
+    xmlns:woff="https://hiltonroscoe.com/ns/gufo/woff#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#versionInheresIn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#PreprocessedTable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#Woff2Collection">
+    <cov:clauseNumber>font_directory</cov:clauseNumber>
+    <cov:clauseNumber>collection_dir_format</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A3"/>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <skos:definition xml:lang="en">A WOFF 2.0 file whose header flavor is the collection tag and whose collection directory lists the nested fonts. Each loca entry immediately follows its glyf entry.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF 2.0 collection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2File"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#woff1MediaType">
+    <cov:clauseNumber>appendix-b</cov:clauseNumber>
+    <skos:definition xml:lang="en">The media type whose signature is the WOFF 1.0 magic number.</skos:definition>
+    <rdfs:label xml:lang="en">font/woff</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MediaType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TrademarkElement"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#VendorElement">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A6"/>
+    <rdfs:subClassOf rdf:nodeID="A7"/>
+    <skos:definition xml:lang="en">An empty element naming the font vendor. It is a child of the metadata root. The name is required. A URL, a text direction, and a class token list are optional.</skos:definition>
+    <rdfs:label xml:lang="en">vendor element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#nameInheresIn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataRootElement"/>
+    <owl:onProperty rdf:nodeID="A10"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#signatureInheresIn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TableDirectory"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasTableDirectory"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#UIntBase128"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#leftToRight">
+    <rdfs:label xml:lang="en">left to right</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TextDirection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#UInt16Value">
+    <cov:clauseNumber>OverallStructure</cov:clauseNumber>
+    <cov:clauseNumber>DataTypes</cov:clauseNumber>
+    <skos:definition xml:lang="en">An unsigned integer stored in two big-endian bytes.</skos:definition>
+    <rdfs:label xml:lang="en">UInt16 value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#WoffDataValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#Woff2MetadataBlock">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <skos:definition xml:lang="en">A metadata block stored with Brotli, immediately after the compressed font-data stream, on a four-byte boundary. The XML is the same vocabulary as WOFF 1.0.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF 2.0 metadata block</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#ExtendedMetadataBlock"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#ExtendedMetadataBlock">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional compressed block of XML metadata. Its presence does not change font loading. Invalid metadata is ignored. WOFF 1.0 compresses it with zlib and WOFF 2.0 compresses it with Brotli.</skos:definition>
+    <rdfs:label xml:lang="en">extended metadata block</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#CollectionDirectory"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataVersion"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <owl:someValuesFrom rdf:nodeID="A17"/>
+    <owl:onProperty rdf:nodeID="A18"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#hasCompressedFontData">
+    <rdfs:label xml:lang="en">has compressed font data</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2CompressedFontData"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2File"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataRootElement"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasRootElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <owl:intersectionOf rdf:nodeID="A20"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#signatureWord">
+    <skos:definition xml:lang="en">The hexadecimal spelling of a header signature.</skos:definition>
+    <rdfs:label xml:lang="en">signature word</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#HeaderSignature"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#Woff2SingleFont">
+    <rdfs:subClassOf rdf:nodeID="A21"/>
+    <skos:definition xml:lang="en">A WOFF 2.0 file whose input is one sfnt font, so it has no collection directory.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF 2.0 single font</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2Collection"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2File"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <rdf:rest rdf:nodeID="A23"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#PackagedFontTable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#woff2MediaType">
+    <cov:clauseNumber>IMT</cov:clauseNumber>
+    <skos:definition xml:lang="en">The media type whose signature is the WOFF 2.0 magic number.</skos:definition>
+    <rdfs:label xml:lang="en">font/woff2</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MediaType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataRootElement"/>
+    <owl:onProperty rdf:nodeID="A25"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#identifierInheresIn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A27">
+    <rdf:rest rdf:nodeID="A28"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#CreditElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#CreditElement">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A29"/>
+    <rdfs:subClassOf rdf:nodeID="A30"/>
+    <skos:definition xml:lang="en">An empty credit record and a child of the credits element. The credited name is required. A URL and a role are optional.</skos:definition>
+    <rdfs:label xml:lang="en">credit element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A31">
+    <rdf:rest rdf:nodeID="A32"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#LicenseElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A33">
+    <rdf:rest rdf:nodeID="A34"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#ExtendedMetadataDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A35">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataLanguageTag"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasLanguageTag"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#identifierInheresIn">
+    <rdfs:label xml:lang="en">identifier inheres in</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#UniqueIdElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#IdentifierString"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#MetadataRootElement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:nodeID="A36"/>
+    <rdfs:subClassOf rdf:nodeID="A37"/>
+    <skos:definition xml:lang="en">The required root element. Its version attribute is required. Each of uniqueid, vendor, credits, description, license, copyright, trademark, and licensee occurs at most once. Extension elements may repeat.</skos:definition>
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdfs:subClassOf rdf:nodeID="A15"/>
+    <rdfs:subClassOf rdf:nodeID="A38"/>
+    <rdfs:subClassOf rdf:nodeID="A39"/>
+    <rdfs:subClassOf rdf:nodeID="A40"/>
+    <rdfs:subClassOf rdf:nodeID="A41"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:nodeID="A42"/>
+    <rdfs:label xml:lang="en">metadata root</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#nameInheresIn">
+    <rdfs:label xml:lang="en">name inheres in</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#PartyName"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A43">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A44">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TextElement"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#Woff1PackagedTable">
+    <cov:clauseNumber>DataTables</cov:clauseNumber>
+    <skos:definition xml:lang="en">One font table stored after the WOFF 1.0 directory, on a four-byte boundary. It is zlib-compressed, or stored uncompressed when compression would not shrink it. A decoder that cannot inflate it rejects the file.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF 1.0 packaged table</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#PackagedFontTable"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A45">
+    <rdf:rest rdf:nodeID="A46"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TableDirectory"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A37">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#VendorElement"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#hasRootElement">
+    <rdfs:label xml:lang="en">has root element</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataRootElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#ExtendedMetadataDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A47">
+    <rdf:rest rdf:nodeID="A48"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#UInt32Value"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A38">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#LicenseElement"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#StructuralViolation">
+    <cov:clauseNumber>FileStructure</cov:clauseNumber>
+    <cov:clauseNumber>OverallStructure</cov:clauseNumber>
+    <skos:definition xml:lang="en">A situation in which a structural constraint fails of a container. A conforming user agent rejects the file in that situation.</skos:definition>
+    <rdfs:label xml:lang="en">structural violation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SituationType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#rightToLeft">
+    <rdfs:label xml:lang="en">right to left</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TextDirection"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A49">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff1MetadataBlock"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataBlock"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#TransformedHmtxTable">
+    <cov:clauseNumber>hmtx_table_format</cov:clauseNumber>
+    <skos:definition xml:lang="en">An hmtx table stored with left-side bearings factored out of repeated advance widths. The rebuilt metrics are the cited Open Font Format hmtx table.</skos:definition>
+    <rdfs:label xml:lang="en">transformed hmtx table</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#PreprocessedTable"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#WoffDataValue">
+    <cov:clauseNumber>DataTypes</cov:clauseNumber>
+    <skos:definition xml:lang="en">A numeric value used in a header, a directory, or a preprocess. Multi-byte values are big-endian.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF data value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A50">
+    <rdf:rest rdf:nodeID="A51"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#SfntFlavor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#trueTypeFlavor">
+    <rdfs:label xml:lang="en">TrueType flavor</rdfs:label>
+    <woff:flavorTag>0x00010000</woff:flavorTag>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#SfntFlavor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A52">
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#signatureWord"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A53">
+    <rdf:rest rdf:nodeID="A54"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#LicenseeElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A55">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A56">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataRootElement"/>
+    <owl:onProperty rdf:nodeID="A57"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A58">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2MetadataBlock"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataBlock"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#ExtensionItem">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A59"/>
+    <skos:definition xml:lang="en">One entry inside an extension element. The entry has a name and a value. Those two strings are not given further element classes here.</skos:definition>
+    <rdfs:label xml:lang="en">extension item</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A60">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#nameInheresIn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#CollectionDirectory"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasCollectionDirectory"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#TransformedLocaTable">
+    <cov:clauseNumber>loca_table_format</cov:clauseNumber>
+    <skos:definition xml:lang="en">A loca directory entry that records the size needed to rebuild the table and consumes no bytes of the compressed stream. It is paired with a glyf entry.</skos:definition>
+    <rdfs:label xml:lang="en">transformed loca table</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TransformedHmtxTable"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#PreprocessedTable"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A61">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2Header"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasHeader"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#PartyName">
+    <rdfs:subClassOf rdf:nodeID="A62"/>
+    <skos:definition xml:lang="en">The required name of a vendor, a credit, or a licensee.</skos:definition>
+    <rdfs:label xml:lang="en">party name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A63">
+    <owl:members rdf:nodeID="A64"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A65">
+    <owl:hasValue>0x74746366</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#flavorTag"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A66">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2MetadataBlock"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataBlock"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A67">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataRootElement"/>
+    <owl:onProperty rdf:nodeID="A68"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#CreditsElement">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A69"/>
+    <rdfs:subClassOf rdf:nodeID="A70"/>
+    <skos:definition xml:lang="en">An optional child of the metadata root that holds at least one credit record.</skos:definition>
+    <rdfs:label xml:lang="en">credits element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A71">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A72"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#Woff2File">
+    <rdfs:subClassOf rdf:nodeID="A73"/>
+    <skos:definition xml:lang="en">A container whose header signature is the WOFF 2.0 magic number and whose font tables share one compressed stream. A non-zero reserved field does not by itself make the file invalid, and a decompressed size that differs from totalSfntSize does not by itself make it invalid.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A74"/>
+    <rdfs:subClassOf rdf:nodeID="A58"/>
+    <rdfs:subClassOf rdf:nodeID="A66"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#WoffFile"/>
+    <rdfs:label xml:lang="en">WOFF 2.0 file</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <cov:clauseNumber>FileStructure</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A61"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A75">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild">
+    <skos:definition xml:lang="en">Relates a metadata element to an element directly inside it. First-level children of the root may occur in any order.</skos:definition>
+    <rdfs:label xml:lang="en">has metadata child</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A76">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#flavorInheresIn"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#Woff1TableDirectoryEntry">
+    <cov:clauseNumber>TableDirectory</cov:clauseNumber>
+    <skos:definition xml:lang="en">A directory record with a tag, an offset, a compressed length, an original length, and the checksum of the uncompressed table. The compressed length is never greater than the original length.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF 1.0 directory entry</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2TableDirectoryEntry"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TableDirectoryEntry"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A59">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#ExtensionElement"/>
+    <owl:onProperty rdf:nodeID="A55"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#Int16Value">
+    <cov:clauseNumber>DataTypes</cov:clauseNumber>
+    <skos:definition xml:lang="en">A signed integer stored in two big-endian bytes, two's complement.</skos:definition>
+    <rdfs:label xml:lang="en">Int16 value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#WoffDataValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A68">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#Woff1Header">
+    <cov:clauseNumber>appendix-b</cov:clauseNumber>
+    <cov:clauseNumber>WOFFHeader</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A16"/>
+    <skos:definition xml:lang="en">A 44-byte header whose signature is the WOFF 1.0 magic number. totalSfntSize counts the uncompressed sfnt, including its header, directory, and tables, and is a multiple of four.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF 1.0 header</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2Header"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#FileHeader"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#collectionFlavor">
+    <rdfs:label xml:lang="en">collection flavor</rdfs:label>
+    <woff:flavorTag>0x74746366</woff:flavorTag>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#SfntFlavor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#woff1Publication">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#woff1Language"/>
+    <skos:definition xml:lang="en">The W3C Recommendation of 13 December 2012 that states the WOFF 1.0 language.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF File Format 1.0</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Recommendation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#hasTextDirection">
+    <rdfs:label xml:lang="en">has text direction</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TextDirection"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#hasPrivateData">
+    <rdfs:label xml:lang="en">has private data</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#PrivateDataBlock"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#WoffFile"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A77">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#IdentifierString"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:nodeID="A26"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#PackagedFontTable">
+    <skos:definition xml:lang="en">Font-table bytes carried in the container without a WOFF preprocess. Their sfnt meaning is the cited Open Font Format table of the same tag. This class does not restate that table.</skos:definition>
+    <rdfs:label xml:lang="en">packaged font table</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#PreprocessedTable"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#CollectionDirectory">
+    <cov:clauseNumber>font_directory</cov:clauseNumber>
+    <cov:clauseNumber>collection_dir_format</cov:clauseNumber>
+    <skos:definition xml:lang="en">The block that follows the table directory when the input is a font collection. It records the collection header version, the number of fonts, and one entry per font. Each entry points at shared table-directory rows rather than repeating table bytes.</skos:definition>
+    <rdfs:label xml:lang="en">collection directory</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A78">
+    <rdf:rest rdf:nodeID="A45"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#FileHeader"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A79">
+    <rdf:rest rdf:nodeID="A80"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2Header"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#Woff1File">
+    <rdfs:label xml:lang="en">WOFF 1.0 file</rdfs:label>
+    <skos:definition xml:lang="en">A container whose header signature is the WOFF 1.0 magic number and whose font tables are stored individually after the table directory.</skos:definition>
+    <rdfs:subClassOf rdf:nodeID="A12"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#WoffFile"/>
+    <rdfs:subClassOf rdf:nodeID="A81"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2File"/>
+    <rdfs:subClassOf rdf:nodeID="A82"/>
+    <rdfs:subClassOf rdf:nodeID="A49"/>
+    <cov:clauseNumber>OverallStructure</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#language">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/woff/2026-12-10/language"/>
+    <rdfs:comment xml:lang="en">
+        WOFF 1.0 (Recommendation, 13 December 2012) and WOFF 2.0 (Candidate
+        Recommendation, 15 March 2016). Two container languages. Shared metadata
+        elements and the private-data block are one model. Compression, the
+        header signature, the table directory, and the font-data stream differ,
+        so a WOFF 2.0 file is not a subclass of a WOFF 1.0 file.
+        A decoder must not reject a WOFF 2.0 file whose reserved field is
+        non-zero, and must not reject one whose decompressed size differs from
+        totalSfntSize. Those fields are not validity conditions of woff:Woff2File.
+    </rdfs:comment>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#Woff2TableDirectoryEntry">
+    <cov:clauseNumber>table_dir_format</cov:clauseNumber>
+    <skos:definition xml:lang="en">A directory record with flags, an optional explicit tag, an original length, and a transformed length when a preprocess was applied. Bits 0 to 5 index a known tag, or 63 when the tag is stored explicitly. Bits 6 and 7 are the preprocess version.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF 2.0 directory entry</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TableDirectoryEntry"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A51">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A65"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A80">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A83"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A84">
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#identifierWord"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A74">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TableDirectory"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasTableDirectory"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#linkedFontIsolation">
+    <cov:clauseNumber>General</cov:clauseNumber>
+    <skos:definition xml:lang="en">A font linked from a document through this container is available only to documents that reference it. It is not installed for other applications or documents.</skos:definition>
+    <rdfs:label xml:lang="en">linked font isolation</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#StructuralConstraint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#TransformedGlyfTable">
+    <cov:clauseNumber>glyf_table_format</cov:clauseNumber>
+    <skos:definition xml:lang="en">A glyf table stored under preprocess version 0, which drops redundant glyph fields. Preprocess version 3 leaves the glyf bytes unchanged and is not this class.</skos:definition>
+    <rdfs:label xml:lang="en">transformed glyf table</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TransformedHmtxTable"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TransformedLocaTable"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#PreprocessedTable"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A85">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TextElement"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A86">
+    <rdf:rest rdf:nodeID="A87"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataRootElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#versionInheresIn">
+    <rdfs:label xml:lang="en">version inheres in</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataRootElement"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataVersion"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A88">
+    <owl:intersectionOf rdf:nodeID="A79"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#TableDirectory">
+    <cov:clauseNumber>font_directory</cov:clauseNumber>
+    <cov:clauseNumber>table_dir_format</cov:clauseNumber>
+    <cov:clauseNumber>TableDirectory</cov:clauseNumber>
+    <skos:definition xml:lang="en">The block of directory entries that follows the header. Each entry names one font table. WOFF 1.0 sorts entries by ascending tag. WOFF 2.0 stores them in the order the compressed stream was built, and a decoder sorts the restored directory.</skos:definition>
+    <rdfs:label xml:lang="en">table directory</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A62">
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#nameWord"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A89">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="A90"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A91">
+    <owl:someValuesFrom rdf:nodeID="A92"/>
+    <owl:onProperty rdf:nodeID="A11"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2CompressedFontData"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A93">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#SpanElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A94">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#SpanElement">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <skos:definition xml:lang="en">An inline child allowed inside a text element.</skos:definition>
+    <rdfs:label xml:lang="en">span element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A95">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#ExtensionItem"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#woff2Language">
+    <rdfs:label xml:lang="en">WOFF 2.0</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2Language"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A71"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#HeaderSignature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#LicenseElement">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A9"/>
+    <skos:definition xml:lang="en">An optional child of the metadata root for licensing information. It may be empty, unlike the other localized elements.</skos:definition>
+    <rdfs:label xml:lang="en">license element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#UIntBase128">
+    <cov:clauseNumber>UIntBase128</cov:clauseNumber>
+    <skos:definition xml:lang="en">A base-128 spelling of an unsigned integer up to 2^32-1. A decoder rejects a leading zero byte, a sequence longer than five bytes, or a value past that range.</skos:definition>
+    <rdfs:label xml:lang="en">UIntBase128 encoding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#WoffDataValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#hasTableDirectory">
+    <rdfs:label xml:lang="en">has table directory</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TableDirectory"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#WoffFile"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#ExtensionElement">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A95"/>
+    <rdfs:subClassOf rdf:nodeID="A67"/>
+    <skos:definition xml:lang="en">A child of the metadata root that carries vendor metadata outside the named elements. It may repeat, and it holds at least one item.</skos:definition>
+    <rdfs:label xml:lang="en">extension element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#signatureInheresIn">
+    <rdfs:label xml:lang="en">signature inheres in</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#FileHeader"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#HeaderSignature"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A96">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataRootElement"/>
+    <owl:onProperty rdf:nodeID="A75"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#TrademarkElement">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A44"/>
+    <rdfs:subClassOf rdf:nodeID="A97"/>
+    <skos:definition xml:lang="en">An optional child of the metadata root for a trademark notice, localized with at least one text child.</skos:definition>
+    <rdfs:label xml:lang="en">trademark element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A98">
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#flavorTag"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#MetadataLanguageTag">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <skos:definition xml:lang="en">A language tag on a text element, carried as xml:lang. A lang attribute in no namespace is accepted on older content and treated as the same tag. The tag is not a metadata element.</skos:definition>
+    <rdfs:label xml:lang="en">metadata language tag</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#flavorInheresIn">
+    <rdfs:label xml:lang="en">flavor inheres in</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#FileHeader"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#SfntFlavor"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#MediaType">
+    <cov:clauseNumber>IMT</cov:clauseNumber>
+    <cov:clauseNumber>appendix-b</cov:clauseNumber>
+    <skos:definition xml:lang="en">A media type name registered for a WOFF container. The registration draft is cited. This class does not restate the registry.</skos:definition>
+    <rdfs:label xml:lang="en">media type</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A99">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#nameInheresIn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A100">
+    <rdf:rest rdf:nodeID="A101"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#leftToRight"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#CollectionDirectory"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasCollectionDirectory"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A42">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#LicenseeElement"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A102">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataRootElement"/>
+    <owl:onProperty rdf:nodeID="A43"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A103">
+    <rdf:rest rdf:nodeID="A104"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#ExtensionItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataRootElement"/>
+    <owl:onProperty rdf:nodeID="A94"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#StructuralConstraint">
+    <skos:definition xml:lang="en">A rule about the blocks of a WOFF container. It is the same rule for every file.</skos:definition>
+    <rdfs:label xml:lang="en">structural constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Constraint"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A92">
+    <owl:intersectionOf rdf:nodeID="A105"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A106">
+    <owl:intersectionOf rdf:nodeID="A50"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A107">
+    <rdf:rest rdf:nodeID="A108"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#UInt16Value"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#noOverlappingRanges">
+    <cov:clauseNumber>FileStructure</cov:clauseNumber>
+    <cov:clauseNumber>OverallStructure</cov:clauseNumber>
+    <skos:definition xml:lang="en">Offsets and lengths of blocks and tables do not overlap and do not run past the end of the file.</skos:definition>
+    <rdfs:label xml:lang="en">no overlapping ranges</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#StructuralConstraint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#versionWord">
+    <rdfs:label xml:lang="en">version word</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataVersion"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A109">
+    <rdf:rest rdf:nodeID="A53"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TrademarkElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A73">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2CompressedFontData"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasCompressedFontData"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A72">
+    <owl:hasValue>0x774F4646</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#signatureWord"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A110">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#flavorTag">
+    <rdfs:label xml:lang="en">flavor tag</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#SfntFlavor"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#FileHeader">
+    <cov:clauseNumber>woff20Header</cov:clauseNumber>
+    <cov:clauseNumber>WOFFHeader</cov:clauseNumber>
+    <skos:definition xml:lang="en">The opening block of a container: a signature, an sfnt flavor, file and font sizes, a table count, and offsets of the optional metadata and private-data blocks.</skos:definition>
+    <rdfs:label xml:lang="en">file header</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A69">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#CreditElement"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#HeaderSignature">
+    <rdfs:subClassOf rdf:nodeID="A52"/>
+    <skos:definition xml:lang="en">The four-byte magic number that opens a header and selects the container version.</skos:definition>
+    <rdfs:label xml:lang="en">header signature</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A70">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataRootElement"/>
+    <owl:onProperty rdf:nodeID="A110"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#PreprocessedTable">
+    <skos:definition xml:lang="en">A font table whose bytes in the WOFF 2.0 stream are not the Open Font Format bytes. A decoder rebuilds those bytes. The rebuilt table is the cited Open Font Format table, not this class.</skos:definition>
+    <rdfs:label xml:lang="en">preprocessed table</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A111">
+    <owl:members rdf:nodeID="A86"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A112"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#ExtendedMetadataBlock"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#cffFlavor">
+    <rdfs:label xml:lang="en">CFF flavor</rdfs:label>
+    <woff:flavorTag>0x4F54544F</woff:flavorTag>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#SfntFlavor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A81">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff1Header"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasHeader"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A83">
+    <owl:someValuesFrom rdf:nodeID="A106"/>
+    <owl:onProperty rdf:nodeID="A76"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A101">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#rightToLeft"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#UniqueIdElement">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A77"/>
+    <rdfs:subClassOf rdf:nodeID="A96"/>
+    <skos:definition xml:lang="en">An empty element that carries one vendor identifier string. It is a child of the metadata root. The string is not required to be an XML ID and is not certified unique by a registry.</skos:definition>
+    <rdfs:label xml:lang="en">uniqueid element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#woff1Language">
+    <rdfs:label xml:lang="en">WOFF 1.0</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff1Language"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A113">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TextElement"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#signatureInheresIn"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#hasHeader">
+    <skos:definition xml:lang="en">Relates a container to the one header that begins it.</skos:definition>
+    <rdfs:label xml:lang="en">has header</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#FileHeader"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#WoffFile"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#WoffFile">
+    <cov:clauseNumber>FileStructure</cov:clauseNumber>
+    <cov:clauseNumber>OverallStructure</cov:clauseNumber>
+    <skos:definition xml:lang="en">A container file that packages sfnt font data for use as a web font. The two container versions are disjoint subkinds.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF file</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#Woff2Header">
+    <cov:clauseNumber>IMT</cov:clauseNumber>
+    <cov:clauseNumber>woff20Header</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A91"/>
+    <skos:definition xml:lang="en">A 48-byte header whose signature is the WOFF 2.0 magic number. It adds the length of the compressed font-data stream. A decoder accepts a header whose reserved field is not zero.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF 2.0 header</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#FileHeader"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#Woff2Language">
+    <cov:clauseNumber>Introduction</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set of the WOFF 2.0 Candidate Recommendation of 15 March 2016. Font tables share one Brotli stream, and glyf, loca, and hmtx may be preprocessed.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF 2.0 language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#WoffLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A105">
+    <rdf:rest rdf:nodeID="A89"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#HeaderSignature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A41">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#CreditsElement"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#hasDirectoryEntry">
+    <rdfs:label xml:lang="en">has directory entry</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TableDirectoryEntry"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TableDirectory"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A114">
+    <owl:members rdf:nodeID="A115"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A29">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#PartyName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:nodeID="A99"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#SfntFlavor">
+    <cov:clauseNumber>woff20Header</cov:clauseNumber>
+    <cov:clauseNumber>WOFFHeader</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A98"/>
+    <skos:definition xml:lang="en">The sfnt version tag copied into the header. TrueType, CFF, and a font collection are three named tags. Another tag is not by itself an error in the container.</skos:definition>
+    <rdfs:label xml:lang="en">sfnt flavor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A36">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#CopyrightElement"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A116">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#PartyName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:nodeID="A60"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#privateDataDoesNotAffectLoading">
+    <cov:clauseNumber>Private</cov:clauseNumber>
+    <skos:definition xml:lang="en">The bytes of a private-data block do not change font loading or rendering.</skos:definition>
+    <rdfs:label xml:lang="en">private data does not affect loading</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#StructuralConstraint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#LicenseeElement">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A116"/>
+    <rdfs:subClassOf rdf:nodeID="A102"/>
+    <skos:definition xml:lang="en">An empty optional child of the metadata root naming a licensee. The name is required.</skos:definition>
+    <rdfs:label xml:lang="en">licensee element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A48">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Encoded255UInt16"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A90">
+    <owl:hasValue>0x774F4632</owl:hasValue>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#signatureWord"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A115">
+    <rdf:rest rdf:nodeID="A78"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#WoffFile"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#UInt32Value">
+    <cov:clauseNumber>OverallStructure</cov:clauseNumber>
+    <skos:definition xml:lang="en">An unsigned integer stored in four big-endian bytes.</skos:definition>
+    <rdfs:label xml:lang="en">UInt32 value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#WoffDataValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#PartyName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:nodeID="A8"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A30">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#CreditsElement"/>
+    <owl:onProperty rdf:nodeID="A117"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A39">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#UniqueIdElement"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#UInt8Value">
+    <cov:clauseNumber>DataTypes</cov:clauseNumber>
+    <skos:definition xml:lang="en">An unsigned integer stored in one byte.</skos:definition>
+    <rdfs:label xml:lang="en">UInt8 value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#WoffDataValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A118">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A32">
+    <rdf:rest rdf:nodeID="A109"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#CopyrightElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#TextDirection">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <skos:definition xml:lang="en">The optional dir value of a metadata element. The two values are left to right and right to left. An omitted dir is left to right; that default is not inferred.</skos:definition>
+    <rdfs:label xml:lang="en">text direction</rdfs:label>
+    <owl:oneOf rdf:nodeID="A100"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#PrivateDataBlock">
+    <cov:clauseNumber>Private</cov:clauseNumber>
+    <skos:definition xml:lang="en">An optional final block of arbitrary bytes on a four-byte boundary. Its content has no public format and does not affect loading. It ends where the file ends.</skos:definition>
+    <rdfs:label xml:lang="en">private data block</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A112">
+    <rdf:rest rdf:nodeID="A33"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#PrivateDataBlock"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#WoffLanguage">
+    <cov:clauseNumber>Introduction</cov:clauseNumber>
+    <skos:definition xml:lang="en">A rule-set for packaging sfnt font data in a WOFF container. The publication that states the rules is a separate object.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#immediatelyFollowedBy">
+    <cov:clauseNumber>table_order</cov:clauseNumber>
+    <skos:definition xml:lang="en">Relates a directory entry to the entry that occupies the next position. In a collection, the loca entry of a pair is that next entry after glyf.</skos:definition>
+    <rdfs:label xml:lang="en">immediately followed by</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TableDirectoryEntry"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TableDirectoryEntry"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A108">
+    <rdf:rest rdf:nodeID="A47"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Int16Value"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#ExtendedMetadataDocument">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A19"/>
+    <skos:definition xml:lang="en">The inflated metadata: a well-formed UTF-8 XML document with one metadata root. It is the document an XML processor would read, under constraints this vocabulary adds, and it is not declared to be an XML document.</skos:definition>
+    <rdfs:label xml:lang="en">extended metadata document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#hasCollectionDirectory">
+    <rdfs:label xml:lang="en">has collection directory</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#CollectionDirectory"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2Collection"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#DivElement">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <skos:definition xml:lang="en">A block child allowed inside a text element.</skos:definition>
+    <rdfs:label xml:lang="en">div element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#woff2Publication">
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#woff2Language"/>
+    <skos:definition xml:lang="en">The W3C Candidate Recommendation of 15 March 2016 that states the WOFF 2.0 language. It is a host specification and not a Recommendation.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF File Format 2.0</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#identifierWord">
+    <rdfs:label xml:lang="en">identifier word</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#IdentifierString"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#hasLanguageTag">
+    <rdfs:label xml:lang="en">has language tag</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataLanguageTag"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TextElement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <skos:definition xml:lang="en">An element of the WOFF metadata vocabulary. The schema declares the element types, and a document holds elements of those types.</skos:definition>
+    <rdfs:label xml:lang="en">metadata element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#noExtraneousData">
+    <cov:clauseNumber>FileStructure</cov:clauseNumber>
+    <cov:clauseNumber>OverallStructure</cov:clauseNumber>
+    <skos:definition xml:lang="en">Bytes between the blocks named by the header and the table directory, or after the last block, are limited to the padding those blocks already allow.</skos:definition>
+    <rdfs:label xml:lang="en">no extraneous data</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#StructuralConstraint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#IdentifierString">
+    <rdfs:subClassOf rdf:nodeID="A84"/>
+    <skos:definition xml:lang="en">The required identifier of a uniqueid element.</skos:definition>
+    <rdfs:label xml:lang="en">identifier string</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#nameWord">
+    <rdfs:label xml:lang="en">name word</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#PartyName"/>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/nemo/gufo#hasQualityValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#CopyrightElement">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A113"/>
+    <rdfs:subClassOf rdf:nodeID="A56"/>
+    <skos:definition xml:lang="en">An optional child of the metadata root for a copyright notice, localized with at least one text child.</skos:definition>
+    <rdfs:label xml:lang="en">copyright element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A119">
+    <rdf:rest rdf:nodeID="A27"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#CreditsElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A120">
+    <rdf:rest rdf:nodeID="A119"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#VendorElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#DescriptionElement">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A85"/>
+    <rdfs:subClassOf rdf:nodeID="A24"/>
+    <skos:definition xml:lang="en">An optional child of the metadata root that describes the font. It is localized with at least one text child.</skos:definition>
+    <rdfs:label xml:lang="en">description element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A121">
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#versionWord"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataBlock">
+    <rdfs:label xml:lang="en">has metadata block</rdfs:label>
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#ExtendedMetadataBlock"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#WoffFile"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A97">
+    <owl:someValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataRootElement"/>
+    <owl:onProperty rdf:nodeID="A118"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A28">
+    <rdf:rest rdf:nodeID="A31"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#DescriptionElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#MetadataVersion">
+    <rdfs:subClassOf rdf:nodeID="A121"/>
+    <skos:definition xml:lang="en">The required version of the metadata root. The edition's value is 1.0.</skos:definition>
+    <rdfs:label xml:lang="en">metadata version</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Quality"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A57">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:someValuesFrom rdf:nodeID="A88"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasHeader"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A34">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A87">
+    <rdf:rest rdf:nodeID="A120"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#UniqueIdElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#Encoded255UInt16">
+    <cov:clauseNumber>255UInt16</cov:clauseNumber>
+    <skos:definition xml:lang="en">A variable-length spelling of an unsigned integer from 0 through 65535. Several spellings can denote one integer, and a decoder accepts each of them.</skos:definition>
+    <rdfs:label xml:lang="en">255UInt16 encoding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#WoffDataValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#TextElement">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <rdfs:subClassOf rdf:nodeID="A35"/>
+    <skos:definition xml:lang="en">A localized string. It may carry a language tag and may contain div and span children. An omitted language tag is one of the display fallbacks.</skos:definition>
+    <rdfs:label xml:lang="en">text element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElementType"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#MetadataElementType">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <skos:definition xml:lang="en">A type in the metadata schema. Each type categorizes metadata elements, and each specific type is also a class of those elements.</skos:definition>
+    <rdfs:label xml:lang="en">metadata element type</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataElement"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A46">
+    <rdf:rest rdf:nodeID="A22"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TableDirectoryEntry"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A117">
+    <owl:inverseOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A82">
+    <owl:allValuesFrom rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff1MetadataBlock"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataBlock"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A64">
+    <rdf:rest rdf:nodeID="A107"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#UInt8Value"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#Woff1Language">
+    <cov:clauseNumber>Introduction</cov:clauseNumber>
+    <skos:definition xml:lang="en">The rule-set of the WOFF 1.0 Recommendation of 13 December 2012. Each font table is stored on its own, compressed with zlib or left uncompressed.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF 1.0 language</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2Language"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#WoffLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#Woff2CompressedFontData">
+    <cov:clauseNumber>table_format</cov:clauseNumber>
+    <skos:definition xml:lang="en">The single Brotli stream that holds every font table of a WOFF 2.0 file, in directory order, with no extra bytes between tables. The sum of original lengths and transformed lengths equals the inflated stream.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF 2.0 compressed font data</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A40">
+    <owl:onClass rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#DescriptionElement"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#hasMetadataChild"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#TableDirectoryEntry">
+    <skos:definition xml:lang="en">One directory record for one font table, including the table's original length.</skos:definition>
+    <rdfs:label xml:lang="en">table directory entry</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#Woff1MetadataBlock">
+    <cov:clauseNumber>Metadata</cov:clauseNumber>
+    <skos:definition xml:lang="en">A metadata block stored with zlib, immediately after the last font table, on a four-byte boundary.</skos:definition>
+    <rdfs:label xml:lang="en">WOFF 1.0 metadata block</rdfs:label>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2MetadataBlock"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#ExtendedMetadataBlock"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A104">
+    <rdf:rest rdf:nodeID="A122"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TextElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A122">
+    <rdf:rest rdf:nodeID="A93"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#DivElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A54">
+    <rdf:rest rdf:nodeID="A103"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#ExtensionElement"/>
+  </rdf:Description>
+</rdf:RDF>

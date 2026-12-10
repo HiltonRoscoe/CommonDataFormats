@@ -1,0 +1,93 @@
+<rdf:RDF
+    xmlns:woff="https://hiltonroscoe.com/ns/gufo/woff#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#sampleUniqueId">
+    <rdfs:label xml:lang="en">sample uniqueid</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#UniqueIdElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff1Entry">
+    <rdfs:label xml:lang="en">sample WOFF 1.0 directory entry</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff1TableDirectoryEntry"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff2Signature">
+    <woff:signatureWord>0x774F4632</woff:signatureWord>
+    <woff:signatureInheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff2Header"/>
+    <rdfs:label xml:lang="en">sample WOFF 2.0 signature</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#HeaderSignature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#sampleIdentifier">
+    <woff:identifierWord>font-sample</woff:identifierWord>
+    <woff:identifierInheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#sampleUniqueId"/>
+    <rdfs:label xml:lang="en">sample identifier</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#IdentifierString"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff1">
+    <woff:hasTableDirectory rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff1Directory"/>
+    <woff:hasHeader rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff1Header"/>
+    <rdfs:label xml:lang="en">sample WOFF 1.0 file</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff1File"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff2Directory">
+    <rdfs:label xml:lang="en">sample WOFF 2.0 directory</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TableDirectory"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#sampleMetadata">
+    <woff:hasRootElement rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#sampleRoot"/>
+    <rdfs:label xml:lang="en">sample extended metadata</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#ExtendedMetadataDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff2">
+    <woff:hasCompressedFontData rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff2Stream"/>
+    <woff:hasTableDirectory rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff2Directory"/>
+    <woff:hasHeader rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff2Header"/>
+    <rdfs:label xml:lang="en">sample WOFF 2.0 single font</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2SingleFont"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff1Signature">
+    <woff:signatureWord>0x774F4646</woff:signatureWord>
+    <woff:signatureInheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff1Header"/>
+    <rdfs:label xml:lang="en">sample WOFF 1.0 signature</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#HeaderSignature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#sampleRoot">
+    <woff:hasMetadataChild rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#sampleUniqueId"/>
+    <rdfs:label xml:lang="en">sample metadata root</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataRootElement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#language-abox">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/woff/2026-12-10/language-abox"/>
+    <rdfs:comment xml:lang="en">One WOFF 1.0 file, one WOFF 2.0 single font, and one metadata document. The WOFF 2.0 example is not a collection, so it has no collection directory and no reserved-field literal.</rdfs:comment>
+    <dc:title xml:lang="en">WOFF container examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff2Stream">
+    <rdfs:label xml:lang="en">sample WOFF 2.0 compressed font data</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2CompressedFontData"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff2Header">
+    <rdfs:label xml:lang="en">sample WOFF 2.0 header</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff2Header"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff1Header">
+    <rdfs:label xml:lang="en">sample WOFF 1.0 header</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#Woff1Header"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#sampleVersion">
+    <woff:versionWord>1.0</woff:versionWord>
+    <woff:versionInheresIn rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#sampleRoot"/>
+    <rdfs:label xml:lang="en">sample metadata version</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#MetadataVersion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff1Directory">
+    <woff:hasDirectoryEntry rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#sampleWoff1Entry"/>
+    <rdfs:label xml:lang="en">sample WOFF 1.0 directory</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/woff#TableDirectory"/>
+  </rdf:Description>
+</rdf:RDF>
