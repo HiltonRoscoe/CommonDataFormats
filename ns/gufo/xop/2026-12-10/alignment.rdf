@@ -1,0 +1,40 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xop="https://hiltonroscoe.com/ns/gufo/xop#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#alignment">
+    <owl:priorVersion rdf:resource="https://hiltonroscoe.com/ns/gufo/xop/2026-12-09/alignment"/>
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/xop/2026-12-10/alignment"/>
+    <rdfs:comment xml:lang="en">
+        Same idea, cited edition is not the modeled edition.
+        The cited edition is XML 1.0 Third Edition or XML 1.1 and the modeled
+        edition is the Fifth Edition of 26 November 2008, so xop:XopDocument
+        is not a subclass and the XML ontology is not imported.
+        The false axiom of xml1:Element is rdfs:subClassOf gufo:FunctionalComplex.
+        An Include element information item is an abstract individual.
+        The false axiom of xml1:Attribute is rdfs:subClassOf gufo:IntrinsicMode.
+        An href attribute information item is an abstract individual.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-XOP 1.0 alignment</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/xop#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#HrefAttributeInformationItem">
+    <rdfs:comment xml:lang="en">This owner axiom is false: xml1:Attribute rdfs:subClassOf gufo:IntrinsicMode. Not a subclass.</rdfs:comment>
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#XopDocument">
+    <rdfs:comment xml:lang="en">The cited edition is XML 1.0 Third Edition or XML 1.1 and the modeled edition is the Fifth Edition of 26 November 2008, so it is not a subclass and the XML ontology is not imported.</rdfs:comment>
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Document"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/xop#IncludeElementInformationItem">
+    <rdfs:comment xml:lang="en">This owner axiom is false: xml1:Element rdfs:subClassOf gufo:FunctionalComplex. Not a subclass.</rdfs:comment>
+    <markup:alignsWith rdf:resource="https://hiltonroscoe.com/ns/gufo/xml#Element"/>
+  </rdf:Description>
+</rdf:RDF>
