@@ -10,11 +10,6 @@
     xmlns:gufo="http://purl.org/nemo/gufo#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
   <rdf:Description rdf:nodeID="A0">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mayLevel"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
     <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
     <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
@@ -116,6 +111,11 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldLevel"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#profile">
     <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/legalcode"/>
     <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime/2026-12-10/profile"/>
@@ -184,11 +184,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldLevel"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#ProfileConstraint">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
     <cov:clauseNumber>5</cov:clauseNumber>
@@ -208,11 +203,6 @@
     <rdfs:label xml:lang="en">lexical form</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#ExcludedExpression">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
     <cov:clauseNumber>5.6</cov:clauseNumber>
@@ -222,6 +212,11 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#CharacterExpression"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mayLevel"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#UnqualifiedLocalTime">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.</rdfs:comment>
@@ -237,7 +232,7 @@
     <cov:clauseNumber>5.6</cov:clauseNumber>
     <skos:definition xml:lang="en">A specification that uses the profile in a case-sensitive context may require uppercase T and Z.</skos:definition>
     <rdfs:label xml:lang="en">case limitation</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A0"/>
+    <rdfs:subClassOf rdf:nodeID="A4"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#ProfileConstraint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -252,11 +247,6 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#CharacterExpression"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A5">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#DateTime">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#FullDate"/>
@@ -275,20 +265,35 @@
     <cov:clauseNumber>4.4</cov:clauseNumber>
     <skos:definition xml:lang="en">A host that transmits a time to another host and does not know the UTC offset does not send an unqualified local time. The profile's timestamp already requires an offset.</skos:definition>
     <rdfs:label xml:lang="en">unqualified-transmission rule</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A5"/>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#ProfileConstraint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#mustLevel"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#FourDigitYearRule">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Requirement level: absolute requirement, from the imported BCP 14 module.</rdfs:comment>
     <cov:clauseNumber>3</cov:clauseNumber>
     <skos:definition xml:lang="en">Internet protocols generate four-digit years. A two-digit year is not a year field of this profile.</skos:definition>
     <rdfs:label xml:lang="en">four-digit year rule</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="A4"/>
+    <rdfs:subClassOf rdf:nodeID="A5"/>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#ProfileConstraint"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldLevel"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/datetime#SpaceSeparatorExpression">
     <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Erratum 5783 holds the note for a document update and does not replace the production.</rdfs:comment>
@@ -310,10 +315,5 @@
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/datetime#CharacterExpression"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#shouldLevel"/>
-    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#hasRequirementLevel"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
   </rdf:Description>
 </rdf:RDF>
