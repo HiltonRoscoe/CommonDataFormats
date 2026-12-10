@@ -1,0 +1,62 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:unicode="https://hiltonroscoe.com/ns/gufo/unicode#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/unicode#">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/unicode/2026-12-10"/>
+    <rdfs:comment xml:lang="en">
+        Phase 1 spine for The Unicode Standard, Version 18.0.0, chapters 2 and 3.
+        gUFO and markup are imported. No other ontology is imported.
+        No domain class is declared in this file. Domain classes are in
+        ontology/character-model.ttl. The clause map is docs/clause-map.md.
+        Do not paste specification text.
+        Publication, formal language, constraint, violation, amends, and alignsWith
+        stay in https://hiltonroscoe.com/ns/gufo/markup#.
+        unicode:specQuote is declared for local fidelity checks and must stay unused.
+
+        Reference rows, before any domain axiom.
+
+        gUFO. Import. http://purl.org/nemo/gufo#
+        markup. Import. https://hiltonroscoe.com/ns/gufo/markup#
+        grove, xdm, xpath-functions, serialization. Not used. Chapters 2 and 3
+        do not mention them. Not imported. Their classes are not declared.
+
+        This publication. unicode:unicodeStandard is markup:NormativePublication
+        and markup:HostSpecification, and it defines unicode:characterModel.
+        No corrigendum after Version 18.0.0 is pinned. markup:amends is not used.
+
+        UAX #9, #15, #29, #31, and #41. T2. The core cites Version 18.0 of each
+        annex. The ontologies model a dated revision, which is a different
+        edition string. Citation records are ontology/references.ttl.
+        Those ontologies are not imported.
+        The four normalization forms are the same idea as UAX #15, so
+        unicode:NormalizationForm aligns with that class in ontology/alignment.ttl.
+        Not a subclass.
+
+        The other annexes in section 3.2.11, the Unicode Character Database,
+        and ISO/IEC 10646. T4 individuals of markup:ReferencedPublication.
+        No dated edition of ISO/IEC 10646 is in this pin. Not an import.
+        RFC 3629 is not named in chapters 2 or 3 and is not cited.
+
+        Chapters of this publication other than 2 and 3 are not leaves of this claim.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Unicode Core spine</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/unicode#specQuote">
+    <rdfs:comment xml:lang="en">Local fidelity annotation. Committed files contain zero triples of this property.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quotation</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>
