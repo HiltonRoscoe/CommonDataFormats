@@ -1,0 +1,285 @@
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:dita="https://hiltonroscoe.com/ns/gufo/dita13#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#Address">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not a subclass of uri:URI. A relative reference or a key reference does not match the generic URI syntax that uri:URI requires. Alignment uses markup:alignsWith.</rdfs:comment>
+    <skos:definition xml:lang="en">An address written on a DITA element. It may be a same-topic fragment, a relative reference, an absolute URI, or a key reference.</skos:definition>
+    <rdfs:label xml:lang="en">DITA address</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#Dita13Standard">
+    <rdfs:comment xml:lang="en">An individual of the one publication kind and of the host role. Not a new publication class. Part 2 and Part 3 are other editions and do not amend this individual.</rdfs:comment>
+    <skos:definition xml:lang="en">The OASIS Standard of 17 December 2015 named Darwin Information Typing Architecture (DITA) Version 1.3. This ontology tracks the overview and the base edition.</skos:definition>
+    <rdfs:label xml:lang="en">DITA Version 1.3 OASIS Standard</rdfs:label>
+    <markup:defines rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#baseEditionLanguage"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#HostSpecification"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#NormativePublication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#DitabaseDocument">
+    <rdfs:comment xml:lang="en">Particular: object, through dita:DitaDocument. Stereotype: gufo:SubKind. The ditabase root is not itself a specialization of topic or map.</rdfs:comment>
+    <skos:definition xml:lang="en">A DITA document whose root is the ditabase element, which holds one or more sibling topics.</skos:definition>
+    <rdfs:label xml:lang="en">ditabase document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#DitaDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#hasRoot">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#Element"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#DitaDocument"/>
+    <skos:definition xml:lang="en">Relates a DITA document to the element that is its root.</skos:definition>
+    <rdfs:label xml:lang="en">has root</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#ArchitectureNamespaceName">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Namespaces in XML are non-normative references and are not imported.</rdfs:comment>
+    <skos:definition xml:lang="en">A namespace name used by the DITA architecture-version attribute. DITA elements do not use it.</skos:definition>
+    <rdfs:label xml:lang="en">architecture namespace name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#MapDocument">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#DitabaseDocument"/>
+    <rdfs:comment xml:lang="en">Particular: object, through dita:DitaDocument. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A DITA document whose root is a map or a specialization of map.</skos:definition>
+    <rdfs:label xml:lang="en">map document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#DitaDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#DitaLanguage">
+    <rdfs:comment xml:lang="en">Particular: abstract individual, through markup:FormalLanguage. Stereotype: gufo:AbstractIndividualType. Not a second formal-language kind.</rdfs:comment>
+    <skos:definition xml:lang="en">The rule-set of the DITA base edition: documents, elements, attributes, keys, and content references.</skos:definition>
+    <rdfs:label xml:lang="en">DITA language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#FormalLanguage"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#KeyBinding">
+    <rdfs:comment xml:lang="en">Particular: relator. Stereotype: gufo:Kind.</rdfs:comment>
+    <skos:definition xml:lang="en">A relationship that binds a key name to an address.</skos:definition>
+    <rdfs:label xml:lang="en">key binding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#ElementType">
+    <rdfs:comment xml:lang="en">Powertype answer: gufo:Type only. Instances are the element classes in ontology/elements.ttl.</rdfs:comment>
+    <skos:definition xml:lang="en">The powertype of DITA elements. Each instance is one element class and specializes dita:Element.</skos:definition>
+    <rdfs:label xml:lang="en">DITA element type</rdfs:label>
+    <gufo:categorizes rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#Element"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#baseEditionLanguage">
+    <rdfs:label xml:lang="en">DITA 1.3 base-edition language</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#DitaLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#ditaArchitectureNamespace">
+    <rdfs:comment xml:lang="en">The namespace name used by the architecture-version attribute is http://dita.oasis-open.org/architecture/2005/ .</rdfs:comment>
+    <rdfs:label xml:lang="en">DITA architecture namespace</rdfs:label>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#ArchitectureNamespaceName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#ContentReference">
+    <rdfs:comment xml:lang="en">Particular: relator. Stereotype: gufo:Kind. The referencing element and the referenced element are functional complexes, not this relationship.</rdfs:comment>
+    <skos:definition xml:lang="en">A relationship in which one element reuses content from another element.</skos:definition>
+    <rdfs:label xml:lang="en">content reference</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#pullsFrom">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#Element"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#ContentReference"/>
+    <skos:definition xml:lang="en">Relates a content reference to the element whose content is reused.</skos:definition>
+    <rdfs:label xml:lang="en">pulls from</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#Processor">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A processor is a combination of components. It is not a run.</rdfs:comment>
+    <skos:definition xml:lang="en">Software assembled to read DITA documents and apply the processing claimed by the modules it supports.</skos:definition>
+    <rdfs:label xml:lang="en">DITA processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#DitaAwareProcessor">
+    <rdfs:comment xml:lang="en">Particular: object, through dita:Processor. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A processor that implements the required processing for every vocabulary module it claims, and that supports at least one map type or one topic type.</skos:definition>
+    <rdfs:label xml:lang="en">DITA-aware processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#Processor"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#bindsKey">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#Key"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#KeyBinding"/>
+    <skos:definition xml:lang="en">Relates a key binding to the key name it binds.</skos:definition>
+    <rdfs:label xml:lang="en">binds key</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#specQuote">
+    <rdfs:comment xml:lang="en">Local fidelity annotation. Committed files contain zero triples of this property.</rdfs:comment>
+    <rdfs:label xml:lang="en">specification quotation</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#Attribute">
+    <rdfs:comment xml:lang="en">Particular: intrinsic mode. Stereotype: gufo:Kind. Not a quality and not an element.</rdfs:comment>
+    <skos:definition xml:lang="en">An intrinsic mode that inheres in a DITA element, such as an identifier, a class token, a key reference, or a resource address.</skos:definition>
+    <rdfs:label xml:lang="en">DITA attribute</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#SpecializationAwareProcessor">
+    <rdfs:comment xml:lang="en">Particular: object, through dita:Processor. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A DITA-aware processor that can process a document specialized from the vocabulary modules it claims.</skos:definition>
+    <rdfs:label xml:lang="en">specialization-aware processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#DitaAwareProcessor"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#carries">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#Attribute"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#Element"/>
+    <skos:definition xml:lang="en">Relates an element to an attribute that inheres in it.</skos:definition>
+    <rdfs:label xml:lang="en">carries</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#placesInto">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#Element"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#ContentReference"/>
+    <skos:definition xml:lang="en">Relates a content reference to the element that reuses the content.</skos:definition>
+    <rdfs:label xml:lang="en">places into</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#performedBy">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#Processor"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#ProcessingRun"/>
+    <skos:definition xml:lang="en">Relates a processing run to the processor that performs it.</skos:definition>
+    <rdfs:label xml:lang="en">performed by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#ProcessingRun">
+    <rdfs:comment xml:lang="en">Particular: event. Stereotype: gufo:EventType. The processor that runs is not this event.</rdfs:comment>
+    <skos:definition xml:lang="en">A run of a DITA-aware processor over one or more DITA documents.</skos:definition>
+    <rdfs:label xml:lang="en">processing run</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#EditingProcessor">
+    <rdfs:comment xml:lang="en">Particular: object, through dita:Processor. Stereotype: gufo:Role.</rdfs:comment>
+    <skos:definition xml:lang="en">A DITA-aware processor in its role of creating or storing DITA documents. In that role it can store every DITA feature.</skos:definition>
+    <rdfs:label xml:lang="en">editing processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#DitaAwareProcessor"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#LanguageTag">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not a subclass of bcp47:LanguageTag. The modeled edition also includes RFC 4647. Alignment uses markup:alignsWith.</rdfs:comment>
+    <skos:definition xml:lang="en">A tag that identifies the language of a DITA document or element. The base edition cites RFC 5646, September 2009.</skos:definition>
+    <rdfs:label xml:lang="en">DITA language tag</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#FullyAwareProcessor">
+    <rdfs:comment xml:lang="en">Particular: object, through dita:Processor. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A DITA-aware processor that supports every base vocabulary module, including content references and key references, and that selects processing from the class and domains attributes.</skos:definition>
+    <rdfs:label xml:lang="en">fully aware processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#SpecializationAwareProcessor"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#DitaDocument">
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. A document is a functional complex. It is not a publication.</rdfs:comment>
+    <skos:definition xml:lang="en">A document whose root is a map, a topic, a specialization of one of those, or the ditabase element, and whose content follows the base-edition rules.</skos:definition>
+    <rdfs:label xml:lang="en">DITA document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/elements/1.1/rights">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#">
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13/2026-12-10"/>
+    <rdfs:comment xml:lang="en">
+        Spine of DITA Version 1.3, OASIS Standard, 17 December 2015,
+        overview and base edition. Reference rows are the comment above this
+        header and docs/clause-map.md, and they precede the class axioms.
+        Definitions are original wording. dita:specQuote is unused.
+    </rdfs:comment>
+    <dc:rights xml:lang="en">The ontology is licensed under CC BY 4.0. Java and scripts in this repository are MIT.</dc:rights>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dc:title xml:lang="en">gUFO-DITA 1.3 spine</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#Element">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#Attribute"/>
+    <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Not a subclass of xml1:Element or xml11:Element: the base edition cites both XML editions, and each edition's character rules fail for documents of the other edition. Alignment is separate.</rdfs:comment>
+    <skos:definition xml:lang="en">A functional complex named by a DITA element type and placed in a DITA document. DITA elements are not in an XML namespace.</skos:definition>
+    <rdfs:label xml:lang="en">DITA element</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#Key">
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The binding is a relator, not this name.</rdfs:comment>
+    <skos:definition xml:lang="en">A name that a map binds to an address.</skos:definition>
+    <rdfs:label xml:lang="en">DITA key</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#TopicDocument">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#DitabaseDocument"/>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#MapDocument"/>
+    <rdfs:comment xml:lang="en">Particular: object, through dita:DitaDocument. Stereotype: gufo:SubKind.</rdfs:comment>
+    <skos:definition xml:lang="en">A DITA document whose root is a topic or a specialization of topic.</skos:definition>
+    <rdfs:label xml:lang="en">topic document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#DitaDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#FinalFormProcessor">
+    <rdfs:comment xml:lang="en">Particular: object, through dita:Processor. Stereotype: gufo:Role. The same product can also edit documents.</rdfs:comment>
+    <skos:definition xml:lang="en">A DITA-aware processor in its role of producing a rendered result. In that role it resolves addresses and content references.</skos:definition>
+    <rdfs:label xml:lang="en">final-form processor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#DitaAwareProcessor"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/dita13#ConformingDitaDocument">
+    <rdfs:comment xml:lang="en">Particular: object, through dita:DitaDocument. Stereotype: gufo:Role. The same document remains a DITA document when conformance is not being judged.</rdfs:comment>
+    <skos:definition xml:lang="en">A DITA document in its role of meeting the base-edition document rules, including well-formed XML and DITA content rules.</skos:definition>
+    <rdfs:label xml:lang="en">conforming DITA document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/dita13#DitaDocument"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>
