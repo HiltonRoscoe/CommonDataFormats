@@ -1,0 +1,314 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:uts50="https://hiltonroscoe.com/ns/gufo/uts50#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#codeChartGlyph"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#transformedRotated"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#comparedTo">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#CodeChartReference"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#VerticalOrientationValue"/>
+    <skos:definition xml:lang="en">Relates a vo value to the reference frame the annex uses when it says upright or rotated.</skos:definition>
+    <rdfs:label xml:lang="en">compared to</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:oneOf rdf:nodeID="A4"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#usesGlyph">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#GlyphKind"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#VerticalOrientationValue"/>
+    <skos:definition xml:lang="en">Relates a vo value to the kind of glyph that is its primary vertical display.</skos:definition>
+    <rdfs:label xml:lang="en">uses glyph</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#GlyphIllustration">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#FontSupportRequirement"/>
+    <cov:clauseNumber>4-glyphs-changes-for-vertical-orientation</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Section 4's table is this kind of illustration.</rdfs:comment>
+    <skos:definition xml:lang="en">An exemplary picture of horizontal and vertical glyphs. It does not require a font to supply those glyphs.</skos:definition>
+    <rdfs:label xml:lang="en">glyph illustration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#orientation">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50/2026-12-10/orientation"/>
+    <rdfs:comment xml:lang="en">
+        Phase 2. The informative property, the four vo values, the code-chart
+        reference frame, and the glyph distinction between chart glyphs and
+        distinct vertical glyphs. The assignment of those values to code points
+        is not in this module.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Unicode Vertical Text Layout property values</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <rdf:rest rdf:nodeID="A6"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#codeChartGlyph"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:members rdf:nodeID="A8"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#codeChartGlyph">
+    <rdfs:comment xml:lang="en">The glyph that matches the code charts, upright or rotated. U and R use it as the primary display.</rdfs:comment>
+    <rdfs:label xml:lang="en">code-chart glyph</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#GlyphKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#codeChartAppearance"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:oneOf rdf:nodeID="A11"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#exemplaryGlyphTable">
+    <rdfs:comment xml:lang="en">The table of representative horizontal and vertical glyphs. Showing a glyph there does not require a font to implement it.</rdfs:comment>
+    <rdfs:label xml:lang="en">exemplary vertical-glyph table</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#GlyphIllustration"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <rdf:rest rdf:nodeID="A13"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#rotated"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <rdf:rest rdf:nodeID="A12"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#upright"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <rdf:rest rdf:nodeID="A14"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#upright"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#InformativeCharacterProperty">
+    <cov:clauseNumber>1-overview-and-scope</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The property does not depend on which font is selected. It is not a formal language.</rdfs:comment>
+    <skos:definition xml:lang="en">A character property that supplies a default orientation for interchange when the author has not specified one.</skos:definition>
+    <rdfs:label xml:lang="en">informative character property</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A15">
+    <rdf:rest rdf:nodeID="A2"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#transformedUpright"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A16">
+    <owl:oneOf rdf:nodeID="A5"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <rdf:rest rdf:nodeID="A17"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#transformedUpright"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#fallsBackTo">
+    <rdfs:range rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#ChartGlyphValue"/>
+    <rdfs:domain rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#DistinctGlyphValue"/>
+    <skos:definition xml:lang="en">Relates a distinct-glyph value to the chart-glyph value used when the distinct vertical glyph is not available.</skos:definition>
+    <rdfs:label xml:lang="en">falls back to</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A18">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#codeChartAppearance"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#comparedTo"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A19">
+    <owl:members rdf:nodeID="A0"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#distinctVerticalGlyph">
+    <rdfs:comment xml:lang="en">A glyph for vertical text that is not the code-chart glyph. Tu and Tr use it as the primary display.</rdfs:comment>
+    <rdfs:label xml:lang="en">distinct vertical glyph</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#GlyphKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#transformedRotated">
+    <uts50:fallsBackTo rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#rotated"/>
+    <uts50:usesGlyph rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#distinctVerticalGlyph"/>
+    <uts50:comparedTo rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#codeChartAppearance"/>
+    <rdfs:comment xml:lang="en">Needs a distinct vertical glyph. The fallback is the code-chart glyph rotated 90 degrees clockwise. That fallback does not make this value R.</rdfs:comment>
+    <rdfs:label xml:lang="en">Tr</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#DistinctGlyphValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#rotated">
+    <uts50:usesGlyph rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#codeChartGlyph"/>
+    <uts50:comparedTo rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#codeChartAppearance"/>
+    <rdfs:comment xml:lang="en">Displayed sideways, rotated 90 degrees clockwise from the code charts.</rdfs:comment>
+    <rdfs:label xml:lang="en">R</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#ChartGlyphValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#VerticalOrientationValue">
+    <owl:equivalentClass rdf:nodeID="A10"/>
+    <cov:clauseNumber>3-1-property-values</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The set is U, R, Tu, and Tr. There is no fifth value.</rdfs:comment>
+    <skos:definition xml:lang="en">One of the four Vertical_Orientation values, each described relative to the code charts.</skos:definition>
+    <rdfs:label xml:lang="en">vertical orientation value</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A18"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#upright">
+    <uts50:usesGlyph rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#codeChartGlyph"/>
+    <uts50:comparedTo rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#codeChartAppearance"/>
+    <rdfs:comment xml:lang="en">Displayed upright, with the same orientation as the code charts.</rdfs:comment>
+    <rdfs:label xml:lang="en">U</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#ChartGlyphValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#codeChartAppearance">
+    <rdfs:comment xml:lang="en">The orientation shown in the code charts. U matches it. R is 90 degrees clockwise from it.</rdfs:comment>
+    <rdfs:label xml:lang="en">code-chart appearance</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#CodeChartReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A20">
+    <rdf:rest rdf:nodeID="A21"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#upright"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A21">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#rotated"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#CodeChartReference">
+    <owl:equivalentClass rdf:nodeID="A22"/>
+    <cov:clauseNumber>3-3-vertical-glyphs-in-the-code-charts</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Orientations in this annex are relative to that frame. A rendering system's stored glyph may differ from the chart, and the property still names the chart.</rdfs:comment>
+    <skos:definition xml:lang="en">The appearance of a character in the code charts, which is the frame the vo values are compared with.</skos:definition>
+    <rdfs:label xml:lang="en">code-chart reference</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#FontSupportRequirement">
+    <cov:clauseNumber>4-glyphs-changes-for-vertical-orientation</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. This annex does not impose that requirement. Font developers choose glyphs for the regions they target.</rdfs:comment>
+    <skos:definition xml:lang="en">A requirement that a font supply a particular vertical glyph.</skos:definition>
+    <rdfs:label xml:lang="en">font-support requirement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#transformedUpright">
+    <uts50:fallsBackTo rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#upright"/>
+    <uts50:usesGlyph rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#distinctVerticalGlyph"/>
+    <uts50:comparedTo rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#codeChartAppearance"/>
+    <rdfs:comment xml:lang="en">Needs a distinct vertical glyph. The fallback is the code-chart glyph upright. That fallback does not make this value U.</rdfs:comment>
+    <rdfs:label xml:lang="en">Tu</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#DistinctGlyphValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A23">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#codeChartGlyph"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#usesGlyph"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#ChartGlyphValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#VerticalOrientationValue"/>
+    <cov:clauseNumber>3-1-property-values</cov:clauseNumber>
+    <owl:equivalentClass rdf:nodeID="A24"/>
+    <rdfs:subClassOf rdf:nodeID="A23"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. U and R. Not Tu or Tr.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#DistinctGlyphValue"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <skos:definition xml:lang="en">A vo value whose primary display is the code-chart glyph, upright or rotated.</skos:definition>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdfs:label xml:lang="en">chart-glyph value</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#distinctVerticalGlyph"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#GlyphKind">
+    <owl:equivalentClass rdf:nodeID="A16"/>
+    <cov:clauseNumber>4-glyphs-changes-for-vertical-orientation</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Two kinds. The illustrative glyph table is not a requirement that a font supply the distinct glyph.</rdfs:comment>
+    <skos:definition xml:lang="en">Whether the primary vertical display is the code-chart glyph or a distinct vertical glyph.</skos:definition>
+    <rdfs:label xml:lang="en">glyph kind</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A25">
+    <owl:hasValue rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#distinctVerticalGlyph"/>
+    <owl:onProperty rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#usesGlyph"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A26">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#transformedRotated"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#verticalOrientation">
+    <rdfs:comment xml:lang="en">The vo property. A stable default for interchange. The author, or a higher-level protocol, may choose another orientation.</rdfs:comment>
+    <rdfs:label xml:lang="en">Vertical_Orientation</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#InformativeCharacterProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A22">
+    <owl:oneOf rdf:nodeID="A9"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#DistinctGlyphValue">
+    <owl:equivalentClass rdf:nodeID="A3"/>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Tu and Tr. The fallback is not the primary glyph, so neither value is U or R.</rdfs:comment>
+    <skos:definition xml:lang="en">A vo value that needs a different glyph in vertical text than the code-chart glyph, with a chart-glyph fallback.</skos:definition>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <cov:clauseNumber>4-glyphs-changes-for-vertical-orientation</cov:clauseNumber>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">distinct-glyph value</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#VerticalOrientationValue"/>
+    <rdfs:subClassOf rdf:nodeID="A25"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <rdf:rest rdf:nodeID="A26"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#transformedUpright"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A24">
+    <owl:oneOf rdf:nodeID="A20"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#distinctVerticalGlyph"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A17">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#transformedRotated"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A14">
+    <rdf:rest rdf:nodeID="A15"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#rotated"/>
+  </rdf:Description>
+</rdf:RDF>

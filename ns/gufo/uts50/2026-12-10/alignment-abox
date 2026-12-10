@@ -1,0 +1,29 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:uts50="https://hiltonroscoe.com/ns/gufo/uts50#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#alignment-abox">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50/2026-12-10/alignment-abox"/>
+    <rdfs:comment xml:lang="en">One orientation cluster permits both cluster definitions. It is not classified as a grapheme-cluster variant, because that ontology is not imported.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Unicode Vertical Text Layout alignment examples</dc:title>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#alignment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#sampleEitherDefinition">
+    <uts50:permitsDefinition rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#extendedClusterDefinition"/>
+    <uts50:permitsDefinition rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#legacyClusterDefinition"/>
+    <uts50:clusterOrientation rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#upright"/>
+    <rdfs:comment xml:lang="en">A cluster for which both the legacy and the extended definition are allowed. Its first character's value is U.</rdfs:comment>
+    <rdfs:label xml:lang="en">sample cluster under either definition</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#FirstCharacterCluster"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#OrientationCluster"/>
+  </rdf:Description>
+</rdf:RDF>

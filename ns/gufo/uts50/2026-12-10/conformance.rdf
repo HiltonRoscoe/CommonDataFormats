@@ -1,0 +1,64 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:cov="https://hiltonroscoe.com/ns/gufo/coverage#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:uts50="https://hiltonroscoe.com/ns/gufo/uts50#"
+    xmlns:markup="https://hiltonroscoe.com/ns/gufo/markup#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#HigherLevelOverride">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/markup#Violation"/>
+    <cov:clauseNumber>2-conformance</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Markup and a layout application's preference are both overrides. An override is not a violation of the property.</rdfs:comment>
+    <skos:definition xml:lang="en">An author or application choice that replaces the vo default for a character or for all of its occurrences.</skos:definition>
+    <rdfs:label xml:lang="en">higher-level override</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#markupOverride">
+    <rdfs:comment xml:lang="en">An explicit orientation written in markup. It replaces the vo default and is not a violation.</rdfs:comment>
+    <rdfs:label xml:lang="en">markup override</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#HigherLevelOverride"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#conformance">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50/2026-12-10/conformance"/>
+    <rdfs:comment xml:lang="en">
+        Phase 4. The property is informative. Markup or a layout preference may
+        override the default. That override is not a violation. The annex does
+        not say a character is used only in the property's orientation.
+        The code-point map stays in the Unicode 18.0.0 data file.
+    </rdfs:comment>
+    <dc:title xml:lang="en">gUFO-Unicode Vertical Text Layout conformance</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#ExclusiveUseConstraint">
+    <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#InformativeCharacterProperty"/>
+    <cov:clauseNumber>2-conformance</cov:clauseNumber>
+    <rdfs:comment xml:lang="en">Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. This annex rejects that constraint.</rdfs:comment>
+    <skos:definition xml:lang="en">A constraint that a character may be shown only in the orientation the property names.</skos:definition>
+    <rdfs:label xml:lang="en">exclusive-use constraint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividualType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/uts50#layoutPreference">
+    <rdfs:comment xml:lang="en">A layout application's preference. It replaces the vo default and is not a violation.</rdfs:comment>
+    <rdfs:label xml:lang="en">layout preference</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/uts50#HigherLevelOverride"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>
