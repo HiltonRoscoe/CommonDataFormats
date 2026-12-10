@@ -21,6 +21,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:rest rdf:nodeID="A1"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#TokenElement"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#SayAsElement">
     <cov:clauseNumber>mylex</cov:clauseNumber>
     <rdfs:subClassOf rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#Ssml10Element"/>
@@ -111,10 +115,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A0">
-    <owl:members rdf:nodeID="A1"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#DescElement">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites.</rdfs:comment>
     <cov:clauseNumber>g233</cov:clauseNumber>
@@ -145,6 +145,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#LangElement"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#SsmlDocument">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#VoiceXmlDocument"/>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:Kind. Not a subclass of the XML document class, and not a VoiceXML document.</rdfs:comment>
@@ -154,10 +158,6 @@
     <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A2">
-    <rdf:rest rdf:nodeID="A3"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#WordElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#SsmlPhonemeElement">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites.</rdfs:comment>
@@ -229,6 +229,10 @@
     <skos:definition xml:lang="en">A processor that speaks SSML documents.</skos:definition>
     <cov:clauseNumber>g2.2.4.1</cov:clauseNumber>
     <cov:clauseNumber>g2.2.6</cov:clauseNumber>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <rdf:rest rdf:nodeID="A0"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#LookupElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#ssml">
     <owl:versionInfo>2026-12-10</owl:versionInfo>
@@ -306,6 +310,10 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:members rdf:nodeID="A3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#EmphasisElement">
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites.</rdfs:comment>
     <cov:clauseNumber>g15</cov:clauseNumber>
@@ -325,14 +333,6 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A3">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#LangElement"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="A1">
-    <rdf:rest rdf:nodeID="A4"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#LookupElement"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/voice#WordElement">
     <owl:disjointWith rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#Ssml10Element"/>
     <rdfs:comment xml:lang="en">Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. Disjoint with voice:Ssml10Element. VoiceXML 2.1 cites SSML 1.0, so a prompt is not inferred to contain this element.</rdfs:comment>
@@ -344,9 +344,9 @@
     <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="A4">
+  <rdf:Description rdf:nodeID="A1">
     <rdf:rest rdf:nodeID="A2"/>
-    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#TokenElement"/>
+    <rdf:first rdf:resource="https://hiltonroscoe.com/ns/gufo/voice#WordElement"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.org/dc/terms/license">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
