@@ -1,0 +1,61 @@
+<rdf:RDF
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://purl.org/dc/terms/"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:idna="https://hiltonroscoe.com/ns/gufo/idna#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:gufo="http://purl.org/nemo/gufo#" > 
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/idna#exampleU">
+    <rdfs:comment xml:lang="en">One valid Unicode label. It is not an LDH label.</rdfs:comment>
+    <rdfs:label xml:lang="en">example U-label</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/idna#ULabel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/idna#exampleIdn">
+    <idna:hasLabel rdf:resource="https://hiltonroscoe.com/ns/gufo/idna#exampleU"/>
+    <rdfs:label xml:lang="en">example internationalized domain name</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/idna#InternationalizedDomainName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/idna#exampleLookup">
+    <rdfs:comment xml:lang="en">One lookup occurrence. It is not a registration.</rdfs:comment>
+    <rdfs:label xml:lang="en">example lookup</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/idna#Lookup"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/idna#exampleA">
+    <rdfs:comment xml:lang="en">The ASCII form of a U-label. It is an LDH label.</rdfs:comment>
+    <rdfs:label xml:lang="en">example A-label</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/idna#ALabel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/idna#exampleRegistration">
+    <rdfs:comment xml:lang="en">One registration occurrence. It is not a lookup.</rdfs:comment>
+    <rdfs:label xml:lang="en">example registration</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/idna#Registration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/idna#exampleNr">
+    <rdfs:comment xml:lang="en">An ordinary LDH label that is not reserved.</rdfs:comment>
+    <rdfs:label xml:lang="en">example NR-LDH label</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#AbstractIndividual"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/idna#NrLdhLabel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/idna#idna-abox">
+    <j.0:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>2026-12-10</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://hiltonroscoe.com/ns/gufo/idna/2026-12-10/idna-abox"/>
+    <rdfs:comment xml:lang="en">Examples that make the competency questions non-vacuous. A forbidden combination is an inconsistency probe in the catalog, not an asserted axiom.</rdfs:comment>
+    <dc:title xml:lang="en">gUFO-IDNA examples</dc:title>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/idna#idna"/>
+    <owl:imports rdf:resource="https://hiltonroscoe.com/ns/gufo/idna#"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://hiltonroscoe.com/ns/gufo/idna#exampleToAscii">
+    <rdfs:comment xml:lang="en">One compatibility-processing occurrence that produces ASCII.</rdfs:comment>
+    <rdfs:label xml:lang="en">example ToASCII</rdfs:label>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdf:type rdf:resource="https://hiltonroscoe.com/ns/gufo/idna#ToAscii"/>
+  </rdf:Description>
+</rdf:RDF>
